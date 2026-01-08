@@ -1,0 +1,131 @@
+{
+    "code1": "    def write_csv(self, data, file_name: int) -> str:\n        try:\n            with open(file_name, 'w', newline='') as file:\n                writer = csv.writer(file)\n                writer.writerows(data)\n            return \"success\"\n        except:\n            return \"failure\"",
+    "code2": "",
+    "code3": "    def write_csv(self, data, file_name):\n        try:\n            with open(file_name, 'w', newline='') as file:\n                writer = csv.writer(file)\n                writer.writerows(data)\n            return 1\n        except:\n            return 0",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 30,
+                "end": 44
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 30,
+                "end": 39
+            },
+            "description": "Target: (self, data, file_name)"
+        },
+        {
+            "name": "INS-token/integer",
+            "code1": {
+                "start": 226,
+                "end": 235
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 214,
+                "end": 215
+            }
+        },
+        {
+            "name": "INS-token/integer",
+            "code1": {
+                "start": 271,
+                "end": 280
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 251,
+                "end": 252
+            }
+        },
+        {
+            "name": "DEL-expression/typed_parameter",
+            "code1": {
+                "start": 30,
+                "end": 44
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/->",
+            "code1": {
+                "start": 46,
+                "end": 48
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/type",
+            "code1": {
+                "start": 49,
+                "end": 52
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 226,
+                "end": 235
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 271,
+                "end": 280
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Write data into a csv file.\n:param file_name: str, name of the csv file\n:return:int, if success return 1, or 0 otherwise"
+    ]
+}

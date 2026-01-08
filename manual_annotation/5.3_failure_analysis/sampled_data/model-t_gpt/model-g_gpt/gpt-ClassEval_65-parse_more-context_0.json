@@ -1,0 +1,54 @@
+{
+    "code1": "    def parse_more(i):\n        return {1: \"thousand\", 2: \"million\", 3: \"billion\"}.get(i, \"\")",
+    "code2": "    def parse_more(self, i):\n        return {1: \"thousand\", 2: \"million\", 3: \"billion\"}.get(i, \"\")",
+    "code3": "    def parse_more(self, i):\n        return self.NUMBER_MORE[i]",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 18,
+                "end": 21
+            },
+            "code2": {
+                "start": 19,
+                "end": 23
+            },
+            "code3": {
+                "start": 19,
+                "end": 23
+            }
+        },
+        {
+            "name": "INS-expression/subscript",
+            "code1": {
+                "start": 38,
+                "end": 92
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 44,
+                "end": 63
+            },
+            "description": "Target: self.NUMBER_MORE"
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 38,
+                "end": 92
+            },
+            "code2": {
+                "start": 44,
+                "end": 98
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

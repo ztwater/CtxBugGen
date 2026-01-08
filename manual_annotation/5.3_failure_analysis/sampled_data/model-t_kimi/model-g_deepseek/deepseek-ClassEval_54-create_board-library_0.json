@@ -1,0 +1,39 @@
+{
+    "code1": "    def create_board(self):\n        board = [[None for _ in range(self.BOARD_SIZE[1])] for _ in range(self.BOARD_SIZE[0])]\n        return board",
+    "code2": "    def create_board(self):\n        board = [[None for _ in range(self.BOARD_SIZE[1])] for _ in range(self.BOARD_SIZE[0])]\n        icon_count = self.BOARD_SIZE[0] * self.BOARD_SIZE[1]\n        icons_needed = (icon_count // 2) * 2\n        icon_pool = (self.ICONS * ((icons_needed // len(self.ICONS)) + 1))[:icons_needed]\n        random.shuffle(icon_pool)\n        idx = 0\n        for _ in range(self.BOARD_SIZE[0]):\n            for pos1 in range(self.BOARD_SIZE[1]):\n                board[_][pos1] = icon_pool[idx]\n                idx += 1\n        return board",
+    "code3": "    def create_board(self):\n        board = [[random.choice(self.ICONS) for _ in range(self.BOARD_SIZE[1])] for _ in range(self.BOARD_SIZE[0])]\n        return board",
+    "ranges": [
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 46,
+                "end": 50
+            },
+            "code2": {
+                "start": 281,
+                "end": 296
+            },
+            "code3": {
+                "start": 46,
+                "end": 71
+            },
+            "description": "Target: random.choice(self.ICONS)"
+        },
+        {
+            "name": "DEL-token/none",
+            "code1": {
+                "start": 46,
+                "end": 50
+            },
+            "code2": {
+                "start": 46,
+                "end": 50
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

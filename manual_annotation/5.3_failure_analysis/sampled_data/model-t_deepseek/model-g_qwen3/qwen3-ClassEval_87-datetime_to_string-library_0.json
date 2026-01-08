@@ -1,0 +1,70 @@
+{
+    "code1": "    def datetime_to_string(self, datetime):\n        return str(datetime)",
+    "code2": "    def datetime_to_string(self, datetime):\n        return str(datetime)",
+    "code3": "    def datetime_to_string(self, datetime):\n        return datetime.strftime(\"%Y-%m-%d %H:%M:%S\")",
+    "ranges": [
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 59,
+                "end": 62
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 59,
+                "end": 76
+            },
+            "description": "Target: datetime.strftime(\"%Y-%m-%d %H:%M:%S\")"
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 63,
+                "end": 71
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 77,
+                "end": 96
+            },
+            "description": "Target: datetime.strftime(\"%Y-%m-%d %H:%M:%S\")"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 59,
+                "end": 62
+            },
+            "code2": {
+                "start": 59,
+                "end": 62
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 63,
+                "end": 71
+            },
+            "code2": {
+                "start": 63,
+                "end": 71
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

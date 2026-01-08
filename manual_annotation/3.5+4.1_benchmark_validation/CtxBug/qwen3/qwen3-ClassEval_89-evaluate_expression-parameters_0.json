@@ -1,0 +1,26 @@
+{
+    "code1": "    def evaluate_expression(expression):\n        try:\n            if eval(expression) == 24:\n                return True\n            else:\n                return False\n        except Exception as e:\n            return False",
+    "code2": "",
+    "code3": "    def evaluate_expression(self, expression):\n        try:\n            if eval(expression) == 24:\n                return True\n            else:\n                return False\n        except Exception as e:\n            return False",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 27,
+                "end": 39
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 28,
+                "end": 32
+            },
+            "description": "Target: (self, expression)"
+        }
+    ],
+    "remains": [
+        "Evaluate a mathematical expression and check if the result is 24.\n:param expression: string, mathematical expression\n:return: bool, True if the expression evaluates to 24, False otherwise"
+    ]
+}

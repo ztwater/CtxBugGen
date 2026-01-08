@@ -1,0 +1,148 @@
+{
+    "code1": "    def sin(self, x):\n        x = x / 180 * 3.141592653589793\n        g = 0\n        t = x\n        n = 1\n        while fabs(t) >= 1e-10:\n            g += t\n            n += 2\n            t = -t * x * x / (n - 1) / (n - 1)\n        return round(g, 10)",
+    "code2": "    def sin(self, x):\n        x = x / 180 * pi\n        g = 0\n        t = x\n        n = 1\n        while fabs(t) >= 1e-10:\n            g += t\n            n += 2\n            t = -t * x * x / (n - 1) / (n - 1)\n        return round(g, 10)",
+    "code3": "    def sin(self, x):\n        x = x / 180 * pi\n        g = 0\n        t = x\n        n = 1\n        while fabs(t) >= 1e-15:\n            g += t\n            n += 1\n            t = -t * x * x / (2 * n - 1) / (2 * n - 2)\n        return round(g, 10)",
+    "ranges": [
+        {
+            "name": "UPD-token/float",
+            "code1": {
+                "start": 129,
+                "end": 134
+            },
+            "code2": {
+                "start": 114,
+                "end": 119
+            },
+            "code3": {
+                "start": 114,
+                "end": 119
+            },
+            "description": "Target: 1e-15"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 44,
+                "end": 61
+            },
+            "code2": {
+                "start": 44,
+                "end": 46
+            },
+            "code3": {
+                "start": 44,
+                "end": 46
+            }
+        },
+        {
+            "name": "UPD-token/integer",
+            "code1": {
+                "start": 172,
+                "end": 173
+            },
+            "code2": {
+                "start": 157,
+                "end": 158
+            },
+            "code3": {
+                "start": 157,
+                "end": 158
+            },
+            "description": "Target: 1"
+        },
+        {
+            "name": "INS-expression/binary_operator",
+            "code1": {
+                "start": 214,
+                "end": 215
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 203,
+                "end": 208
+            },
+            "description": "Target: 2"
+        },
+        {
+            "name": "UPD-token/integer",
+            "code1": {
+                "start": 218,
+                "end": 219
+            },
+            "code2": {
+                "start": 203,
+                "end": 204
+            },
+            "code3": {
+                "start": 211,
+                "end": 212
+            },
+            "description": "Target: 2"
+        },
+        {
+            "name": "INS-expression/binary_operator",
+            "code1": {
+                "start": 204,
+                "end": 205
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 189,
+                "end": 194
+            },
+            "description": "Target: 2"
+        },
+        {
+            "name": "DEL-token/float",
+            "code1": {
+                "start": 44,
+                "end": 61
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 204,
+                "end": 205
+            },
+            "code2": {
+                "start": 189,
+                "end": 190
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 214,
+                "end": 215
+            },
+            "code2": {
+                "start": 199,
+                "end": 200
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

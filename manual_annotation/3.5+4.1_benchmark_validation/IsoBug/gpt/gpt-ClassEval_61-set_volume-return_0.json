@@ -1,0 +1,41 @@
+{
+    "code1": "    def set_volume(self, volume):\n        if 0 <= volume <= 100:\n            self.volume = volume\n        else:\n            return random.randint(0, 1)",
+    "code2": "",
+    "code3": "    def set_volume(self, volume):\n        if 0 <= volume <= 100:\n            self.volume = volume\n        else:\n            return False",
+    "ranges": [
+        {
+            "name": "INS-token/false",
+            "code1": {
+                "start": 131,
+                "end": 151
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 131,
+                "end": 136
+            },
+            "description": "Target: return False"
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 131,
+                "end": 151
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Sets the volume of the music player,ifthe volume is between 0 and 100 is valid.\n:param volume: The volume to set the music player to,int.\n:return: True if the volume was set, False if the volume was invalid."
+    ]
+}

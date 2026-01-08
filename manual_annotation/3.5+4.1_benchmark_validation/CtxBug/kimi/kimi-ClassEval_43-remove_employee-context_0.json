@@ -1,0 +1,87 @@
+{
+    "code1": "    def remove_employee(employee_id):\n        if employee_id in employees:\n            del employees[employee_id]\n            return True\n        else:\n            return False",
+    "code2": "",
+    "code3": "    def remove_employee(self, employee_id):\n        if employee_id in self.employees:\n            del self.employees[employee_id]\n            return True\n        else:\n            return False",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 23,
+                "end": 36
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 24,
+                "end": 28
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 64,
+                "end": 73
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 70,
+                "end": 84
+            },
+            "description": "Target: self.employees"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 91,
+                "end": 100
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 102,
+                "end": 116
+            },
+            "description": "Target: self.employees"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 64,
+                "end": 73
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 91,
+                "end": 100
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Remove an employee from the HRManagementSystem.\n:param employee_id: The employee's id, int.\n:return: If the employee is already in the HRManagementSystem, returns True, otherwise, returns False."
+    ]
+}

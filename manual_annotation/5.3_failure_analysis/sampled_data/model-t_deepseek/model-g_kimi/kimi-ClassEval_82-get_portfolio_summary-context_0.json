@@ -1,0 +1,147 @@
+{
+    "code1": "    def get_portfolio_summary():\n        summary = []\n        for stock in portfolio:\n            value = stock[\"shares\"] * stock[\"price\"]\n            summary.append({\"name\": stock[\"name\"], \"value\": value})\n        portfolio_value = sum(item[\"value\"] for item in summary)\n        return portfolio_value, summary",
+    "code2": "    def get_portfolio_summary(self):\n        summary = []\n        for stock in self.portfolio:\n            value = stock[\"price\"] * stock[\"quantity\"]\n            summary.append({\"name\": stock[\"name\"], \"value\": value})\n        portfolio_value = sum(item[\"value\"] for item in summary)\n        return portfolio_value, summary",
+    "code3": "    def get_portfolio_summary(self):\n        summary = []\n        for stock in self.portfolio:\n            value = self.get_stock_value(stock)\n            summary.append({\"name\": stock[\"name\"], \"value\": value})\n        portfolio_value = self.calculate_portfolio_value()\n        return portfolio_value, summary",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 29,
+                "end": 31
+            },
+            "code2": {
+                "start": 30,
+                "end": 34
+            },
+            "code3": {
+                "start": 30,
+                "end": 34
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 79,
+                "end": 93
+            },
+            "code3": {
+                "start": 79,
+                "end": 93
+            },
+            "description": "Target: self.portfolio"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 233,
+                "end": 236
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 237,
+                "end": 267
+            },
+            "description": "Target: self.calculate_portfolio_value()"
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 233,
+                "end": 236
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 267,
+                "end": 269
+            },
+            "description": "Target: self.calculate_portfolio_value()"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 106,
+                "end": 138
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 115,
+                "end": 142
+            },
+            "description": "Target: self.get_stock_value(stock)"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 75,
+                "end": 84
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 106,
+                "end": 138
+            },
+            "code2": {
+                "start": 115,
+                "end": 149
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 233,
+                "end": 236
+            },
+            "code2": {
+                "start": 244,
+                "end": 247
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/generator_expression",
+            "code1": {
+                "start": 236,
+                "end": 271
+            },
+            "code2": {
+                "start": 247,
+                "end": 282
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

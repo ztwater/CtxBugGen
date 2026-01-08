@@ -1,0 +1,132 @@
+{
+    "code1": "    def validate_phone_number(phone_number):\n        pattern = re.fullmatch(r'^\\+?\\d{1,4}?[-.\\s]?\\(?\\d{1,3}?\\)?[-.\\s]?\\d{1,4}[-.\\s]?\\d{1,4}[-.\\s]?\\d{1,9}$', phone_number)\n        return bool(pattern)",
+    "code2": "    def validate_phone_number(self, phone_number):\n        pattern = re.fullmatch(r'^\\+?\\d{1,4}?[-.\\s]?\\(?\\d{1,3}?\\)?[-.\\s]?\\d{1,4}[-.\\s]?\\d{1,4}[-.\\s]?\\d{1,9}$', phone_number)\n        return bool(pattern)",
+    "code3": "    def validate_phone_number(self, phone_number):\n        pattern = self.generate_phone_number_pattern()\n        return self.match(pattern, phone_number)",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 29,
+                "end": 43
+            },
+            "code2": {
+                "start": 30,
+                "end": 34
+            },
+            "code3": {
+                "start": 30,
+                "end": 34
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 186,
+                "end": 190
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 121,
+                "end": 131
+            },
+            "description": "Target: self.match(pattern, phone_number)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 190,
+                "end": 199
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 141,
+                "end": 153
+            },
+            "description": "Target: self.match(pattern, phone_number)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 63,
+                "end": 65
+            },
+            "code2": {
+                "start": 69,
+                "end": 71
+            },
+            "code3": {
+                "start": 69,
+                "end": 73
+            },
+            "description": "Target: self.generate_phone_number_pattern()"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 66,
+                "end": 75
+            },
+            "code2": {
+                "start": 72,
+                "end": 81
+            },
+            "code3": {
+                "start": 74,
+                "end": 103
+            },
+            "description": "Target: self.generate_phone_number_pattern()"
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 76,
+                "end": 155
+            },
+            "code2": {
+                "start": 82,
+                "end": 161
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 157,
+                "end": 169
+            },
+            "code2": {
+                "start": 163,
+                "end": 175
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 186,
+                "end": 190
+            },
+            "code2": {
+                "start": 192,
+                "end": 196
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,103 @@
+{
+    "code1": "    def send_to(self, recv, content, size):\n        if not recv.is_full():\n            timestamp = self.get_current_time()\n            email = {\n                \"sender\": self.addr,\n                \"receiver\": recv.addr,\n                \"content\": content,\n                \"size\": size,\n                \"time\": timestamp,\n                \"state\": \"unread\"\n            }\n            recv.inbox.append(email)\n            return True\n        else:\n            self.clear_inbox(size)\n            return False",
+    "code2": "    def send_to(self, recv, content, size):\n        if not recv.is_full_with_one_more_email(size):\n            timestamp = datetime.now()\n            email = {\n                \"sender\": self.addr,\n                \"receiver\": recv.attr_0,\n                \"content\": content,\n                \"size\": size,\n                \"time\": timestamp,\n                \"state\": \"unread\"\n            }\n            recv.attr_2.append(email)\n            return True\n        else:\n            recv.clear_inbox(size)\n            return False",
+    "code3": "    def send_to(self, recv, content, size):\n        if not recv.is_full_with_one_more_email(size):\n            timestamp = datetime.now().strftime(\"%Y-%m-%d %H:%M:%S\")\n            email = {\n                \"sender\": self.addr,\n                \"receiver\": recv.addr,\n                \"content\": content,\n                \"size\": size,\n                \"time\": timestamp,\n                \"state\": \"unread\"\n            }\n            recv.inbox.append(email)\n            return True\n        else:\n            self.clear_inbox(size)\n            return False",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 64,
+                "end": 71
+            },
+            "code2": {
+                "start": 64,
+                "end": 91
+            },
+            "code3": {
+                "start": 64,
+                "end": 91
+            },
+            "description": "Target: recv.is_full_with_one_more_email(size)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 71,
+                "end": 73
+            },
+            "code2": {
+                "start": 92,
+                "end": 96
+            },
+            "code3": {
+                "start": 92,
+                "end": 96
+            },
+            "description": "Target: recv.is_full_with_one_more_email(size)"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 104,
+                "end": 120
+            },
+            "code2": {
+                "start": 123,
+                "end": 137
+            },
+            "code3": {
+                "start": 123,
+                "end": 137
+            },
+            "description": "Target: datetime.now().strftime(\"%Y-%m-%d %H:%M:%S\")"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 99,
+                "end": 103
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 138,
+                "end": 146
+            },
+            "description": "Target: datetime.now().strftime(\"%Y-%m-%d %H:%M:%S\")"
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 120,
+                "end": 122
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 147,
+                "end": 166
+            },
+            "description": "Target: datetime.now().strftime(\"%Y-%m-%d %H:%M:%S\")"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 104,
+                "end": 120
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

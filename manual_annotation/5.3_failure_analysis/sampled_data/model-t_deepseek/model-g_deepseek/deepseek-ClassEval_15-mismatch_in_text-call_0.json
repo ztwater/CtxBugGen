@@ -1,0 +1,71 @@
+{
+    "code1": "    def mismatch_in_text(self, currentPos):\n        for i in range(len(self.pattern)):\n            if self.pattern[i] != self.text[currentPos + i]:\n                return currentPos + i\n        return -1",
+    "code2": "    def mismatch_in_text(self, currentPos):\n        for i in range(len(self.pattern)):\n            if self.pattern[i] != self.text[currentPos + i]:\n                return currentPos + i\n        return -1",
+    "code3": "    def mismatch_in_text(self, currentPos):\n        for i in range(self.patLen - 1, -1, -1):\n            if self.pattern[i] != self.text[currentPos + i]:\n                return currentPos + i\n        return -1",
+    "ranges": [
+        {
+            "name": "INS-expression/binary_operator",
+            "code1": {
+                "start": 67,
+                "end": 84
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 67,
+                "end": 82
+            },
+            "description": "Target: range(self.patLen - 1, -1, -1)"
+        },
+        {
+            "name": "INS-expression/unary_operator",
+            "code1": {
+                "start": 67,
+                "end": 84
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 84,
+                "end": 86
+            },
+            "description": "Target: range(self.patLen - 1, -1, -1)"
+        },
+        {
+            "name": "INS-expression/unary_operator",
+            "code1": {
+                "start": 67,
+                "end": 84
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 88,
+                "end": 90
+            },
+            "description": "Target: range(self.patLen - 1, -1, -1)"
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 67,
+                "end": 84
+            },
+            "code2": {
+                "start": 67,
+                "end": 84
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,57 @@
+{
+    "code1": "    def process_xml_data(self, file_name):\n        for element in self.root.iter('nonexistent_item'):\n            text = element.text\n            element.text = text.upper()\n        return self.write_xml(None)",
+    "code2": "",
+    "code3": "    def process_xml_data(self, file_name):\n        for element in self.root.iter('item'):\n            text = element.text\n            element.text = text.upper()\n        return self.write_xml(file_name)",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 81,
+                "end": 99
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 81,
+                "end": 87
+            },
+            "description": "Target: self.root.iter('item')"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 204,
+                "end": 208
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 192,
+                "end": 201
+            },
+            "description": "Target: self.write_xml(file_name)"
+        },
+        {
+            "name": "DEL-token/none",
+            "code1": {
+                "start": 204,
+                "end": 208
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Modifies the data in XML elements and writes the updated XML data to a new file.\n:param file_name: string, the name of the file to write the modified XML data.\n:return: bool, True if the write operation is successful, False otherwise."
+    ]
+}

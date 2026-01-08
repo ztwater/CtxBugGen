@@ -1,0 +1,132 @@
+{
+    "code1": "    def answer(self, expression):\n        if expression == 'pass':\n            return self.get_my_cards()\n        statistic = {}\n        for c in expression:\n            if c.isdigit():\n                statistic[c] = statistic.get(c, 0) + 1\n        nums_used = statistic.copy()\n        for num in self.nums:\n            if nums_used.get(str(num), -100) != -100 and nums_used[str(num)] > 0:\n                nums_used[str(num)] -= 1\n            else:\n                return False\n        if all(count == 0 for count in nums_used.values()) == True:\n            return self.evaluate_expression(expression) == 24\n        else:\n            return False",
+    "code2": "    def answer(self, expression):\n        if expression == 'pass':\n            return self.get_my_cards()\n        statistic = {}\n        for c in expression:\n            if c.isdigit():\n                statistic[c] = statistic.get(c, 0) + 1\n        nums_used = statistic.copy()\n        for num in self.nums:\n            if nums_used.get(str(num), -100) != -100 and nums_used[str(num)] > 0:\n                nums_used[str(num)] -= 1\n            else:\n                return False\n        if all(count == 0 for count in nums_used.values()) == True:\n            return self.evaluate_expression(expression)\n        else:\n            return False",
+    "code3": "    def answer(self, expression):\n        if expression == 'pass':\n            return self.get_my_cards()\n        statistic = {}\n        for c in expression:\n            if c.isdigit() and int(c) in self.nums:\n                statistic[c] = statistic.get(c, 0) + 1\n        nums_used = statistic.copy()\n        for num in self.nums:\n            if nums_used.get(str(num), -100) != -100 and nums_used[str(num)] > 0:\n                nums_used[str(num)] -= 1\n            else:\n                return False\n        if all(count == 0 for count in nums_used.values()) == True:\n            return self.evaluate_expression(expression)\n        else:\n            return False",
+    "ranges": [
+        {
+            "name": "INS-expression/boolean_operator",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 173,
+                "end": 208
+            },
+            "description": "Target: c.isdigit() and int(c) in self.nums"
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 565,
+                "end": 601
+            },
+            "code2": {
+                "start": 565,
+                "end": 601
+            },
+            "code3": {
+                "start": 589,
+                "end": 625
+            }
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 173,
+                "end": 184
+            },
+            "code2": {
+                "start": 173,
+                "end": 184
+            },
+            "code3": {
+                "start": 173,
+                "end": 184
+            },
+            "description": "Target: c.isdigit() and int(c) in self.nums"
+        },
+        {
+            "name": "INS-token/logical_operator_literal",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 185,
+                "end": 188
+            },
+            "description": "Target: c.isdigit() and int(c) in self.nums"
+        },
+        {
+            "name": "INS-expression/comparison_operator",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 189,
+                "end": 208
+            },
+            "description": "Target: c.isdigit() and int(c) in self.nums"
+        },
+        {
+            "name": "DEL-token/comparison_operator_literal",
+            "code1": {
+                "start": 602,
+                "end": 604
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 605,
+                "end": 607
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/comparison_operator",
+            "code1": {
+                "start": 565,
+                "end": 607
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

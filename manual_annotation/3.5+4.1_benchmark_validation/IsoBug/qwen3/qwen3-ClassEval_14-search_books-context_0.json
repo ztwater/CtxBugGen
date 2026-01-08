@@ -1,0 +1,42 @@
+{
+    "code1": "    def search_books(self):\n        self.cursor.execute('''\n            SELECT * FROM books WHERE available = 1\n        ''')\n        books = self.cursor.fetchone()\n        return books",
+    "code2": "",
+    "code3": "    def search_books(self):\n        self.cursor.execute('''\n            SELECT * FROM books\n        ''')\n        books = self.cursor.fetchall()\n        return books",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 56,
+                "end": 123
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 56,
+                "end": 103
+            },
+            "description": "Target: self.cursor.execute('''\n            SELECT * FROM books\n        ''')"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 153,
+                "end": 161
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 133,
+                "end": 141
+            },
+            "description": "Target: self.cursor.fetchall()"
+        }
+    ],
+    "remains": [
+        "Retrieves all books from the database and returns their information.\n:return books: list[tuple], the information of all books in database"
+    ]
+}

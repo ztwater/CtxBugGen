@@ -1,0 +1,87 @@
+{
+    "code1": "    def display_items(self):\n        if not self.inventory == 0:\n            return False\n        else:\n            items = []\n            for item_name, item_info in self.inventory.keys():\n                items.append(f\"{item_name} - ${item_info['price']} [{item_info['quantity']}]\")\n            return \"\\n\".join(items)",
+    "code2": "",
+    "code3": "    def display_items(self):\n        if not self.inventory:\n            return False\n        else:\n            items = []\n            for item_name, item_info in self.inventory.items():\n                items.append(f\"{item_name} - ${item_info['price']} [{item_info['quantity']}]\")\n            return \"\\n\".join(items)",
+    "ranges": [
+        {
+            "name": "MOV-expression/attribute",
+            "code1": {
+                "start": 44,
+                "end": 58
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 44,
+                "end": 58
+            },
+            "description": "Target: self.inventory"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 182,
+                "end": 186
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 177,
+                "end": 182
+            },
+            "description": "Target: self.inventory.items()"
+        },
+        {
+            "name": "DEL-token/comparison_operator_literal",
+            "code1": {
+                "start": 59,
+                "end": 61
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 62,
+                "end": 63
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/comparison_operator",
+            "code1": {
+                "start": 44,
+                "end": 63
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Displays the products in the vending machine.\n:return: If the vending machine is empty, returns False, otherwise, returns a list of the products in the vending machine, list."
+    ]
+}

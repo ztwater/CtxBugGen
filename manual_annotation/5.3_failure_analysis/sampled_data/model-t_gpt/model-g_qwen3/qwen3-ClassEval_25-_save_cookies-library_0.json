@@ -1,0 +1,39 @@
+{
+    "code1": "    def _save_cookies(self):\n        try:\n            with open(self.cookies_file, 'w') as file:\n                for cookies in self.var_tmp_4:\n                    file.write(f\"{cookies.name}={cookies.value}; Domain={cookies.domain}; Path={cookies.path}\\n\")\n            return True\n        except:\n            return False",
+    "code2": "    def _save_cookies(self):\n        try:\n            with open(self.cookies_file, 'w') as file:\n                for cookies in self.cookies:\n                    file.write(f\"{cookies.name}={cookies.value}; Domain={cookies.domain}; Path={cookies.path}\\n\")\n            return True\n        except:\n            return False",
+    "code3": "    def _save_cookies(self):\n        try:\n            with open(self.cookies_file, 'w') as file:\n                json.dump(self.cookies, file)\n            return True\n        except:\n            return False",
+    "ranges": [
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 113,
+                "end": 255
+            },
+            "code3": {
+                "start": 113,
+                "end": 142
+            },
+            "description": "Target: json.dump(self.cookies, file)"
+        },
+        {
+            "name": "DEL-block/for_statement",
+            "code1": {
+                "start": 113,
+                "end": 257
+            },
+            "code2": {
+                "start": 113,
+                "end": 255
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

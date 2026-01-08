@@ -1,0 +1,89 @@
+{
+    "code1": "    def calculate_total(self):\n        total = 0\n        for dish in self.selected_dishes:\n            total += dish[\"price\"] + dish[\"count\"] * self.sales[dish[\"dish\"]]\n        return total",
+    "code2": "",
+    "code3": "    def calculate_total(self):\n        total = 0\n        for dish in self.selected_dishes:\n            total += dish[\"price\"] * dish[\"count\"] * self.sales[dish[\"dish\"]]\n        return total",
+    "ranges": [
+        {
+            "name": "MOV-expression/binary_operator",
+            "code1": {
+                "start": 128,
+                "end": 168
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 112,
+                "end": 168
+            },
+            "description": "Target: dish[\"price\"] * dish[\"count\"] * self.sales[dish[\"dish\"]]"
+        },
+        {
+            "name": "MOV-expression/binary_operator",
+            "code1": {
+                "start": 112,
+                "end": 168
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 112,
+                "end": 141
+            },
+            "description": "Target: dish[\"price\"] * dish[\"count\"] * self.sales[dish[\"dish\"]]"
+        },
+        {
+            "name": "INS-token/*",
+            "code1": {
+                "start": 126,
+                "end": 127
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 126,
+                "end": 127
+            },
+            "description": "Target: dish[\"price\"] * dish[\"count\"] * self.sales[dish[\"dish\"]]"
+        },
+        {
+            "name": "MOV-expression/subscript",
+            "code1": {
+                "start": 128,
+                "end": 141
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 128,
+                "end": 141
+            },
+            "description": "Target: dish[\"price\"] * dish[\"count\"] * self.sales[dish[\"dish\"]]"
+        },
+        {
+            "name": "DEL-token/+",
+            "code1": {
+                "start": 126,
+                "end": 127
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Calculate the total price of dishes that have been ordered. Multiply the count, price and sales.\n:return total: float, the final total price."
+    ]
+}

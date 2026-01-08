@@ -1,0 +1,70 @@
+{
+    "code1": "    def play(self):\n        if self.playlist:\n            return self.playlist[0]\n        elif len(self.playlist): \n            return False",
+    "code2": "    def play(self):\n        if self.current_song:\n            return self.current_song\n        elif len(self.playlist) > 0:\n            self.current_song = self.playlist[0]\n            return self.current_song\n        else:\n            return False",
+    "code3": "    def play(self):\n        if self.playlist and self.current_song:\n            return self.playlist[0]\n        elif len(self.playlist): \n            return False",
+    "ranges": [
+        {
+            "name": "INS-expression/boolean_operator",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 31,
+                "end": 66
+            },
+            "description": "Target: and"
+        },
+        {
+            "name": "MOV-expression/attribute",
+            "code1": {
+                "start": 31,
+                "end": 44
+            },
+            "code2": {
+                "start": 31,
+                "end": 48
+            },
+            "code3": {
+                "start": 31,
+                "end": 44
+            }
+        },
+        {
+            "name": "INS-token/logical_operator_literal",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 45,
+                "end": 48
+            },
+            "description": "Target: and"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 31,
+                "end": 48
+            },
+            "code3": {
+                "start": 49,
+                "end": 66
+            }
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,88 @@
+{
+    "code1": "    def count_words(self, sentence):\n        sentence = sentence.strip()\n        words = sentence.split()\n        return len(words)",
+    "code2": "    def count_words(self, sentence):\n        sentence = sentence.strip()\n        words = re.findall(r'\\b[a-zA-Z]+\\b', sentence)\n        return len(words)",
+    "code3": "    def count_words(self, sentence):\n        sentence = re.sub(r'[^a-zA-Z\\s]', '', sentence)\n        words = sentence.split()\n        return len(words)",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 56,
+                "end": 64
+            },
+            "code2": {
+                "start": 89,
+                "end": 91
+            },
+            "code3": {
+                "start": 56,
+                "end": 58
+            },
+            "description": "Target: re.sub(r'[^a-zA-Z\\s]', '', sentence)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 65,
+                "end": 70
+            },
+            "code2": {
+                "start": 92,
+                "end": 99
+            },
+            "code3": {
+                "start": 59,
+                "end": 62
+            },
+            "description": "Target: re.sub(r'[^a-zA-Z\\s]', '', sentence)"
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 70,
+                "end": 72
+            },
+            "code2": {
+                "start": 100,
+                "end": 116
+            },
+            "code3": {
+                "start": 63,
+                "end": 77
+            },
+            "description": "Target: re.sub(r'[^a-zA-Z\\s]', '', sentence)"
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 70,
+                "end": 72
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 79,
+                "end": 81
+            },
+            "description": "Target: re.sub(r'[^a-zA-Z\\s]', '', sentence)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 70,
+                "end": 72
+            },
+            "code2": {
+                "start": 118,
+                "end": 126
+            },
+            "code3": {
+                "start": 83,
+                "end": 91
+            },
+            "description": "Target: re.sub(r'[^a-zA-Z\\s]', '', sentence)"
+        }
+    ],
+    "remains": []
+}

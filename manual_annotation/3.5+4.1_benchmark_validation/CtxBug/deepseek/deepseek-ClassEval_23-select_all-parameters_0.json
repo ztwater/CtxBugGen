@@ -1,0 +1,101 @@
+{
+    "code1": "    def select_all(data: List[str]) -> List[List[str]]:\n        result = []\n        for i in range(1, len(data) + 1):\n            result.extend(select(i))\n        return result",
+    "code2": "",
+    "code3": "    def select_all(self) -> List[List[str]]:\n        result = []\n        for i in range(1, len(self.datas) + 1):\n            result.extend(self.select(i))\n        return result",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 19,
+                "end": 34
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 19,
+                "end": 23
+            },
+            "description": "Target: (self)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 106,
+                "end": 110
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 95,
+                "end": 105
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 144,
+                "end": 150
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 139,
+                "end": 150
+            }
+        },
+        {
+            "name": "DEL-expression/typed_parameter",
+            "code1": {
+                "start": 19,
+                "end": 34
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 106,
+                "end": 110
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 144,
+                "end": 150
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Generate all possible combinations of  selecting elements from the given data list,and it uses the select method.\n:return: A list of combinations,List[List[str]]."
+    ]
+}

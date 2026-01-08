@@ -1,0 +1,41 @@
+{
+    "code1": "    def load_cookies(self):\n        try:\n            with open(123, 'r') as file:\n                cookies_data = json.load(file)\n                return cookies_data\n        except FileNotFoundError:\n            return {}",
+    "code2": "",
+    "code3": "    def load_cookies(self):\n        try:\n            with open(self.cookies_file, 'r') as file:\n                cookies_data = json.load(file)\n                return cookies_data\n        except FileNotFoundError:\n            return {}",
+    "ranges": [
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 63,
+                "end": 66
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 63,
+                "end": 80
+            },
+            "description": "Target: self.cookies_file"
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 63,
+                "end": 66
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Loads the cookies from the cookies_file to the cookies data.\n:return: The cookies data, dict."
+    ]
+}

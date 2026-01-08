@@ -1,0 +1,26 @@
+{
+    "code1": "    def simulate_operation(self):\n        self.auto_set_mode()\n        use_time = 0\n        if self.mode == 'cool':\n            while(self.current_temperature < self.target_temperature):\n                self.current_temperature += 1\n                use_time += 1\n        else:\n            while(self.current_temperature > self.target_temperature):\n                self.current_temperature -= 1\n                use_time += 1\n        return use_time",
+    "code2": "",
+    "code3": "    def simulate_operation(self):\n        self.auto_set_mode()\n        use_time = 0\n        if self.mode == 'heat':\n            while(self.current_temperature < self.target_temperature):\n                self.current_temperature += 1\n                use_time += 1\n        else:\n            while(self.current_temperature > self.target_temperature):\n                self.current_temperature -= 1\n                use_time += 1\n        return use_time",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 108,
+                "end": 114
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 108,
+                "end": 114
+            },
+            "description": "Target: 'heat'"
+        }
+    ],
+    "remains": [
+        "simulate the operation of Thermostat. It will automatically start the auto_set_mode method to set the operating mode,\nand then automatically adjust the current temperature according to the operating mode until the target temperature is reached.\n:return time: int, the time it took to complete the simulation."
+    ]
+}

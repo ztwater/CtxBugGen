@@ -1,0 +1,24 @@
+{
+    "code1": "    def write_csv(self, data, file_name):\n        try:\n            with open(file_name, 'w', newline='') as file:\n                writer = csv.writer(file)\n                writer.writerows(self)\n            return 1\n        except:\n            return 0",
+    "code2": "    def write_csv(self, file_name):\n        try:\n            with open(file_name, 'w', newline='') as file:\n                writer = csv.writer(file)\n                writer.writerows(self.data)\n            return 1\n        except:\n            return 0",
+    "code3": "    def write_csv(self, data, file_name):\n        try:\n            with open(file_name, 'w', newline='') as file:\n                writer = csv.writer(file)\n                writer.writerows(data)\n            return 1\n        except:\n            return 0",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 189,
+                "end": 193
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 189,
+                "end": 193
+            },
+            "description": "Target: writer.writerows(data)"
+        }
+    ],
+    "remains": []
+}

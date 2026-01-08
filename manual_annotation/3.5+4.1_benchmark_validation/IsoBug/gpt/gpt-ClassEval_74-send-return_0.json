@@ -1,0 +1,41 @@
+{
+    "code1": "    def send(self, info):\n        if not isinstance(info, dict) or \"addr\" not in info or \"content\" not in info:\n            return 0\n        self.send_struct = {\"addr\": info[\"addr\"], \"content\": info[\"content\"]}",
+    "code2": "",
+    "code3": "    def send(self, info):\n        if not isinstance(info, dict) or \"addr\" not in info or \"content\" not in info:\n            return \"info structure is not correct\"\n        self.send_struct = {\"addr\": info[\"addr\"], \"content\": info[\"content\"]}",
+    "ranges": [
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 131,
+                "end": 132
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 131,
+                "end": 162
+            },
+            "description": "Target: return \"info structure is not correct\""
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 131,
+                "end": 132
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Send information containing address and content\n:param info: dict, information dictionary containing address and content\n:return: if successfully sent, return nothing; otherwise, return a string indicating an error message"
+    ]
+}

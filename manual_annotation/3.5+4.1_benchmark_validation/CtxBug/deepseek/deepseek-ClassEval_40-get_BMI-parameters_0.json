@@ -1,0 +1,101 @@
+{
+    "code1": "    def get_BMI(height, weight):\n        return weight / height ** 2",
+    "code2": "",
+    "code3": "    def get_BMI(self):\n        return self.weight / self.height ** 2",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 16,
+                "end": 22
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 16,
+                "end": 20
+            },
+            "description": "Target: (self)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 48,
+                "end": 54
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 38,
+                "end": 49
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 57,
+                "end": 63
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 52,
+                "end": 63
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 24,
+                "end": 30
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 48,
+                "end": 54
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 57,
+                "end": 63
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Calculate the BMI based on the height and weight.\n:return: BMI,which is the weight divide by the square of height, float."
+    ]
+}

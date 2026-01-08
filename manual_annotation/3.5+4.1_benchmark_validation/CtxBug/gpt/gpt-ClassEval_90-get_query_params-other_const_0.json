@@ -1,0 +1,116 @@
+{
+    "code1": "    def get_query_params(self):\n        query_start = self.url.find(\"?\")\n        fragment_start = self.url.find(\"#\")\n        if query_start != -1:\n            query_string = self.url[query_start + 1:fragment_start] if fragment_start != -1 else self.url[query_start + 1:]\n            params = {}\n            if len(query_string) > 0:\n                param_pairs = query_string.split(\"&\")\n                for pair in param_pairs:\n                    key_value = pair.split(\"=\")\n                    if len(key_value) == 2:\n                        key, value = key_value\n                        params[key] = value\n            return params\n        return {}",
+    "code2": "",
+    "code3": "    def get_query_params(self):\n        query_start = self.url.find(\"?\")\n        fragment_start = self.url.find(\"#\")\n        if query_start != -1:\n            query_string = self.url[query_start + 1:fragment_start]\n            params = {}\n            if len(query_string) > 0:\n                param_pairs = query_string.split(\"&\")\n                for pair in param_pairs:\n                    key_value = pair.split(\"=\")\n                    if len(key_value) == 2:\n                        key, value = key_value\n                        params[key] = value\n            return params\n        return None",
+    "ranges": [
+        {
+            "name": "INS-token/none",
+            "code1": {
+                "start": 652,
+                "end": 654
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 596,
+                "end": 600
+            },
+            "description": "Target: None"
+        },
+        {
+            "name": "MOV-expression/subscript",
+            "code1": {
+                "start": 174,
+                "end": 214
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 174,
+                "end": 214
+            }
+        },
+        {
+            "name": "DEL-expression/comparison_operator",
+            "code1": {
+                "start": 218,
+                "end": 238
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/else",
+            "code1": {
+                "start": 239,
+                "end": 243
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/subscript",
+            "code1": {
+                "start": 244,
+                "end": 270
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/conditional_expression",
+            "code1": {
+                "start": 174,
+                "end": 270
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/dictionary",
+            "code1": {
+                "start": 652,
+                "end": 654
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Get the request parameters for the URL\n:return: dict, If successful, return the request parameters of the URL"
+    ]
+}

@@ -1,0 +1,146 @@
+{
+    "code1": "    def search_user_by_username(username):\n        conn = sqlite3.connect('database.db')\n        cursor = conn.cursor()\n        cursor.execute(\"SELECT * FROM users WHERE username = ?\", (username,))\n        user = cursor.fetchall()\n        conn.close()\n        return user",
+    "code2": "    def search_user_by_username(self, username):\n        self.cursor.execute(\"SELECT * FROM users WHERE username = ?\", (username,))\n        return self.cursor.fetchall()",
+    "code3": "    def search_user_by_username(self, username):\n        self.cursor.execute('''\n            SELECT * FROM users WHERE username = ?\n        ''', (username,))\n        user = self.cursor.fetchone()\n        return user",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 31,
+                "end": 41
+            },
+            "code2": {
+                "start": 32,
+                "end": 36
+            },
+            "code3": {
+                "start": 32,
+                "end": 36
+            }
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 166,
+                "end": 195
+            },
+            "description": "Target: self.cursor.fetchone()"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 128,
+                "end": 134
+            },
+            "code2": {
+                "start": 57,
+                "end": 68
+            },
+            "code3": {
+                "start": 57,
+                "end": 68
+            },
+            "description": "Target: self.cursor.execute('''\n            SELECT * FROM users WHERE username = ?\n        ''', (username,))"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 143,
+                "end": 183
+            },
+            "code2": {
+                "start": 77,
+                "end": 117
+            },
+            "code3": {
+                "start": 77,
+                "end": 143
+            },
+            "description": "Target: self.cursor.execute('''\n            SELECT * FROM users WHERE username = ?\n        ''', (username,))"
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 51,
+                "end": 88
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 97,
+                "end": 119
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 128,
+                "end": 134
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 206,
+                "end": 230
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 239,
+                "end": 251
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

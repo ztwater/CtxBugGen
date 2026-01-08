@@ -1,0 +1,249 @@
+{
+    "code1": "    def process_excel_data(self, N, save_file_name):\n        data = self.read_excel(save_file_name)\n        if data is None or N >= len(data[0]):\n            return 0\n        new_data = []\n        for row in data:\n            new_row = list(row[:])\n            if row != data[0]:\n                new_row[N] = str(row[N]).upper()\n            else:\n                new_row[N] = row[N]\n            new_data.append(new_row)\n        new_file_name = save_file_name.split('.')[0] + '_process.xlsx'\n        success = self.write_excel(new_data, new_file_name)\n        return success, new_file_name",
+    "code2": "    def process_excel_data(self, N, save_file_name):\n        data = self.read_excel(save_file_name)\n        if data is None or N >= len(data[0]):\n            return 0, \"\"\n        new_data = []\n        for row in data:\n            new_row = list(row[:])\n            if row != data[0]:\n                new_row[N] = str(row[N]).upper()\n            else:\n                new_row[N] = row[N]\n            new_data.append(new_row)\n        new_file_name = save_file_name.split('.')[0] + '_process.xlsx'\n        success = self.write_excel(new_data, new_file_name)\n        return success, new_file_name",
+    "code3": "    def process_excel_data(self, N, save_file_name):\n        data = self.read_excel(save_file_name)\n        if data is None or N >= len(data[0]):\n            return 0\n        new_data = []\n        for row in data:\n            new_row = list(row[:])\n            if not str(row[N]).isdigit():\n                new_row.append(str(row[N]).upper())\n            else:\n                new_row.append(row[N])\n            new_data.append(new_row)\n        new_file_name = save_file_name.split('.')[0] + '_process.xlsx'\n        success = self.write_excel(new_data, new_file_name)\n        return success, new_file_name",
+    "ranges": [
+        {
+            "name": "INS-expression/not_operator",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 264,
+                "end": 289
+            },
+            "description": "Target: not str(row[N]).isdigit()"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 296,
+                "end": 328
+            },
+            "code2": {
+                "start": 300,
+                "end": 332
+            },
+            "code3": {
+                "start": 307,
+                "end": 342
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 307,
+                "end": 321
+            }
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 321,
+                "end": 342
+            }
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 363,
+                "end": 382
+            },
+            "code2": {
+                "start": 367,
+                "end": 386
+            },
+            "code3": {
+                "start": 377,
+                "end": 399
+            }
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 309,
+                "end": 328
+            },
+            "code2": {
+                "start": 313,
+                "end": 332
+            },
+            "code3": {
+                "start": 322,
+                "end": 341
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 377,
+                "end": 391
+            }
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 391,
+                "end": 399
+            }
+        },
+        {
+            "name": "MOV-expression/subscript",
+            "code1": {
+                "start": 376,
+                "end": 382
+            },
+            "code2": {
+                "start": 380,
+                "end": 386
+            },
+            "code3": {
+                "start": 392,
+                "end": 398
+            }
+        },
+        {
+            "name": "DEL-expression/comparison_operator",
+            "code1": {
+                "start": 264,
+                "end": 278
+            },
+            "code2": {
+                "start": 268,
+                "end": 282
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/subscript",
+            "code1": {
+                "start": 296,
+                "end": 306
+            },
+            "code2": {
+                "start": 300,
+                "end": 310
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/assignment_operator_literal",
+            "code1": {
+                "start": 307,
+                "end": 308
+            },
+            "code2": {
+                "start": 311,
+                "end": 312
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/assignment",
+            "code1": {
+                "start": 296,
+                "end": 328
+            },
+            "code2": {
+                "start": 300,
+                "end": 332
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/subscript",
+            "code1": {
+                "start": 363,
+                "end": 373
+            },
+            "code2": {
+                "start": 367,
+                "end": 377
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/assignment_operator_literal",
+            "code1": {
+                "start": 374,
+                "end": 375
+            },
+            "code2": {
+                "start": 378,
+                "end": 379
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/assignment",
+            "code1": {
+                "start": 363,
+                "end": 382
+            },
+            "code2": {
+                "start": 367,
+                "end": 386
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

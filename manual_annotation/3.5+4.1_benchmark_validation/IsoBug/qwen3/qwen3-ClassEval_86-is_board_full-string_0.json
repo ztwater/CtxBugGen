@@ -1,0 +1,26 @@
+{
+    "code1": "    def is_board_full(self):\n        for row in self.board:\n            if 'X' in row:\n                return False\n        return True",
+    "code2": "",
+    "code3": "    def is_board_full(self):\n        for row in self.board:\n            if ' ' in row:\n                return False\n        return True",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 75,
+                "end": 78
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 75,
+                "end": 78
+            },
+            "description": "Target: ' '"
+        }
+    ],
+    "remains": [
+        "Check if the game board is completely filled.\n:return: bool, indicating whether the game board is full or not"
+    ]
+}

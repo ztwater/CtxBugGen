@@ -1,0 +1,57 @@
+{
+    "code1": "    def tan(self, x):\n        if self.cos(x) != 0:\n            result = self.sin(x) / self.cos(x)\n            return round(result, 5)\n        else:\n            return 0",
+    "code2": "",
+    "code3": "    def tan(self, x):\n        if self.cos(x) != 0:\n            result = self.sin(x) / self.cos(x)\n            return round(result, 10)\n        else:\n            return False",
+    "ranges": [
+        {
+            "name": "INS-token/false",
+            "code1": {
+                "start": 167,
+                "end": 168
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 168,
+                "end": 173
+            },
+            "description": "Target: return False"
+        },
+        {
+            "name": "UPD-token/integer",
+            "code1": {
+                "start": 131,
+                "end": 132
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 131,
+                "end": 133
+            },
+            "description": "Target: return round(result, 10)"
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 167,
+                "end": 168
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Calculate the tan value of the x-degree angle\n:param x: float\n:return: float"
+    ]
+}

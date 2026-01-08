@@ -1,0 +1,88 @@
+{
+    "code1": "    def FidelityPromo(order):\n        order.total() + 0.05 if order.customer['fidelity'] >= 1000 else 0",
+    "code2": "",
+    "code3": "    def FidelityPromo(order):\n        return order.total() * 0.05 if order.customer['fidelity'] >= 1000 else 0",
+    "ranges": [
+        {
+            "name": "INS-statement/return_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 38,
+                "end": 110
+            },
+            "description": "Target: return order.total() * 0.05 if order.customer['fidelity'] >= 1000 else 0"
+        },
+        {
+            "name": "MOV-expression/conditional_expression",
+            "code1": {
+                "start": 38,
+                "end": 103
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 45,
+                "end": 110
+            },
+            "description": "Target: return order.total() * 0.05 if order.customer['fidelity'] >= 1000 else 0"
+        },
+        {
+            "name": "INS-token/*",
+            "code1": {
+                "start": 52,
+                "end": 53
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 59,
+                "end": 60
+            },
+            "description": "Target: return order.total() * 0.05 if order.customer['fidelity'] >= 1000 else 0"
+        },
+        {
+            "name": "DEL-token/+",
+            "code1": {
+                "start": 52,
+                "end": 53
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 38,
+                "end": 103
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Calculate the discount based on the fidelity points of the customer.Customers with over 1000 points can enjoy a 5% discount on the entire order.\n:param order: object, the order to apply the discount to\n:return: float, discount amount"
+    ]
+}

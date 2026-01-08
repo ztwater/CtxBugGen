@@ -1,0 +1,26 @@
+{
+    "code1": "    def recv(self, info):\n        if not isinstance(info, dict) or \"addr\" not in info or \"content\" not in info:\n            return -2\n        addr = info[\"addr\"]\n        content = info[\"content\"]\n        if addr not in self.white_list:\n            return False\n        else:\n            self.receive_struct = {\"addr\": addr, \"content\": content}\n            return self.receive_struct[\"content\"]",
+    "code2": "",
+    "code3": "    def recv(self, info):\n        if not isinstance(info, dict) or \"addr\" not in info or \"content\" not in info:\n            return -1\n        addr = info[\"addr\"]\n        content = info[\"content\"]\n        if addr not in self.white_list:\n            return False\n        else:\n            self.receive_struct = {\"addr\": addr, \"content\": content}\n            return self.receive_struct[\"content\"]",
+    "ranges": [
+        {
+            "name": "UPD-token/integer",
+            "code1": {
+                "start": 132,
+                "end": 133
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 132,
+                "end": 133
+            },
+            "description": "Target: 1"
+        }
+    ],
+    "remains": [
+        "Receive information containing address and content. If the address is on the whitelist, receive the content; otherwise, do not receive it\n:param info: dict, information dictionary containing address and content\n:return: if successfully received, return the content of the infomation; otherwise, return False"
+    ]
+}

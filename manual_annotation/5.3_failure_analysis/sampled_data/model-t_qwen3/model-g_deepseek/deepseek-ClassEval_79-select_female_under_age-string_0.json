@@ -1,0 +1,24 @@
+{
+    "code1": "    def select_female_under_age(self, age):\n        condition = f\"SELECT * FROM {self} WHERE gender = 'female' AND age < {age}\"\n        return self.select(condition=condition)",
+    "code2": "    def select_female_under_age(self, age):\n        condition = f\"gender = 'female' AND age < {age}\"\n        return self.select(condition=condition)",
+    "code3": "    def select_female_under_age(self, age):\n        condition = f\"age < {age} AND gender = 'female'\"\n        return self.select(condition=condition)",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 64,
+                "end": 127
+            },
+            "code2": {
+                "start": 64,
+                "end": 100
+            },
+            "code3": {
+                "start": 64,
+                "end": 100
+            },
+            "description": "Target: f\"age < {age} AND gender = 'female'\""
+        }
+    ],
+    "remains": []
+}

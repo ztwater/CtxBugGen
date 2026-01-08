@@ -1,0 +1,26 @@
+{
+    "code1": "    def _get_alignment_value(alignment):\n        alignment_options = {\n            'left': WD_PARAGRAPH_ALIGNMENT.LEFT,\n            'center': WD_PARAGRAPH_ALIGNMENT.CENTER,\n            'right': WD_PARAGRAPH_ALIGNMENT.RIGHT\n        }\n        return alignment_options.get(alignment.lower(), WD_PARAGRAPH_ALIGNMENT.LEFT)",
+    "code2": "",
+    "code3": "    def _get_alignment_value(self, alignment):\n        alignment_options = {\n            'left': WD_PARAGRAPH_ALIGNMENT.LEFT,\n            'center': WD_PARAGRAPH_ALIGNMENT.CENTER,\n            'right': WD_PARAGRAPH_ALIGNMENT.RIGHT\n        }\n        return alignment_options.get(alignment.lower(), WD_PARAGRAPH_ALIGNMENT.LEFT)",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 28,
+                "end": 39
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 29,
+                "end": 33
+            },
+            "description": "Target: (self, alignment)"
+        }
+    ],
+    "remains": [
+        "Returns the alignment value corresponding to the given alignment string.\n:param alignment: str, the alignment string ('left', 'center', or 'right').\n:return: int, the alignment value."
+    ]
+}

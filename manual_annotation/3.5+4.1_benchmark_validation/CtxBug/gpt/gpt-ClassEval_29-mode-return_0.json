@@ -1,0 +1,41 @@
+{
+    "code1": "    def mode(self, data):\n        counter = Counter(data)\n        mode_count = max(counter.values())\n        mode = [x for x, count in counter.items() if count == mode_count]\n        return mode if len(mode) > 1 else mode[0]",
+    "code2": "",
+    "code3": "    def mode(self, data):\n        counter = Counter(data)\n        mode_count = max(counter.values())\n        mode = [x for x, count in counter.items() if count == mode_count]\n        return mode",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 190,
+                "end": 224
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 190,
+                "end": 194
+            },
+            "description": "Target: return mode"
+        },
+        {
+            "name": "DEL-expression/conditional_expression",
+            "code1": {
+                "start": 190,
+                "end": 224
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Calculate the mode of a set of data\n:param data:list, data list\n:return:float, the mode"
+    ]
+}

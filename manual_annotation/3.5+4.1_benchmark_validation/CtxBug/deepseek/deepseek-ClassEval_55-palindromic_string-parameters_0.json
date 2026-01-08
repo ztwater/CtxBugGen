@@ -1,0 +1,116 @@
+{
+    "code1": "    def palindromic_string(s):\n        max_length = 0\n        new_input_string = \"\"\n        output_string = \"\"\n        for i in s[:len(s) - 1]:\n            new_input_string += i + \"|\"\n        new_input_string += s[-1]\n        for i in range(len(new_input_string)):\n            length = self.palindromic_length(i, 1, new_input_string)\n            if max_length < length:\n                max_length = length\n                start = i\n        for i in new_input_string[start - max_length:start + max_length + 1]:\n            if i != \"|\":\n                output_string += i\n        return output_string",
+    "code2": "",
+    "code3": "    def palindromic_string(self):\n        max_length = 0\n        new_input_string = \"\"\n        output_string = \"\"\n        for i in self.input_string[:len(self.input_string) - 1]:\n            new_input_string += i + \"|\"\n        new_input_string += self.input_string[-1]\n        for i in range(len(new_input_string)):\n            length =self.palindromic_length(i, 1, new_input_string)\n            if max_length < length:\n                max_length = length\n                start = i\n        for i in new_input_string[start - max_length:start + max_length + 1]:\n            if i != \"|\":\n                output_string += i\n        return output_string",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 27,
+                "end": 28
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 27,
+                "end": 31
+            },
+            "description": "Target: (self)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 128,
+                "end": 129
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 131,
+                "end": 148
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 212,
+                "end": 213
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 247,
+                "end": 264
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 135,
+                "end": 136
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 154,
+                "end": 171
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 128,
+                "end": 129
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 135,
+                "end": 136
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 212,
+                "end": 213
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Finds the longest palindromic substring in the given string.\n:return: The longest palindromic substring, str."
+    ]
+}

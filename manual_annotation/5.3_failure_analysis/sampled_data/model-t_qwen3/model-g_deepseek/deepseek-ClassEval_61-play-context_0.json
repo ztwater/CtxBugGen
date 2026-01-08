@@ -1,0 +1,189 @@
+{
+    "code1": "    def play():\n        if len(self.playlist) > 0 and self.current_song_index is not None:\n            return self.playlist[self.current_song_index]\n        elif len(self.playlist):\n            return False",
+    "code2": "    def play(self):\n        if len(self.playlist) > 0 and self.current_song is not None:\n            return self.playlist[self.current_song]\n        elif len(self.playlist):\n            return False",
+    "code3": "    def play(self):\n        if self.playlist and self.current_song:\n            return self.playlist[0]\n        elif len(self.playlist): \n            return False",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 12,
+                "end": 14
+            },
+            "code2": {
+                "start": 13,
+                "end": 17
+            },
+            "code3": {
+                "start": 13,
+                "end": 17
+            }
+        },
+        {
+            "name": "MOV-expression/attribute",
+            "code1": {
+                "start": 31,
+                "end": 44
+            },
+            "code2": {
+                "start": 35,
+                "end": 48
+            },
+            "code3": {
+                "start": 31,
+                "end": 44
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 27,
+                "end": 49
+            },
+            "code2": {
+                "start": 58,
+                "end": 75
+            },
+            "code3": {
+                "start": 49,
+                "end": 66
+            },
+            "description": "Target: self.current_song"
+        },
+        {
+            "name": "INS-token/integer",
+            "code1": {
+                "start": 124,
+                "end": 147
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 101,
+                "end": 102
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 27,
+                "end": 30
+            },
+            "code2": {
+                "start": 31,
+                "end": 34
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/argument_list",
+            "code1": {
+                "start": 30,
+                "end": 45
+            },
+            "code2": {
+                "start": 34,
+                "end": 49
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 27,
+                "end": 45
+            },
+            "code2": {
+                "start": 31,
+                "end": 49
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/comparison_operator_literal",
+            "code1": {
+                "start": 46,
+                "end": 47
+            },
+            "code2": {
+                "start": 50,
+                "end": 51
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 48,
+                "end": 49
+            },
+            "code2": {
+                "start": 52,
+                "end": 53
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/comparison_operator",
+            "code1": {
+                "start": 27,
+                "end": 49
+            },
+            "code2": {
+                "start": 31,
+                "end": 53
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/comparison_operator",
+            "code1": {
+                "start": 54,
+                "end": 89
+            },
+            "code2": {
+                "start": 58,
+                "end": 87
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 124,
+                "end": 147
+            },
+            "code2": {
+                "start": 122,
+                "end": 139
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

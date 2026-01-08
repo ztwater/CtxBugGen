@@ -1,0 +1,228 @@
+{
+    "code1": "    def format_line_html_text(self, html_text):\n        if html_text is None or len(html_text) == 0:\n            return html_text\n        soup = BeautifulSoup(html_text, 'html.parser')\n        code_tag = soup.find_all(name=['pre', 'code'])\n        for tag in code_tag:\n            tag.string = self.CODE_MARK\n        ul_ol_group = soup.find_all(name=['p', 'div'])\n        for ul_ol_item in ul_ol_group:\n            li_group = ul_ol_item.find_all('code')\n            for li_item in li_group:\n                li_item_text = li_item.get_text().strip()\n                if len(li_item_text) == 0:\n                    continue\n                if li_item_text[-1] in string.punctuation:\n                    li_item.string = '[{0}]{1}'.format(self.CODE_MARK, li_item_text)\n                    continue\n                li_item.string = '[{0}]{1}.'.format(self.CODE_MARK, li_item_text)\n        p_group = soup.find_all(name=['li'])\n        for p_item in p_group:\n            p_item_text = p_item.get_text().strip()\n            if p_item_text:\n                if p_item_text[-1] in string.punctuation:\n                    p_item.string = p_item_text\n                    continue\n                next_sibling = p_item.find_next_sibling()\n                if next_sibling and self.CODE_MARK in next_sibling.get_text():\n                    p_item.string = p_item_text + self.CODE_MARK\n                    continue\n                p_item.string = p_item_text + '.'\n        clean_text = gensim.utils.decode_htmlentities(soup.get_text())\n        return self.__format_line_feed(clean_text)",
+    "code2": "    def format_line_html_text(self, html_text):\n        if html_text is None or len(html_text) == 0:\n            return html_text\n        soup = BeautifulSoup(html_text, 'html.parser')\n        code_tag = soup.find_all(name=['pre', 'code'])\n        for tag in code_tag:\n            tag.string = self.CODE_MARK\n        ul_ol_group = soup.find_all(name=['p', 'div'])\n        for ul_ol_item in ul_ol_group:\n            li_group = ul_ol_item.find_all('code')\n            for li_item in li_group:\n                li_item_text = li_item.get_text().strip()\n                if len(li_item_text) == 0:\n                    continue\n                if li_item_text[-1] in string.punctuation:\n                    li_item.string = self.CODE_MARK\n                    continue\n                li_item.string = self.CODE_MARK\n        p_group = soup.find_all(name=['li'])\n        for p_item in p_group:\n            p_item_text = p_item.get_text().strip()\n            if p_item_text:\n                if p_item_text[-1] in string.punctuation:\n                    p_item.string = p_item_text\n                    continue\n                next_sibling = p_item.find_next_sibling()\n                if next_sibling and self.CODE_MARK in next_sibling.get_text():\n                    p_item.string = p_item_text + self.CODE_MARK\n                    continue\n                p_item.string = p_item_text + '.'\n        clean_text = gensim.utils.decode_htmlentities(soup.get_text())\n        return self.__format_line_feed(clean_text)",
+    "code3": "    def format_line_html_text(self, html_text):\n        if html_text is None or len(html_text) == 0:\n            return ''\n        soup = BeautifulSoup(html_text, 'lxml')\n        code_tag = soup.find_all(name=['pre', 'blockquote'])\n        for tag in code_tag:\n            tag.string = self.CODE_MARK\n        ul_ol_group = soup.find_all(name=['ul', 'ol'])\n        for ul_ol_item in ul_ol_group:\n            li_group = ul_ol_item.find_all('li')\n            for li_item in li_group:\n                li_item_text = li_item.get_text().strip()\n                if len(li_item_text) == 0:\n                    continue\n                if li_item_text[-1] in string.punctuation:\n                    li_item.string = '[{0}]{1}'.format('-', li_item_text)\n                    continue\n                li_item.string = '[{0}]{1}.'.format('-', li_item_text)\n        p_group = soup.find_all(name=['p'])\n        for p_item in p_group:\n            p_item_text = p_item.get_text().strip()\n            if p_item_text:\n                if p_item_text[-1] in string.punctuation:\n                    p_item.string = p_item_text\n                    continue\n                next_sibling = p_item.find_next_sibling()\n                if next_sibling and self.CODE_MARK in next_sibling.get_text():\n                    p_item.string = p_item_text + ':'\n                    continue\n                p_item.string = p_item_text + '.'\n        clean_text = gensim.utils.decode_htmlentities(soup.get_text())\n        return self.__format_line_feed(clean_text)",
+    "ranges": [
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 120,
+                "end": 129
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 120,
+                "end": 122
+            },
+            "description": "Target: ''"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 170,
+                "end": 183
+            },
+            "code2": {
+                "start": 170,
+                "end": 183
+            },
+            "code3": {
+                "start": 163,
+                "end": 169
+            },
+            "description": "Target: 'lxml'"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 231,
+                "end": 237
+            },
+            "code2": {
+                "start": 231,
+                "end": 237
+            },
+            "code3": {
+                "start": 217,
+                "end": 229
+            },
+            "description": "Target: 'blockquote'"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 351,
+                "end": 354
+            },
+            "code2": {
+                "start": 351,
+                "end": 354
+            },
+            "code3": {
+                "start": 343,
+                "end": 347
+            },
+            "description": "Target: 'ul'"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 356,
+                "end": 361
+            },
+            "code2": {
+                "start": 356,
+                "end": 361
+            },
+            "code3": {
+                "start": 349,
+                "end": 353
+            },
+            "description": "Target: 'ol'"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 446,
+                "end": 452
+            },
+            "code2": {
+                "start": 446,
+                "end": 452
+            },
+            "code3": {
+                "start": 438,
+                "end": 442
+            },
+            "description": "Target: 'li'"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 914,
+                "end": 918
+            },
+            "code2": {
+                "start": 847,
+                "end": 851
+            },
+            "code3": {
+                "start": 882,
+                "end": 885
+            },
+            "description": "Target: 'p'"
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 846,
+                "end": 860
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 825,
+                "end": 828
+            },
+            "description": "Target: '-'"
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 1354,
+                "end": 1368
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1321,
+                "end": 1324
+            },
+            "description": "Target: ':'"
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 735,
+                "end": 749
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 725,
+                "end": 728
+            },
+            "description": "Target: '-'"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 120,
+                "end": 129
+            },
+            "code2": {
+                "start": 120,
+                "end": 129
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 735,
+                "end": 749
+            },
+            "code2": {
+                "start": 717,
+                "end": 731
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 846,
+                "end": 860
+            },
+            "code2": {
+                "start": 794,
+                "end": 808
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 1354,
+                "end": 1368
+            },
+            "code2": {
+                "start": 1287,
+                "end": 1301
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

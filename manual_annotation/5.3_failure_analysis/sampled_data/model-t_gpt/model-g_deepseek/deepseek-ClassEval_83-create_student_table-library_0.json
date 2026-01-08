@@ -1,0 +1,150 @@
+{
+    "code1": "    def create_student_table(self):\n        conn = self.cursor()\n        cursor = self.cursor()\n        create_table_query = \"\"\"\n        CREATE TABLE IF NOT EXISTS students (\n            id INTEGER PRIMARY KEY,\n            name TEXT,\n            age INTEGER,\n            gender TEXT,\n            grade INTEGER\n        )\n        \"\"\"\n        conn.execute(create_table_query)\n        self.commit()\n        conn.close()",
+    "code2": "    def create_student_table(self):\n        conn = sqlite3.connect(self.database_name)\n        cursor = conn.cursor()\n        create_table_query = \"\"\"\n        CREATE TABLE IF NOT EXISTS students (\n            id INTEGER PRIMARY KEY,\n            name TEXT,\n            age INTEGER,\n            gender TEXT,\n            grade INTEGER\n        )\n        \"\"\"\n        cursor.execute(create_table_query)\n        conn.commit()\n        conn.close()",
+    "code3": "    def create_student_table(self):\n        conn = sqlite3.connect(self.database_name)\n        cursor = conn.cursor()\n        create_table_query = \"\"\"\n        CREATE TABLE IF NOT EXISTS students (\n            id INTEGER PRIMARY KEY,\n            name TEXT,\n            age INTEGER,\n            gender TEXT,\n            grade INTEGER\n        )\n        \"\"\"\n        cursor.execute(create_table_query)\n        conn.commit()\n        conn.close()",
+    "ranges": [
+        {
+            "name": "MOV-statement/expression_statement",
+            "code1": {
+                "start": 44,
+                "end": 64
+            },
+            "code2": {
+                "start": 95,
+                "end": 117
+            },
+            "code3": {
+                "start": 95,
+                "end": 117
+            },
+            "description": "Target: conn.cursor()"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 73,
+                "end": 79
+            },
+            "code2": {
+                "start": 44,
+                "end": 48
+            },
+            "code3": {
+                "start": 44,
+                "end": 48
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 44,
+                "end": 48
+            },
+            "code2": {
+                "start": 95,
+                "end": 101
+            },
+            "code3": {
+                "start": 95,
+                "end": 101
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 340,
+                "end": 344
+            },
+            "code2": {
+                "start": 362,
+                "end": 368
+            },
+            "code3": {
+                "start": 362,
+                "end": 368
+            },
+            "description": "Target: cursor.execute(create_table_query)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 381,
+                "end": 385
+            },
+            "code2": {
+                "start": 405,
+                "end": 409
+            },
+            "code3": {
+                "start": 405,
+                "end": 409
+            },
+            "description": "Target: conn.commit()"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 82,
+                "end": 86
+            },
+            "code2": {
+                "start": 51,
+                "end": 58
+            },
+            "code3": {
+                "start": 51,
+                "end": 58
+            },
+            "description": "Target: sqlite3.connect(self.database_name)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 87,
+                "end": 93
+            },
+            "code2": {
+                "start": 59,
+                "end": 66
+            },
+            "code3": {
+                "start": 59,
+                "end": 66
+            },
+            "description": "Target: sqlite3.connect(self.database_name)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 93,
+                "end": 95
+            },
+            "code2": {
+                "start": 67,
+                "end": 85
+            },
+            "code3": {
+                "start": 67,
+                "end": 85
+            },
+            "description": "Target: sqlite3.connect(self.database_name)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 51,
+                "end": 55
+            },
+            "code2": {
+                "start": 104,
+                "end": 108
+            },
+            "code3": {
+                "start": 104,
+                "end": 108
+            },
+            "description": "Target: conn.cursor()"
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,100 @@
+{
+    "code1": "    def count_all(n) -> int:\n        if n < 0 or n > 63:\n            return 0\n        return 2 ** n",
+    "code2": "    def count_all(n: int) -> int:\n        if n < 0:\n            return 0\n        result = 2 ** n\n        return result if result <= (2**63 - 1) else float(\"inf\")",
+    "code3": "    def count_all(n: int) -> int:\n        if n < 0 or n > 63:\n            return False\n        return (1 << n) - 1 if n != 63 else float(\"inf\")",
+    "ranges": [
+        {
+            "name": "INS-expression/typed_parameter",
+            "code1": {
+                "start": 18,
+                "end": 19
+            },
+            "code2": {
+                "start": 18,
+                "end": 24
+            },
+            "code3": {
+                "start": 18,
+                "end": 24
+            }
+        },
+        {
+            "name": "INS-expression/conditional_expression",
+            "code1": {
+                "start": 93,
+                "end": 99
+            },
+            "code2": {
+                "start": 112,
+                "end": 161
+            },
+            "code3": {
+                "start": 102,
+                "end": 143
+            },
+            "description": "Target: return (1 << n) - 1 if n != 63 else float(\"inf\")"
+        },
+        {
+            "name": "INS-token/false",
+            "code1": {
+                "start": 76,
+                "end": 77
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 81,
+                "end": 86
+            },
+            "description": "Target: return False"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 18,
+                "end": 19
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 76,
+                "end": 77
+            },
+            "code2": {
+                "start": 71,
+                "end": 72
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 93,
+                "end": 99
+            },
+            "code2": {
+                "start": 90,
+                "end": 96
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

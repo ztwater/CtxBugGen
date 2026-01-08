@@ -1,0 +1,71 @@
+{
+    "code1": "    def kappa(testData, k):\n        dataMat = np.mat(testData)\n        P0 = 0.0\n        for i in range(k):\n            P0 += dataMat[i, i] * 1.0\n        xsum = np.sum(dataMat, axis=1)\n        ysum = np.sum(dataMat, axis=0)\n        sum = np.sum(dataMat)\n        Pe = np.sum(xsum * ysum) / sum / sum\n        P0 = float(P0 / sum * 1.0)\n        cohens_coefficient = float((P0 - Pe) / (1 - Pe))\n        return cohens_coefficient",
+    "code2": "    def kappa(testData, k):\n        dataMat = np.mat(testData)\n        P0 = 0.0\n        for i in range(k):\n            P0 += dataMat[i, i] * 1.0\n        xsum = np.sum(dataMat, axis=1)\n        ysum = np.sum(dataMat, axis=0)\n        sum = np.sum(dataMat)\n        Pe = np.sum(xsum * ysum) / sum / sum\n        P0 = float(P0 / sum * 1.0)\n        cohens_coefficient = float((P0 - Pe) / (1 - Pe))\n        return cohens_coefficient",
+    "code3": "    def kappa(testData, k):\n        dataMat = np.mat(testData)\n        P0 = 0.0\n        for i in range(k):\n            P0 += dataMat[i, i] * 1.0\n        xsum = np.sum(dataMat, axis=1)\n        ysum = np.sum(dataMat, axis=0)\n        sum = np.sum(dataMat)\n        Pe = float(ysum * xsum) / sum / sum\n        P0 = float(P0 / sum * 1.0)\n        cohens_coefficient = float((P0 - Pe) / (1 - Pe))\n        return cohens_coefficient",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 266,
+                "end": 272
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 266,
+                "end": 271
+            },
+            "description": "Target: float(ysum * xsum)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 273,
+                "end": 277
+            },
+            "code2": {
+                "start": 273,
+                "end": 277
+            },
+            "code3": {
+                "start": 272,
+                "end": 276
+            },
+            "description": "Target: float(ysum * xsum)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 280,
+                "end": 284
+            },
+            "code2": {
+                "start": 280,
+                "end": 284
+            },
+            "code3": {
+                "start": 279,
+                "end": 283
+            },
+            "description": "Target: float(ysum * xsum)"
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 266,
+                "end": 272
+            },
+            "code2": {
+                "start": 266,
+                "end": 272
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

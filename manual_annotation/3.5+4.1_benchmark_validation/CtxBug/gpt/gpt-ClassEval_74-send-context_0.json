@@ -1,0 +1,71 @@
+{
+    "code1": "    def send(info):\n        if not isinstance(info, dict) or \"addr\" not in info or \"content\" not in info:\n            return \"info structure is not correct\"\n        info = {\"addr\": info[\"addr\"], \"content\": info[\"content\"]}\n        try:\n            send_operation(info)\n        except Exception as e:\n            return f\"Failed to send info: {str(e)}\"",
+    "code2": "",
+    "code3": "    def send(self, info):\n        if not isinstance(info, dict) or \"addr\" not in info or \"content\" not in info:\n            return \"info structure is not correct\"\n        self.send_struct = {\"addr\": info[\"addr\"], \"content\": info[\"content\"]}",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 12,
+                "end": 18
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 13,
+                "end": 17
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 165,
+                "end": 169
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 171,
+                "end": 187
+            },
+            "description": "Target: self.send_struct"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 165,
+                "end": 169
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/try_statement",
+            "code1": {
+                "start": 231,
+                "end": 351
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Send information containing address and content\n:param info: dict, information dictionary containing address and content\n:return: if successfully sent, return nothing; otherwise, return a string indicating an error message"
+    ]
+}

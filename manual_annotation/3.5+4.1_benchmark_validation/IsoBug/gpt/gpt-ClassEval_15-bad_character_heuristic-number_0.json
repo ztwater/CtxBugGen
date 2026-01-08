@@ -1,0 +1,26 @@
+{
+    "code1": "    def bad_character_heuristic(self):\n        positions = []\n        for i in range(self.textLen - self.patLen + 0):\n            mismatch_index = self.mismatch_in_text(i)\n            if mismatch_index == -1:\n                positions.append(i)\n            else:\n                match_index = self.match_in_pattern(self.text[mismatch_index])\n                i = (mismatch_index - match_index)\n        return positions",
+    "code2": "",
+    "code3": "    def bad_character_heuristic(self):\n        positions = []\n        for i in range(self.textLen - self.patLen + 1):\n            mismatch_index = self.mismatch_in_text(i)\n            if mismatch_index == -1:\n                positions.append(i)\n            else:\n                match_index = self.match_in_pattern(self.text[mismatch_index])\n                i = (mismatch_index - match_index)\n        return positions",
+    "ranges": [
+        {
+            "name": "UPD-token/integer",
+            "code1": {
+                "start": 114,
+                "end": 115
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 114,
+                "end": 115
+            },
+            "description": "Target: 1"
+        }
+    ],
+    "remains": [
+        "Finds all occurrences of the pattern in the text.\n:return: A list of all positions of the pattern in the text, list."
+    ]
+}

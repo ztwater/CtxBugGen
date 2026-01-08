@@ -1,0 +1,135 @@
+{
+    "code1": "    def is_full_with_one_more_email(self, size):\n        occupied_size = self.get_occupied_size()\n        return occupied_size + size >= self",
+    "code2": "    def is_full_with_one_more_email(self, size):\n        occupied_size = self.get_occupied_size()\n        return occupied_size + size >= self.capacity",
+    "code3": "    def is_full_with_one_more_email(self, size):\n        occupied_size = self.get_occupied_size()\n        return True if occupied_size + size > self.capacity else False",
+    "ranges": [
+        {
+            "name": "INS-expression/conditional_expression",
+            "code1": {
+                "start": 113,
+                "end": 141
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 113,
+                "end": 168
+            },
+            "description": "Target: return True if occupied_size + size > self.capacity else False"
+        },
+        {
+            "name": "INS-token/true",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 113,
+                "end": 117
+            },
+            "description": "Target: return True if occupied_size + size > self.capacity else False"
+        },
+        {
+            "name": "MOV-expression/comparison_operator",
+            "code1": {
+                "start": 113,
+                "end": 141
+            },
+            "code2": {
+                "start": 113,
+                "end": 150
+            },
+            "code3": {
+                "start": 121,
+                "end": 157
+            },
+            "description": "Target: return True if occupied_size + size > self.capacity else False"
+        },
+        {
+            "name": "INS-token/else",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 158,
+                "end": 162
+            },
+            "description": "Target: return True if occupied_size + size > self.capacity else False"
+        },
+        {
+            "name": "INS-token/false",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 163,
+                "end": 168
+            },
+            "description": "Target: return True if occupied_size + size > self.capacity else False"
+        },
+        {
+            "name": "UPD-token/comparison_operator_literal",
+            "code1": {
+                "start": 134,
+                "end": 136
+            },
+            "code2": {
+                "start": 134,
+                "end": 136
+            },
+            "code3": {
+                "start": 142,
+                "end": 143
+            },
+            "description": "Target: return True if occupied_size + size > self.capacity else False"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 137,
+                "end": 141
+            },
+            "code2": {
+                "start": 137,
+                "end": 150
+            },
+            "code3": {
+                "start": 144,
+                "end": 157
+            },
+            "description": "Target: return True if occupied_size + size > self.capacity else False"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 137,
+                "end": 141
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

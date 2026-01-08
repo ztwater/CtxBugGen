@@ -1,0 +1,41 @@
+{
+    "code1": "    def extract_all(self, output_path):\n        try:\n            with zipfile.ZipFile(output_path, 'r') as zip_file:\n                zip_file.extractall(output_path)\n            return True\n        except:\n            return False",
+    "code2": "",
+    "code3": "    def extract_all(self, output_path):\n        try:\n            with zipfile.ZipFile(self.file_name, 'r') as zip_file:\n                zip_file.extractall(output_path)\n            return True\n        except:\n            return False",
+    "ranges": [
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 86,
+                "end": 97
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 86,
+                "end": 100
+            },
+            "description": "Target: zipfile.ZipFile(self.file_name, 'r')"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 86,
+                "end": 97
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Extract all zip files and place them in the specified path\n:param output_path: string, The location of the extracted file\n:return: True or False, representing whether the extraction operation was successful"
+    ]
+}

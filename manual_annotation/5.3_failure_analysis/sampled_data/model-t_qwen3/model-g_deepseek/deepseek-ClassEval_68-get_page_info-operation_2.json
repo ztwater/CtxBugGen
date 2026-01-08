@@ -1,0 +1,136 @@
+{
+    "code1": "    def get_page_info(self, page_number):\n        if page_number < 1 or page_number > self.total_pages:\n            return {}\n        start_index = (page_number - 1) * self.page_size\n        end_index = min(start_index + self.page_size, self.total_items)\n        page_data = self.data[start_index:end_index]\n        page_info = {\n            'current_page': page_number,\n            'total_pages': self.total_pages,\n            'items_per_page': self.page_size,\n            'total_items': self.total_items,\n            'items': page_data\n        }\n        return page_info",
+    "code2": "    def get_page_info(self, page_number):\n        if page_number < 1 or page_number > self.total_pages:\n            return {}\n        start_index = (page_number - 1) * self.page_size\n        end_index = min(start_index + self.page_size, self.total_items)\n        page_data = self.data[start_index:end_index]\n        page_info = {\n            'current_page': page_number,\n            'total_pages': self.total_pages,\n            'items_per_page': self.page_size,\n            'total_items': self.total_items,\n            'items': page_data\n        }\n        return page_info",
+    "code3": "    def get_page_info(self, page_number):\n        if page_number < 1 or page_number > self.total_pages:\n            return {}\n        start_index = (page_number - 1) * self.page_size\n        end_index = min(start_index + self.page_size, self.total_items)\n        page_data = self.data[start_index:end_index]\n        page_info = {\n            \"current_page\": page_number,\n            \"per_page\": self.page_size,\n            \"total_pages\": self.total_pages,\n            \"total_items\": self.total_items,\n            \"has_previous\": page_number > 1,\n            \"has_next\": page_number < self.total_pages,\n            \"data\": page_data\n        }\n        return page_info",
+    "ranges": [
+        {
+            "name": "MOV-expression/pair",
+            "code1": {
+                "start": 383,
+                "end": 414
+            },
+            "code2": {
+                "start": 383,
+                "end": 414
+            },
+            "code3": {
+                "start": 423,
+                "end": 454
+            },
+            "description": "Target: {\n            \"current_page\": page_number,\n            \"per_page\": self.page_size,\n            \"total_pages\": self.total_pages,\n            \"total_items\": self.total_items,\n            \"has_previous\": page_number > 1,\n            \"has_next\": page_number < self.total_pages,\n            \"data\": page_data\n        }"
+        },
+        {
+            "name": "INS-expression/pair",
+            "code1": {
+                "start": 328,
+                "end": 547
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 513,
+                "end": 544
+            },
+            "description": "Target: {\n            \"current_page\": page_number,\n            \"per_page\": self.page_size,\n            \"total_pages\": self.total_pages,\n            \"total_items\": self.total_items,\n            \"has_previous\": page_number > 1,\n            \"has_next\": page_number < self.total_pages,\n            \"data\": page_data\n        }"
+        },
+        {
+            "name": "INS-expression/pair",
+            "code1": {
+                "start": 328,
+                "end": 547
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 558,
+                "end": 600
+            },
+            "description": "Target: {\n            \"current_page\": page_number,\n            \"per_page\": self.page_size,\n            \"total_pages\": self.total_pages,\n            \"total_items\": self.total_items,\n            \"has_previous\": page_number > 1,\n            \"has_next\": page_number < self.total_pages,\n            \"data\": page_data\n        }"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 342,
+                "end": 356
+            },
+            "code2": {
+                "start": 342,
+                "end": 356
+            },
+            "code3": {
+                "start": 342,
+                "end": 356
+            },
+            "description": "Target: {\n            \"current_page\": page_number,\n            \"per_page\": self.page_size,\n            \"total_pages\": self.total_pages,\n            \"total_items\": self.total_items,\n            \"has_previous\": page_number > 1,\n            \"has_next\": page_number < self.total_pages,\n            \"data\": page_data\n        }"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 428,
+                "end": 444
+            },
+            "code2": {
+                "start": 428,
+                "end": 444
+            },
+            "code3": {
+                "start": 383,
+                "end": 393
+            },
+            "description": "Target: {\n            \"current_page\": page_number,\n            \"per_page\": self.page_size,\n            \"total_pages\": self.total_pages,\n            \"total_items\": self.total_items,\n            \"has_previous\": page_number > 1,\n            \"has_next\": page_number < self.total_pages,\n            \"data\": page_data\n        }"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 383,
+                "end": 396
+            },
+            "code2": {
+                "start": 383,
+                "end": 396
+            },
+            "code3": {
+                "start": 423,
+                "end": 436
+            },
+            "description": "Target: {\n            \"current_page\": page_number,\n            \"per_page\": self.page_size,\n            \"total_pages\": self.total_pages,\n            \"total_items\": self.total_items,\n            \"has_previous\": page_number > 1,\n            \"has_next\": page_number < self.total_pages,\n            \"data\": page_data\n        }"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 474,
+                "end": 487
+            },
+            "code2": {
+                "start": 474,
+                "end": 487
+            },
+            "code3": {
+                "start": 468,
+                "end": 481
+            },
+            "description": "Target: {\n            \"current_page\": page_number,\n            \"per_page\": self.page_size,\n            \"total_pages\": self.total_pages,\n            \"total_items\": self.total_items,\n            \"has_previous\": page_number > 1,\n            \"has_next\": page_number < self.total_pages,\n            \"data\": page_data\n        }"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 519,
+                "end": 526
+            },
+            "code2": {
+                "start": 519,
+                "end": 526
+            },
+            "code3": {
+                "start": 614,
+                "end": 620
+            },
+            "description": "Target: {\n            \"current_page\": page_number,\n            \"per_page\": self.page_size,\n            \"total_pages\": self.total_pages,\n            \"total_items\": self.total_items,\n            \"has_previous\": page_number > 1,\n            \"has_next\": page_number < self.total_pages,\n            \"data\": page_data\n        }"
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,72 @@
+{
+    "code1": "    def format_string(self, x):\n        lstr, rstr = (x.split('.') + [''])[:2]\n        lstrrev = lstr[::-1]\n        a = [''] * 5\n        if len(lstrrev) % 3 == 1:\n            lstrrev += \"00\"\n        elif len(lstrrev) % 3 == 2:\n            lstrrev += \"0\"\n        lm = \"\"\n        for i in range(len(lstrrev) // 3):\n            a[i] = lstrrev[3 * i:3 * i + 3][::-1]\n            if a[i] != \"000\":\n                lm = self.trans_three(a[i]) + \" \" + self.parse_more(i) + \" \" + lm\n            else:\n                lm += self.trans_three(a[i])\n        xs = f\"AND CENTS {self.trans_two(rstr)} \" if rstr else \"\"\n        if not lm.strip():\n            return 0\n        else:\n            return len(lm)",
+    "code2": "",
+    "code3": "    def format_string(self, x):\n        lstr, rstr = (x.split('.') + [''])[:2]\n        lstrrev = lstr[::-1]\n        a = [''] * 5\n        if len(lstrrev) % 3 == 1:\n            lstrrev += \"00\"\n        elif len(lstrrev) % 3 == 2:\n            lstrrev += \"0\"\n        lm = \"\"\n        for i in range(len(lstrrev) // 3):\n            a[i] = lstrrev[3 * i:3 * i + 3][::-1]\n            if a[i] != \"000\":\n                lm = self.trans_three(a[i]) + \" \" + self.parse_more(i) + \" \" + lm\n            else:\n                lm += self.trans_three(a[i])\n        xs = f\"AND CENTS {self.trans_two(rstr)} \" if rstr else \"\"\n        if not lm.strip():\n            return \"ZERO ONLY\"\n        else:\n            return f\"{lm.strip()} {xs}ONLY\"",
+    "ranges": [
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 650,
+                "end": 651
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 650,
+                "end": 661
+            },
+            "description": "Target: return \"ZERO ONLY\""
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 685,
+                "end": 692
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 695,
+                "end": 719
+            },
+            "description": "Target: return f\"{lm.strip()} {xs}ONLY\""
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 650,
+                "end": 651
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 685,
+                "end": 692
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Converts a string representation of a number into words format\n:param x: str, the string representation of a number\n:return: str, the number in words format"
+    ]
+}

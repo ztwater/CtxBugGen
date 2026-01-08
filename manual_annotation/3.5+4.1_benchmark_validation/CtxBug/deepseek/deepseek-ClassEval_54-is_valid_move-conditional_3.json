@@ -1,0 +1,26 @@
+{
+    "code1": "    def is_valid_move(self, pos1, pos2):\n        x1, y1 = pos1\n        x2, y2 = pos2\n        if not (0 <= x1 < self.BOARD_SIZE[0] and 0 <= y1 < self.BOARD_SIZE[1] and 0 <= x2 < self.BOARD_SIZE[\n            0] and 0 <= y2 <\n                self.BOARD_SIZE[1]):\n            return False\n        if pos1 == pos2:\n            return False\n        if self.board[x1][y1] != self.board[x2][y2]:\n            return False\n        if not self.has_valid_path(pos1, pos2):\n            return False\n        return True",
+    "code2": "",
+    "code3": "    def is_valid_move(self, pos1, pos2):\n        x1, y1 = pos1\n        x2, y2 = pos2\n        if not (0 <= x1 < self.BOARD_SIZE[0] and 0 <= y1 < self.BOARD_SIZE[1] and 0 <= x2 < self.BOARD_SIZE[\n            0] and 0 <= y2 <\n                self.BOARD_SIZE[1]):\n            return False\n        if pos1 == pos2:\n            return False\n        if self.board[x1][y1] != self.board[x2][y2]:\n            return False\n        if not self.has_path(pos1, pos2):\n            return False\n        return True",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 433,
+                "end": 447
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 433,
+                "end": 441
+            },
+            "description": "Target: not self.has_path(pos1, pos2)"
+        }
+    ],
+    "remains": [
+        "check if the move of two icons is valid (i.e. positions are within the game board range, the two positions are not the same, the two positions have the same icon, and there is a valid path between the two positions)\n:param pos1: position tuple(x, y) of the first icon\n:param pos2: position tuple(x, y) of the second icon\n:return:True or False ,representing whether the move of two icons is valid"
+    ]
+}

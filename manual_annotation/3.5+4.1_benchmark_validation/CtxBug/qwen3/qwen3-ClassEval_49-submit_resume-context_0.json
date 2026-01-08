@@ -1,0 +1,56 @@
+{
+    "code1": "    def submit_resume(name, skills, experience):\n        resume = {\"name\": name, \"skills\": skills, \"experience\": experience}\n        resumes.append(resume)",
+    "code2": "",
+    "code3": "    def submit_resume(self, name, skills, experience):\n        resume = {\"name\": name, \"skills\": skills, \"experience\": experience}\n        self.resumes.append(resume)",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 21,
+                "end": 47
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 22,
+                "end": 26
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 133,
+                "end": 140
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 139,
+                "end": 151
+            },
+            "description": "Target: self.resumes.append(resume)"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 133,
+                "end": 140
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "This function is used to submit resumes,and add the resume information to the resumes list.\n:param name: The name of the resume,str.\n:param skills: The skills of the resume,list.\n:param experience: The experience of the resume,str.\n:return: None"
+    ]
+}

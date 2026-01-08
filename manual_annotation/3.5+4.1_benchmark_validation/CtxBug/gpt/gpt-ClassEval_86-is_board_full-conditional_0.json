@@ -1,0 +1,56 @@
+{
+    "code1": "    def is_board_full(self):\n        for row in self.board:\n            if row is None:\n                return False\n        return True",
+    "code2": "",
+    "code3": "    def is_board_full(self):\n        for row in self.board:\n            if ' ' in row:\n                return False\n        return True",
+    "ranges": [
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 79,
+                "end": 81
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 75,
+                "end": 78
+            },
+            "description": "Target: ' ' in row"
+        },
+        {
+            "name": "DEL-token/is",
+            "code1": {
+                "start": 79,
+                "end": 81
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/none",
+            "code1": {
+                "start": 82,
+                "end": 86
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Check if the game board is completely filled.\n:return: bool, indicating whether the game board is full or not"
+    ]
+}

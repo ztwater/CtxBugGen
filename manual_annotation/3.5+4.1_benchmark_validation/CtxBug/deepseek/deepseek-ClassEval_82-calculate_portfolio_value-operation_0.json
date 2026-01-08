@@ -1,0 +1,41 @@
+{
+    "code1": "    def calculate_portfolio_value(self):\n        total_value = self.cash_balance\n        for stock in self.portfolio:\n            total_value += stock.value\n        return total_value",
+    "code2": "",
+    "code3": "    def calculate_portfolio_value(self):\n        total_value = self.cash_balance\n        for stock in self.portfolio:\n            total_value += stock['price'] * stock['quantity']\n        return total_value",
+    "ranges": [
+        {
+            "name": "INS-expression/binary_operator",
+            "code1": {
+                "start": 145,
+                "end": 156
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 145,
+                "end": 179
+            },
+            "description": "Target: stock['price'] * stock['quantity']"
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 145,
+                "end": 156
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Calculate the total value of the portfolio.\n:return: the total value of the portfolio, float."
+    ]
+}

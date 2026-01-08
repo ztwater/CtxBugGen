@@ -1,0 +1,194 @@
+{
+    "code1": "    def check_balanced_brackets():\n        expr = []\n        for Brkt in self.expression:\n            if Brkt in \"({[\":\n                expr.append(Brkt)\n            else:\n                Current_Brkt = expr.pop() if expr else None\n                if Current_Brkt == \"(\":\n                    if Brkt != \")\":\n                        return False\n                if Current_Brkt == \"{\":\n                    if Brkt != \"}\":\n                        return False\n                if Current_Brkt == \"[\":\n                    if Brkt != \"]\":\n                        return False\n        if expr:\n            return False\n        return True",
+    "code2": "    def check_balanced_brackets(self):\n        self.stack = []\n        for Brkt in self.expr:\n            if Brkt in self.left_brackets:\n                self.stack.append(Brkt)\n            else:\n                Current_Brkt = self.stack.pop() if self.stack else None\n                if Current_Brkt == \"(\":\n                    if Brkt != \")\":\n                        return False\n                if Current_Brkt == \"{\":\n                    if Brkt != \"}\":\n                        return False\n                if Current_Brkt == \"[\":\n                    if Brkt != \"]\":\n                        return False\n        if self.stack:\n            return False\n        return True",
+    "code3": "    def check_balanced_brackets(self):\n        self.clear_expr()\n        for Brkt in self.expr:\n            if Brkt in self.left_brackets:\n                self.stack.append(Brkt)\n            else:\n                Current_Brkt = self.stack.pop()\n                if Current_Brkt == \"(\":\n                    if Brkt != \")\":\n                        return False\n                if Current_Brkt == \"{\":\n                    if Brkt != \"}\":\n                        return False\n                if Current_Brkt == \"[\":\n                    if Brkt != \"]\":\n                        return False\n        if self.stack:\n            return False\n        return True",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 31,
+                "end": 33
+            },
+            "code2": {
+                "start": 32,
+                "end": 36
+            },
+            "code3": {
+                "start": 32,
+                "end": 36
+            }
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 43,
+                "end": 52
+            },
+            "code2": {
+                "start": 47,
+                "end": 62
+            },
+            "code3": {
+                "start": 47,
+                "end": 64
+            },
+            "description": "Target: self.clear_expr()"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 617,
+                "end": 627
+            },
+            "code3": {
+                "start": 595,
+                "end": 605
+            },
+            "description": "Target: self.stack"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 78,
+                "end": 88
+            },
+            "code2": {
+                "start": 88,
+                "end": 92
+            },
+            "code3": {
+                "start": 90,
+                "end": 94
+            },
+            "description": "Target: self.expr"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 113,
+                "end": 118
+            },
+            "code2": {
+                "start": 117,
+                "end": 135
+            },
+            "code3": {
+                "start": 119,
+                "end": 137
+            },
+            "description": "Target: self.left_brackets"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 136,
+                "end": 140
+            },
+            "code2": {
+                "start": 153,
+                "end": 163
+            },
+            "code3": {
+                "start": 155,
+                "end": 165
+            },
+            "description": "Target: self.stack.append(Brkt)"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 203,
+                "end": 231
+            },
+            "code2": {
+                "start": 226,
+                "end": 242
+            },
+            "code3": {
+                "start": 228,
+                "end": 244
+            },
+            "description": "Target: self.stack.pop()"
+        },
+        {
+            "name": "DEL-expression/assignment",
+            "code1": {
+                "start": 43,
+                "end": 52
+            },
+            "code2": {
+                "start": 47,
+                "end": 62
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 113,
+                "end": 118
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 136,
+                "end": 140
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/conditional_expression",
+            "code1": {
+                "start": 203,
+                "end": 231
+            },
+            "code2": {
+                "start": 226,
+                "end": 266
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 582,
+                "end": 586
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

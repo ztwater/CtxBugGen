@@ -1,0 +1,26 @@
+{
+    "code1": "    def create_order(self, order_id, product_id, quantity):\n        if self.get_product_quantity(product_id) > quantity:\n            self.update_product_quantity(product_id, -quantity)\n            self.orders[order_id] = {'product_id': product_id, 'quantity': quantity, 'status': 'Shipped'}\n        else:\n            return False",
+    "code2": "",
+    "code3": "    def create_order(self, order_id, product_id, quantity):\n        if self.get_product_quantity(product_id) >= quantity:\n            self.update_product_quantity(product_id, -quantity)\n            self.orders[order_id] = {'product_id': product_id, 'quantity': quantity, 'status': 'Shipped'}\n        else:\n            return False",
+    "ranges": [
+        {
+            "name": "UPD-token/comparison_operator_literal",
+            "code1": {
+                "start": 109,
+                "end": 110
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 109,
+                "end": 111
+            },
+            "description": "Target: self.get_product_quantity(product_id) >= quantity"
+        }
+    ],
+    "remains": [
+        "Create a order which includes the infomation of product, like id and quantity.\nAnd put the new order into self.orders.\nThe default value of status is 'Shipped'.\n:param order_id: int\n:param product_id: int\n:param quantity: the quantity of product that be selected.\n:return False: only if product_id is not in inventory or the quantity is not adequate"
+    ]
+}

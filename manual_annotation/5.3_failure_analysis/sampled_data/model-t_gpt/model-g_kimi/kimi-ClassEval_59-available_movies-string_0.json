@@ -1,0 +1,84 @@
+{
+    "code1": "    def available_movies(self, start_time, end_time):\n        start_time = datetime.strptime(start_time, \"%H:%M\")\n        end_time = datetime.strptime(end_time, \"%H:%M\")\n        available_movies = []\n        for movie in self.movies:\n            if start_time <= movie[\"start_time\"] and movie[\"start_time\"] <= end_time:\n                available_movies.append(movie[\"name\"])\n        return available_movies",
+    "code2": "",
+    "code3": "    def available_movies(self, start_time, end_time):\n        start_time = datetime.strptime(start_time, '%H:%M')\n        end_time = datetime.strptime(end_time, '%H:%M')\n        available_movies = []\n        for movie in self.movies:\n            if start_time <= movie['start_time'] and movie['end_time'] <= end_time:\n                available_movies.append(movie['name'])\n        return available_movies",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 105,
+                "end": 112
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 105,
+                "end": 112
+            }
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 161,
+                "end": 168
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 161,
+                "end": 168
+            }
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 269,
+                "end": 281
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 269,
+                "end": 281
+            }
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 293,
+                "end": 305
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 293,
+                "end": 303
+            },
+            "description": "Target: 'end_time'"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 366,
+                "end": 372
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 364,
+                "end": 370
+            }
+        }
+    ],
+    "remains": []
+}

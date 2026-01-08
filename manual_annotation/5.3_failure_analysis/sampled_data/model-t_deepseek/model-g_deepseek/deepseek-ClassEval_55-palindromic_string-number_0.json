@@ -1,0 +1,129 @@
+{
+    "code1": "    def palindromic_string(self):\n        max_length = 0\n        new_input_string = \"\"\n        output_string = \"\"\n        for i in self[:len(self) - 1]:\n            new_input_string += i + \"|\"\n        new_input_string += self[-1]\n        for i in range(len(new_input_string)):\n            length = self.palindromic_length(i, new_input_string, new_input_string)\n            if max_length < length:\n                max_length = length\n                start = i\n        for i in new_input_string[start - max_length:start + max_length + 1]:\n            if i != \"|\":\n                output_string += i\n        return output_string",
+    "code2": "    def palindromic_string(self):\n        max_length = 0\n        new_input_string = \"\"\n        output_string = \"\"\n        for i in self.input_string[:len(self.input_string) - 1]:\n            new_input_string += i + \"|\"\n        new_input_string += self.input_string[-1]\n        for i in range(len(new_input_string)):\n            length = self.palindromic_length(i, 0, new_input_string)\n            if max_length < length:\n                max_length = length\n                start = i\n        for i in new_input_string[start - max_length:start + max_length + 1]:\n            if i != \"|\":\n                output_string += i\n        return output_string",
+    "code3": "    def palindromic_string(self):\n        max_length = 0\n        new_input_string = \"\"\n        output_string = \"\"\n        for i in self.input_string[:len(self.input_string) - 1]:\n            new_input_string += i + \"|\"\n        new_input_string += self.input_string[-1]\n        for i in range(len(new_input_string)):\n            length =self.palindromic_length(i, 1, new_input_string)\n            if max_length < length:\n                max_length = length\n                start = i\n        for i in new_input_string[start - max_length:start + max_length + 1]:\n            if i != \"|\":\n                output_string += i\n        return output_string",
+    "ranges": [
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 131,
+                "end": 135
+            },
+            "code2": {
+                "start": 131,
+                "end": 148
+            },
+            "code3": {
+                "start": 131,
+                "end": 148
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 221,
+                "end": 225
+            },
+            "code2": {
+                "start": 247,
+                "end": 264
+            },
+            "code3": {
+                "start": 247,
+                "end": 264
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 141,
+                "end": 145
+            },
+            "code2": {
+                "start": 154,
+                "end": 171
+            },
+            "code3": {
+                "start": 154,
+                "end": 171
+            }
+        },
+        {
+            "name": "INS-token/integer",
+            "code1": {
+                "start": 343,
+                "end": 359
+            },
+            "code2": {
+                "start": 364,
+                "end": 365
+            },
+            "code3": {
+                "start": 363,
+                "end": 364
+            },
+            "description": "Target: 1"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 131,
+                "end": 135
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 141,
+                "end": 145
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 221,
+                "end": 225
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 343,
+                "end": 359
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

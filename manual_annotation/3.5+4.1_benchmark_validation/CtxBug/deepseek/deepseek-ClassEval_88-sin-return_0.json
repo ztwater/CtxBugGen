@@ -1,0 +1,56 @@
+{
+    "code1": "    def sin(self, x):\n        x = x / 180 * self\n        g = 0\n        t = x\n        n = 1\n        while fabs(t) >= 1e-15:\n            g += t\n            n += 1\n            t = -t * x * x / (2 * n - 1) / (2 * n - 2)\n        return g",
+    "code2": "",
+    "code3": "    def sin(self, x):\n        x = x / 180 * pi\n        g = 0\n        t = x\n        n = 1\n        while fabs(t) >= 1e-15:\n            g += t\n            n += 1\n            t = -t * x * x / (2 * n - 1) / (2 * n - 2)\n        return round(g, 10)",
+    "ranges": [
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 231,
+                "end": 232
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 229,
+                "end": 241
+            },
+            "description": "Target: return round(g, 10)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 44,
+                "end": 48
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 44,
+                "end": 46
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 231,
+                "end": 232
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Calculate the sin value of the x-degree angle\n:param x: float\n:return: float"
+    ]
+}

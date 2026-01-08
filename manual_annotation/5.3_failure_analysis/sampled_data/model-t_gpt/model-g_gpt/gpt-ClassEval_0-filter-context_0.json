@@ -1,0 +1,131 @@
+{
+    "code1": "    def filter(request):\n        request_uri = request['path']\n        method = request['method']\n        if request_uri.startswith('/public') and method in ['GET', 'HEAD']:\n            return True\n        try:\n            token = request['headers']\n            user = token['user']\n            if user['level'] > 2:\n                if method == 'POST' and request_uri.startswith('/admin'):\n                    return True\n        except:\n            return False",
+    "code2": "    def filter(self, request):\n        request_uri = request['path']\n        method = request['method']\n        if request_uri.startswith('/public') and method in ['GET', 'HEAD']:\n            return True\n        try:\n            token = request['headers']\n            user = token['user']\n            if user['level'] > 2:\n                if method == 'POST' and request_uri.startswith('/admin'):\n                    return True\n        except Exception as e:\n            logging.error(f\"Error in filter method: {e}\")\n            return False\n        return False",
+    "code3": "    def filter(self, request):\n        request_uri = request['path']\n        method = request['method']\n        if self.is_start_with(request_uri):\n            return True\n        try:\n            token = self.get_jwt_user(request)\n            user = token['user']\n            if user['level'] > 2:\n                self.set_current_user_info_and_log(user)\n                return True\n        except:\n            return False",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 14,
+                "end": 23
+            },
+            "code2": {
+                "start": 15,
+                "end": 19
+            },
+            "code3": {
+                "start": 15,
+                "end": 19
+            }
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 115,
+                "end": 146
+            },
+            "description": "Target: self.is_start_with(request_uri)"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 231,
+                "end": 249
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 205,
+                "end": 231
+            },
+            "description": "Target: self.get_jwt_user(request)"
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 315,
+                "end": 355
+            },
+            "description": "Target: self.set_current_user_info_and_log(user)"
+        },
+        {
+            "name": "INS-statement/return_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 372,
+                "end": 383
+            }
+        },
+        {
+            "name": "DEL-expression/boolean_operator",
+            "code1": {
+                "start": 109,
+                "end": 172
+            },
+            "code2": {
+                "start": 115,
+                "end": 178
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/subscript",
+            "code1": {
+                "start": 231,
+                "end": 249
+            },
+            "code2": {
+                "start": 237,
+                "end": 255
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/if_statement",
+            "code1": {
+                "start": 333,
+                "end": 422
+            },
+            "code2": {
+                "start": 339,
+                "end": 428
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

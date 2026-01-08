@@ -1,0 +1,42 @@
+{
+    "code1": "    def calculate_hand_value(self, hand):\n        value = 0\n        num_aces = 0\n        for card in hand:\n            rank = card[-1]\n            if rank.isdigit():\n                value += int(rank)\n            elif rank in ['J', 'Q', 'K']:\n                value += 10\n            elif rank == 'A':\n                value += 11\n                num_aces += 1\n        while value > 21 and num_aces > 0:\n            value -= 10\n            num_aces -= 1\n        return value",
+    "code2": "",
+    "code3": "    def calculate_hand_value(self, hand):\n        value = 0\n        num_aces = 0\n        for card in hand:\n            rank = card[:-1]\n            if rank.isdigit():\n                value += int(rank)\n            elif rank in ['J', 'Q', 'K']:\n                value += 10\n            elif rank == 'A':\n                value += 11\n                num_aces += 1\n        while value > 21 and num_aces > 0:\n            value -= 10\n            num_aces -= 1\n        return value",
+    "ranges": [
+        {
+            "name": "INS-expression/slice",
+            "code1": {
+                "start": 131,
+                "end": 133
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 131,
+                "end": 134
+            },
+            "description": "Target: card[:-1]"
+        },
+        {
+            "name": "MOV-expression/unary_operator",
+            "code1": {
+                "start": 131,
+                "end": 133
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 132,
+                "end": 134
+            },
+            "description": "Target: card[:-1]"
+        }
+    ],
+    "remains": [
+        "Calculate the value of the poker cards stored in hand list according to the rules of the Blackjack Game.\nIf the card is a digit, its value is added to the total hand value.\nValue of J, Q, or K is 10, while Aces are worth 11.\nIf the total hand value exceeds 21 and there are Aces present, one Ace is treated as having a value of 1 instead of 11,\nuntil the hand value is less than or equal to 21, or all Aces have been counted as value of 1.\n:param hand: list\n:return: the value of the poker cards stored in hand list, a number."
+    ]
+}

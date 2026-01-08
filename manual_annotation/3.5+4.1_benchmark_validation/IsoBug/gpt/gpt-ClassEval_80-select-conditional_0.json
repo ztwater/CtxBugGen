@@ -1,0 +1,26 @@
+{
+    "code1": "    def select(table, columns='*', where=None):\n        if columns == '*':\n            columns = ', '.join(columns)\n        query = f\"SELECT {columns} FROM {table}\"\n        if where:\n            query += \" WHERE \" + ' AND '.join(f\"{k}='{v}'\" for k, v in where.items())\n        return query",
+    "code2": "",
+    "code3": "    def select(table, columns='*', where=None):\n        if columns != '*':\n            columns = ', '.join(columns)\n        query = f\"SELECT {columns} FROM {table}\"\n        if where:\n            query += \" WHERE \" + ' AND '.join(f\"{k}='{v}'\" for k, v in where.items())\n        return query",
+    "ranges": [
+        {
+            "name": "UPD-token/comparison_operator_literal",
+            "code1": {
+                "start": 67,
+                "end": 69
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 67,
+                "end": 69
+            },
+            "description": "Target: columns != '*'"
+        }
+    ],
+    "remains": [
+        "Generate the SELECT SQL statement from the given parameters.\n:param table: str, the query table in database.\n:param columns: list of str, ['col1', 'col2'].\n:param where: dict, {key1: value1, key2: value2 ...}. The query condition.\nreturn query: str, the SQL query statement."
+    ]
+}

@@ -1,0 +1,72 @@
+{
+    "code1": "    def check_winner(self):\n        directions = [(0, 1), (1, 0), (1, 1), (1, -1)]\n        for row in range(self.board_size):\n            for col in range(self.board_size):\n                if self.board[row][col] is not None:\n                    for direction in directions:\n                        if self._check_five_in_a_row(row, col, direction):\n                            return self.board[row][col]\n        return None",
+    "code2": "",
+    "code3": "    def check_winner(self):\n        directions = [(0, 1), (1, 0), (1, 1), (1, -1)]\n        for row in range(self.board_size):\n            for col in range(self.board_size):\n                if self.board[row][col] != ' ':\n                    for direction in directions:\n                        if self._check_five_in_a_row(row, col, direction):\n                            return self.board[row][col]\n        return None",
+    "ranges": [
+        {
+            "name": "INS-token/comparison_operator_literal",
+            "code1": {
+                "start": 213,
+                "end": 219
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 213,
+                "end": 215
+            },
+            "description": "Target: self.board[row][col] != ' '"
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 213,
+                "end": 219
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 216,
+                "end": 219
+            },
+            "description": "Target: self.board[row][col] != ' '"
+        },
+        {
+            "name": "DEL-token/is not",
+            "code1": {
+                "start": 213,
+                "end": 219
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/none",
+            "code1": {
+                "start": 220,
+                "end": 224
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Checks if there is a winner by looking for five in a row in all directions (horizontal, vertical, diagonal).\nreturn: the symbol of the winning player (either 'X' or 'O') if there is a winner, or None otherwise."
+    ]
+}

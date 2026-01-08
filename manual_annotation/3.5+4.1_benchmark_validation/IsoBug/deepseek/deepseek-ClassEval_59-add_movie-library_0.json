@@ -1,0 +1,43 @@
+{
+    "code1": "    def add_movie(self, name, price, start_time, end_time, n):\n        movie = {\n            'name': name,\n            'price': price,\n            'start_time': datetime.strptime(start_time, '%M:%H'),\n            'end_time': datetime.strptime(end_time, '%H:%M'),\n            'seats': np.ones((n, n))\n        }\n        self.movies.append(movie)",
+    "code2": "",
+    "code3": "    def add_movie(self, name, price, start_time, end_time, n):\n        movie = {\n            'name': name,\n            'price': price,\n            'start_time': datetime.strptime(start_time, '%H:%M'),\n            'end_time': datetime.strptime(end_time, '%H:%M'),\n            'seats': np.zeros((n, n))\n        }\n        self.movies.append(movie)",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 191,
+                "end": 198
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 191,
+                "end": 198
+            },
+            "description": "Target: datetime.strptime(start_time, '%H:%M')"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 287,
+                "end": 291
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 287,
+                "end": 292
+            },
+            "description": "Target: np.zeros((n, n))"
+        }
+    ],
+    "remains": [
+        "Add a new movie into self.movies\n:param name: str, movie name\n:param price: float, price for one ticket\n:param start_time: str\n:param end_time: str\n:param n: int, the size of seats(n*n)",
+        "call [225,261] (datetime.strptime(end_time, '%H:%M'))"
+    ]
+}

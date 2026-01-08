@@ -1,0 +1,71 @@
+{
+    "code1": "    def add_heading(self, heading, level):\n        try:\n            doc = Document(self.file_path)\n            doc.add_heading(heading, level=level)\n            doc.save(self.file_path)\n            return True\n        except:\n            return False",
+    "code2": "",
+    "code3": "    def add_heading(self, heading, level=1):\n        try:\n            doc = Document(self.file_path)\n            doc.add_heading(heading, level)\n            doc.save(self.file_path)\n            return True\n        except:\n            return False",
+    "ranges": [
+        {
+            "name": "INS-expression/default_parameter",
+            "code1": {
+                "start": 35,
+                "end": 40
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 35,
+                "end": 42
+            }
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 136,
+                "end": 147
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 138,
+                "end": 143
+            },
+            "description": "Target: doc.add_heading(heading, level)"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 35,
+                "end": 40
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/keyword_argument",
+            "code1": {
+                "start": 136,
+                "end": 147
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Adds a heading to the Word document.\n:param heading: str, the text of the heading.\n:param level: int, optional, the level of the heading (1, 2, 3, etc.; default is 1).\n:return: bool, True if the heading is successfully added, False otherwise."
+    ]
+}

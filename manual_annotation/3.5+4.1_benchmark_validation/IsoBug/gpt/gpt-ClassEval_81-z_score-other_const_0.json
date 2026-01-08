@@ -1,0 +1,41 @@
+{
+    "code1": "    def z_score(data):\n        mean = Statistics3.mean(data)\n        std_deviation = Statistics3.standard_deviation(data)\n        if std_deviation is None or std_deviation == 0:\n            return 0\n        return [(x - mean) / std_deviation for x in data]",
+    "code2": "",
+    "code3": "    def z_score(data):\n        mean = Statistics3.mean(data)\n        std_deviation = Statistics3.standard_deviation(data)\n        if std_deviation is None or std_deviation == 0:\n            return None\n        return [(x - mean) / std_deviation for x in data]",
+    "ranges": [
+        {
+            "name": "INS-token/none",
+            "code1": {
+                "start": 197,
+                "end": 198
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 197,
+                "end": 201
+            },
+            "description": "Target: None"
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 197,
+                "end": 198
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "calculates the z-score of the given list.\n:param data: the given list, list.\n:return: the z-score of the given list, list."
+    ]
+}

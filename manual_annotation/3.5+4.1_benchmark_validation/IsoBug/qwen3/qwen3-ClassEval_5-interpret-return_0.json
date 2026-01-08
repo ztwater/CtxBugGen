@@ -1,0 +1,56 @@
+{
+    "code1": "    def interpret(self, display=False):\n        if len(self.play_text) == 0:\n            return []\n        else:\n            play_list = []\n            play_segs = self.play_text.split(\" \")\n            for play_seg in play_segs:\n                pos = 0\n                for ele in play_seg:\n                    if ele.isalpha():\n                        pos += 1\n                        continue\n                    break\n                play_chord = play_seg[0:pos]\n                play_value = play_seg[pos:]\n                play_list.append({'Chord': play_chord, 'Tune': play_value})\n                if display:\n                    self.display(play_chord, play_value)\n            return None",
+    "code2": "",
+    "code3": "    def interpret(self, display=False):\n        if len(self.play_text) == 0:\n            return\n        else:\n            play_list = []\n            play_segs = self.play_text.split(\" \")\n            for play_seg in play_segs:\n                pos = 0\n                for ele in play_seg:\n                    if ele.isalpha():\n                        pos += 1\n                        continue\n                    break\n                play_chord = play_seg[0:pos]\n                play_value = play_seg[pos:]\n                play_list.append({'Chord': play_chord, 'Tune': play_value})\n                if display:\n                    self.display(play_chord, play_value)\n            return play_list",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 689,
+                "end": 693
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 686,
+                "end": 695
+            }
+        },
+        {
+            "name": "DEL-expression/list",
+            "code1": {
+                "start": 96,
+                "end": 98
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/none",
+            "code1": {
+                "start": 689,
+                "end": 693
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Interpret the music score to be played\n:param display:Bool, representing whether to print the interpreted score\n:return:list of dict, The dict includes two fields, Chore and Tune, which are letters and numbers, respectively",
+        "return_statement [89,95] (return)"
+    ]
+}

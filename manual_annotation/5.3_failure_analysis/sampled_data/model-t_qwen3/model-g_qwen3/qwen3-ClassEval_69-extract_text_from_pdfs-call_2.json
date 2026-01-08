@@ -1,0 +1,130 @@
+{
+    "code1": "    def extract_text_from_pdfs(self):\n        pdf_texts = []\n        for reader in self.readers:\n            var_tmp_6 = \"\"\n            for page_num in range(len(reader.pages)):\n                page = reader.pages[page_num]\n                var_tmp_6 += page.extract_text()\n            pdf_texts.append(var_tmp_6)\n        return pdf_texts",
+    "code2": "    def extract_text_from_pdfs(self):\n        pdf_texts = []\n        for pdf_reader in self.readers:\n            text = \"\"\n            for page_num in range(len(pdf_reader.pages)):\n                page = pdf_reader.pages[page_num]\n                text += page.extract_text()\n            pdf_texts.append(text)\n        return pdf_texts",
+    "code3": "    def extract_text_from_pdfs(self):\n        pdf_texts = []\n        for reader in self.readers:\n            for page_num in range(len(reader.pages)):\n                page = reader.pages[page_num]\n                pdf_texts.append(page.extract_text())\n        return pdf_texts",
+    "ranges": [
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 285,
+                "end": 312
+            },
+            "code2": {
+                "start": 287,
+                "end": 309
+            },
+            "code3": {
+                "start": 213,
+                "end": 250
+            },
+            "description": "Target: pdf_texts.append(page.extract_text())"
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 253,
+                "end": 272
+            },
+            "code2": {
+                "start": 255,
+                "end": 274
+            },
+            "code3": {
+                "start": 230,
+                "end": 249
+            },
+            "description": "Target: pdf_texts.append(page.extract_text())"
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 109,
+                "end": 123
+            },
+            "code2": {
+                "start": 113,
+                "end": 122
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 302,
+                "end": 311
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 240,
+                "end": 249
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/assignment_operator_literal",
+            "code1": {
+                "start": 250,
+                "end": 252
+            },
+            "code2": {
+                "start": 252,
+                "end": 254
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/assignment",
+            "code1": {
+                "start": 240,
+                "end": 272
+            },
+            "code2": {
+                "start": 247,
+                "end": 274
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 285,
+                "end": 312
+            },
+            "code2": {
+                "start": 287,
+                "end": 309
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

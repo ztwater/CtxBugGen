@@ -1,0 +1,39 @@
+{
+    "code1": "    def count_all(n):\n        total = 0\n        for i in range(1, n + 1):\n            total += n ** i\n        return total",
+    "code2": "    def count_all(n):\n        total = 0\n        for i in range(1, n + 1):\n            total += n ** i\n        return total",
+    "code3": "    def count_all(n):\n        total = 0\n        for i in range(1, n + 1):\n            total += ArrangementCalculator.count(n, i)\n        return total",
+    "ranges": [
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 95,
+                "end": 101
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 95,
+                "end": 128
+            },
+            "description": "Target: ArrangementCalculator.count(n, i)"
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 95,
+                "end": 101
+            },
+            "code2": {
+                "start": 95,
+                "end": 101
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

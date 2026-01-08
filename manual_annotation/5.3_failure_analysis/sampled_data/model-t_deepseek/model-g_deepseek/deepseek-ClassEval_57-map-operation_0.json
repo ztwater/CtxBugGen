@@ -1,0 +1,666 @@
+{
+    "code1": "    def map(data):\n        if type(data) != list and type(data) != tuple:\n            raise Exception(\"the input must be a tuple([0,...,1,...],int) or a iteration of list of tuple\")\n        if len(data) == 0:\n            return 0.0, [0.0]\n        if type(data) == tuple:\n            (sub_list, total_num) = data\n            sub_list = np.array(sub_list)\n            if total_num == 0:\n                return 0.0, [0.0]\n            else:\n                ranking_array = np.cumsum(sub_list) / np.arange(1, len(sub_list) + 1)\n                right_ranking_list = []\n                count = 1\n                for t in sub_list:\n                    if t == 0:\n                        right_ranking_list.append(0)\n                    else:\n                        right_ranking_list.append(count)\n                        count += 1\n                ap = np.sum(np.array(right_ranking_list) * ranking_array) / total_num\n                return ap, [ap]\n        if type(data) == list:\n            separate_result = []\n            for (sub_list, total_num) in data:\n                sub_list = np.array(sub_list)\n                if total_num == 0:\n                    ap = 0.0\n                else:\n                    ranking_array = np.cumsum(sub_list) / np.arange(1, len(sub_list) + 1)\n                    right_ranking_list = []\n                    count = 1\n                    for t in sub_list:\n                        if t == 0:\n                            right_ranking_list.append(0)\n                        else:\n                            right_ranking_list.append(count)\n                            count += 1\n                    ap = np.sum(np.array(right_ranking_list) * ranking_array) / total_num\n                separate_result.append(ap)\n            return np.mean(separate_result), separate_result",
+    "code2": "    def map(data):\n        if type(data) != list and type(data) != tuple:\n            raise Exception(\"the input must be a tuple([0,...,1,...],int) or a iteration of list of tuple\")\n        if len(data) == 0:\n            return 0.0, [0.0]\n        if type(data) == tuple:\n            (sub_list, total_num) = data\n            sub_list = np.array(sub_list)\n            if total_num == 0:\n                return 0.0, [0.0]\n            else:\n                ranking_array = np.cumsum(sub_list) / np.arange(1, len(sub_list) + 1)\n                right_ranking_list = []\n                count = 1\n                for t in sub_list:\n                    if t == 0:\n                        right_ranking_list.append(0)\n                    else:\n                        right_ranking_list.append(count)\n                        count += 1\n                ap = np.sum(np.array(right_ranking_list) * ranking_array) / total_num\n                return ap, [ap]\n        if type(data) == list:\n            separate_result = []\n            for (sub_list, total_num) in data:\n                sub_list = np.array(sub_list)\n                if total_num == 0:\n                    ap = 0.0\n                else:\n                    ranking_array = np.cumsum(sub_list) / np.arange(1, len(sub_list) + 1)\n                    right_ranking_list = []\n                    count = 1\n                    for t in sub_list:\n                        if t == 0:\n                            right_ranking_list.append(0)\n                        else:\n                            right_ranking_list.append(count)\n                            count += 1\n                    ap = np.sum(np.array(right_ranking_list) * ranking_array) / total_num\n                separate_result.append(ap)\n            return np.mean(separate_result), separate_result",
+    "code3": "    def map(data):\n        if type(data) != list and type(data) != tuple:\n            raise Exception(\"the input must be a tuple([0,...,1,...],int) or a iteration of list of tuple\")\n        if len(data) == 0:\n            return 0.0, [0.0]\n        if type(data) == tuple:\n            (sub_list, total_num) = data\n            sub_list = np.array(sub_list)\n            if total_num == 0:\n                return 0.0, [0.0]\n            else:\n                ranking_array = 1.0 / (np.array(list(range(len(sub_list)))) + 1)\n                right_ranking_list = []\n                count = 1\n                for t in sub_list:\n                    if t == 0:\n                        right_ranking_list.append(0)\n                    else:\n                        right_ranking_list.append(count)\n                        count += 1\n                ap = np.sum(np.array(right_ranking_list) * ranking_array) / total_num\n                return ap, [ap]\n        if type(data) == list:\n            separate_result = []\n            for (sub_list, total_num) in data:\n                sub_list = np.array(sub_list)\n                if total_num == 0:\n                    ap = 0.0\n                else:\n                    ranking_array = 1.0 / (np.array(list(range(len(sub_list)))) + 1)\n                    right_ranking_list = []\n                    count = 1\n                    for t in sub_list:\n                        if t == 0:\n                            right_ranking_list.append(0)\n                        else:\n                            right_ranking_list.append(count)\n                            count += 1\n                    ap = np.sum(np.array(right_ranking_list) * ranking_array) / total_num\n                separate_result.append(ap)\n            return np.mean(separate_result), separate_result",
+    "ranges": [
+        {
+            "name": "INS-expression/binary_operator",
+            "code1": {
+                "start": 469,
+                "end": 522
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 469,
+                "end": 517
+            },
+            "description": "Target: 1.0 / (np.array(list(range(len(sub_list)))) + 1)"
+        },
+        {
+            "name": "INS-token/float",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 469,
+                "end": 472
+            },
+            "description": "Target: 1.0 / (np.array(list(range(len(sub_list)))) + 1)"
+        },
+        {
+            "name": "INS-token//",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 473,
+                "end": 474
+            },
+            "description": "Target: 1.0 / (np.array(list(range(len(sub_list)))) + 1)"
+        },
+        {
+            "name": "INS-expression/parenthesized_expression",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 475,
+                "end": 517
+            },
+            "description": "Target: 1.0 / (np.array(list(range(len(sub_list)))) + 1)"
+        },
+        {
+            "name": "MOV-expression/binary_operator",
+            "code1": {
+                "start": 469,
+                "end": 522
+            },
+            "code2": {
+                "start": 469,
+                "end": 522
+            },
+            "code3": {
+                "start": 476,
+                "end": 516
+            },
+            "description": "Target: 1.0 / (np.array(list(range(len(sub_list)))) + 1)"
+        },
+        {
+            "name": "INS-expression/binary_operator",
+            "code1": {
+                "start": 1223,
+                "end": 1276
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1218,
+                "end": 1266
+            },
+            "description": "Target: 1.0 / (np.array(list(range(len(sub_list)))) + 1)"
+        },
+        {
+            "name": "INS-token/+",
+            "code1": {
+                "start": 489,
+                "end": 490
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 513,
+                "end": 514
+            },
+            "description": "Target: 1.0 / (np.array(list(range(len(sub_list)))) + 1)"
+        },
+        {
+            "name": "INS-token/integer",
+            "code1": {
+                "start": 489,
+                "end": 490
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 515,
+                "end": 516
+            },
+            "description": "Target: 1.0 / (np.array(list(range(len(sub_list)))) + 1)"
+        },
+        {
+            "name": "INS-token/float",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1218,
+                "end": 1221
+            },
+            "description": "Target: 1.0 / (np.array(list(range(len(sub_list)))) + 1)"
+        },
+        {
+            "name": "INS-token//",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1222,
+                "end": 1223
+            },
+            "description": "Target: 1.0 / (np.array(list(range(len(sub_list)))) + 1)"
+        },
+        {
+            "name": "INS-expression/parenthesized_expression",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1224,
+                "end": 1266
+            },
+            "description": "Target: 1.0 / (np.array(list(range(len(sub_list)))) + 1)"
+        },
+        {
+            "name": "MOV-expression/binary_operator",
+            "code1": {
+                "start": 1223,
+                "end": 1276
+            },
+            "code2": {
+                "start": 1223,
+                "end": 1276
+            },
+            "code3": {
+                "start": 1225,
+                "end": 1265
+            },
+            "description": "Target: 1.0 / (np.array(list(range(len(sub_list)))) + 1)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 472,
+                "end": 478
+            },
+            "code2": {
+                "start": 472,
+                "end": 478
+            },
+            "code3": {
+                "start": 479,
+                "end": 484
+            },
+            "description": "Target: 1.0 / (np.array(list(range(len(sub_list)))) + 1)"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 479,
+                "end": 487
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 485,
+                "end": 511
+            },
+            "description": "Target: 1.0 / (np.array(list(range(len(sub_list)))) + 1)"
+        },
+        {
+            "name": "INS-token/+",
+            "code1": {
+                "start": 1243,
+                "end": 1244
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1262,
+                "end": 1263
+            },
+            "description": "Target: 1.0 / (np.array(list(range(len(sub_list)))) + 1)"
+        },
+        {
+            "name": "INS-token/integer",
+            "code1": {
+                "start": 1243,
+                "end": 1244
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1264,
+                "end": 1265
+            },
+            "description": "Target: 1.0 / (np.array(list(range(len(sub_list)))) + 1)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 485,
+                "end": 489
+            },
+            "description": "Target: 1.0 / (np.array(list(range(len(sub_list)))) + 1)"
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 489,
+                "end": 511
+            },
+            "description": "Target: 1.0 / (np.array(list(range(len(sub_list)))) + 1)"
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 491,
+                "end": 522
+            },
+            "code2": {
+                "start": 491,
+                "end": 522
+            },
+            "code3": {
+                "start": 490,
+                "end": 510
+            },
+            "description": "Target: 1.0 / (np.array(list(range(len(sub_list)))) + 1)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 1226,
+                "end": 1232
+            },
+            "code2": {
+                "start": 1226,
+                "end": 1232
+            },
+            "code3": {
+                "start": 1228,
+                "end": 1233
+            },
+            "description": "Target: 1.0 / (np.array(list(range(len(sub_list)))) + 1)"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 1233,
+                "end": 1241
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1234,
+                "end": 1260
+            },
+            "description": "Target: 1.0 / (np.array(list(range(len(sub_list)))) + 1)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 491,
+                "end": 500
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 490,
+                "end": 495
+            },
+            "description": "Target: 1.0 / (np.array(list(range(len(sub_list)))) + 1)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1234,
+                "end": 1238
+            },
+            "description": "Target: 1.0 / (np.array(list(range(len(sub_list)))) + 1)"
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1238,
+                "end": 1260
+            },
+            "description": "Target: 1.0 / (np.array(list(range(len(sub_list)))) + 1)"
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 504,
+                "end": 517
+            },
+            "code2": {
+                "start": 504,
+                "end": 517
+            },
+            "code3": {
+                "start": 496,
+                "end": 509
+            },
+            "description": "Target: 1.0 / (np.array(list(range(len(sub_list)))) + 1)"
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 1245,
+                "end": 1276
+            },
+            "code2": {
+                "start": 1245,
+                "end": 1276
+            },
+            "code3": {
+                "start": 1239,
+                "end": 1259
+            },
+            "description": "Target: 1.0 / (np.array(list(range(len(sub_list)))) + 1)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 1245,
+                "end": 1254
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1239,
+                "end": 1244
+            },
+            "description": "Target: 1.0 / (np.array(list(range(len(sub_list)))) + 1)"
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 1258,
+                "end": 1271
+            },
+            "code2": {
+                "start": 1258,
+                "end": 1271
+            },
+            "code3": {
+                "start": 1245,
+                "end": 1258
+            },
+            "description": "Target: 1.0 / (np.array(list(range(len(sub_list)))) + 1)"
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 491,
+                "end": 500
+            },
+            "code2": {
+                "start": 491,
+                "end": 500
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 501,
+                "end": 502
+            },
+            "code2": {
+                "start": 501,
+                "end": 502
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/+",
+            "code1": {
+                "start": 518,
+                "end": 519
+            },
+            "code2": {
+                "start": 518,
+                "end": 519
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 520,
+                "end": 521
+            },
+            "code2": {
+                "start": 520,
+                "end": 521
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 504,
+                "end": 521
+            },
+            "code2": {
+                "start": 504,
+                "end": 521
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 479,
+                "end": 487
+            },
+            "code2": {
+                "start": 479,
+                "end": 487
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token//",
+            "code1": {
+                "start": 489,
+                "end": 490
+            },
+            "code2": {
+                "start": 489,
+                "end": 490
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 1245,
+                "end": 1254
+            },
+            "code2": {
+                "start": 1245,
+                "end": 1254
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 1255,
+                "end": 1256
+            },
+            "code2": {
+                "start": 1255,
+                "end": 1256
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/+",
+            "code1": {
+                "start": 1272,
+                "end": 1273
+            },
+            "code2": {
+                "start": 1272,
+                "end": 1273
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 1274,
+                "end": 1275
+            },
+            "code2": {
+                "start": 1274,
+                "end": 1275
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 1258,
+                "end": 1275
+            },
+            "code2": {
+                "start": 1258,
+                "end": 1275
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 1233,
+                "end": 1241
+            },
+            "code2": {
+                "start": 1233,
+                "end": 1241
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token//",
+            "code1": {
+                "start": 1243,
+                "end": 1244
+            },
+            "code2": {
+                "start": 1243,
+                "end": 1244
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

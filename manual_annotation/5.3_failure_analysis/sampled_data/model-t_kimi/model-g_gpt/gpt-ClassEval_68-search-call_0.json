@@ -1,0 +1,39 @@
+{
+    "code1": "    def search(self, keyword):\n        results = [item for item in self.data if keyword in item]\n        num_results = len(results)\n        num_pages = (num_results + self.page_size - 1) // self.page_size\n        search_info = {\n            \"keyword\": keyword,\n            \"total_results\": num_results,\n            \"total_pages\": num_pages,\n            \"results\": results\n        }\n        return search_info",
+    "code2": "    def search(self, keyword):\n        results = [item for item in self.data if keyword in item]\n        num_results = len(results)\n        num_pages = (num_results + self.page_size - 1) // self.page_size\n        search_info = {\n            \"keyword\": keyword,\n            \"total_results\": num_results,\n            \"total_pages\": num_pages,\n            \"results\": results\n        }\n        return search_info",
+    "code3": "    def search(self, keyword):\n        results = [item for item in self.data if keyword in str(item)]\n        num_results = len(results)\n        num_pages = (num_results + self.page_size - 1) // self.page_size\n        search_info = {\n            \"keyword\": keyword,\n            \"total_results\": num_results,\n            \"total_pages\": num_pages,\n            \"results\": results\n        }\n        return search_info",
+    "ranges": [
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 91,
+                "end": 95
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 91,
+                "end": 100
+            },
+            "description": "Target: str(item)"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 91,
+                "end": 95
+            },
+            "code2": {
+                "start": 91,
+                "end": 95
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

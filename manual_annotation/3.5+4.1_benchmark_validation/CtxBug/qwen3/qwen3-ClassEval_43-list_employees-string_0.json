@@ -1,0 +1,26 @@
+{
+    "code1": "    def list_employees(self):\n        employee_data = {}\n        if self.employees:\n            for employee_id, employee_info in self.employees.items():\n                employee_details = {}\n                employee_details['employee_id'] = employee_id\n                for key, value in employee_info.items():\n                    employee_details[key] = value\n                employee_data[employee_id] = employee_details\n        return employee_data",
+    "code2": "",
+    "code3": "    def list_employees(self):\n        employee_data = {}\n        if self.employees:\n            for employee_id, employee_info in self.employees.items():\n                employee_details = {}\n                employee_details[\"employee_ID\"] = employee_id\n                for key, value in employee_info.items():\n                    employee_details[key] = value\n                employee_data[employee_id] = employee_details\n        return employee_data",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 225,
+                "end": 238
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 225,
+                "end": 238
+            },
+            "description": "Target: \"employee_ID\""
+        }
+    ],
+    "remains": [
+        "List all employees' information in the HRManagementSystem.\n:return: A list of all employees' information,dict."
+    ]
+}

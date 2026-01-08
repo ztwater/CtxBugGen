@@ -1,0 +1,42 @@
+{
+    "code1": "    def __setitem__(self, key, value):\n        self._data[key] = value",
+    "code2": "",
+    "code3": "    def __setitem__(self, key, value):\n        self._data[self._convert_key(key)] = value",
+    "ranges": [
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 58,
+                "end": 61
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 58,
+                "end": 80
+            },
+            "description": "Target: self._convert_key(key)"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 58,
+                "end": 61
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Set the value corresponding to the key to the specified value\n:param key:str\n:param value:str, the specified value\n:return:None",
+        "attribute [47,57] (self._data)"
+    ]
+}

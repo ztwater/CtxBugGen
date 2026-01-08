@@ -1,0 +1,26 @@
+{
+    "code1": "    def construct_stop_word_list():\n        stop_word_list = ['a', 'an', 'the']\n        return stop_word_list",
+    "code2": "",
+    "code3": "    def construct_stop_word_list(self):\n        stop_word_list = ['a', 'an', 'the']\n        return stop_word_list",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 32,
+                "end": 34
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 33,
+                "end": 37
+            },
+            "description": "Target: (self)"
+        }
+    ],
+    "remains": [
+        "Construct a stop word list including 'a', 'an', 'the'.\n:return: a list of stop words"
+    ]
+}

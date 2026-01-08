@@ -1,0 +1,994 @@
+{
+    "code1": "    def trans_two(self, s):\n        s = s.zfill(2)\n        if s[0] == \"0\":\n            return self.trans_one(s[1])\n        elif s[0] == \"1\":\n            if s[1] == \"0\":\n                return \"ten\"\n            elif s[1] == \"1\":\n                return \"eleven\"\n            elif s[1] == \"2\":\n                return \"twelve\"\n            elif s[1] == \"3\":\n                return \"thirteen\"\n            elif s[1] == \"4\":\n                return \"fourteen\"\n            elif s[1] == \"5\":\n                return \"fifteen\"\n            elif s[1] == \"6\":\n                return \"sixteen\"\n            elif s[1] == \"7\":\n                return \"seventeen\"\n            elif s[1] == \"8\":\n                return \"eighteen\"\n            elif s[1] == \"9\":\n                return \"nineteen\"\n        elif s[1] == \"0\":\n            if s[0] == \"2\":\n                return \"twenty\"\n            elif s[0] == \"3\":\n                return \"thirty\"\n            elif s[0] == \"4\":\n                return \"forty\"\n            elif s[0] == \"5\":\n                return \"fifty\"\n            elif s[0] == \"6\":\n                return \"sixty\"\n            elif s[0] == \"7\":\n                return \"seventy\"\n            elif s[0] == \"8\":\n                return \"eighty\"\n            elif s[0] == \"9\":\n                return \"ninety\"\n        else:\n            tens = \"\"\n            if s[0] == \"2\":\n                tens = \"twenty\"\n            elif s[0] == \"3\":\n                tens = \"thirty\"\n            elif s[0] == \"4\":\n                tens = \"forty\"\n            elif s[0] == \"5\":\n                tens = \"fifty\"\n            elif s[0] == \"6\":\n                tens = \"sixty\"\n            elif s[0] == \"7\":\n                tens = \"seventy\"\n            elif s[0] == \"8\":\n                tens = \"eighty\"\n            elif s[0] == \"9\":\n                tens = \"ninety\"\n            return tens + \"-\" + self.trans_one(s[1])",
+    "code2": "    def trans_two(self, s):\n        s = s.zfill(2)\n        if s[0] == \"0\":\n            return self.trans_one(s[1])\n        elif s[0] == \"1\":\n            if s[1] == \"0\":\n                return \"ten\"\n            elif s[1] == \"1\":\n                return \"eleven\"\n            elif s[1] == \"2\":\n                return \"twelve\"\n            elif s[1] == \"3\":\n                return \"thirteen\"\n            elif s[1] == \"4\":\n                return \"fourteen\"\n            elif s[1] == \"5\":\n                return \"fifteen\"\n            elif s[1] == \"6\":\n                return \"sixteen\"\n            elif s[1] == \"7\":\n                return \"seventeen\"\n            elif s[1] == \"8\":\n                return \"eighteen\"\n            elif s[1] == \"9\":\n                return \"nineteen\"\n        elif s[1] == \"0\":\n            if s[0] == \"2\":\n                return \"twenty\"\n            elif s[0] == \"3\":\n                return \"thirty\"\n            elif s[0] == \"4\":\n                return \"forty\"\n            elif s[0] == \"5\":\n                return \"fifty\"\n            elif s[0] == \"6\":\n                return \"sixty\"\n            elif s[0] == \"7\":\n                return \"seventy\"\n            elif s[0] == \"8\":\n                return \"eighty\"\n            elif s[0] == \"9\":\n                return \"ninety\"\n        else:\n            tens = \"\"\n            if s[0] == \"2\":\n                tens = \"twenty\"\n            elif s[0] == \"3\":\n                tens = \"thirty\"\n            elif s[0] == \"4\":\n                tens = \"forty\"\n            elif s[0] == \"5\":\n                tens = \"fifty\"\n            elif s[0] == \"6\":\n                tens = \"sixty\"\n            elif s[0] == \"7\":\n                tens = \"seventy\"\n            elif s[0] == \"8\":\n                tens = \"eighty\"\n            elif s[0] == \"9\":\n                tens = \"ninety\"\n            return tens + \"-\" + self.trans_one(s[1])",
+    "code3": "    def trans_two(self, s):\n        s = s.zfill(2)\n        if s[0] == \"0\":\n            return self.NUMBER[int(s[-1])]\n        elif s[0] == \"1\":\n            return self.NUMBER_TEEN[int(s) - 10]\n        elif s[1] == \"0\":\n            return self.NUMBER_TEN[int(s[0]) - 1]\n        else:\n            return self.NUMBER_TEN[int(s[0]) - 1] + \" \" + self.NUMBER[int(s[-1])]",
+    "ranges": [
+        {
+            "name": "INS-block/elif_clause",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 126,
+                "end": 192
+            },
+            "description": "Target: return self.NUMBER_TEEN[int(s) - 10]"
+        },
+        {
+            "name": "INS-block/elif_clause",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 201,
+                "end": 268
+            },
+            "description": "Target: return self.NUMBER_TEN[int(s[0]) - 1]"
+        },
+        {
+            "name": "INS-token/elif",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 126,
+                "end": 130
+            }
+        },
+        {
+            "name": "MOV-expression/comparison_operator",
+            "code1": {
+                "start": 128,
+                "end": 139
+            },
+            "code2": {
+                "start": 128,
+                "end": 139
+            },
+            "code3": {
+                "start": 131,
+                "end": 142
+            }
+        },
+        {
+            "name": "INS-block/block",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 156,
+                "end": 192
+            },
+            "description": "Target: return self.NUMBER_TEEN[int(s) - 10]"
+        },
+        {
+            "name": "INS-token/elif",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 201,
+                "end": 205
+            }
+        },
+        {
+            "name": "MOV-expression/comparison_operator",
+            "code1": {
+                "start": 782,
+                "end": 793
+            },
+            "code2": {
+                "start": 782,
+                "end": 793
+            },
+            "code3": {
+                "start": 206,
+                "end": 217
+            }
+        },
+        {
+            "name": "INS-block/block",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 231,
+                "end": 268
+            },
+            "description": "Target: return self.NUMBER_TEN[int(s[0]) - 1]"
+        },
+        {
+            "name": "INS-expression/subscript",
+            "code1": {
+                "start": 94,
+                "end": 114
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 94,
+                "end": 117
+            },
+            "description": "Target: return self.NUMBER[int(s[-1])]"
+        },
+        {
+            "name": "INS-statement/return_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 231,
+                "end": 268
+            },
+            "description": "Target: return self.NUMBER_TEN[int(s[0]) - 1]"
+        },
+        {
+            "name": "INS-expression/subscript",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 238,
+                "end": 268
+            },
+            "description": "Target: return self.NUMBER_TEN[int(s[0]) - 1]"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 238,
+                "end": 253
+            },
+            "description": "Target: return self.NUMBER_TEN[int(s[0]) - 1]"
+        },
+        {
+            "name": "INS-expression/binary_operator",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 254,
+                "end": 267
+            },
+            "description": "Target: return self.NUMBER_TEN[int(s[0]) - 1]"
+        },
+        {
+            "name": "INS-expression/subscript",
+            "code1": {
+                "start": 1847,
+                "end": 1867
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 341,
+                "end": 364
+            },
+            "description": "Target: return self.NUMBER_TEN[int(s[0]) - 1] + \" \" + self.NUMBER[int(s[-1])]"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 254,
+                "end": 263
+            },
+            "description": "Target: return self.NUMBER_TEN[int(s[0]) - 1]"
+        },
+        {
+            "name": "INS-token/-",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 264,
+                "end": 265
+            },
+            "description": "Target: return self.NUMBER_TEN[int(s[0]) - 1]"
+        },
+        {
+            "name": "INS-token/integer",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 266,
+                "end": 267
+            },
+            "description": "Target: return self.NUMBER_TEN[int(s[0]) - 1]"
+        },
+        {
+            "name": "INS-expression/subscript",
+            "code1": {
+                "start": 1834,
+                "end": 1838
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 302,
+                "end": 332
+            },
+            "description": "Target: return self.NUMBER_TEN[int(s[0]) - 1] + \" \" + self.NUMBER[int(s[-1])]"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 1841,
+                "end": 1844
+            },
+            "code2": {
+                "start": 1841,
+                "end": 1844
+            },
+            "code3": {
+                "start": 335,
+                "end": 338
+            },
+            "description": "Target: return self.NUMBER_TEN[int(s[0]) - 1] + \" \" + self.NUMBER[int(s[-1])]"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 254,
+                "end": 257
+            },
+            "description": "Target: return self.NUMBER_TEN[int(s[0]) - 1]"
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 257,
+                "end": 263
+            },
+            "description": "Target: return self.NUMBER_TEN[int(s[0]) - 1]"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 302,
+                "end": 317
+            },
+            "description": "Target: return self.NUMBER_TEN[int(s[0]) - 1] + \" \" + self.NUMBER[int(s[-1])]"
+        },
+        {
+            "name": "INS-expression/binary_operator",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 318,
+                "end": 331
+            },
+            "description": "Target: return self.NUMBER_TEN[int(s[0]) - 1] + \" \" + self.NUMBER[int(s[-1])]"
+        },
+        {
+            "name": "MOV-expression/subscript",
+            "code1": {
+                "start": 810,
+                "end": 814
+            },
+            "code2": {
+                "start": 810,
+                "end": 814
+            },
+            "code3": {
+                "start": 258,
+                "end": 262
+            },
+            "description": "Target: return self.NUMBER_TEN[int(s[0]) - 1]"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 318,
+                "end": 327
+            },
+            "description": "Target: return self.NUMBER_TEN[int(s[0]) - 1] + \" \" + self.NUMBER[int(s[-1])]"
+        },
+        {
+            "name": "INS-token/-",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 328,
+                "end": 329
+            },
+            "description": "Target: return self.NUMBER_TEN[int(s[0]) - 1] + \" \" + self.NUMBER[int(s[-1])]"
+        },
+        {
+            "name": "INS-token/integer",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 330,
+                "end": 331
+            },
+            "description": "Target: return self.NUMBER_TEN[int(s[0]) - 1] + \" \" + self.NUMBER[int(s[-1])]"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 318,
+                "end": 321
+            },
+            "description": "Target: return self.NUMBER_TEN[int(s[0]) - 1] + \" \" + self.NUMBER[int(s[-1])]"
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 321,
+                "end": 327
+            },
+            "description": "Target: return self.NUMBER_TEN[int(s[0]) - 1] + \" \" + self.NUMBER[int(s[-1])]"
+        },
+        {
+            "name": "MOV-expression/subscript",
+            "code1": {
+                "start": 1338,
+                "end": 1342
+            },
+            "code2": {
+                "start": 1338,
+                "end": 1342
+            },
+            "code3": {
+                "start": 322,
+                "end": 326
+            },
+            "description": "Target: return self.NUMBER_TEN[int(s[0]) - 1] + \" \" + self.NUMBER[int(s[-1])]"
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 94,
+                "end": 114
+            },
+            "code2": {
+                "start": 94,
+                "end": 114
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/elif",
+            "code1": {
+                "start": 123,
+                "end": 127
+            },
+            "code2": {
+                "start": 123,
+                "end": 127
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/block",
+            "code1": {
+                "start": 153,
+                "end": 768
+            },
+            "code2": {
+                "start": 153,
+                "end": 768
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/elif_clause",
+            "code1": {
+                "start": 123,
+                "end": 768
+            },
+            "code2": {
+                "start": 123,
+                "end": 768
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/elif",
+            "code1": {
+                "start": 777,
+                "end": 781
+            },
+            "code2": {
+                "start": 777,
+                "end": 781
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/comparison_operator_literal",
+            "code1": {
+                "start": 815,
+                "end": 817
+            },
+            "code2": {
+                "start": 815,
+                "end": 817
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 818,
+                "end": 821
+            },
+            "code2": {
+                "start": 818,
+                "end": 821
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/comparison_operator",
+            "code1": {
+                "start": 810,
+                "end": 821
+            },
+            "code2": {
+                "start": 810,
+                "end": 821
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/block",
+            "code1": {
+                "start": 839,
+                "end": 854
+            },
+            "code2": {
+                "start": 839,
+                "end": 854
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/elif_clause",
+            "code1": {
+                "start": 867,
+                "end": 916
+            },
+            "code2": {
+                "start": 867,
+                "end": 916
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/elif_clause",
+            "code1": {
+                "start": 929,
+                "end": 977
+            },
+            "code2": {
+                "start": 929,
+                "end": 977
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/elif_clause",
+            "code1": {
+                "start": 990,
+                "end": 1038
+            },
+            "code2": {
+                "start": 990,
+                "end": 1038
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/elif_clause",
+            "code1": {
+                "start": 1051,
+                "end": 1099
+            },
+            "code2": {
+                "start": 1051,
+                "end": 1099
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/elif_clause",
+            "code1": {
+                "start": 1112,
+                "end": 1162
+            },
+            "code2": {
+                "start": 1112,
+                "end": 1162
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/elif_clause",
+            "code1": {
+                "start": 1175,
+                "end": 1224
+            },
+            "code2": {
+                "start": 1175,
+                "end": 1224
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/elif_clause",
+            "code1": {
+                "start": 1237,
+                "end": 1286
+            },
+            "code2": {
+                "start": 1237,
+                "end": 1286
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/if_statement",
+            "code1": {
+                "start": 807,
+                "end": 1286
+            },
+            "code2": {
+                "start": 807,
+                "end": 1286
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/block",
+            "code1": {
+                "start": 807,
+                "end": 1286
+            },
+            "code2": {
+                "start": 807,
+                "end": 1286
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/elif_clause",
+            "code1": {
+                "start": 777,
+                "end": 1286
+            },
+            "code2": {
+                "start": 777,
+                "end": 1286
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 1313,
+                "end": 1322
+            },
+            "code2": {
+                "start": 1313,
+                "end": 1322
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/comparison_operator_literal",
+            "code1": {
+                "start": 1343,
+                "end": 1345
+            },
+            "code2": {
+                "start": 1343,
+                "end": 1345
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 1346,
+                "end": 1349
+            },
+            "code2": {
+                "start": 1346,
+                "end": 1349
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/comparison_operator",
+            "code1": {
+                "start": 1338,
+                "end": 1349
+            },
+            "code2": {
+                "start": 1338,
+                "end": 1349
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/block",
+            "code1": {
+                "start": 1367,
+                "end": 1382
+            },
+            "code2": {
+                "start": 1367,
+                "end": 1382
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/elif_clause",
+            "code1": {
+                "start": 1395,
+                "end": 1444
+            },
+            "code2": {
+                "start": 1395,
+                "end": 1444
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/elif_clause",
+            "code1": {
+                "start": 1457,
+                "end": 1505
+            },
+            "code2": {
+                "start": 1457,
+                "end": 1505
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/elif_clause",
+            "code1": {
+                "start": 1518,
+                "end": 1566
+            },
+            "code2": {
+                "start": 1518,
+                "end": 1566
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/elif_clause",
+            "code1": {
+                "start": 1579,
+                "end": 1627
+            },
+            "code2": {
+                "start": 1579,
+                "end": 1627
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/elif_clause",
+            "code1": {
+                "start": 1640,
+                "end": 1690
+            },
+            "code2": {
+                "start": 1640,
+                "end": 1690
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/elif_clause",
+            "code1": {
+                "start": 1703,
+                "end": 1752
+            },
+            "code2": {
+                "start": 1703,
+                "end": 1752
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/elif_clause",
+            "code1": {
+                "start": 1765,
+                "end": 1814
+            },
+            "code2": {
+                "start": 1765,
+                "end": 1814
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/if_statement",
+            "code1": {
+                "start": 1335,
+                "end": 1814
+            },
+            "code2": {
+                "start": 1335,
+                "end": 1814
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 1834,
+                "end": 1838
+            },
+            "code2": {
+                "start": 1834,
+                "end": 1838
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 1847,
+                "end": 1867
+            },
+            "code2": {
+                "start": 1847,
+                "end": 1867
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

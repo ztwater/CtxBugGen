@@ -1,0 +1,224 @@
+{
+    "code1": "    def check_balanced_brackets(expression):\n        stack = []\n        for Brkt in expression:\n            if Brkt in \"({[\":\n                stack.append(Brkt)\n            else:\n                if not stack:\n                    return False\n                Current_Brkt = stack.pop()\n                if Current_Brkt == \"(\":\n                    if Brkt != \")\":\n                        return False\n                if Current_Brkt == \"{\":\n                    if Brkt != \"}\":\n                        return False\n                if Current_Brkt == \"[\":\n                    if Brkt != \"]\":\n                        return False\n        if stack:\n            return False\n        return True",
+    "code2": "    def check_balanced_brackets(self):\n        stack = []\n        for Brkt in self.expr:\n            if Brkt in self.left_brackets:\n                stack.append(Brkt)\n            else:\n                if not stack:\n                    return False\n                Current_Brkt = stack.pop()\n                if Current_Brkt == \"(\":\n                    if Brkt != \")\":\n                        return False\n                if Current_Brkt == \"{\":\n                    if Brkt != \"}\":\n                        return False\n                if Current_Brkt == \"[\":\n                    if Brkt != \"]\":\n                        return False\n        if stack:\n            return False\n        return True",
+    "code3": "    def check_balanced_brackets(self):\n        self.clear_expr()\n        for Brkt in self.expr:\n            if Brkt in self.left_brackets:\n                self.stack.append(Brkt)\n            else:\n                Current_Brkt = self.stack.pop()\n                if Current_Brkt == \"(\":\n                    if Brkt != \")\":\n                        return False\n                if Current_Brkt == \"{\":\n                    if Brkt != \"}\":\n                        return False\n                if Current_Brkt == \"[\":\n                    if Brkt != \"]\":\n                        return False\n        if self.stack:\n            return False\n        return True",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 32,
+                "end": 42
+            },
+            "code2": {
+                "start": 32,
+                "end": 36
+            },
+            "code3": {
+                "start": 32,
+                "end": 36
+            }
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 53,
+                "end": 63
+            },
+            "code2": {
+                "start": 47,
+                "end": 57
+            },
+            "code3": {
+                "start": 47,
+                "end": 64
+            },
+            "description": "Target: self.clear_expr()"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 78,
+                "end": 87
+            },
+            "code3": {
+                "start": 85,
+                "end": 94
+            },
+            "description": "Target: self.expr"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 595,
+                "end": 605
+            },
+            "description": "Target: self.stack"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 119,
+                "end": 124
+            },
+            "code2": {
+                "start": 112,
+                "end": 130
+            },
+            "code3": {
+                "start": 119,
+                "end": 137
+            },
+            "description": "Target: self.left_brackets"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 142,
+                "end": 147
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 155,
+                "end": 165
+            },
+            "description": "Target: self.stack.append(Brkt)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 273,
+                "end": 278
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 228,
+                "end": 238
+            },
+            "description": "Target: self.stack.pop()"
+        },
+        {
+            "name": "DEL-expression/assignment",
+            "code1": {
+                "start": 53,
+                "end": 63
+            },
+            "code2": {
+                "start": 47,
+                "end": 57
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 84,
+                "end": 94
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 119,
+                "end": 124
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 142,
+                "end": 147
+            },
+            "code2": {
+                "start": 148,
+                "end": 153
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/if_statement",
+            "code1": {
+                "start": 195,
+                "end": 241
+            },
+            "code2": {
+                "start": 201,
+                "end": 247
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 273,
+                "end": 278
+            },
+            "code2": {
+                "start": 279,
+                "end": 284
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 635,
+                "end": 640
+            },
+            "code2": {
+                "start": 641,
+                "end": 646
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

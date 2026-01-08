@@ -1,0 +1,104 @@
+{
+    "code1": "    def process_text_file(self, sentences_string):\n        sentences = self.count_words(sentences_string)\n        max_count = 0\n        for sentence in sentences:\n            count = self.split_sentences(sentence)\n            if count > max_count:\n                max_count = count\n        return max_count",
+    "code2": "",
+    "code3": "    def process_text_file(self, sentences_string):\n        sentences = self.split_sentences(sentences_string)\n        max_count = 0\n        for sentence in sentences:\n            count = self.count_words(sentence)\n            if count > max_count:\n                max_count = count\n        return max_count",
+    "ranges": [
+        {
+            "name": "MOV-statement/expression_statement",
+            "code1": {
+                "start": 175,
+                "end": 213
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 59,
+                "end": 109
+            },
+            "description": "Target: self.split_sentences(sentences_string)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 175,
+                "end": 180
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 59,
+                "end": 68
+            }
+        },
+        {
+            "name": "MOV-statement/expression_statement",
+            "code1": {
+                "start": 59,
+                "end": 105
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 179,
+                "end": 213
+            },
+            "description": "Target: self.count_words(sentence)"
+        },
+        {
+            "name": "MOV-expression/argument_list",
+            "code1": {
+                "start": 87,
+                "end": 105
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 91,
+                "end": 109
+            },
+            "description": "Target: self.split_sentences(sentences_string)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 59,
+                "end": 68
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 179,
+                "end": 184
+            }
+        },
+        {
+            "name": "MOV-expression/argument_list",
+            "code1": {
+                "start": 203,
+                "end": 213
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 203,
+                "end": 213
+            },
+            "description": "Target: self.count_words(sentence)"
+        }
+    ],
+    "remains": [
+        "Given a text, return the number of words in the longest sentence\n:param sentences_string: string, undivided long sentence\n:return:int, the number of words in the longest sentence"
+    ]
+}

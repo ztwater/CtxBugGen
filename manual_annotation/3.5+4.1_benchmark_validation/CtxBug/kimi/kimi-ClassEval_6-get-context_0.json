@@ -1,0 +1,102 @@
+{
+    "code1": "    def get(index):\n        size, remainder = divmod(len(self.data), self.num_partitions)\n        start = index * size + min(index, remainder)\n        end = start + size\n        if index + 1 <= remainder:\n            end += 1\n        return self.data[start:end]",
+    "code2": "",
+    "code3": "    def get(self, index):\n        size, remainder = self.setNum()\n        start = index * size + min(index, remainder)\n        end = start + size\n        if index + 1 <= remainder:\n            end += 1\n        return self.lst[start:end]",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 11,
+                "end": 18
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 12,
+                "end": 16
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 46,
+                "end": 52
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 52,
+                "end": 63
+            },
+            "description": "Target: self.setNum()"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 246,
+                "end": 250
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 222,
+                "end": 225
+            },
+            "description": "Target: self.lst"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 46,
+                "end": 52
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 53,
+                "end": 67
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 69,
+                "end": 88
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "calculate the size of each block and the remainder of the division, and calculate the corresponding start and end positions based on the index of the partition.\n:param index: the index of the partition,int.\n:return: the corresponding block, list."
+    ]
+}

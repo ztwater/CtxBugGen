@@ -1,0 +1,58 @@
+{
+    "code1": "    def switch_song(self):\n        if self.current_song:\n            current_index = self.playlist.index(self.current_song)\n            if current_index < len(self.playlist) - 1:\n                self.current_song = self.playlist[current_index + 1]\n                return\n            else:\n                return\n        else:\n            return",
+    "code2": "",
+    "code3": "    def switch_song(self):\n        if self.current_song:\n            current_index = self.playlist.index(self.current_song)\n            if current_index < len(self.playlist) - 1:\n                self.current_song = self.playlist[current_index + 1]\n                return True\n            else:\n                return False\n        else:\n            return False",
+    "ranges": [
+        {
+            "name": "INS-token/false",
+            "code1": {
+                "start": 338,
+                "end": 344
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 356,
+                "end": 361
+            },
+            "description": "Target: return False"
+        },
+        {
+            "name": "INS-token/true",
+            "code1": {
+                "start": 264,
+                "end": 270
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 271,
+                "end": 275
+            },
+            "description": "Target: return True"
+        },
+        {
+            "name": "INS-token/false",
+            "code1": {
+                "start": 305,
+                "end": 311
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 317,
+                "end": 322
+            },
+            "description": "Target: return False"
+        }
+    ],
+    "remains": [
+        "Switches to the next song in the playlist.\n:return: True if the next song was switched to, False if there was no next song."
+    ]
+}

@@ -1,0 +1,134 @@
+{
+    "code1": "    def check_winner(self):\n        for row in self.board:\n            if row[0] == row[1] == row[2] != None:\n                return row[0]\n        for col in range(3):\n            if self.board[0][col] == self.board[1][col] == self.board[2][col] != None:\n                return self.board[0][col]\n        if self.board[0][0] == self.board[1][1] == self.board[2][2] != None:\n            return self.board[0][0]\n        if self.board[0][2] == self.board[1][1] == self.board[2][0] != None:\n            return self.board[0][2]\n        return None",
+    "code2": "",
+    "code3": "    def check_winner(self):\n        for row in self.board:\n            if row[0] == row[1] == row[2] != ' ':\n                return row[0]\n        for col in range(3):\n            if self.board[0][col] == self.board[1][col] == self.board[2][col] != ' ':\n                return self.board[0][col]\n        if self.board[0][0] == self.board[1][1] == self.board[2][2] != ' ':\n            return self.board[0][0]\n        if self.board[0][2] == self.board[1][1] == self.board[2][0] != ' ':\n            return self.board[0][2]\n        return None",
+    "ranges": [
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 369,
+                "end": 373
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 367,
+                "end": 370
+            },
+            "description": "Target: ' '"
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 482,
+                "end": 486
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 479,
+                "end": 482
+            },
+            "description": "Target: ' '"
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 104,
+                "end": 108
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 104,
+                "end": 107
+            },
+            "description": "Target: ' '"
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 250,
+                "end": 254
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 249,
+                "end": 252
+            },
+            "description": "Target: ' '"
+        },
+        {
+            "name": "DEL-token/none",
+            "code1": {
+                "start": 104,
+                "end": 108
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/none",
+            "code1": {
+                "start": 250,
+                "end": 254
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/none",
+            "code1": {
+                "start": 369,
+                "end": 373
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/none",
+            "code1": {
+                "start": 482,
+                "end": 486
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Check if there is a winner on the board in rows, columns and diagonals three directions\n:return: str or None, the mark of the winner ('X' or 'O'), or None if there is no winner yet"
+    ]
+}

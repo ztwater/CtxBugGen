@@ -1,0 +1,70 @@
+{
+    "code1": "    def prepare(self, expression):\n        op_stack = deque([','])\n        arr = list(expression)\n        current_index = 0\n        count = 0\n        for i, current_op in enumerate(arr):\n            if self.is_operator(current_op):\n                if count > 0:\n                    self.postfix_stack.append(\"\".join(arr[current_index: current_index + count]))\n                peek_op = op_stack[-1]\n                if current_op == ')':\n                    while op_stack[-1] != '(':\n                        self.postfix_stack.append(str(op_stack.pop()))\n                    op_stack.pop()\n                else:\n                    while op_stack[-1] != ',' and (op_stack[-1] == '(' or (func_precedence(current_op) <= func_precedence(op_stack[-1]))):\n                        self.postfix_stack.append(str(op_stack.pop()))\n                        peek_op = op_stack[-1]\n                    op_stack.append(current_op)\n                count = 0\n                current_index = i + 1\n            else:\n                count += 1\n        if count > 1 or (count == 1 and not self.is_operator(arr[current_index])):\n            self.postfix_stack.append(\"\".join(arr[current_index: current_index + count]))\n        while op_stack[-1] != ',':\n            self.postfix_stack.append(str(op_stack.pop()))",
+    "code2": "    def prepare(self, expression):\n        op_stack = deque([','])\n        arr = list(expression)\n        current_index = 0\n        count = 0\n        for i, current_op in enumerate(arr):\n            if self.is_operator(current_op):\n                if count > 0:\n                    self.postfix_stack.append(\"\".join(arr[current_index: current_index + count]))\n                peek_op = op_stack[-1]\n                if current_op == ')':\n                    while op_stack[-1] != '(':\n                        self.postfix_stack.append(str(op_stack.pop()))\n                    op_stack.pop()\n                else:\n                    while op_stack[-1] != ',' and (op_stack[-1] == '(' or (self.compare(current_op, op_stack[-1]))):\n                        self.postfix_stack.append(str(op_stack.pop()))\n                        peek_op = op_stack[-1]\n                    op_stack.append(current_op)\n                count = 0\n                current_index = i + 1\n            else:\n                count += 1\n        if count > 1 or (count == 1 and not self.is_operator(arr[current_index])):\n            self.postfix_stack.append(\"\".join(arr[current_index: current_index + count]))\n        while op_stack[-1] != ',':\n            self.postfix_stack.append(str(op_stack.pop()))",
+    "code3": "    def prepare(self, expression):\n        op_stack = deque([','])\n        arr = list(expression)\n        current_index = 0\n        count = 0\n        for i, current_op in enumerate(arr):\n            if self.is_operator(current_op):\n                if count > 0:\n                    self.postfix_stack.append(\"\".join(arr[current_index: current_index + count]))\n                peek_op = op_stack[-1]\n                if current_op == ')':\n                    while op_stack[-1] != '(':\n                        self.postfix_stack.append(str(op_stack.pop()))\n                    op_stack.pop()\n                else:\n                    while current_op != '(' and peek_op != ',' and self.compare(current_op, peek_op):\n                        self.postfix_stack.append(str(op_stack.pop()))\n                        peek_op = op_stack[-1]\n                    op_stack.append(current_op)\n                count = 0\n                current_index = i + 1\n            else:\n                count += 1\n        if count > 1 or (count == 1 and not self.is_operator(arr[current_index])):\n            self.postfix_stack.append(\"\".join(arr[current_index: current_index + count]))\n        while op_stack[-1] != ',':\n            self.postfix_stack.append(str(op_stack.pop()))",
+    "ranges": [
+        {
+            "name": "INS-expression/boolean_operator",
+            "code1": {
+                "start": 638,
+                "end": 657
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 638,
+                "end": 674
+            },
+            "description": "Target: current_op != '(' and peek_op != ',' and self.compare(current_op, peek_op)"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 638,
+                "end": 657
+            },
+            "code2": {
+                "start": 687,
+                "end": 725
+            },
+            "code3": {
+                "start": 679,
+                "end": 712
+            },
+            "description": "Target: current_op != '(' and peek_op != ',' and self.compare(current_op, peek_op)"
+        },
+        {
+            "name": "DEL-expression/comparison_operator",
+            "code1": {
+                "start": 638,
+                "end": 657
+            },
+            "code2": {
+                "start": 638,
+                "end": 657
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/parenthesized_expression",
+            "code1": {
+                "start": 662,
+                "end": 749
+            },
+            "code2": {
+                "start": 662,
+                "end": 727
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

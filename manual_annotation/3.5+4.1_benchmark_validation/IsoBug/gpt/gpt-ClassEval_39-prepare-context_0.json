@@ -1,0 +1,469 @@
+{
+    "code1": "    def prepare(self, expression):\n        op_stack = deque([','])\n        arr = list(expression)\n        current_index = 0\n        count = 0\n        for i, current_op in enumerate(arr):\n            if not self.is_operator(current_op):\n                if count > 0:\n                    self.postfix_stack.append(arr[current_index: current_index + count])\n                peek_op = op_stack[-1]\n                if current_op == ')':\n                    while op_stack[-1] != '(':\n                        self.postfix_stack.append(op_stack.pop())\n                    op_stack.pop()\n                else:\n                    while current_op != '(' and peek_op != ',' and not self.compare(current_op, peek_op):\n                        self.postfix_stack.append(op_stack.pop())\n                        peek_op = op_stack[-1]\n                    op_stack.append(current_op)\n                count = 0\n                current_index = i + 1\n            else:\n                count += 1\n        if count > 1 or (count == 1 and self.is_operator(arr[current_index])):\n            self.postfix_stack.append(arr[current_index: current_index + count])\n        while op_stack[-1] != ',':\n            self.postfix_stack.append(op_stack.pop())",
+    "code2": "",
+    "code3": "    def prepare(self, expression):\n        op_stack = deque([','])\n        arr = list(expression)\n        current_index = 0\n        count = 0\n        for i, current_op in enumerate(arr):\n            if self.is_operator(current_op):\n                if count > 0:\n                    self.postfix_stack.append(\"\".join(arr[current_index: current_index + count]))\n                peek_op = op_stack[-1]\n                if current_op == ')':\n                    while op_stack[-1] != '(':\n                        self.postfix_stack.append(str(op_stack.pop()))\n                    op_stack.pop()\n                else:\n                    while current_op != '(' and peek_op != ',' and self.compare(current_op, peek_op):\n                        self.postfix_stack.append(str(op_stack.pop()))\n                        peek_op = op_stack[-1]\n                    op_stack.append(current_op)\n                count = 0\n                current_index = i + 1\n            else:\n                count += 1\n        if count > 1 or (count == 1 and not self.is_operator(arr[current_index])):\n            self.postfix_stack.append(\"\".join(arr[current_index: current_index + count]))\n        while op_stack[-1] != ',':\n            self.postfix_stack.append(str(op_stack.pop()))",
+    "ranges": [
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 206,
+                "end": 234
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 202,
+                "end": 230
+            },
+            "description": "Target: self.is_operator(current_op)"
+        },
+        {
+            "name": "INS-expression/not_operator",
+            "code1": {
+                "start": 1018,
+                "end": 1054
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1029,
+                "end": 1069
+            },
+            "description": "Target: self.is_operator(arr[current_index])"
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 1094,
+                "end": 1137
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1109,
+                "end": 1161
+            },
+            "description": "Target: self.postfix_stack.append(\"\".join(arr[current_index: current_index + count]))"
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 1210,
+                "end": 1226
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1234,
+                "end": 1255
+            },
+            "description": "Target: self.postfix_stack.append(str(op_stack.pop()))"
+        },
+        {
+            "name": "INS-token/not",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1029,
+                "end": 1032
+            }
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 1018,
+                "end": 1054
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1033,
+                "end": 1069
+            },
+            "description": "Target: self.is_operator(arr[current_index])"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1110,
+                "end": 1160
+            },
+            "description": "Target: self.postfix_stack.append(\"\".join(arr[current_index: current_index + count]))"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1235,
+                "end": 1254
+            },
+            "description": "Target: self.postfix_stack.append(str(op_stack.pop()))"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1110,
+                "end": 1117
+            },
+            "description": "Target: self.postfix_stack.append(\"\".join(arr[current_index: current_index + count]))"
+        },
+        {
+            "name": "MOV-expression/argument_list",
+            "code1": {
+                "start": 1094,
+                "end": 1137
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1117,
+                "end": 1160
+            },
+            "description": "Target: self.postfix_stack.append(\"\".join(arr[current_index: current_index + count]))"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1235,
+                "end": 1238
+            },
+            "description": "Target: self.postfix_stack.append(str(op_stack.pop()))"
+        },
+        {
+            "name": "MOV-expression/argument_list",
+            "code1": {
+                "start": 1210,
+                "end": 1226
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1238,
+                "end": 1254
+            },
+            "description": "Target: self.postfix_stack.append(str(op_stack.pop()))"
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 311,
+                "end": 354
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 307,
+                "end": 359
+            },
+            "description": "Target: self.postfix_stack.append(\"\".join(arr[current_index: current_index + count]))"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 308,
+                "end": 358
+            },
+            "description": "Target: self.postfix_stack.append(\"\".join(arr[current_index: current_index + count]))"
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 673,
+                "end": 706
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 679,
+                "end": 712
+            },
+            "description": "Target: self.compare(current_op, peek_op)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 308,
+                "end": 315
+            },
+            "description": "Target: self.postfix_stack.append(\"\".join(arr[current_index: current_index + count]))"
+        },
+        {
+            "name": "MOV-expression/argument_list",
+            "code1": {
+                "start": 311,
+                "end": 354
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 315,
+                "end": 358
+            },
+            "description": "Target: self.postfix_stack.append(\"\".join(arr[current_index: current_index + count]))"
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 528,
+                "end": 544
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 533,
+                "end": 554
+            },
+            "description": "Target: self.postfix_stack.append(str(op_stack.pop()))"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 534,
+                "end": 553
+            },
+            "description": "Target: self.postfix_stack.append(str(op_stack.pop()))"
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 757,
+                "end": 773
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 763,
+                "end": 784
+            },
+            "description": "Target: self.postfix_stack.append(str(op_stack.pop()))"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 534,
+                "end": 537
+            },
+            "description": "Target: self.postfix_stack.append(str(op_stack.pop()))"
+        },
+        {
+            "name": "MOV-expression/argument_list",
+            "code1": {
+                "start": 528,
+                "end": 544
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 537,
+                "end": 553
+            },
+            "description": "Target: self.postfix_stack.append(str(op_stack.pop()))"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 764,
+                "end": 783
+            },
+            "description": "Target: self.postfix_stack.append(str(op_stack.pop()))"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 764,
+                "end": 767
+            },
+            "description": "Target: self.postfix_stack.append(str(op_stack.pop()))"
+        },
+        {
+            "name": "MOV-expression/argument_list",
+            "code1": {
+                "start": 757,
+                "end": 773
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 767,
+                "end": 783
+            },
+            "description": "Target: self.postfix_stack.append(str(op_stack.pop()))"
+        },
+        {
+            "name": "DEL-token/not",
+            "code1": {
+                "start": 202,
+                "end": 205
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/not_operator",
+            "code1": {
+                "start": 202,
+                "end": 234
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/not",
+            "code1": {
+                "start": 669,
+                "end": 672
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/not_operator",
+            "code1": {
+                "start": 669,
+                "end": 706
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Prepare the infix expression for conversion to postfix notation\n:param expression: string, the infix expression to be prepared"
+    ]
+}

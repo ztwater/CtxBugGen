@@ -1,0 +1,56 @@
+{
+    "code1": "    def select_female_under_age(age):\n        condition = f\"age < {age} AND gender = 'female'\"\n        return f\"SELECT * FROM users WHERE {condition}\"",
+    "code2": "",
+    "code3": "    def select_female_under_age(self, age):\n        condition = f\"age < {age} AND gender = 'female'\"\n        return self.select(condition=condition)",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 31,
+                "end": 36
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 32,
+                "end": 36
+            }
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 110,
+                "end": 150
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 116,
+                "end": 148
+            },
+            "description": "Target: self.select(condition=condition)"
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 110,
+                "end": 150
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Generates a SQL statement to select females under a specified age.\n:param age: int. The specified age.\n:return: str. The generated SQL statement."
+    ]
+}

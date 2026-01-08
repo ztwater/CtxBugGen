@@ -1,0 +1,150 @@
+{
+    "code1": "    def process_file(self):\n        content = open(self.file_path, 'r').read()\n        content = ''.join([char for char in content if char.isalpha()])\n        open(self.file_path, 'w').write(content)\n        return content",
+    "code2": "",
+    "code3": "    def process_file(self):\n        content = self.read_file()\n        content = ''.join([char for char in content if char.isalpha()])\n        self.write_file(content)\n        return content",
+    "ranges": [
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 36,
+                "end": 62
+            },
+            "description": "Target: self.read_file()"
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 143,
+                "end": 167
+            },
+            "description": "Target: self.write_file(content)"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 143,
+                "end": 167
+            },
+            "description": "Target: self.write_file(content)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 143,
+                "end": 158
+            },
+            "description": "Target: self.write_file(content)"
+        },
+        {
+            "name": "MOV-expression/argument_list",
+            "code1": {
+                "start": 190,
+                "end": 199
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 158,
+                "end": 167
+            },
+            "description": "Target: self.write_file(content)"
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 36,
+                "end": 78
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 159,
+                "end": 190
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 159,
+                "end": 199
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 159,
+                "end": 199
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Read the self.file_path file and filter out non-alphabetic characters from the content string.\nOverwrite the after-processed data into the same self.file_path file."
+    ]
+}

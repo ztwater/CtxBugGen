@@ -1,0 +1,39 @@
+{
+    "code1": "    def calculate_sector_area(self, angle):\n        return self.radius * 2 * angle / 2",
+    "code2": "    def calculate_sector_area(self, angle):\n        return (angle / 360) * math.pi * self.radius ** 2",
+    "code3": "    def calculate_sector_area(self, angle):\n        return self.radius ** 2 * angle / 2",
+    "ranges": [
+        {
+            "name": "INS-token/**",
+            "code1": {
+                "start": 71,
+                "end": 72
+            },
+            "code2": {
+                "start": 97,
+                "end": 99
+            },
+            "code3": {
+                "start": 71,
+                "end": 73
+            },
+            "description": "Target: **"
+        },
+        {
+            "name": "DEL-token/*",
+            "code1": {
+                "start": 71,
+                "end": 72
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

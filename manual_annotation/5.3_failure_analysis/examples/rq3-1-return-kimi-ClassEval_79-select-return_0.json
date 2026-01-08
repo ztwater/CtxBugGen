@@ -1,0 +1,99 @@
+{
+    "code1": "    def select(self, fields, condition):\n        if fields is None:\n            fields = \"*\"\n        else:\n            fields = \", \".join(fields)\n        sql = f\"SELECT {fields} FROM {self.table_name}\"\n        if condition is not None:\n            sql += f\" WHERE {condition}\"\n        return sql",
+    "code2": "    def select(self, fields=None, condition=None):\n        if fields is None:\n            fields = \"*\"\n        else:\n            fields = \", \".join(fields)\n        sql = f\"SELECT {fields} FROM {self.table_name}\"\n        if condition is not None:\n            sql += f\" WHERE {condition}\"\n        return sql",
+    "code3": "    def select(self, fields=None, condition=None):\n        if fields is None:\n            fields = \"*\"\n        else:\n            fields = \", \".join(fields)\n        sql = f\"SELECT {fields} FROM {self.table_name}\"\n        if condition is not None:\n            sql += f\" WHERE {condition}\"\n        return sql + \";\"",
+    "ranges": [
+        {
+            "name": "INS-expression/default_parameter",
+            "code1": {
+                "start": 21,
+                "end": 27
+            },
+            "code2": {
+                "start": 21,
+                "end": 32
+            },
+            "code3": {
+                "start": 21,
+                "end": 32
+            }
+        },
+        {
+            "name": "INS-expression/default_parameter",
+            "code1": {
+                "start": 21,
+                "end": 27
+            },
+            "code2": {
+                "start": 34,
+                "end": 48
+            },
+            "code3": {
+                "start": 34,
+                "end": 48
+            }
+        },
+        {
+            "name": "INS-expression/binary_operator",
+            "code1": {
+                "start": 292,
+                "end": 295
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 302,
+                "end": 311
+            },
+            "description": "Target: return sql + \";\""
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 21,
+                "end": 27
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 29,
+                "end": 38
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 292,
+                "end": 295
+            },
+            "code2": {
+                "start": 302,
+                "end": 305
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

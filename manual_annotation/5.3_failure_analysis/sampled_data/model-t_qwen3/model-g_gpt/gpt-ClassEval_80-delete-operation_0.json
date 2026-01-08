@@ -1,0 +1,288 @@
+{
+    "code1": "    def delete(table, where):\n        query = f\"DELETE FROM {table}\"\n        if where:\n            conditions = \" AND \".join([f\"{key} = '{value}'\" for key, value in where.items()])\n            query += f\" WHERE {conditions}\"\n        return query",
+    "code2": "    def delete(table, where):\n        query = f\"DELETE FROM {table}\"\n        if where:\n            conditions = \" AND \".join([f\"{key} = '{value}'\" for key, value in where.items()])\n            query += f\" WHERE {conditions}\"\n        return query",
+    "code3": "    def delete(table, where=None):\n        query = f\"DELETE FROM {table}\"\n        if where:\n            query += \" WHERE \" + ' AND '.join(f\"{k}='{v}'\" for k, v in where.items())\n        return query",
+    "ranges": [
+        {
+            "name": "INS-expression/default_parameter",
+            "code1": {
+                "start": 22,
+                "end": 27
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 22,
+                "end": 32
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 99,
+                "end": 109
+            },
+            "code2": {
+                "start": 99,
+                "end": 109
+            },
+            "code3": {
+                "start": 104,
+                "end": 109
+            }
+        },
+        {
+            "name": "UPD-token/assignment_operator_literal",
+            "code1": {
+                "start": 110,
+                "end": 111
+            },
+            "code2": {
+                "start": 110,
+                "end": 111
+            },
+            "code3": {
+                "start": 110,
+                "end": 112
+            }
+        },
+        {
+            "name": "INS-expression/binary_operator",
+            "code1": {
+                "start": 112,
+                "end": 180
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 113,
+                "end": 177
+            },
+            "description": "Target: \" WHERE \" + ' AND '.join(f\"{k}='{v}'\" for k, v in where.items())"
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 113,
+                "end": 122
+            },
+            "description": "Target: \" WHERE \" + ' AND '.join(f\"{k}='{v}'\" for k, v in where.items())"
+        },
+        {
+            "name": "INS-token/+",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 123,
+                "end": 124
+            },
+            "description": "Target: \" WHERE \" + ' AND '.join(f\"{k}='{v}'\" for k, v in where.items())"
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 112,
+                "end": 180
+            },
+            "code2": {
+                "start": 112,
+                "end": 180
+            },
+            "code3": {
+                "start": 125,
+                "end": 177
+            },
+            "description": "Target: \" WHERE \" + ' AND '.join(f\"{k}='{v}'\" for k, v in where.items())"
+        },
+        {
+            "name": "INS-expression/generator_expression",
+            "code1": {
+                "start": 124,
+                "end": 180
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 137,
+                "end": 177
+            },
+            "description": "Target: \" WHERE \" + ' AND '.join(f\"{k}='{v}'\" for k, v in where.items())"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 112,
+                "end": 119
+            },
+            "code2": {
+                "start": 112,
+                "end": 119
+            },
+            "code3": {
+                "start": 125,
+                "end": 132
+            },
+            "description": "Target: \" WHERE \" + ' AND '.join(f\"{k}='{v}'\" for k, v in where.items())"
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 138,
+                "end": 150
+            },
+            "description": "Target: \" WHERE \" + ' AND '.join(f\"{k}='{v}'\" for k, v in where.items())"
+        },
+        {
+            "name": "MOV-block/for_in_clause",
+            "code1": {
+                "start": 147,
+                "end": 178
+            },
+            "code2": {
+                "start": 147,
+                "end": 178
+            },
+            "code3": {
+                "start": 151,
+                "end": 176
+            },
+            "description": "Target: \" WHERE \" + ' AND '.join(f\"{k}='{v}'\" for k, v in where.items())"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 151,
+                "end": 154
+            },
+            "code2": {
+                "start": 151,
+                "end": 154
+            },
+            "code3": {
+                "start": 155,
+                "end": 156
+            },
+            "description": "Target: \" WHERE \" + ' AND '.join(f\"{k}='{v}'\" for k, v in where.items())"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 156,
+                "end": 161
+            },
+            "code2": {
+                "start": 156,
+                "end": 161
+            },
+            "code3": {
+                "start": 158,
+                "end": 159
+            },
+            "description": "Target: \" WHERE \" + ' AND '.join(f\"{k}='{v}'\" for k, v in where.items())"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 22,
+                "end": 27
+            },
+            "code2": {
+                "start": 22,
+                "end": 27
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 126,
+                "end": 146
+            },
+            "code2": {
+                "start": 126,
+                "end": 146
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/list_comprehension",
+            "code1": {
+                "start": 125,
+                "end": 179
+            },
+            "code2": {
+                "start": 125,
+                "end": 179
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/argument_list",
+            "code1": {
+                "start": 124,
+                "end": 180
+            },
+            "code2": {
+                "start": 124,
+                "end": 180
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 193,
+                "end": 224
+            },
+            "code2": {
+                "start": 193,
+                "end": 224
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

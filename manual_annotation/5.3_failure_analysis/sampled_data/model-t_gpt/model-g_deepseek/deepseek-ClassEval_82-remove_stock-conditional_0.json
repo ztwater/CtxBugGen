@@ -1,0 +1,56 @@
+{
+    "code1": "    def remove_stock(self, stock):\n        for pf in self.portfolio:\n            if pf['name'] == stock['name'] and pf['price'] == stock['price']:\n                pf['quantity'] -= stock['quantity']\n                if pf['quantity'] == 0:\n                    self.portfolio.remove(pf)\n                return True\n        return False",
+    "code2": "    def remove_stock(self, stock):\n        for pf in self.portfolio:\n            if pf['name'] == stock['name'] and pf['price'] == stock['price']:\n                pf['quantity'] -= stock['quantity']\n                if pf['quantity'] <= 0:\n                    self.portfolio.remove(pf)\n                return True\n        return False",
+    "code3": "    def remove_stock(self, stock):\n        for pf in self.portfolio:\n            if pf['name'] == stock['name'] and pf['quantity'] >= stock['quantity']:\n                pf['quantity'] -= stock['quantity']\n                if pf['quantity'] == 0:\n                    self.portfolio.remove(pf)\n                return True\n        return False",
+    "ranges": [
+        {
+            "name": "UPD-token/comparison_operator_literal",
+            "code1": {
+                "start": 128,
+                "end": 130
+            },
+            "code2": {
+                "start": 128,
+                "end": 130
+            },
+            "code3": {
+                "start": 131,
+                "end": 133
+            },
+            "description": "Target: pf['name'] == stock['name'] and pf['quantity'] >= stock['quantity']"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 119,
+                "end": 126
+            },
+            "code2": {
+                "start": 119,
+                "end": 126
+            },
+            "code3": {
+                "start": 119,
+                "end": 129
+            },
+            "description": "Target: pf['name'] == stock['name'] and pf['quantity'] >= stock['quantity']"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 137,
+                "end": 144
+            },
+            "code2": {
+                "start": 137,
+                "end": 144
+            },
+            "code3": {
+                "start": 140,
+                "end": 150
+            },
+            "description": "Target: pf['name'] == stock['name'] and pf['quantity'] >= stock['quantity']"
+        }
+    ],
+    "remains": []
+}

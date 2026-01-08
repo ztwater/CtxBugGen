@@ -1,0 +1,149 @@
+{
+    "code1": "    def has_path(pos1, pos2):\n        visited = set()\n        stack = [pos1]\n        while stack:\n            current_pos = stack.pop()\n            if current_pos == pos2:\n                return True\n            if current_pos in visited:\n                continue\n            visited.add(current_pos)\n            x, y = current_pos\n            for dx, dy in [(0, 1), (0, -1), (1, 0), (-1, 0)]:\n                new_x, new_y = x + dx, y + dy\n                if 0 <= new_x < len(board) and 0 <= new_y < len(board[0]):\n                    if (new_x, new_y) not in visited and board[new_x][new_y] == board[x][y]:\n                        stack.append((new_x, new_y))\n        return False",
+    "code2": "",
+    "code3": "    def has_path(self, pos1, pos2):\n        visited = set()\n        stack = [pos1]\n        while stack:\n            current_pos = stack.pop()\n            if current_pos == pos2:\n                return True\n            if current_pos in visited:\n                continue\n            visited.add(current_pos)\n            x, y = current_pos\n            for dx, dy in [(0, 1), (0, -1), (1, 0), (-1, 0)]:\n                new_x, new_y = x + dx, y + dy\n                if 0 <= new_x < self.BOARD_SIZE[0] and 0 <= new_y < self.BOARD_SIZE[1]:\n                    if (new_x, new_y) not in visited and self.board[new_x][new_y] == self.board[x][y]:\n                        stack.append((new_x, new_y))\n        return False",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 16,
+                "end": 28
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 17,
+                "end": 21
+            }
+        },
+        {
+            "name": "INS-expression/comparison_operator",
+            "code1": {
+                "start": 459,
+                "end": 482
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 465,
+                "end": 496
+            },
+            "description": "Target: self.BOARD_SIZE"
+        },
+        {
+            "name": "INS-expression/comparison_operator",
+            "code1": {
+                "start": 459,
+                "end": 482
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 501,
+                "end": 532
+            },
+            "description": "Target: self.BOARD_SIZE"
+        },
+        {
+            "name": "INS-expression/subscript",
+            "code1": {
+                "start": 572,
+                "end": 591
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 591,
+                "end": 615
+            },
+            "description": "Target: self.board"
+        },
+        {
+            "name": "INS-expression/subscript",
+            "code1": {
+                "start": 572,
+                "end": 591
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 619,
+                "end": 635
+            },
+            "description": "Target: self.board"
+        },
+        {
+            "name": "DEL-expression/comparison_operator",
+            "code1": {
+                "start": 459,
+                "end": 482
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/comparison_operator",
+            "code1": {
+                "start": 487,
+                "end": 513
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/subscript",
+            "code1": {
+                "start": 572,
+                "end": 591
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/subscript",
+            "code1": {
+                "start": 595,
+                "end": 606
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "check if there is a path between two icons\n:param pos1: position tuple(x, y) of the first icon\n:param pos2: position tuple(x, y) of the second icon\n:return: True or False ,representing whether there is a path between two icons"
+    ]
+}

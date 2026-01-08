@@ -1,0 +1,72 @@
+{
+    "code1": "    def shuffle(self):\n        if self.playlist:\n            import random\n            random.shuffle(self.playlist)\n            return self.playlist\n        else:\n            return []",
+    "code2": "",
+    "code3": "    def shuffle(self):\n        if self.playlist:\n            import random\n            random.shuffle(self.playlist)\n            return True\n        else:\n            return False",
+    "ranges": [
+        {
+            "name": "INS-token/true",
+            "code1": {
+                "start": 136,
+                "end": 149
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 136,
+                "end": 140
+            },
+            "description": "Target: return True"
+        },
+        {
+            "name": "INS-token/false",
+            "code1": {
+                "start": 183,
+                "end": 185
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 174,
+                "end": 179
+            },
+            "description": "Target: return False"
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 136,
+                "end": 149
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/list",
+            "code1": {
+                "start": 183,
+                "end": 185
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Shuffles the playlist.\n:return: True if the playlist was shuffled, False if the playlist was empty."
+    ]
+}

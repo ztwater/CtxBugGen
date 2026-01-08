@@ -1,0 +1,41 @@
+{
+    "code1": "    def add_item(self, item_name, price, quantity):\n        if self.balance < quantity:\n            self.inventory[item_name] = {'price': price, 'quantity': quantity}",
+    "code2": "",
+    "code3": "    def add_item(self, item_name, price, quantity):\n        if not self.restock_item(item_name, quantity):\n            self.inventory[item_name] = {'price': price, 'quantity': quantity}",
+    "ranges": [
+        {
+            "name": "INS-expression/not_operator",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 63,
+                "end": 105
+            },
+            "description": "Target: not self.restock_item(item_name, quantity)"
+        },
+        {
+            "name": "DEL-expression/comparison_operator",
+            "code1": {
+                "start": 63,
+                "end": 86
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Adds a product to the vending machine's inventory.\n:param item_name: The name of the product to be added, str.\n:param price: The price of the product to be added, float.\n:param quantity: The quantity of the product to be added, int.\n:return: None"
+    ]
+}

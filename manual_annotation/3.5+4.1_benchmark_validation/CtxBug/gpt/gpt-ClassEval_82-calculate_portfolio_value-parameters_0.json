@@ -1,0 +1,131 @@
+{
+    "code1": "    def calculate_portfolio_value(portfolio):\n        total_value = portfolio['cash']\n        for asset in portfolio['assets']:\n            total_value += asset['price'] * asset['quantity']\n        return total_value",
+    "code2": "",
+    "code3": "    def calculate_portfolio_value(self):\n        total_value = self.cash_balance\n        for stock in self.portfolio:\n            total_value += stock['price'] * stock['quantity']\n        return total_value",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 34,
+                "end": 43
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 34,
+                "end": 38
+            },
+            "description": "Target: (self)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 98,
+                "end": 103
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 93,
+                "end": 98
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 102,
+                "end": 116
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 68,
+                "end": 85
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 63,
+                "end": 80
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 155,
+                "end": 160
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 145,
+                "end": 150
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 172,
+                "end": 177
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 162,
+                "end": 167
+            }
+        },
+        {
+            "name": "DEL-expression/subscript",
+            "code1": {
+                "start": 68,
+                "end": 85
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/subscript",
+            "code1": {
+                "start": 107,
+                "end": 126
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Calculate the total value of the portfolio.\n:return: the total value of the portfolio, float."
+    ]
+}

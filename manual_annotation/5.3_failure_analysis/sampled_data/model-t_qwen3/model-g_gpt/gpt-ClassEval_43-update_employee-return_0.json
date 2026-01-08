@@ -1,0 +1,161 @@
+{
+    "code1": "    def update_employee(self, employee_id, employee_info):\n        employee = self.get_employee(employee_id)\n        if employee == False:\n            return \"Employee not found\"\n        else:\n            for key, value in employee_info.items():\n                if key not in employee:\n                    return f\"Invalid field: {key}\"\n            for key, value in employee_info.items():\n                employee[key] = value\n            return \"Employee updated successfully\"",
+    "code2": "    def update_employee(self, employee_id, employee_info):\n        employee = self.get_employee(employee_id)\n        if employee == False:\n            return False\n        else:\n            for key, value in employee_info.items():\n                if key in employee:\n                    employee[key] = value\n            return True",
+    "code3": "    def update_employee(self, employee_id: int, employee_info: dict):\n        employee = self.get_employee(employee_id)\n        if employee == False:\n            return False\n        else:\n            for key, value in employee_info.items():\n                if key not in employee:\n                    return False\n            for key, value in employee_info.items():\n                employee[key] = value\n            return True",
+    "ranges": [
+        {
+            "name": "INS-expression/typed_parameter",
+            "code1": {
+                "start": 30,
+                "end": 41
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 30,
+                "end": 46
+            }
+        },
+        {
+            "name": "INS-expression/typed_parameter",
+            "code1": {
+                "start": 30,
+                "end": 41
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 48,
+                "end": 67
+            }
+        },
+        {
+            "name": "INS-token/false",
+            "code1": {
+                "start": 158,
+                "end": 178
+            },
+            "code2": {
+                "start": 158,
+                "end": 163
+            },
+            "code3": {
+                "start": 169,
+                "end": 174
+            },
+            "description": "Target: return False"
+        },
+        {
+            "name": "INS-token/true",
+            "code1": {
+                "start": 447,
+                "end": 478
+            },
+            "code2": {
+                "start": 328,
+                "end": 332
+            },
+            "code3": {
+                "start": 425,
+                "end": 429
+            },
+            "description": "Target: return True"
+        },
+        {
+            "name": "INS-token/false",
+            "code1": {
+                "start": 313,
+                "end": 336
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 309,
+                "end": 314
+            },
+            "description": "Target: return False"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 30,
+                "end": 41
+            },
+            "code2": {
+                "start": 30,
+                "end": 41
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 43,
+                "end": 56
+            },
+            "code2": {
+                "start": 43,
+                "end": 56
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 158,
+                "end": 178
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 313,
+                "end": 336
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 447,
+                "end": 478
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

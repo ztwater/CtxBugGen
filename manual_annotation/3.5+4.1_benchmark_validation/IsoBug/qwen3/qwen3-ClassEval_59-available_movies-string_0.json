@@ -1,0 +1,148 @@
+{
+    "code1": "    def available_movies(self, start_time, end_time):\n        start_time = datetime.strptime(start_time, '%H:%M')\n        end_time = datetime.strptime(end_time, '%H:%M')\n        available_movies = []\n        for movie in self.movies:\n            if start_time <= movie['end_time'] and movie['start_time'] <= end_time:\n                available_movies.append(movie['price'])\n        return available_movies",
+    "code2": "",
+    "code3": "    def available_movies(self, start_time, end_time):\n        start_time = datetime.strptime(start_time, '%H:%M')\n        end_time = datetime.strptime(end_time, '%H:%M')\n        available_movies = []\n        for movie in self.movies:\n            if start_time <= movie['start_time'] and movie['end_time'] <= end_time:\n                available_movies.append(movie['name'])\n        return available_movies",
+    "ranges": [
+        {
+            "name": "MOV-token/logical_operator_literal",
+            "code1": {
+                "start": 281,
+                "end": 284
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 283,
+                "end": 286
+            }
+        },
+        {
+            "name": "MOV-expression/comparison_operator",
+            "code1": {
+                "start": 249,
+                "end": 280
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 287,
+                "end": 316
+            },
+            "description": "Target: 'end_time'"
+        },
+        {
+            "name": "MOV-token/comparison_operator_literal",
+            "code1": {
+                "start": 305,
+                "end": 307
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 260,
+                "end": 262
+            }
+        },
+        {
+            "name": "MOV-expression/subscript",
+            "code1": {
+                "start": 285,
+                "end": 304
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 263,
+                "end": 282
+            },
+            "description": "Target: 'start_time'"
+        },
+        {
+            "name": "MOV-token/comparison_operator_literal",
+            "code1": {
+                "start": 260,
+                "end": 262
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 305,
+                "end": 307
+            }
+        },
+        {
+            "name": "MOV-token/identifier",
+            "code1": {
+                "start": 249,
+                "end": 259
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 308,
+                "end": 316
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 308,
+                "end": 316
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 249,
+                "end": 259
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 249,
+                "end": 259
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 308,
+                "end": 316
+            }
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 364,
+                "end": 371
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 364,
+                "end": 370
+            },
+            "description": "Target: 'name'"
+        }
+    ],
+    "remains": [
+        "Get a list of available movies within the specified time range\n:param start_time: str, start time in HH:MM format\n:param end_time: str, end time in HH:MM format\n:return: list of str, names of available movies"
+    ]
+}

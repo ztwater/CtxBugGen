@@ -1,0 +1,423 @@
+{
+    "code1": "    def recall(predicted_labels, true_labels):\n        tp = sum(1 for p, t in zip(predicted_labels, true_labels) if p == 1 and t == 1)\n        fn = sum(1 for p, t in zip(predicted_labels, true_labels) if p == 0 and t == 1)\n        if tp + fn == 0:\n            return 0.0\n        return tp / (tp + fn)",
+    "code2": "",
+    "code3": "    def recall(self, predicted_labels, true_labels):\n        self.update(predicted_labels, true_labels)\n        if self.true_positives + self.false_negatives == 0:\n            return 0.0\n        return self.true_positives / (self.true_positives + self.false_negatives)",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 14,
+                "end": 45
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 15,
+                "end": 19
+            }
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 61,
+                "end": 103
+            },
+            "description": "Target: self.update(predicted_labels, true_labels)"
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 78,
+                "end": 112
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 61,
+                "end": 103
+            },
+            "description": "Target: self.update(predicted_labels, true_labels)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 78,
+                "end": 81
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 61,
+                "end": 72
+            },
+            "description": "Target: self.update(predicted_labels, true_labels)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 286,
+                "end": 288
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 202,
+                "end": 221
+            },
+            "description": "Target: self.true_positives"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 234,
+                "end": 236
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 115,
+                "end": 134
+            },
+            "description": "Target: self.true_positives"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 234,
+                "end": 236
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 137,
+                "end": 157
+            },
+            "description": "Target: self.false_negatives"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 292,
+                "end": 294
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 225,
+                "end": 244
+            },
+            "description": "Target: self.true_positives"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 292,
+                "end": 294
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 247,
+                "end": 267
+            },
+            "description": "Target: self.false_negatives"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 78,
+                "end": 81
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 55,
+                "end": 57
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/assignment_operator_literal",
+            "code1": {
+                "start": 58,
+                "end": 59
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 60,
+                "end": 63
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 64,
+                "end": 65
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/pattern_list",
+            "code1": {
+                "start": 70,
+                "end": 74
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/for_in_clause",
+            "code1": {
+                "start": 66,
+                "end": 112
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/if_clause",
+            "code1": {
+                "start": 113,
+                "end": 133
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/generator_expression",
+            "code1": {
+                "start": 63,
+                "end": 134
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 60,
+                "end": 134
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/assignment",
+            "code1": {
+                "start": 55,
+                "end": 134
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 55,
+                "end": 134
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 143,
+                "end": 222
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 234,
+                "end": 236
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 239,
+                "end": 241
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 286,
+                "end": 288
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 292,
+                "end": 294
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 297,
+                "end": 299
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Calculate recall\n:param predicted_labels: list, predicted results\n:param true_labels: list, true labels\n:return: float"
+    ]
+}

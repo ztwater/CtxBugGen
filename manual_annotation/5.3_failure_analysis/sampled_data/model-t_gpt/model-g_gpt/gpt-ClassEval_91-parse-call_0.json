@@ -1,0 +1,24 @@
+{
+    "code1": "    def parse(self, path, charset):\n        if path:\n            if path.startswith('/'):\n                self.with_end_tag = True\n            path = self.fix_path(path)\n            if path:\n                split = path.split('/')\n                for seg in split:\n                    decoded_seg = urllib.parse.unquote(seg, encoding=charset)\n                    self.segments.append(decoded_seg)",
+    "code2": "    def parse(self, path, charset):\n        if path:\n            if path.startswith('/'):\n                self.with_end_tag = True\n            path = self.fix_path(path)\n            if path:\n                split = path.split('/')\n                for seg in split:\n                    decoded_seg = urllib.parse.unquote(seg, encoding=charset)\n                    self.segments.append(decoded_seg)",
+    "code3": "    def parse(self, path, charset):\n        if path:\n            if path.endswith('/'):\n                self.with_end_tag = True\n            path = self.fix_path(path)\n            if path:\n                split = path.split('/')\n                for seg in split:\n                    decoded_seg = urllib.parse.unquote(seg, encoding=charset)\n                    self.segments.append(decoded_seg)",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 73,
+                "end": 83
+            },
+            "code2": {
+                "start": 73,
+                "end": 83
+            },
+            "code3": {
+                "start": 73,
+                "end": 81
+            },
+            "description": "Target: path.endswith('/')"
+        }
+    ],
+    "remains": []
+}

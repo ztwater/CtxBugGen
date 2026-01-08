@@ -1,0 +1,118 @@
+{
+    "code1": "    def __format_line_feed(text):\n        return '\\n'.join([line for line in text.splitlines() if line.strip()])",
+    "code2": "    def __format_line_feed(self, text):\n        return '\\n'.join([line for line in text.splitlines() if line.strip()])",
+    "code3": "    def __format_line_feed(text):\n        return re.sub(re.compile(r'\\n+'), '\\n', text)",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 54,
+                "end": 58
+            },
+            "code2": {
+                "start": 60,
+                "end": 64
+            },
+            "code3": {
+                "start": 49,
+                "end": 51
+            },
+            "description": "Target: return re.sub(re.compile(r'\\n+'), '\\n', text)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 49,
+                "end": 53
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 52,
+                "end": 55
+            },
+            "description": "Target: return re.sub(re.compile(r'\\n+'), '\\n', text)"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 59,
+                "end": 111
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 56,
+                "end": 74
+            },
+            "description": "Target: return re.sub(re.compile(r'\\n+'), '\\n', text)"
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 59,
+                "end": 111
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 76,
+                "end": 80
+            },
+            "description": "Target: return re.sub(re.compile(r'\\n+'), '\\n', text)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 59,
+                "end": 111
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 82,
+                "end": 86
+            },
+            "description": "Target: return re.sub(re.compile(r'\\n+'), '\\n', text)"
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 49,
+                "end": 53
+            },
+            "code2": {
+                "start": 55,
+                "end": 59
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/list_comprehension",
+            "code1": {
+                "start": 59,
+                "end": 111
+            },
+            "code2": {
+                "start": 65,
+                "end": 117
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

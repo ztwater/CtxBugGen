@@ -1,0 +1,743 @@
+{
+    "code1": "    def map(data):\n        if type(data) != tuple and type(data) != list:\n            raise Exception(\"the input must be a tuple([0,...,1,...],int) or a iteration of list of tuple\")\n        if len(data) == 0:\n            return 0, [0]\n        if type(data) == tuple:\n            (sub_list, total_num) = data\n            sub_list = np.array(sub_list)\n            if total_num == 0:\n                return 0, [0]\n            else:\n                ranking_array = np.array(range(1, len(sub_list) + 1))\n                right_ranking_list = []\n                count = 1\n                for t in sub_list:\n                    if t == 0:\n                        right_ranking_list.append(0)\n                    else:\n                        right_ranking_list.append(count)\n                        count += 1\n                ap = np.sum(np.array(right_ranking_list) * sub_list) / total_num\n                return ap, [ap]\n        if type(data) == list:\n            separate_result = []\n            for (sub_list, total_num) in data:\n                sub_list = np.array(sub_list)\n                if total_num == 0:\n                    ap = 0\n                else:\n                    ranking_array = np.array(range(1, len(sub_list) + 1))\n                    right_ranking_list = []\n                    count = 1\n                    for t in sub_list:\n                        if t == 0:\n                            right_ranking_list.append(0)\n                        else:\n                            right_ranking_list.append(count)\n                            count += 1\n                    ap = np.sum(np.array(right_ranking_list) * sub_list) / total_num\n                separate_result.append(ap)\n            return np.mean(separate_result), separate_result",
+    "code2": "    def map(data):\n        if type(data) != list and type(data) != tuple:\n            raise Exception(\"the input must be a tuple([0,...,1,...],int) or a iteration of list of tuple\")\n        if len(data) == 0:\n            return 0, [0]\n        if type(data) == tuple:\n            (sub_list, total_num) = data\n            sub_list = np.array(sub_list)\n            if total_num == 0:\n                return 0, [0]\n            else:\n                ranking_array = np.array(range(1, len(sub_list) + 1))\n                right_ranking_list = []\n                count = 1\n                for t in sub_list:\n                    if t == 0:\n                        right_ranking_list.append(0)\n                    else:\n                        right_ranking_list.append(count)\n                        count += 1\n                ap = np.sum(np.array(right_ranking_list) * sub_list) / total_num\n                return ap, [ap]\n        if type(data) == list:\n            separate_result = []\n            for (sub_list, total_num) in data:\n                sub_list = np.array(sub_list)\n                if total_num == 0:\n                    ap = 0\n                else:\n                    ranking_array = np.array(range(1, len(sub_list) + 1))\n                    right_ranking_list = []\n                    count = 1\n                    for t in sub_list:\n                        if t == 0:\n                            right_ranking_list.append(0)\n                        else:\n                            right_ranking_list.append(count)\n                            count += 1\n                    ap = np.sum(np.array(right_ranking_list) * sub_list) / total_num\n                separate_result.append(ap)\n            return np.mean(separate_result), separate_result",
+    "code3": "    def map(data):\n        if type(data) != list and type(data) != tuple:\n            raise Exception(\"the input must be a tuple([0,...,1,...],int) or a iteration of list of tuple\")\n        if len(data) == 0:\n            return 0.0, [0.0]\n        if type(data) == tuple:\n            (sub_list, total_num) = data\n            sub_list = np.array(sub_list)\n            if total_num == 0:\n                return 0.0, [0.0]\n            else:\n                ranking_array = 1.0 / (np.array(list(range(len(sub_list)))) + 1)\n                right_ranking_list = []\n                count = 1\n                for t in sub_list:\n                    if t == 0:\n                        right_ranking_list.append(0)\n                    else:\n                        right_ranking_list.append(count)\n                        count += 1\n                ap = np.sum(np.array(right_ranking_list) * ranking_array) / total_num\n                return ap, [ap]\n        if type(data) == list:\n            separate_result = []\n            for (sub_list, total_num) in data:\n                sub_list = np.array(sub_list)\n                if total_num == 0:\n                    ap = 0.0\n                else:\n                    ranking_array = 1.0 / (np.array(list(range(len(sub_list)))) + 1)\n                    right_ranking_list = []\n                    count = 1\n                    for t in sub_list:\n                        if t == 0:\n                            right_ranking_list.append(0)\n                        else:\n                            right_ranking_list.append(count)\n                            count += 1\n                    ap = np.sum(np.array(right_ranking_list) * ranking_array) / total_num\n                separate_result.append(ap)\n            return np.mean(separate_result), separate_result",
+    "ranges": [
+        {
+            "name": "MOV-token/logical_operator_literal",
+            "code1": {
+                "start": 50,
+                "end": 53
+            },
+            "code2": {
+                "start": 49,
+                "end": 52
+            },
+            "code3": {
+                "start": 49,
+                "end": 52
+            }
+        },
+        {
+            "name": "MOV-expression/comparison_operator",
+            "code1": {
+                "start": 30,
+                "end": 49
+            },
+            "code2": {
+                "start": 53,
+                "end": 72
+            },
+            "code3": {
+                "start": 53,
+                "end": 72
+            }
+        },
+        {
+            "name": "INS-token/float",
+            "code1": {
+                "start": 228,
+                "end": 229
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 228,
+                "end": 231
+            },
+            "description": "Target: 0.0"
+        },
+        {
+            "name": "INS-token/float",
+            "code1": {
+                "start": 232,
+                "end": 233
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 234,
+                "end": 237
+            },
+            "description": "Target: 0.0"
+        },
+        {
+            "name": "INS-token/float",
+            "code1": {
+                "start": 404,
+                "end": 405
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 408,
+                "end": 411
+            },
+            "description": "Target: 0.0"
+        },
+        {
+            "name": "INS-token/float",
+            "code1": {
+                "start": 408,
+                "end": 409
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 414,
+                "end": 417
+            },
+            "description": "Target: 0.0"
+        },
+        {
+            "name": "INS-expression/binary_operator",
+            "code1": {
+                "start": 461,
+                "end": 498
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 469,
+                "end": 517
+            },
+            "description": "Target: 1"
+        },
+        {
+            "name": "INS-token/float",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 469,
+                "end": 472
+            },
+            "description": "Target: 1.0"
+        },
+        {
+            "name": "INS-token//",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 473,
+                "end": 474
+            }
+        },
+        {
+            "name": "INS-expression/parenthesized_expression",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 475,
+                "end": 517
+            },
+            "description": "Target: 1"
+        },
+        {
+            "name": "INS-token/float",
+            "code1": {
+                "start": 1132,
+                "end": 1133
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1156,
+                "end": 1159
+            },
+            "description": "Target: 0.0"
+        },
+        {
+            "name": "INS-expression/binary_operator",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 476,
+                "end": 516
+            },
+            "description": "Target: 1"
+        },
+        {
+            "name": "INS-expression/binary_operator",
+            "code1": {
+                "start": 1192,
+                "end": 1229
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1218,
+                "end": 1266
+            },
+            "description": "Target: 1"
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 461,
+                "end": 498
+            },
+            "code2": {
+                "start": 461,
+                "end": 498
+            },
+            "code3": {
+                "start": 476,
+                "end": 512
+            }
+        },
+        {
+            "name": "INS-token/+",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 513,
+                "end": 514
+            }
+        },
+        {
+            "name": "INS-token/integer",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 515,
+                "end": 516
+            },
+            "description": "Target: 1"
+        },
+        {
+            "name": "INS-token/float",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1218,
+                "end": 1221
+            },
+            "description": "Target: 1.0"
+        },
+        {
+            "name": "INS-token//",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1222,
+                "end": 1223
+            }
+        },
+        {
+            "name": "INS-expression/parenthesized_expression",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1224,
+                "end": 1266
+            },
+            "description": "Target: 1"
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 469,
+                "end": 498
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 484,
+                "end": 512
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 861,
+                "end": 869
+            },
+            "code2": {
+                "start": 861,
+                "end": 869
+            },
+            "code3": {
+                "start": 880,
+                "end": 893
+            }
+        },
+        {
+            "name": "INS-expression/binary_operator",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1225,
+                "end": 1265
+            },
+            "description": "Target: 1"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 485,
+                "end": 511
+            }
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 1192,
+                "end": 1229
+            },
+            "code2": {
+                "start": 1192,
+                "end": 1229
+            },
+            "code3": {
+                "start": 1225,
+                "end": 1261
+            }
+        },
+        {
+            "name": "INS-token/+",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1262,
+                "end": 1263
+            }
+        },
+        {
+            "name": "INS-token/integer",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1264,
+                "end": 1265
+            },
+            "description": "Target: 1"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 485,
+                "end": 489
+            }
+        },
+        {
+            "name": "MOV-expression/argument_list",
+            "code1": {
+                "start": 469,
+                "end": 498
+            },
+            "code2": {
+                "start": 469,
+                "end": 498
+            },
+            "code3": {
+                "start": 489,
+                "end": 511
+            }
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 1200,
+                "end": 1229
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1233,
+                "end": 1261
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 1628,
+                "end": 1636
+            },
+            "code2": {
+                "start": 1628,
+                "end": 1636
+            },
+            "code3": {
+                "start": 1665,
+                "end": 1678
+            }
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1234,
+                "end": 1260
+            }
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1234,
+                "end": 1238
+            }
+        },
+        {
+            "name": "MOV-expression/argument_list",
+            "code1": {
+                "start": 1200,
+                "end": 1229
+            },
+            "code2": {
+                "start": 1200,
+                "end": 1229
+            },
+            "code3": {
+                "start": 1238,
+                "end": 1260
+            }
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 479,
+                "end": 492
+            },
+            "code2": {
+                "start": 479,
+                "end": 492
+            },
+            "code3": {
+                "start": 496,
+                "end": 509
+            }
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 1210,
+                "end": 1223
+            },
+            "code2": {
+                "start": 1210,
+                "end": 1223
+            },
+            "code3": {
+                "start": 1245,
+                "end": 1258
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 228,
+                "end": 229
+            },
+            "code2": {
+                "start": 228,
+                "end": 229
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 232,
+                "end": 233
+            },
+            "code2": {
+                "start": 232,
+                "end": 233
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 404,
+                "end": 405
+            },
+            "code2": {
+                "start": 404,
+                "end": 405
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 408,
+                "end": 409
+            },
+            "code2": {
+                "start": 408,
+                "end": 409
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 476,
+                "end": 477
+            },
+            "code2": {
+                "start": 476,
+                "end": 477
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/+",
+            "code1": {
+                "start": 493,
+                "end": 494
+            },
+            "code2": {
+                "start": 493,
+                "end": 494
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 495,
+                "end": 496
+            },
+            "code2": {
+                "start": 495,
+                "end": 496
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 479,
+                "end": 496
+            },
+            "code2": {
+                "start": 479,
+                "end": 496
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 1132,
+                "end": 1133
+            },
+            "code2": {
+                "start": 1132,
+                "end": 1133
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 1207,
+                "end": 1208
+            },
+            "code2": {
+                "start": 1207,
+                "end": 1208
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/+",
+            "code1": {
+                "start": 1224,
+                "end": 1225
+            },
+            "code2": {
+                "start": 1224,
+                "end": 1225
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 1226,
+                "end": 1227
+            },
+            "code2": {
+                "start": 1226,
+                "end": 1227
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 1210,
+                "end": 1227
+            },
+            "code2": {
+                "start": 1210,
+                "end": 1227
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

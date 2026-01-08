@@ -1,0 +1,86 @@
+{
+    "code1": "    def get_octets(self):\n        if self.is_valid():\n            return [int(octet) for octet in self.ip_address.split('.')]\n        else:\n            return []",
+    "code2": "",
+    "code3": "    def get_octets(self):\n        if self.is_valid():\n            return self.ip_address.split('.')\n        else:\n            return []",
+    "ranges": [
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 98,
+                "end": 124
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 73,
+                "end": 99
+            },
+            "description": "Target: return self.ip_address.split('.')"
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 74,
+                "end": 84
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 89,
+                "end": 94
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/for_in_clause",
+            "code1": {
+                "start": 85,
+                "end": 124
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/list_comprehension",
+            "code1": {
+                "start": 73,
+                "end": 125
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "If the IP address is valid, the list of four decimal numbers separated by \".\" constituting the IP address is returned; otherwise, an empty list is returned\n:return: list"
+    ]
+}

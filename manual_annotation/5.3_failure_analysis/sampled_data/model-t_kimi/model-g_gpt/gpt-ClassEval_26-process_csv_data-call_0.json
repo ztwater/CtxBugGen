@@ -1,0 +1,24 @@
+{
+    "code1": "    def process_csv_data(self, N, save_file_name):\n        title, data = self.read_csv(save_file_name)\n        column_data = [row[N] for row in data]\n        column_data = [row.capitalize() for row in column_data]\n        new_data = [title, column_data]\n        return self.write_csv(new_data, save_file_name.split('.')[0] + '_process.csv')",
+    "code2": "    def process_csv_data(self, N, save_file_name):\n        title, data = self.read_csv(save_file_name)\n        column_data = [row[N] for row in data]\n        column_data = [item.capitalize() for item in column_data]\n        new_data = [[title[N]]] + [[item] for item in column_data]\n        return self.write_csv(new_data, save_file_name.split('.')[0] + '_process.csv')",
+    "code3": "    def process_csv_data(self, N, save_file_name):\n        title, data = self.read_csv(save_file_name)\n        column_data = [row[N] for row in data]\n        column_data = [row.upper() for row in column_data]\n        new_data = [title, column_data]\n        return self.write_csv(new_data, save_file_name.split('.')[0] + '_process.csv')",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 177,
+                "end": 187
+            },
+            "code2": {
+                "start": 178,
+                "end": 188
+            },
+            "code3": {
+                "start": 177,
+                "end": 182
+            },
+            "description": "Target: row.upper()"
+        }
+    ],
+    "remains": []
+}

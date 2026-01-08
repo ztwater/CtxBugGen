@@ -1,0 +1,88 @@
+{
+    "code1": "    def count(n, m):\n        if m is None or n == m:\n            return math.factorial(n)\n        else:\n            return math.factorial(n) // math.factorial(n - m)",
+    "code2": "",
+    "code3": "    def count(n, m=None):\n        if m is None or n == m:\n            return ArrangementCalculator.factorial(n)\n        else:\n            return ArrangementCalculator.factorial(n) // ArrangementCalculator.factorial(n - m)",
+    "ranges": [
+        {
+            "name": "INS-expression/default_parameter",
+            "code1": {
+                "start": 17,
+                "end": 18
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 17,
+                "end": 23
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 72,
+                "end": 76
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 77,
+                "end": 98
+            },
+            "description": "Target: ArrangementCalculator.factorial(n)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 123,
+                "end": 127
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 145,
+                "end": 166
+            },
+            "description": "Target: ArrangementCalculator.factorial(n)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 144,
+                "end": 148
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 183,
+                "end": 204
+            },
+            "description": "Target: ArrangementCalculator.factorial(n - m)"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 17,
+                "end": 18
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Counts the number of arrangements by choosing m items from n items (permutations).\nIf m is not provided or n equals m, returns factorial(n).\n:param n: int, the total number of items.\n:param m: int, the number of items to be chosen (default=None).\n:return: int, the count of arrangements."
+    ]
+}

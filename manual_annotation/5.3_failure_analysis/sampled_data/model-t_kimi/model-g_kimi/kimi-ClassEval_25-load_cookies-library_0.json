@@ -1,0 +1,84 @@
+{
+    "code1": "    def load_cookies(self):\n        try:\n            with open(self.cookies_file, 'r') as file:\n                cookies_data = {}\n                for line in file:\n                    line = line.strip()\n                    if not line or line.startswith('#'):\n                        continue\n                    if '=' in line:\n                        key, value = line.split('=', 1)\n                        cookies_data[key.strip()] = value.strip()\n                return cookies_data\n        except Exception as FileNotFoundError:\n            return {}",
+    "code2": "    def load_cookies(self):\n        try:\n            with open(self.cookies_file, 'r') as file:\n                cookies_data = {}\n                for line in file:\n                    line = line.strip()\n                    if not line or line.startswith('#'):\n                        continue\n                    if '=' in line:\n                        key, value = line.split('=', 1)\n                        cookies_data[key.strip()] = value.strip()\n                return cookies_data\n        except Exception:\n            return {}",
+    "code3": "    def load_cookies(self):\n        try:\n            with open(self.cookies_file, 'r') as file:\n                cookies_data = json.load(file)\n                return cookies_data\n        except FileNotFoundError:\n            return {}",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 503,
+                "end": 512
+            },
+            "code3": {
+                "start": 194,
+                "end": 211
+            }
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 127,
+                "end": 129
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 127,
+                "end": 142
+            },
+            "description": "Target: json.load(file)"
+        },
+        {
+            "name": "DEL-expression/dictionary",
+            "code1": {
+                "start": 127,
+                "end": 129
+            },
+            "code2": {
+                "start": 127,
+                "end": 129
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/for_statement",
+            "code1": {
+                "start": 146,
+                "end": 451
+            },
+            "code2": {
+                "start": 146,
+                "end": 451
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/as_pattern",
+            "code1": {
+                "start": 503,
+                "end": 533
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

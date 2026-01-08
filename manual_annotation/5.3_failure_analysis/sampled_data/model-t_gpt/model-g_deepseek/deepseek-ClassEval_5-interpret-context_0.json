@@ -1,0 +1,178 @@
+{
+    "code1": "    def interpret(display):\n        if len(play_segs) == 0:\n            return\n        else:\n            play_list = []\n            play_segs = self.score\n            for play_seg in play_segs:\n                pos = 0\n                for ele in play_seg:\n                    if ele.isalpha():\n                        pos += 1\n                        continue\n                    break\n                play_chord = play_seg[0:pos]\n                play_value = play_seg[pos:]\n                play_list.append({'Chord': play_chord, 'Tune': play_value})\n                if display:\n                    print(f\"Chord: {play_chord}, Tune: {play_value}\")\n            return play_list",
+    "code2": "    def interpret(self, display):\n        if len(self.play_text) == 0:\n            return\n        else:\n            play_list = []\n            play_segs = self.play_text.split()\n            for play_seg in play_segs:\n                pos = 0\n                for ele in play_seg:\n                    if ele.isalpha():\n                        pos += 1\n                        continue\n                    break\n                play_chord = play_seg[0:pos]\n                play_value = play_seg[pos:]\n                play_list.append({'Chord': play_chord, 'Tune': play_value})\n                if display:\n                    print(self.display(play_chord, play_value))\n            return play_list",
+    "code3": "    def interpret(self, display=False):\n        if len(self.play_text) == 0:\n            return\n        else:\n            play_list = []\n            play_segs = self.play_text.split(\" \")\n            for play_seg in play_segs:\n                pos = 0\n                for ele in play_seg:\n                    if ele.isalpha():\n                        pos += 1\n                        continue\n                    break\n                play_chord = play_seg[0:pos]\n                play_value = play_seg[pos:]\n                play_list.append({'Chord': play_chord, 'Tune': play_value})\n                if display:\n                    self.display(play_chord, play_value)\n            return play_list",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 18,
+                "end": 25
+            },
+            "code2": {
+                "start": 18,
+                "end": 22
+            },
+            "code3": {
+                "start": 18,
+                "end": 22
+            }
+        },
+        {
+            "name": "INS-expression/default_parameter",
+            "code1": {
+                "start": 17,
+                "end": 26
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 24,
+                "end": 37
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 43,
+                "end": 52
+            },
+            "code2": {
+                "start": 49,
+                "end": 63
+            },
+            "code3": {
+                "start": 55,
+                "end": 69
+            },
+            "description": "Target: self.play_text"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 144,
+                "end": 154
+            },
+            "code2": {
+                "start": 155,
+                "end": 177
+            },
+            "code3": {
+                "start": 161,
+                "end": 186
+            },
+            "description": "Target: self.play_text.split(\" \")"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 598,
+                "end": 603
+            },
+            "code2": {
+                "start": 627,
+                "end": 639
+            },
+            "code3": {
+                "start": 630,
+                "end": 642
+            },
+            "description": "Target: self.display(play_chord, play_value)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 604,
+                "end": 646
+            },
+            "code2": {
+                "start": 640,
+                "end": 650
+            },
+            "code3": {
+                "start": 643,
+                "end": 653
+            },
+            "description": "Target: self.display(play_chord, play_value)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 604,
+                "end": 646
+            },
+            "code2": {
+                "start": 652,
+                "end": 662
+            },
+            "code3": {
+                "start": 655,
+                "end": 665
+            },
+            "description": "Target: self.display(play_chord, play_value)"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 43,
+                "end": 52
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 144,
+                "end": 154
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 598,
+                "end": 603
+            },
+            "code2": {
+                "start": 621,
+                "end": 626
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 604,
+                "end": 646
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

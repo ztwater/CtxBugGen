@@ -1,0 +1,178 @@
+{
+    "code1": "    def text2int(textnum):\n        textnum = textnum.replace('-', ' ')\n        current = result = 0\n        curstring = \"\"\n        onnumber = False\n        for word in textnum.split():\n            if word in {\"and\"}:\n                scale, increment = (1, 0)\n                current = current * scale + increment\n                onnumber = True\n            else:\n                for ending, replacement in {\"ty\": \"t\", \"th\": \"th\", \"rd\": \"rd\", \"st\": \"st\", \"nd\": \"nd\"}.items():\n                    if word.endswith(ending):\n                        word = \"%s%s\" % (word[:-len(ending)], replacement)\n                if word not in {\"zero\": 0, \"one\": 1, \"two\": 2, \"three\": 3, \"four\": 4, \"five\": 5, \"six\": 6, \"seven\": 7, \"eight\": 8, \"nine\": 9, \"ten\": 10, \"eleven\": 11, \"twelve\": 12, \"thirteen\": 13, \"fourteen\": 14, \"fifteen\": 15, \"sixteen\": 16, \"seventeen\": 17, \"eighteen\": 18, \"nineteen\": 19, \"twenty\": 20, \"thirty\": 30, \"forty\": 40, \"fifty\": 50, \"sixty\": 60, \"seventy\": 70, \"eighty\": 80, \"ninety\": 90, \"hundred\": 100, \"thousand\": 1000, \"million\": 1000000, \"billion\": 1000000000}:\n                    if onnumber:\n                        curstring += repr(result + current) + \" \"\n                    curstring += word + \" \"\n                    result = current = 0\n                    onnumber = False\n                else:\n                    scale, increment = {\"zero\": (1, 0), \"one\": (1, 1), \"two\": (1, 2), \"three\": (1, 3), \"four\": (1, 4), \"five\": (1, 5), \"six\": (1, 6), \"seven\": (1, 7), \"eight\": (1, 8), \"nine\": (1, 9), \"ten\": (1, 10), \"eleven\": (1, 11), \"twelve\": (1, 12), \"thirteen\": (1, 13), \"fourteen\": (1, 14), \"fifteen\": (1, 15), \"sixteen\": (1, 16), \"seventeen\": (1, 17), \"eighteen\": (1, 18), \"nineteen\": (1, 19), \"twenty\": (1, 20), \"thirty\": (1, 30), \"forty\": (1, 40), \"fifty\": (1, 50), \"sixty\": (1, 60), \"seventy\": (1, 70), \"eighty\": (1, 80), \"ninety\": (1, 90), \"hundred\": (100, 0), \"thousand\": (1000, 0), \"million\": (1000000, 0), \"billion\": (1000000000, 0)}[word]\n                    current = current * scale + increment\n                    if scale > 100:\n                        result += current\n                        current = 0\n                    onnumber = True\n        if onnumber:\n            curstring += repr(result + current)\n        return curstring",
+    "code2": "    def text2int(self, textnum):\n        textnum = textnum.replace('-', ' ')\n        current = result = 0\n        curstring = \"\"\n        onnumber = False\n        for word in textnum.split():\n            if word in {\"and\"}:\n                scale, increment = self.numwords[word]\n                current = current * scale + increment\n                onnumber = True\n            else:\n                for ending, replacement in {\"ty\": \"t\", \"th\": \"th\", \"rd\": \"rd\", \"st\": \"st\", \"nd\": \"nd\"}.items():\n                    if word.endswith(ending):\n                        word = \"%s%s\" % (word[:-len(ending)], replacement)\n                if word not in self.numwords:\n                    if onnumber:\n                        curstring += repr(result + current) + \" \"\n                    curstring += word + \" \"\n                    result = current = 0\n                    onnumber = False\n                else:\n                    scale, increment = self.numwords[word]\n                    current = current * scale + increment\n                    if scale > 100:\n                        result += current\n                        current = 0\n                    onnumber = True\n        if onnumber:\n            curstring += repr(result + current)\n        return curstring",
+    "code3": "    def text2int(self, textnum):\n        textnum = textnum.replace('-', ' ')\n        current = result = 0\n        curstring = \"\"\n        onnumber = False\n        for word in textnum.split():\n            if word in self.ordinal_words:\n                scale, increment = (1, self.ordinal_words[word])\n                current = current * scale + increment\n                onnumber = True\n            else:\n                for ending, replacement in self.ordinal_endings:\n                    if word.endswith(ending):\n                        word = \"%s%s\" % (word[:-len(ending)], replacement)\n                if word not in self.numwords:\n                    if onnumber:\n                        curstring += repr(result + current) + \" \"\n                    curstring += word + \" \"\n                    result = current = 0\n                    onnumber = False\n                else:\n                    scale, increment = self.numwords[word]\n                    current = current * scale + increment\n                    if scale > 100:\n                        result += current\n                        current = 0\n                    onnumber = True\n        if onnumber:\n            curstring += repr(result + current)\n        return curstring",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 16,
+                "end": 25
+            },
+            "code2": {
+                "start": 17,
+                "end": 21
+            },
+            "code3": {
+                "start": 17,
+                "end": 21
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 208,
+                "end": 215
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 214,
+                "end": 232
+            },
+            "description": "Target: self.ordinal_words"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 446,
+                "end": 466
+            },
+            "description": "Target: self.ordinal_endings"
+        },
+        {
+            "name": "INS-expression/subscript",
+            "code1": {
+                "start": 256,
+                "end": 257
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 273,
+                "end": 297
+            },
+            "description": "Target: self.ordinal_words"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 627,
+                "end": 1074
+            },
+            "code2": {
+                "start": 646,
+                "end": 659
+            },
+            "code3": {
+                "start": 620,
+                "end": 633
+            },
+            "description": "Target: self.numwords"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 1358,
+                "end": 1965
+            },
+            "code2": {
+                "start": 943,
+                "end": 956
+            },
+            "code3": {
+                "start": 917,
+                "end": 930
+            },
+            "description": "Target: self.numwords"
+        },
+        {
+            "name": "DEL-expression/set",
+            "code1": {
+                "start": 208,
+                "end": 215
+            },
+            "code2": {
+                "start": 214,
+                "end": 221
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 256,
+                "end": 257
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 406,
+                "end": 473
+            },
+            "code2": {
+                "start": 425,
+                "end": 492
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/dictionary",
+            "code1": {
+                "start": 627,
+                "end": 1074
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/dictionary",
+            "code1": {
+                "start": 1358,
+                "end": 1965
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

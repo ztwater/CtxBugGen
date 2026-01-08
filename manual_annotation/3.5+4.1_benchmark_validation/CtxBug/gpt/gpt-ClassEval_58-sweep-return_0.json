@@ -1,0 +1,103 @@
+{
+    "code1": "    def sweep(self, x, y):\n        if (self.minesweeper_map[x][y] == 'X'):\n            return \"Game Over\"\n        else:\n            self.player_map[x][y] = self.minesweeper_map[x][y]\n            self.score += 1\n            if self.check_won(self.player_map) == True:\n                return \"You Won\"\n            return \"Continue\"",
+    "code2": "",
+    "code3": "    def sweep(self, x, y):\n        if (self.minesweeper_map[x][y] == 'X'):\n            return False\n        else:\n            self.player_map[x][y] = self.minesweeper_map[x][y]\n            self.score += 1\n            if self.check_won(self.player_map) == True:\n                return True\n            return self.player_map",
+    "ranges": [
+        {
+            "name": "INS-token/false",
+            "code1": {
+                "start": 94,
+                "end": 105
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 94,
+                "end": 99
+            },
+            "description": "Target: return False"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 319,
+                "end": 329
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 308,
+                "end": 323
+            },
+            "description": "Target: return self.player_map"
+        },
+        {
+            "name": "INS-token/true",
+            "code1": {
+                "start": 290,
+                "end": 299
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 284,
+                "end": 288
+            },
+            "description": "Target: return True"
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 94,
+                "end": 105
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 290,
+                "end": 299
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 319,
+                "end": 329
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Sweeps the given position.\n:param x: The x coordinate of the position, int.\n:param y: The y coordinate of the position, int.\n:return: True if the player has won the game, False otherwise,if the game still continues, return the player map, list."
+    ]
+}

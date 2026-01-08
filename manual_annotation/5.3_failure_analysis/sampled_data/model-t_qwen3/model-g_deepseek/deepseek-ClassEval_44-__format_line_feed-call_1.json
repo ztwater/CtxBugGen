@@ -1,0 +1,39 @@
+{
+    "code1": "    def __format_line_feed(text):\n        return re.sub(r'\\n+', '\\n', text)",
+    "code2": "    def __format_line_feed(self, text):\n        return re.sub(r'\\n+', '\\n', text)",
+    "code3": "    def __format_line_feed(text):\n        return re.sub(re.compile(r'\\n+'), '\\n', text)",
+    "ranges": [
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 56,
+                "end": 62
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 56,
+                "end": 74
+            },
+            "description": "Target: re.compile(r'\\n+')"
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 56,
+                "end": 62
+            },
+            "code2": {
+                "start": 62,
+                "end": 68
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,41 @@
+{
+    "code1": "    def extract_email(text):\n        text = text\n        pattern = self.generate_email_pattern()\n        return self.findall(pattern, text)",
+    "code2": "",
+    "code3": "    def extract_email(self, text):\n        pattern = self.generate_email_pattern()\n        return self.findall(pattern, text)",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 21,
+                "end": 27
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 22,
+                "end": 26
+            },
+            "description": "Target: (self, text)"
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 37,
+                "end": 48
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Extract all email addresses from the text\n:param text: string, input text\n:return: list of string, All extracted email addresses"
+    ]
+}

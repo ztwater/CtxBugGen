@@ -1,0 +1,26 @@
+{
+    "code1": "    def remove_stop_words(string_list, stop_word_list):\n        answer = []\n        for string in string_list:\n            string_split = string.split()\n            for word in string_split:\n                if word in stop_word_list:\n                    string_split.remove(word)\n            answer.append(string_split)\n        return answer",
+    "code2": "",
+    "code3": "    def remove_stop_words(self, string_list, stop_word_list):\n        answer = []\n        for string in string_list:\n            string_split = string.split()\n            for word in string_split:\n                if word in stop_word_list:\n                    string_split.remove(word)\n            answer.append(string_split)\n        return answer",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 25,
+                "end": 54
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 26,
+                "end": 30
+            },
+            "description": "Target: (self, string_list, stop_word_list)"
+        }
+    ],
+    "remains": [
+        "Remove all the stop words from the list of strings.\n:param string_list: a list of strings\n:param stop_word_list: a list of stop words\n:return: a list of words without stop words"
+    ]
+}

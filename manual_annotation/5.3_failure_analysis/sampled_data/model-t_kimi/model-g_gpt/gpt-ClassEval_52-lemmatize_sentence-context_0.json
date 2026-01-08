@@ -1,0 +1,208 @@
+{
+    "code1": "    def lemmatize_sentence(sentence):\n        lemmatized_words = []\n        sentence = ''.join(char for char in sentence if char.isalnum() or char.isspace())\n        words = word_tokenize(sentence)\n        tagged_words = pos_tag(words)\n        lemmatizer = WordNetLemmatizer()\n        for word, tag in tagged_words:\n            if tag.startswith('V'):\n                lemmatized_word = lemmatizer.lemmatize(word, pos='v')\n            elif tag.startswith('J'):\n                lemmatized_word = lemmatizer.lemmatize(word, pos='a')\n            elif tag.startswith('R'):\n                lemmatized_word = lemmatizer.lemmatize(word, pos='r')\n            else:\n                lemmatized_word = lemmatizer.lemmatize(word, pos='n')\n            lemmatized_words.append(lemmatized_word)\n        return lemmatized_words",
+    "code2": "    def lemmatize_sentence(self, sentence):\n        lemmatized_words = []\n        sentence = self.remove_punctuation(sentence)\n        words = word_tokenize(sentence)\n        tagged_words = pos_tag(words)\n        for word, tag in tagged_words:\n            if tag.startswith('V'):\n                lemmatized_word = self.lemmatizer.lemmatize(word, pos='v')\n            elif tag.startswith('J'):\n                lemmatized_word = self.lemmatizer.lemmatize(word, pos='a')\n            elif tag.startswith('R'):\n                lemmatized_word = self.lemmatizer.lemmatize(word, pos='r')\n            else:\n                lemmatized_word = self.lemmatizer.lemmatize(word, pos='n')\n            lemmatized_words.append(lemmatized_word)\n        return lemmatized_words",
+    "code3": "    def lemmatize_sentence(self, sentence):\n        lemmatized_words = []\n        sentence = self.remove_punctuation(sentence)\n        words = word_tokenize(sentence)\n        tagged_words = pos_tag(words)\n        for word, tag in tagged_words:\n            if tag.startswith('V'):\n                lemmatized_word = self.lemmatizer.lemmatize(word, pos='v')\n            elif tag.startswith('J'):\n                lemmatized_word = self.lemmatizer.lemmatize(word, pos='a')\n            elif tag.startswith('R'):\n                lemmatized_word = self.lemmatizer.lemmatize(word, pos='r')\n            else:\n                lemmatized_word = self.lemmatizer.lemmatize(word)\n            lemmatized_words.append(lemmatized_word)\n        return lemmatized_words",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 26,
+                "end": 36
+            },
+            "code2": {
+                "start": 27,
+                "end": 31
+            },
+            "code3": {
+                "start": 27,
+                "end": 31
+            }
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 82,
+                "end": 126
+            },
+            "code3": {
+                "start": 82,
+                "end": 126
+            },
+            "description": "Target: self.remove_punctuation(sentence)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 386,
+                "end": 396
+            },
+            "code2": {
+                "start": 314,
+                "end": 329
+            },
+            "code3": {
+                "start": 314,
+                "end": 329
+            },
+            "description": "Target: self.lemmatizer.lemmatize(word, pos='v')"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 494,
+                "end": 504
+            },
+            "code2": {
+                "start": 427,
+                "end": 442
+            },
+            "code3": {
+                "start": 427,
+                "end": 442
+            },
+            "description": "Target: self.lemmatizer.lemmatize(word, pos='a')"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 602,
+                "end": 612
+            },
+            "code2": {
+                "start": 540,
+                "end": 555
+            },
+            "code3": {
+                "start": 540,
+                "end": 555
+            },
+            "description": "Target: self.lemmatizer.lemmatize(word, pos='r')"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 690,
+                "end": 700
+            },
+            "code2": {
+                "start": 633,
+                "end": 648
+            },
+            "code3": {
+                "start": 633,
+                "end": 648
+            },
+            "description": "Target: self.lemmatizer.lemmatize(word)"
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 76,
+                "end": 157
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 244,
+                "end": 276
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 386,
+                "end": 396
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 494,
+                "end": 504
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 602,
+                "end": 612
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 690,
+                "end": 700
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/keyword_argument",
+            "code1": {
+                "start": 717,
+                "end": 724
+            },
+            "code2": {
+                "start": 665,
+                "end": 672
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,134 @@
+{
+    "code1": "    def rotate_image(degrees):\n        if image is not None:\n            image = pygame.transform.rotate(image, degrees)",
+    "code2": "",
+    "code3": "    def rotate_image(self, degrees):\n        if self.image:\n            self.image = self.image.rotate(degrees)",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 20,
+                "end": 29
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 21,
+                "end": 25
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 48,
+                "end": 58
+            },
+            "description": "Target: self.image"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 73,
+                "end": 78
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 72,
+                "end": 82
+            },
+            "description": "Target: self.image"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 81,
+                "end": 87
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 85,
+                "end": 89
+            },
+            "description": "Target: self.image.rotate(degrees)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 88,
+                "end": 97
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 90,
+                "end": 95
+            },
+            "description": "Target: self.image.rotate(degrees)"
+        },
+        {
+            "name": "DEL-expression/comparison_operator",
+            "code1": {
+                "start": 42,
+                "end": 59
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 73,
+                "end": 78
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 105,
+                "end": 110
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "rotate image if image has opened\n:param degrees: float, the degrees that the image will be rotated"
+    ]
+}

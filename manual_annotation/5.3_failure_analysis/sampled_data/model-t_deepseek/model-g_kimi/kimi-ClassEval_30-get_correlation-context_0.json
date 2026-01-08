@@ -1,0 +1,145 @@
+{
+    "code1": "    def get_correlation():\n        return np.corrcoef(data, rowvar)[0, 1]",
+    "code2": "    def get_correlation(self, rowvar):\n        return np.corrcoef(self.data, np.array(rowvar))[0, 1]",
+    "code3": "    def get_correlation(self):\n        return np.corrcoef(self.data, rowvar=False)",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 23,
+                "end": 25
+            },
+            "code2": {
+                "start": 24,
+                "end": 28
+            },
+            "code3": {
+                "start": 24,
+                "end": 28
+            }
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 42,
+                "end": 67
+            },
+            "code2": {
+                "start": 54,
+                "end": 94
+            },
+            "code3": {
+                "start": 46,
+                "end": 82
+            },
+            "description": "Target: self.data"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 54,
+                "end": 58
+            },
+            "code2": {
+                "start": 66,
+                "end": 75
+            },
+            "code3": {
+                "start": 58,
+                "end": 67
+            },
+            "description": "Target: self.data"
+        },
+        {
+            "name": "INS-expression/keyword_argument",
+            "code1": {
+                "start": 54,
+                "end": 58
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 69,
+                "end": 81
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 54,
+                "end": 58
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 60,
+                "end": 66
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 68,
+                "end": 69
+            },
+            "code2": {
+                "start": 95,
+                "end": 96
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 71,
+                "end": 72
+            },
+            "code2": {
+                "start": 98,
+                "end": 99
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/subscript",
+            "code1": {
+                "start": 42,
+                "end": 73
+            },
+            "code2": {
+                "start": 54,
+                "end": 100
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

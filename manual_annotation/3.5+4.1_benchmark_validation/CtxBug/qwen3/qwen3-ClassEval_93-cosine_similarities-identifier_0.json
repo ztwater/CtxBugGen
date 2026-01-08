@@ -1,0 +1,41 @@
+{
+    "code1": "    def cosine_similarities(vector_1, vectors_all):\n        norm = np.linalg.norm(vector_1)\n        all_norms = np.linalg.norm(vectors_all, axis=1)\n        dot_products = dot(vector_1, vectors_all.T)\n        similarities = dot_products / (norm * all_norms)\n        return similarities",
+    "code2": "",
+    "code3": "    def cosine_similarities(vector_1, vectors_all):\n        norm = np.linalg.norm(vector_1)\n        all_norms = np.linalg.norm(vectors_all, axis=1)\n        dot_products = dot(vectors_all, vector_1)\n        similarities = dot_products / (norm * all_norms)\n        return similarities",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 185,
+                "end": 198
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 175,
+                "end": 186
+            },
+            "description": "Target: vectors_all"
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 185,
+                "end": 198
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Compute cosine similarities between one vector and a set of other vectors.\n:param vector_1: numpy.ndarray, Vector from which similarities are to be computed, expected shape (dim,).\n:param vectors_all: list of numpy.ndarray, For each row in vectors_all, distance from vector_1 is computed, expected shape (num_vectors, dim).\n:return: numpy.ndarray, Contains cosine distance between `vector_1` and each row in `vectors_all`, shape (num_vectors,)."
+    ]
+}

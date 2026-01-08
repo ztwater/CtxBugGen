@@ -1,0 +1,40 @@
+{
+    "code1": "    def update(self, data, condition):\n        set_clause = \", \".join([f\"{key} = {value}\" for key, value in data.items()])\n        sql = f\"UPDATE {self.table_name} SET {set_clause} WHERE {condition}\"\n        return sql + \";\"",
+    "code2": "    def update(self, data, condition):\n        set_clause = \", \".join([f\"{key} = {value}\" for key, value in data.items()])\n        sql = f\"UPDATE {self.table_name} SET {set_clause} WHERE {condition}\"\n        return sql + \";\"",
+    "code3": "    def update(self, data, condition):\n        set_clause = \", \".join([f\"{field} = '{value}'\" for field, value in data.items()])\n        sql = f\"UPDATE {self.table_name} SET {set_clause} WHERE {condition}\"\n        return sql + \";\"",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 71,
+                "end": 89
+            },
+            "code2": {
+                "start": 71,
+                "end": 89
+            },
+            "code3": {
+                "start": 71,
+                "end": 93
+            },
+            "description": "Target: \", \".join([f\"{field} = '{value}'\" for field, value in data.items()])"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 94,
+                "end": 97
+            },
+            "code2": {
+                "start": 94,
+                "end": 97
+            },
+            "code3": {
+                "start": 98,
+                "end": 103
+            },
+            "description": "Target: \", \".join([f\"{field} = '{value}'\" for field, value in data.items()])"
+        }
+    ],
+    "remains": []
+}

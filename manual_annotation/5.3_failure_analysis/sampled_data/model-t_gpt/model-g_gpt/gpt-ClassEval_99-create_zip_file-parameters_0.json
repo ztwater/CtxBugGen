@@ -1,0 +1,24 @@
+{
+    "code1": "    def create_zip_file(files, output_file_name):\n        try:\n            with zipfile.ZipFile(output_file_name, 'w') as zip_file:\n                for file in files:\n                    zip_file.write(file)\n            return True\n        except:\n            return False",
+    "code2": "    def create_zip_file(self, files, output_file_name):\n        try:\n            with zipfile.ZipFile(output_file_name, 'w') as zip_file:\n                for file in files:\n                    zip_file.write(file)\n            return True\n        except:\n            return False",
+    "code3": "    def create_zip_file(self, files, output_file_name):\n        try:\n            with zipfile.ZipFile(output_file_name, 'w') as zip_file:\n                for file in files:\n                    zip_file.write(file)\n            return True\n        except:\n            return False",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 23,
+                "end": 48
+            },
+            "code2": {
+                "start": 24,
+                "end": 28
+            },
+            "code3": {
+                "start": 24,
+                "end": 28
+            },
+            "description": "Target: (self, files, output_file_name)"
+        }
+    ],
+    "remains": []
+}

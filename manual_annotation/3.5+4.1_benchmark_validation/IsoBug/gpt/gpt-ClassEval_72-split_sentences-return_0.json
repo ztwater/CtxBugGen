@@ -1,0 +1,26 @@
+{
+    "code1": "    def split_sentences(self, text):\n        pattern = self.generate_split_sentences_pattern()\n        return self.findall(pattern, text)",
+    "code2": "",
+    "code3": "    def split_sentences(self, text):\n        pattern = self.generate_split_sentences_pattern()\n        return self.split(pattern, text)",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 115,
+                "end": 122
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 115,
+                "end": 120
+            },
+            "description": "Target: return self.split(pattern, text)"
+        }
+    ],
+    "remains": [
+        "Split the text into a list of sentences without Punctuation except the last sentence\n:param text: Text to be split\n:return: Split Text List"
+    ]
+}

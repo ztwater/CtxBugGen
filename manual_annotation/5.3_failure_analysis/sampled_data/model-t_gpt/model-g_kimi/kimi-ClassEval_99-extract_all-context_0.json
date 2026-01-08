@@ -1,0 +1,54 @@
+{
+    "code1": "    def extract_all(output_path):\n        try:\n            with zipfile.ZipFile(output_path, 'r') as zip_file:\n                zip_file.extractall(output_path)\n            return True\n        except:\n            return False",
+    "code2": "    def extract_all(self, output_path):\n        try:\n            with zipfile.ZipFile(self.file_name, 'r') as zip_file:\n                zip_file.extractall(output_path)\n            return True\n        except:\n            return False",
+    "code3": "    def extract_all(self, output_path):\n        try:\n            with zipfile.ZipFile(self.file_name, 'r') as zip_file:\n                zip_file.extractall(output_path)\n            return True\n        except:\n            return False",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 19,
+                "end": 32
+            },
+            "code2": {
+                "start": 20,
+                "end": 24
+            },
+            "code3": {
+                "start": 20,
+                "end": 24
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 80,
+                "end": 91
+            },
+            "code2": {
+                "start": 86,
+                "end": 100
+            },
+            "code3": {
+                "start": 86,
+                "end": 100
+            },
+            "description": "Target: self.file_name"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 80,
+                "end": 91
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

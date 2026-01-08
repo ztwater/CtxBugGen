@@ -1,0 +1,39 @@
+{
+    "code1": "    def process_csv_data(self, N, save_file_name):\n        title, data = self.read_csv(save_file_name)\n        column_data = [row[N] for row in data]\n        column_data = [row.upper() for row in column_data]\n        new_data = [title, column_data]\n        return new_data",
+    "code2": "    def process_csv_data(self, N, save_file_name):\n        try:\n            title, data = self.read_csv(save_file_name)\n            column_data = [row[N].upper() for row in data]\n            new_title = [title[N]]\n            new_data = [[item] for item in column_data]\n            processed_data = [new_title] + new_data\n            new_file_name = save_file_name.rsplit('.', 1)\n            new_file_name = f\"{new_file_name[0]}_process.{new_file_name[1]}\" if len(new_file_name) > 1 else f\"{save_file_name}_process\"\n            return self.write_csv(processed_data, new_file_name)\n        except:\n            return 0",
+    "code3": "    def process_csv_data(self, N, save_file_name):\n        title, data = self.read_csv(save_file_name)\n        column_data = [row[N] for row in data]\n        column_data = [row.upper() for row in column_data]\n        new_data = [title, column_data]\n        return self.write_csv(new_data, save_file_name.split('.')[0] + '_process.csv')",
+    "ranges": [
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 264,
+                "end": 272
+            },
+            "code2": {
+                "start": 535,
+                "end": 580
+            },
+            "code3": {
+                "start": 264,
+                "end": 335
+            },
+            "description": "Target: return self.write_csv(new_data, save_file_name.split('.')[0] + '_process.csv')"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 264,
+                "end": 272
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

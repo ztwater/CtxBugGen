@@ -1,0 +1,72 @@
+{
+    "code1": "    def calculate_sphere_area(self):\n        return 4 * 3.141592653589793 * self ** 2",
+    "code2": "",
+    "code3": "    def calculate_sphere_area(self):\n        return 4 * math.pi * self.radius ** 2",
+    "ranges": [
+        {
+            "name": "INS-expression/binary_operator",
+            "code1": {
+                "start": 52,
+                "end": 73
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 52,
+                "end": 63
+            },
+            "description": "Target: return 4 * math.pi * self.radius ** 2"
+        },
+        {
+            "name": "INS-expression/binary_operator",
+            "code1": {
+                "start": 52,
+                "end": 73
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 66,
+                "end": 82
+            },
+            "description": "Target: return 4 * math.pi * self.radius ** 2"
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 52,
+                "end": 73
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 76,
+                "end": 85
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "calculate the area of sphere based on self.radius\n:return: area of sphere, float"
+    ]
+}

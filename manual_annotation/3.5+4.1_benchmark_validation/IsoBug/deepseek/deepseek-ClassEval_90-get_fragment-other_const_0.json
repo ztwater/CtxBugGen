@@ -1,0 +1,41 @@
+{
+    "code1": "    def get_fragment(self):\n        fragment_start = self.url.find(\"#\")\n        if fragment_start != -1:\n            return self.url[fragment_start + 1:]\n        return self.url",
+    "code2": "",
+    "code3": "    def get_fragment(self):\n        fragment_start = self.url.find(\"#\")\n        if fragment_start != -1:\n            return self.url[fragment_start + 1:]\n        return None",
+    "ranges": [
+        {
+            "name": "INS-token/none",
+            "code1": {
+                "start": 169,
+                "end": 177
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 169,
+                "end": 173
+            },
+            "description": "Target: None"
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 169,
+                "end": 177
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Get the fragment after '#' in the URL\n:return: string, If successful, return the fragment after '#' of the URL"
+    ]
+}

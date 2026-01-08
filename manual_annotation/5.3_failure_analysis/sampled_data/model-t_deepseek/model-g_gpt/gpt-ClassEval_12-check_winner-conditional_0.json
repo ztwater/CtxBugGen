@@ -1,0 +1,55 @@
+{
+    "code1": "    def check_winner(self, player_hand, dealer_hand):\n        player_value = self.calculate_hand_value(player_hand)\n        dealer_value = self.calculate_hand_value(dealer_hand)\n        if player_value <= 21 and dealer_value <= 21:\n            if player_value >= dealer_value:\n                return 'Player wins'\n            else:\n                return 'Dealer wins'\n        elif player_value > 21:\n            return 'Dealer wins'\n        elif dealer_value > 21:\n            return 'Player wins'\n        else:\n            if player_value <= dealer_value:\n                return 'Dealer wins'\n            else:\n                return 'Player wins'",
+    "code2": "    def check_winner(self, player_hand, dealer_hand):\n        player_value = self.calculate_hand_value(player_hand)\n        dealer_value = self.calculate_hand_value(dealer_hand)\n        if player_value <= 21 and dealer_value <= 21:\n            if player_value >= dealer_value:\n                return 'Player wins'\n            else:\n                return 'Dealer wins'\n        elif player_value > 21:\n            return 'Dealer wins'\n        elif dealer_value > 21:\n            return 'Player wins'\n        else:\n            if player_value <= dealer_value:\n                return 'Dealer wins'\n            else:\n                return 'Player wins'",
+    "code3": "    def check_winner(self, player_hand, dealer_hand):\n        player_value = self.calculate_hand_value(player_hand)\n        dealer_value = self.calculate_hand_value(dealer_hand)\n        if player_value > 21 and dealer_value > 21:\n            if player_value <= dealer_value:\n                return 'Player wins'\n            else:\n                return 'Dealer wins'\n        elif player_value > 21:\n            return 'Dealer wins'\n        elif dealer_value > 21:\n            return 'Player wins'\n        else:\n            if player_value <= dealer_value:\n                return 'Dealer wins'\n            else:\n                return 'Player wins'",
+    "ranges": [
+        {
+            "name": "UPD-token/comparison_operator_literal",
+            "code1": {
+                "start": 202,
+                "end": 204
+            },
+            "code2": {
+                "start": 202,
+                "end": 204
+            },
+            "code3": {
+                "start": 202,
+                "end": 203
+            },
+            "description": "Target: player_value > 21 and dealer_value > 21"
+        },
+        {
+            "name": "UPD-token/comparison_operator_literal",
+            "code1": {
+                "start": 225,
+                "end": 227
+            },
+            "code2": {
+                "start": 225,
+                "end": 227
+            },
+            "code3": {
+                "start": 224,
+                "end": 225
+            },
+            "description": "Target: player_value > 21 and dealer_value > 21"
+        },
+        {
+            "name": "UPD-token/comparison_operator_literal",
+            "code1": {
+                "start": 260,
+                "end": 262
+            },
+            "code2": {
+                "start": 260,
+                "end": 262
+            },
+            "code3": {
+                "start": 258,
+                "end": 260
+            }
+        }
+    ],
+    "remains": []
+}

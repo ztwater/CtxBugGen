@@ -1,0 +1,87 @@
+{
+    "code1": "    def stop():\n        if current_song is not None:\n            current_song = None\n            return True\n        else:\n            return False",
+    "code2": "",
+    "code3": "    def stop(self):\n        if self.current_song:\n            self.current_song = None\n            return True\n        else:\n            return False",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 12,
+                "end": 14
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 13,
+                "end": 17
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 31,
+                "end": 48
+            },
+            "description": "Target: self.current_song"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 65,
+                "end": 77
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 62,
+                "end": 79
+            },
+            "description": "Target: self.current_song"
+        },
+        {
+            "name": "DEL-expression/comparison_operator",
+            "code1": {
+                "start": 27,
+                "end": 51
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 65,
+                "end": 77
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Stops the current song in the playlist.\n:return: True if the current song was stopped, False if there was no current song."
+    ]
+}

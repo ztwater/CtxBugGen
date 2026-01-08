@@ -1,0 +1,87 @@
+{
+    "code1": "    def send_to(self, recv, content, size):\n        if not recv.is_full_with_one_more_email(size):\n            timestamp = datetime.now().strftime(\"%Y-%m-%d %H:%M:%S\")\n            email = {\"content\": content, \"size\": size, \"timestamp\": timestamp, \"sender\": self}\n            recv.inbox.append(email)\n            return True\n        else:\n            self.clear_inbox(size)\n            return False",
+    "code2": "    def send_to(self, recv, content, size):\n        if not recv.is_full_with_one_more_email(size):\n            timestamp = datetime.now().strftime(\"%Y-%m-%d %H:%M:%S\")\n            email = {\"content\": content, \"size\": size, \"timestamp\": timestamp, \"sender\": self.addr, \"state\": \"unread\"}\n            recv.attr_2.append(email)\n            return True\n        else:\n            recv.clear_inbox(size)\n            return False",
+    "code3": "    def send_to(self, recv, content, size):\n        if not recv.is_full_with_one_more_email(size):\n            timestamp = datetime.now().strftime(\"%Y-%m-%d %H:%M:%S\")\n            email = {\n                \"sender\": self.addr,\n                \"receiver\": recv.addr,\n                \"content\": content,\n                \"size\": size,\n                \"time\": timestamp,\n                \"state\": \"unread\"\n            }\n            recv.inbox.append(email)\n            return True\n        else:\n            self.clear_inbox(size)\n            return False",
+    "ranges": [
+        {
+            "name": "INS-expression/pair",
+            "code1": {
+                "start": 247,
+                "end": 261
+            },
+            "code2": {
+                "start": 247,
+                "end": 266
+            },
+            "code3": {
+                "start": 206,
+                "end": 225
+            },
+            "description": "Target: {\n                \"sender\": self.addr,\n                \"receiver\": recv.addr,\n                \"content\": content,\n                \"size\": size,\n                \"time\": timestamp,\n                \"state\": \"unread\"\n            }"
+        },
+        {
+            "name": "INS-expression/pair",
+            "code1": {
+                "start": 247,
+                "end": 261
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 243,
+                "end": 264
+            },
+            "description": "Target: {\n                \"sender\": self.addr,\n                \"receiver\": recv.addr,\n                \"content\": content,\n                \"size\": size,\n                \"time\": timestamp,\n                \"state\": \"unread\"\n            }"
+        },
+        {
+            "name": "INS-expression/pair",
+            "code1": {
+                "start": 247,
+                "end": 261
+            },
+            "code2": {
+                "start": 268,
+                "end": 285
+            },
+            "code3": {
+                "start": 383,
+                "end": 400
+            },
+            "description": "Target: {\n                \"sender\": self.addr,\n                \"receiver\": recv.addr,\n                \"content\": content,\n                \"size\": size,\n                \"time\": timestamp,\n                \"state\": \"unread\"\n            }"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 223,
+                "end": 234
+            },
+            "code2": {
+                "start": 223,
+                "end": 234
+            },
+            "code3": {
+                "start": 348,
+                "end": 354
+            },
+            "description": "Target: {\n                \"sender\": self.addr,\n                \"receiver\": recv.addr,\n                \"content\": content,\n                \"size\": size,\n                \"time\": timestamp,\n                \"state\": \"unread\"\n            }"
+        },
+        {
+            "name": "DEL-expression/pair",
+            "code1": {
+                "start": 247,
+                "end": 261
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

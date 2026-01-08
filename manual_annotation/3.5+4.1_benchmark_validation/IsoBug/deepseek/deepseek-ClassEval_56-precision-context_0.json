@@ -1,0 +1,31 @@
+{
+    "code1": "    def precision(self, predicted_labels, true_labels):\n        self.update(predicted_labels, true_labels)\n        if self.true_positives + self.false_negatives == 0:\n            return 0.0\n        return self.true_positives / (self.true_positives + self.false_positives)",
+    "code2": "",
+    "code3": "    def precision(self, predicted_labels, true_labels):\n        self.update(predicted_labels, true_labels)\n        if self.true_positives + self.false_positives == 0:\n            return 0.0\n        return self.true_positives / (self.true_positives + self.false_positives)",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 145,
+                "end": 160
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 145,
+                "end": 160
+            },
+            "description": "Target: self.false_positives"
+        }
+    ],
+    "remains": [
+        "Calculate precision\n:param predicted_labels: list, predicted results\n:param true_labels: list, true labels\n:return: float",
+        "call [64,106] (self.update(predicted_labels, true_labels))",
+        "attribute [118,137] (self.true_positives)",
+        "attribute [205,224] (self.true_positives)",
+        "attribute [228,247] (self.true_positives)",
+        "attribute [250,270] (self.false_positives)"
+    ]
+}

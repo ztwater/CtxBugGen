@@ -1,0 +1,41 @@
+{
+    "code1": "    def add_student(self, name, grade, major):\n        self.students[name] = {'name': name, 'grade': grade + 1, 'major': major, 'courses': {}}",
+    "code2": "",
+    "code3": "    def add_student(self, name, grade, major):\n        self.students[name] = {'name': name, 'grade': grade, 'major': major, 'courses': {}}",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 92,
+                "end": 99
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 101,
+                "end": 106
+            },
+            "description": "Target: {'name': name, 'grade': grade, 'major': major, 'courses': {}}"
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 101,
+                "end": 110
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Add a new student into self.students dict\n:param name: str, student name\n:param grade: int, student grade\n:param major: str, student major"
+    ]
+}

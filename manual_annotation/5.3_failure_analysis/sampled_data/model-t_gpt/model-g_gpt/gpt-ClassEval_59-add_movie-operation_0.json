@@ -1,0 +1,133 @@
+{
+    "code1": "    def add_movie(self, name, price, start_time, end_time, n):\n        movie = {\"name\": name, \"price\": price, \"genre\": start_time, \"rating\": end_time, \"seats\": [[None for _ in range(n)] for _ in range(n)]}\n        self.movies.append(movie)",
+    "code2": "    def add_movie(self, name, price, start_time, end_time, n):\n        movie = {\n            \"name\": name,\n            \"price\": price,\n            \"genre\": start_time,\n            \"rating\": end_time,\n            \"seats\": [[None for _ in range(n)] for _ in range(n)]\n        }\n        self.movies.append(movie)",
+    "code3": "    def add_movie(self, name, price, start_time, end_time, n):\n        movie = {\n            'name': name,\n            'price': price,\n            'start_time': datetime.strptime(start_time, '%H:%M'),\n            'end_time': datetime.strptime(end_time, '%H:%M'),\n            'seats': np.zeros((n, n))\n        }\n        self.movies.append(movie)",
+    "ranges": [
+        {
+            "name": "INS-expression/pair",
+            "code1": {
+                "start": 110,
+                "end": 129
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 147,
+                "end": 199
+            },
+            "description": "Target: {\n            'name': name,\n            'price': price,\n            'start_time': datetime.strptime(start_time, '%H:%M'),\n            'end_time': datetime.strptime(end_time, '%H:%M'),\n            'seats': np.zeros((n, n))\n        }"
+        },
+        {
+            "name": "INS-expression/pair",
+            "code1": {
+                "start": 110,
+                "end": 129
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 213,
+                "end": 261
+            },
+            "description": "Target: {\n            'name': name,\n            'price': price,\n            'start_time': datetime.strptime(start_time, '%H:%M'),\n            'end_time': datetime.strptime(end_time, '%H:%M'),\n            'seats': np.zeros((n, n))\n        }"
+        },
+        {
+            "name": "INS-expression/pair",
+            "code1": {
+                "start": 110,
+                "end": 129
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 275,
+                "end": 300
+            },
+            "description": "Target: {\n            'name': name,\n            'price': price,\n            'start_time': datetime.strptime(start_time, '%H:%M'),\n            'end_time': datetime.strptime(end_time, '%H:%M'),\n            'seats': np.zeros((n, n))\n        }"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 80,
+                "end": 86
+            },
+            "code2": {
+                "start": 93,
+                "end": 99
+            },
+            "code3": {
+                "start": 93,
+                "end": 99
+            },
+            "description": "Target: {\n            'name': name,\n            'price': price,\n            'start_time': datetime.strptime(start_time, '%H:%M'),\n            'end_time': datetime.strptime(end_time, '%H:%M'),\n            'seats': np.zeros((n, n))\n        }"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 94,
+                "end": 101
+            },
+            "code2": {
+                "start": 119,
+                "end": 126
+            },
+            "code3": {
+                "start": 119,
+                "end": 126
+            },
+            "description": "Target: {\n            'name': name,\n            'price': price,\n            'start_time': datetime.strptime(start_time, '%H:%M'),\n            'end_time': datetime.strptime(end_time, '%H:%M'),\n            'seats': np.zeros((n, n))\n        }"
+        },
+        {
+            "name": "DEL-expression/pair",
+            "code1": {
+                "start": 110,
+                "end": 129
+            },
+            "code2": {
+                "start": 147,
+                "end": 166
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/pair",
+            "code1": {
+                "start": 131,
+                "end": 149
+            },
+            "code2": {
+                "start": 180,
+                "end": 198
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/pair",
+            "code1": {
+                "start": 151,
+                "end": 204
+            },
+            "code2": {
+                "start": 212,
+                "end": 265
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

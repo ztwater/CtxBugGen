@@ -1,0 +1,41 @@
+{
+    "code1": "    def auto_check_conflict(self):\n        if self.current_temperature > self.target_temperature:\n            if self.mode == 'cool':\n                return False\n            else:\n                self.auto_set_mode()\n                return False\n        else:\n            if self.mode == 'heat':\n                return True\n            else:\n                self.auto_set_mode()\n                return False",
+    "code2": "",
+    "code3": "    def auto_check_conflict(self):\n        if self.current_temperature > self.target_temperature:\n            if self.mode == 'cool':\n                return True\n            else:\n                self.auto_set_mode()\n                return False\n        else:\n            if self.mode == 'heat':\n                return True\n            else:\n                self.auto_set_mode()\n                return False",
+    "ranges": [
+        {
+            "name": "INS-token/true",
+            "code1": {
+                "start": 157,
+                "end": 162
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 157,
+                "end": 161
+            },
+            "description": "Target: return True"
+        },
+        {
+            "name": "DEL-token/false",
+            "code1": {
+                "start": 157,
+                "end": 162
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Check if there is a conflict between the operating mode and the relationship between the current temperature and the target temperature.\nIf there is a conflict, the operating mode will be adjusted automatically.\n:return: True if mode isn't conflict with the relationship between the current temperature and the target temperature, or False otherwise."
+    ]
+}

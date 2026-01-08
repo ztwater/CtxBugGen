@@ -1,0 +1,27 @@
+{
+    "code1": "    def register_student(self, student):\n        if student in self.students_registration_classes:\n            return 0\n        else:\n            self.students.append(student)\n            return 1",
+    "code2": "",
+    "code3": "    def register_student(self, student):\n        if student in self.students:\n            return 0\n        else:\n            self.students.append(student)\n            return 1",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 68,
+                "end": 97
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 68,
+                "end": 76
+            },
+            "description": "Target: self.students"
+        }
+    ],
+    "remains": [
+        "register a student to the system, add the student to the students list, if the student is already registered, return 0, else return 1",
+        "call [125,154] (self.students.append(student))"
+    ]
+}

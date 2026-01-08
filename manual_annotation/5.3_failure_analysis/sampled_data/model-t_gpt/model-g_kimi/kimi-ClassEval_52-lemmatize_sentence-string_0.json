@@ -1,0 +1,56 @@
+{
+    "code1": "    def lemmatize_sentence(self, sentence):\n        lemmatized_words = []\n        sentence = self.remove_punctuation(sentence)\n        words = word_tokenize(sentence)\n        tagged_words = pos_tag(words)\n        for word, tag in tagged_words:\n            if tag.startswith('V'):\n                lemmatized_word = self.lemmatizer.lemmatize(word, pos='v')\n            elif tag.startswith('N'):\n                lemmatized_word = self.lemmatizer.lemmatize(word, pos='n')\n            elif tag.startswith('J'):\n                lemmatized_word = self.lemmatizer.lemmatize(word, pos='a')\n            else:\n                lemmatized_word = self.lemmatizer.lemmatize(word)\n            lemmatized_words.append(lemmatized_word)\n        return lemmatized_words",
+    "code2": "    def lemmatize_sentence(self, sentence):\n        lemmatized_words = []\n        sentence = self.remove_punctuation(sentence)\n        words = word_tokenize(sentence)\n        tagged_words = pos_tag(words)\n        for word, tag in tagged_words:\n            if tag.startswith('V'):\n                lemmatized_word = self.lemmatizer.lemmatize(word, pos='v')\n            elif tag.startswith('N'):\n                lemmatized_word = self.lemmatizer.lemmatize(word, pos='n')\n            elif tag.startswith('J'):\n                lemmatized_word = self.lemmatizer.lemmatize(word, pos='a')\n            else:\n                lemmatized_word = self.lemmatizer.lemmatize(word)\n            lemmatized_words.append(lemmatized_word)\n        return lemmatized_words",
+    "code3": "    def lemmatize_sentence(self, sentence):\n        lemmatized_words = []\n        sentence = self.remove_punctuation(sentence)\n        words = word_tokenize(sentence)\n        tagged_words = pos_tag(words)\n        for word, tag in tagged_words:\n            if tag.startswith('V'):\n                lemmatized_word = self.lemmatizer.lemmatize(word, pos='v')\n            elif tag.startswith('J'):\n                lemmatized_word = self.lemmatizer.lemmatize(word, pos='a')\n            elif tag.startswith('R'):\n                lemmatized_word = self.lemmatizer.lemmatize(word, pos='r')\n            else:\n                lemmatized_word = self.lemmatizer.lemmatize(word)\n            lemmatized_words.append(lemmatized_word)\n        return lemmatized_words",
+    "ranges": [
+        {
+            "name": "MOV-block/elif_clause",
+            "code1": {
+                "start": 367,
+                "end": 467
+            },
+            "code2": {
+                "start": 367,
+                "end": 467
+            },
+            "code3": {
+                "start": 480,
+                "end": 580
+            },
+            "description": "Target: 'r'"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 387,
+                "end": 390
+            },
+            "code2": {
+                "start": 387,
+                "end": 390
+            },
+            "code3": {
+                "start": 500,
+                "end": 503
+            },
+            "description": "Target: 'R'"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 463,
+                "end": 466
+            },
+            "code2": {
+                "start": 463,
+                "end": 466
+            },
+            "code3": {
+                "start": 576,
+                "end": 579
+            },
+            "description": "Target: 'r'"
+        }
+    ],
+    "remains": []
+}

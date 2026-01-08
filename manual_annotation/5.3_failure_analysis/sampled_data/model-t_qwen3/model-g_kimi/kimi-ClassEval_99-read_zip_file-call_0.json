@@ -1,0 +1,86 @@
+{
+    "code1": "    def read_zip_file(self):\n        try:\n            zip_file = open(self, 'rb')\n            return zip_file\n        except:\n            return None",
+    "code2": "    def read_zip_file(self):\n        try:\n            zip_file = open(self.file_name, 'rb')\n            return zip_file\n        except:\n            return None",
+    "code3": "    def read_zip_file(self):\n        try:\n            zip_file = zipfile.ZipFile(self.file_name, 'r')\n            return zip_file\n        except:\n            return None",
+    "ranges": [
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 65,
+                "end": 69
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 65,
+                "end": 80
+            },
+            "description": "Target: zipfile.ZipFile(self.file_name, 'r')"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 70,
+                "end": 74
+            },
+            "code2": {
+                "start": 70,
+                "end": 84
+            },
+            "code3": {
+                "start": 81,
+                "end": 95
+            },
+            "description": "Target: zipfile.ZipFile(self.file_name, 'r')"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 76,
+                "end": 80
+            },
+            "code2": {
+                "start": 86,
+                "end": 90
+            },
+            "code3": {
+                "start": 97,
+                "end": 100
+            },
+            "description": "Target: zipfile.ZipFile(self.file_name, 'r')"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 65,
+                "end": 69
+            },
+            "code2": {
+                "start": 65,
+                "end": 69
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 70,
+                "end": 74
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

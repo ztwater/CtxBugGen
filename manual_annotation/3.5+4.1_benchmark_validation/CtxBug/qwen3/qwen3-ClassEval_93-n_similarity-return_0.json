@@ -1,0 +1,56 @@
+{
+    "code1": "    def n_similarity(vector_list_1, vector_list_2):\n        if not (len(vector_list_1) and len(vector_list_2)):\n            raise ZeroDivisionError('At least one of the passed list is empty.')\n        <RETURN> np.mean([cosine_similarity(v0.reshape(1, -1), v1.reshape(1, -1))[0][0] for v0 in vector_list_1 for v1 in vector_list_2])",
+    "code2": "",
+    "code3": "    def n_similarity(vector_list_1, vector_list_2):\n        if not (len(vector_list_1) and len(vector_list_2)):\n            raise ZeroDivisionError('At least one of the passed list is empty.')\n        return dot(matutils.unitvec(array(vector_list_1).mean(axis=0)),\n                   matutils.unitvec(array(vector_list_2).mean(axis=0)))",
+    "ranges": [
+        {
+            "name": "INS-statement/return_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 201,
+                "end": 336
+            },
+            "description": "Target: return dot(matutils.unitvec(array(vector_list_1).mean(axis=0)),\n                   matutils.unitvec(array(vector_list_2).mean(axis=0)))"
+        },
+        {
+            "name": "DEL-token/ERROR",
+            "code1": {
+                "start": 201,
+                "end": 202
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 202,
+                "end": 330
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Compute cosine similarity between two sets of vectors.\n:param vector_list_1: list of numpy vector\n:param vector_list_2: list of numpy vector\n:return: numpy.ndarray, Similarities between vector_list_1 and vector_list_2."
+    ]
+}

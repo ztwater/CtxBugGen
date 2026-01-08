@@ -1,0 +1,164 @@
+{
+    "code1": "    def bad_character_heuristic():\n        positions = []\n        for i in range(len(text) - len(pattern) + 1):\n            mismatch_index = -1\n            for textLen in range(len(pattern)):\n                if text[i + textLen] != pattern[textLen]:\n                    mismatch_index = textLen\n                    break\n            if mismatch_index == -1:\n                positions.append(i)\n            else:\n                match_index = len(pattern) - 1\n                i = (mismatch_index - match_index)\n        return positions",
+    "code2": "",
+    "code3": "    def bad_character_heuristic(self):\n        positions = []\n        for i in range(self.textLen - self.patLen + 1):\n            mismatch_index = self.mismatch_in_text(i)\n            if mismatch_index == -1:\n                positions.append(i)\n            else:\n                match_index = self.match_in_pattern(self.text[mismatch_index])\n                i = (mismatch_index - match_index)\n        return positions",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 31,
+                "end": 33
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 32,
+                "end": 36
+            }
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 141,
+                "end": 143
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 147,
+                "end": 171
+            },
+            "description": "Target: self.mismatch_in_text(i)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 81,
+                "end": 90
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 85,
+                "end": 97
+            },
+            "description": "Target: self.textLen"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 81,
+                "end": 90
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 100,
+                "end": 111
+            },
+            "description": "Target: self.patLen"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 442,
+                "end": 458
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 293,
+                "end": 341
+            },
+            "description": "Target: self.text"
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 81,
+                "end": 90
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 93,
+                "end": 105
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/unary_operator",
+            "code1": {
+                "start": 141,
+                "end": 143
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/for_statement",
+            "code1": {
+                "start": 156,
+                "end": 320
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 442,
+                "end": 458
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Finds all occurrences of the pattern in the text.\n:return: A list of all positions of the pattern in the text, list."
+    ]
+}

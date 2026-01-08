@@ -1,0 +1,26 @@
+{
+    "code1": "    def match(pattern, text):\n        ans = re.match(pattern, text)\n        if ans:\n            return True\n        else:\n            return False",
+    "code2": "",
+    "code3": "    def match(self, pattern, text):\n        ans = re.match(pattern, text)\n        if ans:\n            return True\n        else:\n            return False",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 13,
+                "end": 28
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 14,
+                "end": 18
+            },
+            "description": "Target: (self, pattern, text)"
+        }
+    ],
+    "remains": [
+        "Check if the text matches the regular expression\n:param pattern: string, Regular expression pattern\n:param text: string, Text to match\n:return: True or False, representing whether the text matches the regular expression or not"
+    ]
+}

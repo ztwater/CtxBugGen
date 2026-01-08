@@ -1,0 +1,102 @@
+{
+    "code1": "    def vigenere_decipher(ciphertext):\n        decrypted_text = \"\"\n        key_index = 0\n        key = \"keyword\"\n        for char in ciphertext:\n            if char.isalpha():\n                shift = ord(key[key_index % len(key)].lower()) - ord('a')\n                decrypted_char = chr((ord(char.lower()) - ord('a') - shift) % 26 + ord('a'))\n                decrypted_text += decrypted_char.upper() if char.isupper() else decrypted_char\n                key_index += 1\n            else:\n                decrypted_text += char\n        return decrypted_text",
+    "code2": "",
+    "code3": "    def vigenere_decipher(self, ciphertext):\n        decrypted_text = \"\"\n        key_index = 0\n        for char in ciphertext:\n            if char.isalpha():\n                shift = ord(self.key[key_index % len(self.key)].lower()) - ord('a')\n                decrypted_char = chr((ord(char.lower()) - ord('a') - shift) % 26 + ord('a'))\n                decrypted_text += decrypted_char.upper() if char.isupper() else decrypted_char\n                key_index += 1\n            else:\n                decrypted_text += char\n        return decrypted_text",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 25,
+                "end": 37
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 26,
+                "end": 30
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 204,
+                "end": 207
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 186,
+                "end": 194
+            },
+            "description": "Target: self.key[key_index % len(self.key)].lower()"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 224,
+                "end": 227
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 211,
+                "end": 219
+            },
+            "description": "Target: self.key[key_index % len(self.key)].lower()"
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 97,
+                "end": 112
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 204,
+                "end": 207
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 224,
+                "end": 227
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Deciphers the given ciphertext using the Vigenere cipher\n:param ciphertext: The ciphertext to decipher,str.\n:return: The deciphered plaintext,str."
+    ]
+}

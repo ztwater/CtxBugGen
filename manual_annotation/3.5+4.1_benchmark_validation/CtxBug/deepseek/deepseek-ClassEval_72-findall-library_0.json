@@ -1,0 +1,101 @@
+{
+    "code1": "    def findall(self, pattern, text):\n        result = []\n        len_pattern = len(pattern)\n        len_text = len(text)\n        for i in range(len_text - len_pattern + 1):\n            if text[i:i+len_pattern] == pattern:\n                result.append(text[i:i+len_pattern])\n        return result",
+    "code2": "",
+    "code3": "    def findall(self, pattern, text):\n        return re.findall(pattern, text)",
+    "ranges": [
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 291,
+                "end": 297
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 53,
+                "end": 78
+            },
+            "description": "Target: re.findall(pattern, text)"
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 46,
+                "end": 57
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 66,
+                "end": 92
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 101,
+                "end": 121
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/for_statement",
+            "code1": {
+                "start": 130,
+                "end": 275
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 291,
+                "end": 297
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Find all matching substrings and return a list of all matching substrings\n:param pattern: string, Regular expression pattern\n:param text: string, Text to match\n:return: list of string, List of all matching substrings"
+    ]
+}

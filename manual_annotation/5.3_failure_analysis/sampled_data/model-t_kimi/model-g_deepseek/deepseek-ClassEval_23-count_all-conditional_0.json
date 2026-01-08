@@ -1,0 +1,102 @@
+{
+    "code1": "    def count_all(n) -> int:\n        if n < 0:\n            return False\n        return (1 << n) - 1 if n != 63 else float(\"inf\")",
+    "code2": "    def count_all(n: int) -> int:\n        if n < 0:\n            return 0\n        if n >= 63:\n            return float(\"inf\")\n        return (1 << n) - 1",
+    "code3": "    def count_all(n: int) -> int:\n        if n < 0 or n > 63:\n            return False\n        return (1 << n) - 1 if n != 63 else float(\"inf\")",
+    "ranges": [
+        {
+            "name": "INS-expression/typed_parameter",
+            "code1": {
+                "start": 18,
+                "end": 19
+            },
+            "code2": {
+                "start": 18,
+                "end": 24
+            },
+            "code3": {
+                "start": 18,
+                "end": 24
+            }
+        },
+        {
+            "name": "INS-expression/boolean_operator",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 45,
+                "end": 60
+            },
+            "description": "Target: n < 0 or n > 63"
+        },
+        {
+            "name": "MOV-expression/comparison_operator",
+            "code1": {
+                "start": 40,
+                "end": 45
+            },
+            "code2": {
+                "start": 45,
+                "end": 50
+            },
+            "code3": {
+                "start": 45,
+                "end": 50
+            },
+            "description": "Target: n < 0 or n > 63"
+        },
+        {
+            "name": "INS-token/logical_operator_literal",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 51,
+                "end": 53
+            },
+            "description": "Target: n < 0 or n > 63"
+        },
+        {
+            "name": "INS-expression/comparison_operator",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 54,
+                "end": 60
+            },
+            "description": "Target: n < 0 or n > 63"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 18,
+                "end": 19
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

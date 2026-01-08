@@ -1,0 +1,56 @@
+{
+    "code1": "    def search_database(table_name, name):\n        conn = sqlite3.connect('database.db')\n        cursor = conn.cursor()\n        select_query = f\"SELECT * FROM {table_name} WHERE name = ?\"\n        cursor.execute(select_query, (name,))\n        result = cursor.fetchall()\n        if result:\n            return result\n        else:\n            return None",
+    "code2": "",
+    "code3": "    def search_database(self, table_name, name):\n        conn = sqlite3.connect(self.database_name)\n        cursor = conn.cursor()\n        select_query = f\"SELECT * FROM {table_name} WHERE name = ?\"\n        cursor.execute(select_query, (name,))\n        result = cursor.fetchall()\n        if result:\n            return result\n        else:\n            return None",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 23,
+                "end": 41
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 24,
+                "end": 28
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 74,
+                "end": 87
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 80,
+                "end": 98
+            },
+            "description": "Target: self.database_name"
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 74,
+                "end": 87
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Search the specified table in the database for rows with a matching name.\n:param table_name: str, the name of the table to search.\n:param name: str, the name to search for.\n:return: list, a list of tuples representing the rows with matching name, if any;\notherwise, returns None."
+    ]
+}

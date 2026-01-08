@@ -1,0 +1,132 @@
+{
+    "code1": "    def extract_file(self, file_name, output_path):\n        try:\n            with open(self, 'rb') as zip_file:\n                data = zip_file.read()\n                if data.startswith(b'PK\\x03\\x04'):\n                    offset = data.find(file_name.encode())\n                    if offset != -1:\n                        file_data = data[offset:].split(b'PK\\x05\\x06')[0]\n                        with open(output_path, 'wb') as f:\n                            f.write(file_data)\n            return True\n        except:\n            return False",
+    "code2": "    def extract_file(self, file_name, output_path):\n        try:\n            with zipfile.ZipFile(self.file_name, 'r') as zip_file:\n                zip_file.extract(file_name, output_path)\n            return True\n        except:\n            return False",
+    "code3": "    def extract_file(self, file_name, output_path):\n        try:\n            with zipfile.ZipFile(self.file_name, 'r') as zip_file:\n                zip_file.extract(file_name, output_path)\n            return True\n        except:\n            return False",
+    "ranges": [
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 128,
+                "end": 150
+            },
+            "code2": {
+                "start": 148,
+                "end": 188
+            },
+            "code3": {
+                "start": 148,
+                "end": 188
+            },
+            "description": "Target: zip_file.extract(file_name, output_path)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 82,
+                "end": 86
+            },
+            "code2": {
+                "start": 82,
+                "end": 97
+            },
+            "code3": {
+                "start": 82,
+                "end": 97
+            },
+            "description": "Target: zipfile.ZipFile(self.file_name, 'r')"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 87,
+                "end": 91
+            },
+            "code2": {
+                "start": 98,
+                "end": 112
+            },
+            "code3": {
+                "start": 98,
+                "end": 112
+            },
+            "description": "Target: zipfile.ZipFile(self.file_name, 'r')"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 93,
+                "end": 97
+            },
+            "code2": {
+                "start": 114,
+                "end": 117
+            },
+            "code3": {
+                "start": 114,
+                "end": 117
+            },
+            "description": "Target: zipfile.ZipFile(self.file_name, 'r')"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 82,
+                "end": 86
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 87,
+                "end": 91
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/assignment",
+            "code1": {
+                "start": 128,
+                "end": 150
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/if_statement",
+            "code1": {
+                "start": 167,
+                "end": 477
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

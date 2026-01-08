@@ -1,0 +1,106 @@
+{
+    "code1": "    def list_employees(self):\n        employee_data = {}\n        if self.employees:\n            for employee_id, employee_info in self.employees.items():\n                employee_details = {}\n                employee_details[\"employee_ID\"] = None\n                for key, value in employee_info.items():\n                    employee_details[key] = employee_id\n                employee_data[employee_id] = employee_info\n        return []",
+    "code2": "",
+    "code3": "    def list_employees(self):\n        employee_data = {}\n        if self.employees:\n            for employee_id, employee_info in self.employees.items():\n                employee_details = {}\n                employee_details[\"employee_ID\"] = employee_id\n                for key, value in employee_info.items():\n                    employee_details[key] = value\n                employee_data[employee_id] = employee_details\n        return employee_data",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 434,
+                "end": 436
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 438,
+                "end": 451
+            },
+            "description": "Target: employee_data"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 242,
+                "end": 246
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 242,
+                "end": 253
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 405,
+                "end": 418
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 406,
+                "end": 422
+            },
+            "description": "Target: employee_details"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 348,
+                "end": 359
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 355,
+                "end": 360
+            }
+        },
+        {
+            "name": "DEL-token/none",
+            "code1": {
+                "start": 242,
+                "end": 246
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/list",
+            "code1": {
+                "start": 434,
+                "end": 436
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "List all employees' information in the HRManagementSystem.\n:return: A list of all employees' information,dict.",
+        "identifier: employee_details [208,224] (employee_details)",
+        "identifier: employee_details [331,347] (employee_details)",
+        "identifier: employee_data [377,390] (employee_data)",
+        "identifier: employee_id [391,402] (employee_id)"
+    ]
+}

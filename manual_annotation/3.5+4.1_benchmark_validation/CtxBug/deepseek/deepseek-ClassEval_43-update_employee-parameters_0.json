@@ -1,0 +1,73 @@
+{
+    "code1": "    def update_employee(employee_id, employee_info):\n        employee = self.get_employee(employee_id)\n        if employee == False:\n            return False\n        else:\n            for key, value in employee_info.items():\n                if key not in employee:\n                    return False\n            for key, value in employee_info.items():\n                employee[key] = value\n            return True",
+    "code2": "",
+    "code3": "    def update_employee(self, employee_id: int, employee_info: dict):\n        employee = self.get_employee(employee_id)\n        if employee == False:\n            return False\n        else:\n            for key, value in employee_info.items():\n                if key not in employee:\n                    return False\n            for key, value in employee_info.items():\n                employee[key] = value\n            return True",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 24,
+                "end": 35
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 24,
+                "end": 28
+            },
+            "description": "Target: (self, employee_id: int, employee_info: dict)"
+        },
+        {
+            "name": "INS-expression/typed_parameter",
+            "code1": {
+                "start": 37,
+                "end": 50
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 30,
+                "end": 46
+            },
+            "description": "Target: (self, employee_id: int, employee_info: dict)"
+        },
+        {
+            "name": "INS-expression/typed_parameter",
+            "code1": {
+                "start": 37,
+                "end": 50
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 48,
+                "end": 67
+            },
+            "description": "Target: (self, employee_id: int, employee_info: dict)"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 37,
+                "end": 50
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Update an employee's information in the HRManagementSystem.\n:param employee_id: The employee's id, int.\n:param employee_info: The employee's information, dict.\n:return: If the employee is already in the HRManagementSystem, returns True, otherwise, returns False."
+    ]
+}

@@ -1,0 +1,58 @@
+{
+    "code1": "    def check_won(self, map):\n        for i in range(self.k):\n            for j in range(self.k):\n                if map[i][j] == '-' and self.player_map[i][j] != 'X':\n                    return False\n        return True",
+    "code2": "",
+    "code3": "    def check_won(self, map):\n        for i in range(self.n):\n            for j in range(self.n):\n                if map[i][j] == '-' and self.minesweeper_map[i][j] != 'X':\n                    return False\n        return True",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 58,
+                "end": 59
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 58,
+                "end": 59
+            },
+            "description": "Target: self.n"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 94,
+                "end": 95
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 94,
+                "end": 95
+            },
+            "description": "Target: self.n"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 143,
+                "end": 153
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 143,
+                "end": 158
+            },
+            "description": "Target: self.minesweeper_map"
+        }
+    ],
+    "remains": [
+        "Checks whether the player has won the game,if there are just mines in the player map,return True,otherwise return False.\n:return: True if the player has won the game, False otherwise."
+    ]
+}

@@ -1,0 +1,59 @@
+{
+    "code1": "    def delete_student_by_name(self, name):\n        conn = sqlite3.connect(':memory:')\n        cursor = conn.cursor()\n        delete_query = \"DELETE FROM students WHERE name = ?\"\n        cursor.execute(delete_query, (name,))\n        conn.rollback()\n        conn.close()",
+    "code2": "",
+    "code3": "    def delete_student_by_name(self, name):\n        conn = sqlite3.connect(self.database_name)\n        cursor = conn.cursor()\n        delete_query = \"DELETE FROM students WHERE name = ?\"\n        cursor.execute(delete_query, (name,))\n        conn.commit()\n        conn.close()",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 238,
+                "end": 246
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 246,
+                "end": 252
+            },
+            "description": "Target: conn.commit()"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 75,
+                "end": 85
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 75,
+                "end": 93
+            },
+            "description": "Target: sqlite3.connect(self.database_name)"
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 75,
+                "end": 85
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Deletes a student from the \"students\" table by their name.\n:param name: str, the name of the student to delete.\n:return: None",
+        "call [112,125] (conn.cursor())",
+        "call [195,232] (cursor.execute(delete_query, (name,)))"
+    ]
+}

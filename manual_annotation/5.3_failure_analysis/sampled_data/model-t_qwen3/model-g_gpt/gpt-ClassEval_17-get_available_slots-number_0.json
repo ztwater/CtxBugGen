@@ -1,0 +1,104 @@
+{
+    "code1": "    def get_available_slots(self, date):\n        available_slots = []\n        start_time = datetime(date.year, date.month, date.day, 9, 0)\n        end_time = datetime(date.year, date.month, date.day, 17, 0)\n        while start_time < end_time:\n            slot_end_time = start_time + timedelta(minutes=30)\n            if self.is_available(start_time, slot_end_time):\n                available_slots.append((start_time, slot_end_time))\n            start_time += timedelta(minutes=30)\n        return available_slots",
+    "code2": "    def get_available_slots(self, date):\n        available_slots = []\n        start_of_day = datetime(date.year, date.month, date.day, 9, 0)\n        end_of_day = datetime(date.year, date.month, date.day, 17, 0)\n        current_time = start_of_day\n        while current_time < end_of_day:\n            slot_end = current_time + timedelta(minutes=30)\n            if self.is_available(current_time, slot_end):\n                available_slots.append((current_time, slot_end))\n            current_time += timedelta(minutes=30)\n        return available_slots",
+    "code3": "    def get_available_slots(self, date):\n        available_slots = []\n        start_time = datetime(date.year, date.month, date.day, 0, 0)\n        end_time = datetime(date.year, date.month, date.day, 23, 59)\n        while start_time < end_time:\n            slot_end_time = start_time + timedelta(minutes=60)\n            if self.is_available(start_time, slot_end_time):\n                available_slots.append((start_time, slot_end_time))\n            start_time += timedelta(minutes=60)\n        return available_slots",
+    "ranges": [
+        {
+            "name": "MOV-token/integer",
+            "code1": {
+                "start": 133,
+                "end": 134
+            },
+            "code2": {
+                "start": 135,
+                "end": 136
+            },
+            "code3": {
+                "start": 136,
+                "end": 137
+            },
+            "description": "Target: 0"
+        },
+        {
+            "name": "UPD-token/integer",
+            "code1": {
+                "start": 133,
+                "end": 134
+            },
+            "code2": {
+                "start": 135,
+                "end": 136
+            },
+            "code3": {
+                "start": 136,
+                "end": 137
+            },
+            "description": "Target: 0"
+        },
+        {
+            "name": "UPD-token/integer",
+            "code1": {
+                "start": 200,
+                "end": 202
+            },
+            "code2": {
+                "start": 204,
+                "end": 206
+            },
+            "code3": {
+                "start": 200,
+                "end": 202
+            },
+            "description": "Target: 23"
+        },
+        {
+            "name": "UPD-token/integer",
+            "code1": {
+                "start": 204,
+                "end": 205
+            },
+            "code2": {
+                "start": 208,
+                "end": 209
+            },
+            "code3": {
+                "start": 204,
+                "end": 206
+            },
+            "description": "Target: 59"
+        },
+        {
+            "name": "UPD-token/integer",
+            "code1": {
+                "start": 480,
+                "end": 482
+            },
+            "code2": {
+                "start": 517,
+                "end": 519
+            },
+            "code3": {
+                "start": 481,
+                "end": 483
+            },
+            "description": "Target: 60"
+        },
+        {
+            "name": "UPD-token/integer",
+            "code1": {
+                "start": 303,
+                "end": 305
+            },
+            "code2": {
+                "start": 344,
+                "end": 346
+            },
+            "code3": {
+                "start": 304,
+                "end": 306
+            },
+            "description": "Target: 60"
+        }
+    ],
+    "remains": []
+}

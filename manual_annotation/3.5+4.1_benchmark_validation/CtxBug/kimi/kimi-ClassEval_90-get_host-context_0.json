@@ -1,0 +1,87 @@
+{
+    "code1": "    def get_host():\n        scheme_end = url.find(\"://\")\n        if scheme_end != -1:\n            url_without_scheme = url[scheme_end + 3:]\n            host_end = url_without_scheme.find(\"/\")\n            if host_end != -1:\n                return url_without_scheme[:host_end]\n            return url_without_scheme\n        return None",
+    "code2": "",
+    "code3": "    def get_host(self):\n        scheme_end = self.url.find(\"://\")\n        if scheme_end != -1:\n            url_without_scheme = self.url[scheme_end + 3:]\n            host_end = url_without_scheme.find(\"/\")\n            if host_end != -1:\n                return url_without_scheme[:host_end]\n            return url_without_scheme\n        return None",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 16,
+                "end": 18
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 17,
+                "end": 21
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 41,
+                "end": 44
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 45,
+                "end": 53
+            },
+            "description": "Target: self.url.find(\"://\")"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 119,
+                "end": 122
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 128,
+                "end": 136
+            },
+            "description": "Target: self.url"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 41,
+                "end": 44
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 119,
+                "end": 122
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Get the second part of the URL, which is the host domain name\n:return: string, If successful, return the host domain name of the URL"
+    ]
+}

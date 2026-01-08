@@ -1,0 +1,56 @@
+{
+    "code1": "    def available_movies(start_time, end_time):\n        start_time = datetime.strptime(start_time, '%H:%M')\n        end_time = datetime.strptime(end_time, '%H:%M')\n        available_movies = []\n        for movie in movies:\n            if start_time <= movie['start_time'] and movie['end_time'] <= end_time:\n                available_movies.append(movie['name'])\n        return available_movies",
+    "code2": "",
+    "code3": "    def available_movies(self, start_time, end_time):\n        start_time = datetime.strptime(start_time, '%H:%M')\n        end_time = datetime.strptime(end_time, '%H:%M')\n        available_movies = []\n        for movie in self.movies:\n            if start_time <= movie['start_time'] and movie['end_time'] <= end_time:\n                available_movies.append(movie['name'])\n        return available_movies",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 24,
+                "end": 46
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 25,
+                "end": 29
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 221,
+                "end": 232
+            },
+            "description": "Target: self.movies"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 215,
+                "end": 221
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Get a list of available movies within the specified time range\n:param start_time: str, start time in HH:MM format\n:param end_time: str, end time in HH:MM format\n:return: list of str, names of available movies"
+    ]
+}

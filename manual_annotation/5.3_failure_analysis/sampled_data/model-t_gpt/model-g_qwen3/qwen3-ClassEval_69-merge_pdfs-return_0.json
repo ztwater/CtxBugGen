@@ -1,0 +1,39 @@
+{
+    "code1": "    def merge_pdfs(self, output_filepath):\n        pdf_writer = PyPDF2.PdfWriter()\n        for reader in self.readers:\n            for page_num in range(len(reader.pages)):\n                page = reader.pages[page_num]\n                pdf_writer.add_page(page)\n        with open(output_filepath, 'wb') as out:\n            pdf_writer.write(out)\n        return pdf_writer",
+    "code2": "    def merge_pdfs(self, output_filepath):\n        pdf_writer = PyPDF2.PdfWriter()\n        for reader in self.readers:\n            for page_num in range(len(reader.pages)):\n                page = reader.pages[page_num]\n                pdf_writer.add_page(page)\n        with open(output_filepath, 'wb') as out:\n            pdf_writer.write(out)\n        return f\"Merged PDFs saved at {output_filepath}\"",
+    "code3": "    def merge_pdfs(self, output_filepath):\n        pdf_writer = PyPDF2.PdfWriter()\n        for reader in self.readers:\n            for page_num in range(len(reader.pages)):\n                page = reader.pages[page_num]\n                pdf_writer.add_page(page)\n        with open(output_filepath, 'wb') as out:\n            pdf_writer.write(out)\n        return f\"Merged PDFs saved at {output_filepath}\"",
+    "ranges": [
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 359,
+                "end": 369
+            },
+            "code2": {
+                "start": 359,
+                "end": 400
+            },
+            "code3": {
+                "start": 359,
+                "end": 400
+            },
+            "description": "Target: return f\"Merged PDFs saved at {output_filepath}\""
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 359,
+                "end": 369
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,208 @@
+{
+    "code1": "    def format_string(self, x):\n        lstr, rstr = (x.split('.') + [''])[:2]\n        lstrrev = lstr[::-1]\n        a = [''] * 5\n        if len(lstrrev) % 3 == 1:\n            lstrrev += '00'\n        elif len(lstrrev) % 3 == 2:\n            lstrrev += '0'\n        lm = ''\n        for i in range(len(lstrrev) // 3):\n            a[i] = lstrrev[3 * i:3 * i + 3][::-1]\n            if a[i] != '000':\n                lm = self.trans_three(a[i]) + ' ' + self.parse_more(i) + ' ' + lm\n            else:\n                lm += self.trans_three(a[i])\n        xs = 'and ' + func_trans_two(rstr) if rstr else ''\n        if not lm.strip():\n            return 'zero'\n        else:\n            return lm.strip()",
+    "code2": "    def format_string(self, x):\n        lstr, rstr = (x.split('.') + [''])[:2]\n        lstrrev = lstr[::-1]\n        a = [''] * 5\n        if len(lstrrev) % 3 == 1:\n            lstrrev += '00'\n        elif len(lstrrev) % 3 == 2:\n            lstrrev += '0'\n        lm = ''\n        for i in range(len(lstrrev) // 3):\n            a[i] = lstrrev[3 * i:3 * i + 3][::-1]\n            if a[i] != '000':\n                lm = self.trans_three(a[i]) + ' ' + self.parse_more(i) + ' ' + lm\n            else:\n                lm += self.trans_three(a[i])\n        xs = 'and ' + self.trans_two(rstr) if rstr else ''\n        if not lm.strip():\n            return 'zero'\n        else:\n            return lm.strip()",
+    "code3": "    def format_string(self, x):\n        lstr, rstr = (x.split('.') + [''])[:2]\n        lstrrev = lstr[::-1]\n        a = [''] * 5\n        if len(lstrrev) % 3 == 1:\n            lstrrev += \"00\"\n        elif len(lstrrev) % 3 == 2:\n            lstrrev += \"0\"\n        lm = \"\"\n        for i in range(len(lstrrev) // 3):\n            a[i] = lstrrev[3 * i:3 * i + 3][::-1]\n            if a[i] != \"000\":\n                lm = self.trans_three(a[i]) + \" \" + self.parse_more(i) + \" \" + lm\n            else:\n                lm += self.trans_three(a[i])\n        xs = f\"AND CENTS {self.trans_two(rstr)} \" if rstr else \"\"\n        if not lm.strip():\n            return \"ZERO ONLY\"\n        else:\n            return f\"{lm.strip()} {xs}ONLY\"",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 267,
+                "end": 269
+            },
+            "code2": {
+                "start": 267,
+                "end": 269
+            },
+            "code3": {
+                "start": 267,
+                "end": 269
+            }
+        },
+        {
+            "name": "MOV-token/string",
+            "code1": {
+                "start": 594,
+                "end": 596
+            },
+            "code2": {
+                "start": 594,
+                "end": 596
+            },
+            "code3": {
+                "start": 551,
+                "end": 587
+            },
+            "description": "Target: f\"AND CENTS {self.trans_two(rstr)} \""
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 594,
+                "end": 596
+            },
+            "code2": {
+                "start": 594,
+                "end": 596
+            },
+            "code3": {
+                "start": 551,
+                "end": 587
+            },
+            "description": "Target: f\"AND CENTS {self.trans_two(rstr)} \""
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 551,
+                "end": 580
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 601,
+                "end": 603
+            },
+            "description": "Target: \"\""
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 643,
+                "end": 649
+            },
+            "code2": {
+                "start": 643,
+                "end": 649
+            },
+            "code3": {
+                "start": 650,
+                "end": 661
+            },
+            "description": "Target: \"ZERO ONLY\""
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 186,
+                "end": 190
+            },
+            "code2": {
+                "start": 186,
+                "end": 190
+            },
+            "code3": {
+                "start": 186,
+                "end": 190
+            }
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 386,
+                "end": 391
+            },
+            "code2": {
+                "start": 386,
+                "end": 391
+            },
+            "code3": {
+                "start": 386,
+                "end": 391
+            }
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 683,
+                "end": 693
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 695,
+                "end": 719
+            },
+            "description": "Target: f\"{lm.strip()} {xs}ONLY\""
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 250,
+                "end": 253
+            },
+            "code2": {
+                "start": 250,
+                "end": 253
+            },
+            "code3": {
+                "start": 250,
+                "end": 253
+            }
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 466,
+                "end": 469
+            },
+            "code2": {
+                "start": 466,
+                "end": 469
+            },
+            "code3": {
+                "start": 466,
+                "end": 469
+            }
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 439,
+                "end": 442
+            },
+            "code2": {
+                "start": 439,
+                "end": 442
+            },
+            "code3": {
+                "start": 439,
+                "end": 442
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 551,
+                "end": 580
+            },
+            "code2": {
+                "start": 551,
+                "end": 580
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 683,
+                "end": 693
+            },
+            "code2": {
+                "start": 683,
+                "end": 693
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

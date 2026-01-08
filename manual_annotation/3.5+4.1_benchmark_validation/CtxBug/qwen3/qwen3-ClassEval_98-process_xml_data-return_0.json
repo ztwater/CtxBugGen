@@ -1,0 +1,118 @@
+{
+    "code1": "    def process_xml_data(self, file_name):\n        for element in self.root.iter('item'):\n            text = element.text\n            element.text = text.upper()\n        self.root.write(file_name)\n        return file_name",
+    "code2": "",
+    "code3": "    def process_xml_data(self, file_name):\n        for element in self.root.iter('item'):\n            text = element.text\n            element.text = text.upper()\n        return self.write_xml(file_name)",
+    "ranges": [
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 212,
+                "end": 221
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 177,
+                "end": 202
+            },
+            "description": "Target: return self.write_xml(file_name)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 177,
+                "end": 191
+            },
+            "description": "Target: return self.write_xml(file_name)"
+        },
+        {
+            "name": "MOV-expression/argument_list",
+            "code1": {
+                "start": 185,
+                "end": 196
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 191,
+                "end": 202
+            },
+            "description": "Target: return self.write_xml(file_name)"
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 170,
+                "end": 185
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 170,
+                "end": 196
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 170,
+                "end": 196
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 212,
+                "end": 221
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Modifies the data in XML elements and writes the updated XML data to a new file.\n:param file_name: string, the name of the file to write the modified XML data.\n:return: bool, True if the write operation is successful, False otherwise."
+    ]
+}

@@ -1,0 +1,72 @@
+{
+    "code1": "    def get_course_average(self, course):\n        total = 0\n        count = 0\n        for student in self.students.values():\n            if course in student.keys():\n                score = student.keys()[course]\n                if score is not None:\n                    total += score\n                    count += 1\n        return total / count if count > 0 else None",
+    "code2": "",
+    "code3": "    def get_course_average(self, course):\n        total = 0\n        count = 0\n        for student in self.students.values():\n            if course in student['courses']:\n                score = student['courses'][course]\n                if score is not None:\n                    total += score\n                    count += 1\n        return total / count if count > 0 else None",
+    "ranges": [
+        {
+            "name": "INS-expression/subscript",
+            "code1": {
+                "start": 150,
+                "end": 164
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 150,
+                "end": 168
+            },
+            "description": "Target: 'courses'"
+        },
+        {
+            "name": "INS-expression/subscript",
+            "code1": {
+                "start": 190,
+                "end": 204
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 194,
+                "end": 212
+            },
+            "description": "Target: 'courses'"
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 150,
+                "end": 164
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 190,
+                "end": 204
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Get the average score of a specific course.\n:param course: str, course name\n:return: float, average scores of this course if anyone have score of this course, or None if nobody have records."
+    ]
+}

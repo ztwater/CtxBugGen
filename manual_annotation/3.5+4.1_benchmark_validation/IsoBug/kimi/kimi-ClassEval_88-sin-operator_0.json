@@ -1,0 +1,44 @@
+{
+    "code1": "    def sin(self, x):\n        x = x / 180 * pi\n        g = 0\n        t = x\n        n = 1\n        while fabs(t) >= 1e-15:\n            g += t\n            n += 1\n            t = -t * x * x / (2 * n - 1) / (2 * n + 2)\n        return round(g, 10)",
+    "code2": "",
+    "code3": "    def sin(self, x):\n        x = x / 180 * pi\n        g = 0\n        t = x\n        n = 1\n        while fabs(t) >= 1e-15:\n            g += t\n            n += 1\n            t = -t * x * x / (2 * n - 1) / (2 * n - 2)\n        return round(g, 10)",
+    "ranges": [
+        {
+            "name": "INS-token/-",
+            "code1": {
+                "start": 209,
+                "end": 210
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 209,
+                "end": 210
+            },
+            "description": "Target: -"
+        },
+        {
+            "name": "DEL-token/+",
+            "code1": {
+                "start": 209,
+                "end": 210
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Calculate the sin value of the x-degree angle\n:param x: float\n:return: float",
+        "/: / [36,37] (/)",
+        "*: * [42,43] (*)",
+        "/: / [200,201] (/)"
+    ]
+}

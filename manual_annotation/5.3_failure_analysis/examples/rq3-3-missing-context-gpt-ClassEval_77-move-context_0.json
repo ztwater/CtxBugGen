@@ -1,0 +1,322 @@
+{
+    "code1": "    def move(direction):\n        cur = self.snake[0]\n        x, y = direction\n        new = (\n            ((cur[0] + (x * 1)) % self.board_width),\n            (cur[1] + (y * 1)) % self.board_height,\n        )\n        if new == self.food:\n            self.snake.insert(0, new)\n            self.food = self.generate_food()\n        if len(self.snake) > 2 and new in self.snake[2:]:\n            self.snake = [(0, 0)]\n        else:\n            self.snake.insert(0, new)\n            if len(self.snake) > self.snake_length:\n                self.snake.pop()",
+    "code2": "    def move(self, direction):\n        cur = self.positions[0]\n        x, y = direction\n        new = (\n            ((cur[0] + (x * 1)) % self.SCREEN_WIDTH),\n            (cur[1] + (y * 1)) % self.SCREEN_HEIGHT,\n        )\n        if new == self.food_position:\n            self.positions.insert(0, new)\n            self.random_food_position()\n        elif len(self.positions) > 2 and new in self.positions[2:]:\n            self.reset()\n        else:\n            self.positions.insert(0, new)\n            if len(self.positions) > self.length:\n                self.positions.pop()",
+    "code3": "    def move(self, direction):\n        cur = self.positions[0]\n        x, y = direction\n        new = (\n            ((cur[0] + (x * self.BLOCK_SIZE)) % self.SCREEN_WIDTH),\n            (cur[1] + (y * self.BLOCK_SIZE)) % self.SCREEN_HEIGHT,\n        )\n        if new == self.food_position:\n            self.eat_food()\n        if len(self.positions) > 2 and new in self.positions[2:]:\n            self.reset()\n        else:\n            self.positions.insert(0, new)\n            if len(self.positions) > self.length:\n                self.positions.pop()",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 12,
+                "end": 23
+            },
+            "code2": {
+                "start": 13,
+                "end": 17
+            },
+            "code3": {
+                "start": 13,
+                "end": 17
+            }
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 299,
+                "end": 314
+            },
+            "description": "Target: self.eat_food()"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 232,
+                "end": 236
+            },
+            "code2": {
+                "start": 244,
+                "end": 257
+            },
+            "code3": {
+                "start": 272,
+                "end": 285
+            },
+            "description": "Target: self.food_position"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 391,
+                "end": 412
+            },
+            "code2": {
+                "start": 421,
+                "end": 433
+            },
+            "code3": {
+                "start": 393,
+                "end": 405
+            },
+            "description": "Target: self.reset()"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 44,
+                "end": 49
+            },
+            "code2": {
+                "start": 50,
+                "end": 59
+            },
+            "code3": {
+                "start": 50,
+                "end": 59
+            },
+            "description": "Target: self.positions"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 185,
+                "end": 197
+            },
+            "code2": {
+                "start": 196,
+                "end": 209
+            },
+            "code3": {
+                "start": 224,
+                "end": 237
+            },
+            "description": "Target: self.SCREEN_HEIGHT"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 368,
+                "end": 373
+            },
+            "code2": {
+                "start": 394,
+                "end": 403
+            },
+            "code3": {
+                "start": 366,
+                "end": 375
+            },
+            "description": "Target: self.positions"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 133,
+                "end": 144
+            },
+            "code2": {
+                "start": 143,
+                "end": 155
+            },
+            "code3": {
+                "start": 157,
+                "end": 169
+            },
+            "description": "Target: self.SCREEN_WIDTH"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 341,
+                "end": 346
+            },
+            "code2": {
+                "start": 363,
+                "end": 372
+            },
+            "code3": {
+                "start": 335,
+                "end": 344
+            },
+            "description": "Target: self.positions"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 503,
+                "end": 515
+            },
+            "code2": {
+                "start": 532,
+                "end": 538
+            },
+            "code3": {
+                "start": 504,
+                "end": 510
+            },
+            "description": "Target: self.length"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 444,
+                "end": 449
+            },
+            "code2": {
+                "start": 465,
+                "end": 474
+            },
+            "code3": {
+                "start": 437,
+                "end": 446
+            },
+            "description": "Target: self.positions.insert(0, new)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 174,
+                "end": 175
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 199,
+                "end": 214
+            },
+            "description": "Target: self.BLOCK_SIZE"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 489,
+                "end": 494
+            },
+            "code2": {
+                "start": 514,
+                "end": 523
+            },
+            "code3": {
+                "start": 486,
+                "end": 495
+            },
+            "description": "Target: self.positions"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 122,
+                "end": 123
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 132,
+                "end": 147
+            },
+            "description": "Target: self.BLOCK_SIZE"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 538,
+                "end": 543
+            },
+            "code2": {
+                "start": 561,
+                "end": 570
+            },
+            "code3": {
+                "start": 533,
+                "end": 542
+            },
+            "description": "Target: self.positions.pop()"
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 122,
+                "end": 123
+            },
+            "code2": {
+                "start": 132,
+                "end": 133
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 174,
+                "end": 175
+            },
+            "code2": {
+                "start": 185,
+                "end": 186
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 250,
+                "end": 275
+            },
+            "code2": {
+                "start": 271,
+                "end": 300
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 288,
+                "end": 320
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/assignment",
+            "code1": {
+                "start": 391,
+                "end": 412
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

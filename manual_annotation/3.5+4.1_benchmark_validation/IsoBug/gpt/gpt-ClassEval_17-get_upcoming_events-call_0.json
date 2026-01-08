@@ -1,0 +1,26 @@
+{
+    "code1": "    def get_upcoming_events(self, num_events):\n        now = datetime.today()\n        upcoming_events = []\n        for event in self.events:\n            if event['start_time'] >= now:\n                upcoming_events.append(event)\n            if len(upcoming_events) == num_events:\n                break\n        return upcoming_events",
+    "code2": "",
+    "code3": "    def get_upcoming_events(self, num_events):\n        now = datetime.now()\n        upcoming_events = []\n        for event in self.events:\n            if event['start_time'] >= now:\n                upcoming_events.append(event)\n            if len(upcoming_events) == num_events:\n                break\n        return upcoming_events",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 70,
+                "end": 75
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 70,
+                "end": 73
+            },
+            "description": "Target: datetime.now()"
+        }
+    ],
+    "remains": [
+        "Get the next n upcoming events from a given date.\n:param date: The date to get upcoming events from,datetime.\n:param n: The number of upcoming events to get,int.\n:return: A list of the next n upcoming events from the given date,list."
+    ]
+}

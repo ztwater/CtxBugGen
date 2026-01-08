@@ -1,0 +1,27 @@
+{
+    "code1": "    def search_user_by_username(self, username):\n        self.cursor.execute('''\n            SELECT * FROM users WHERE username = ?\n        ''', (username,)) \n        user = self.cursor.fetchall()\n        return user",
+    "code2": "",
+    "code3": "    def search_user_by_username(self, username):\n        self.cursor.execute('''\n            SELECT * FROM users WHERE username = ?\n        ''', (username,))\n        user = self.cursor.fetchone()\n        return user",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 186,
+                "end": 194
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 185,
+                "end": 193
+            },
+            "description": "Target: self.cursor.fetchone()"
+        }
+    ],
+    "remains": [
+        "Searches for users in the \"users\" table by username.\n:param username: str, the username of the user to search for.\n:return:list of tuples, the rows from the \"users\" table that match the search criteria.",
+        "call [57,157] (self.cursor.execute('''\n            SELECT * FROM users WHERE username = ?\n        ''', (username,)))"
+    ]
+}

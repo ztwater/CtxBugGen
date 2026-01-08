@@ -1,0 +1,26 @@
+{
+    "code1": "    def read_zip_file(self):\n        try:\n            zip_file = zipfile.ZipFile(self.file_name, 'w')\n            return zip_file\n        except:\n            return None",
+    "code2": "",
+    "code3": "    def read_zip_file(self):\n        try:\n            zip_file = zipfile.ZipFile(self.file_name, 'r')\n            return zip_file\n        except:\n            return None",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 97,
+                "end": 100
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 97,
+                "end": 100
+            },
+            "description": "Target: zipfile.ZipFile(self.file_name, 'r')"
+        }
+    ],
+    "remains": [
+        "Get open file object\n:return:If successful, returns the open file object; otherwise, returns None"
+    ]
+}

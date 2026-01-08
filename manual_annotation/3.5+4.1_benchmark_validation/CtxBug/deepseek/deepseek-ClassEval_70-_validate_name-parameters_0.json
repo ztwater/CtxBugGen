@@ -1,0 +1,26 @@
+{
+    "code1": "    def _validate_name(name: str) -> str:\n        if not name:\n            return None\n        if len(name) > 33:\n            return None\n        return name",
+    "code2": "",
+    "code3": "    def _validate_name(self, name: str) -> str:\n        if not name:\n            return None\n        if len(name) > 33:\n            return None\n        return name",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 22,
+                "end": 33
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 23,
+                "end": 27
+            },
+            "description": "Target: (self, name: str)"
+        }
+    ],
+    "remains": [
+        "Validate the name and return it. If name is empty or exceeds 33 characters in length, set to None.\n:param name: str, the name to validate\n:return: str, the validated name or None if invalid"
+    ]
+}

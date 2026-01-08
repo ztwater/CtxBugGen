@@ -1,0 +1,176 @@
+{
+    "code1": "    def search_jobs(self, criteria):\n        matching_jobs = []\n        for job_listing in self.job_listings:\n            for var_tmp_6 in criteria:\n                if var_tmp_6.lower() in job_listing[\"job_title\"].lower() or var_tmp_6.lower() in [r.lower() for r in job_listing[\"requirements\"]]:\n                    matching_jobs.append(job_listing)\n        return matching_jobs",
+    "code2": "    def search_jobs(self, criteria):\n        matching_jobs = []\n        for job_listing in self.job_listings:\n            for var_tmp_6 in criteria:\n                if var_tmp_6.lower() in job_listing[\"job_title\"].lower() or var_tmp_6.lower() in [r.lower() for r in job_listing[\"requirements\"]]:\n                    matching_jobs.append(job_listing)\n        return matching_jobs",
+    "code3": "    def search_jobs(self, criteria):\n        matching_jobs = []\n        for job_listing in self.job_listings:\n            if criteria.lower() in job_listing[\"job_title\"].lower() or criteria.lower() in [r.lower() for r in job_listing[\"requirements\"]]:\n                matching_jobs.append(job_listing)\n        return matching_jobs",
+    "ranges": [
+        {
+            "name": "MOV-block/block",
+            "code1": {
+                "start": 122,
+                "end": 349
+            },
+            "code2": {
+                "start": 122,
+                "end": 349
+            },
+            "code3": {
+                "start": 45,
+                "end": 329
+            },
+            "description": "Target: criteria"
+        },
+        {
+            "name": "MOV-statement/expression_statement",
+            "code1": {
+                "start": 45,
+                "end": 63
+            },
+            "code2": {
+                "start": 45,
+                "end": 63
+            },
+            "code3": {
+                "start": 45,
+                "end": 63
+            }
+        },
+        {
+            "name": "MOV-statement/return_statement",
+            "code1": {
+                "start": 358,
+                "end": 378
+            },
+            "code2": {
+                "start": 358,
+                "end": 378
+            },
+            "code3": {
+                "start": 309,
+                "end": 329
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 126,
+                "end": 135
+            },
+            "code2": {
+                "start": 126,
+                "end": 135
+            },
+            "code3": {
+                "start": 76,
+                "end": 87
+            }
+        },
+        {
+            "name": "MOV-expression/attribute",
+            "code1": {
+                "start": 91,
+                "end": 108
+            },
+            "code2": {
+                "start": 91,
+                "end": 108
+            },
+            "code3": {
+                "start": 91,
+                "end": 108
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 168,
+                "end": 177
+            },
+            "code2": {
+                "start": 168,
+                "end": 177
+            },
+            "code3": {
+                "start": 125,
+                "end": 133
+            },
+            "description": "Target: criteria"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 225,
+                "end": 234
+            },
+            "code2": {
+                "start": 225,
+                "end": 234
+            },
+            "code3": {
+                "start": 181,
+                "end": 189
+            },
+            "description": "Target: criteria"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 139,
+                "end": 147
+            },
+            "code2": {
+                "start": 139,
+                "end": 147
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 76,
+                "end": 87
+            },
+            "code2": {
+                "start": 76,
+                "end": 87
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/for_statement",
+            "code1": {
+                "start": 72,
+                "end": 349
+            },
+            "code2": {
+                "start": 72,
+                "end": 349
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/block",
+            "code1": {
+                "start": 45,
+                "end": 378
+            },
+            "code2": {
+                "start": 45,
+                "end": 378
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

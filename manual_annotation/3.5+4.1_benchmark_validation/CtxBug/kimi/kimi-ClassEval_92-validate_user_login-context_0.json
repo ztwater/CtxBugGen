@@ -1,0 +1,56 @@
+{
+    "code1": "    def validate_user_login(username, password):\n        user = get_user_from_db(username)\n        if user is not None and user[1] == password:\n            return True\n        return False",
+    "code2": "",
+    "code3": "    def validate_user_login(self, username, password):\n        user = self.search_user_by_username(username)\n        if user is not None and user[1] == password:\n            return True\n        return False",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 27,
+                "end": 47
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 28,
+                "end": 32
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 64,
+                "end": 80
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 70,
+                "end": 98
+            },
+            "description": "Target: self.search_user_by_username(username)"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 64,
+                "end": 80
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Determine whether the user can log in, that is, the user is in the database and the password is correct\n:param username:str, the username of the user to validate.\n:param password:str, the password of the user to validate.\n:return:bool, representing whether the user can log in correctly"
+    ]
+}

@@ -1,0 +1,242 @@
+{
+    "code1": "    def setNum(self):\n        size = self.lst // self.limit\n        remainder = self.lst % self.limit\n        return size, remainder",
+    "code2": "",
+    "code3": "    def setNum(self):\n        size = len(self.lst) // self.limit\n        remainder = len(self.lst) % self.limit\n        return size, remainder",
+    "ranges": [
+        {
+            "name": "MOV-statement/expression_statement",
+            "code1": {
+                "start": 30,
+                "end": 59
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 73,
+                "end": 111
+            },
+            "description": "Target: len(self.lst)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 68,
+                "end": 77
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 30,
+                "end": 34
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 30,
+                "end": 34
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 73,
+                "end": 82
+            }
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 80,
+                "end": 88
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 37,
+                "end": 50
+            },
+            "description": "Target: len(self.lst)"
+        },
+        {
+            "name": "INS-token///",
+            "code1": {
+                "start": 89,
+                "end": 90
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 51,
+                "end": 53
+            }
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 37,
+                "end": 45
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 85,
+                "end": 98
+            },
+            "description": "Target: len(self.lst)"
+        },
+        {
+            "name": "INS-token/%",
+            "code1": {
+                "start": 46,
+                "end": 48
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 99,
+                "end": 100
+            }
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 37,
+                "end": 40
+            },
+            "description": "Target: len(self.lst)"
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 40,
+                "end": 50
+            },
+            "description": "Target: len(self.lst)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 85,
+                "end": 88
+            },
+            "description": "Target: len(self.lst)"
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 88,
+                "end": 98
+            },
+            "description": "Target: len(self.lst)"
+        },
+        {
+            "name": "MOV-expression/attribute",
+            "code1": {
+                "start": 80,
+                "end": 88
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 41,
+                "end": 49
+            },
+            "description": "Target: len(self.lst)"
+        },
+        {
+            "name": "MOV-expression/attribute",
+            "code1": {
+                "start": 37,
+                "end": 45
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 89,
+                "end": 97
+            },
+            "description": "Target: len(self.lst)"
+        },
+        {
+            "name": "DEL-token/%",
+            "code1": {
+                "start": 89,
+                "end": 90
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token///",
+            "code1": {
+                "start": 46,
+                "end": 48
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

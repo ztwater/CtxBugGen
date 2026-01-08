@@ -1,0 +1,223 @@
+{
+    "code1": "    def extract_code_from_html_text(self, html_text):\n        text_with_code_tag = self.format_line_html_text(html_text)\n        if self.CODE_MARK not in text_with_code_tag:\n            return []\n        code_index_start = 0\n        soup = f\"<{self.CODE_MARK}>\"\n        code_tag = f\"</{self.CODE_MARK}>\"\n        code_count = text_with_code_tag.count(soup)\n        code_list = []\n        for code_index in range(code_index_start, code_index_start + code_count):\n            var_11_start = text_with_code_tag.find(soup, code_index_start)\n            var_11_end = text_with_code_tag.find(code_tag, var_11_start)\n            if var_11_start != -1 and var_11_end != -1:\n                code = text_with_code_tag[var_11_start + len(soup):var_11_end].strip()\n                code_list.append(code)\n                code_index_start = var_11_end + len(code_tag)\n            else:\n                break\n        return code_list",
+    "code2": "",
+    "code3": "    def extract_code_from_html_text(self, html_text):\n        text_with_code_tag = self.format_line_html_text(html_text)\n        if self.CODE_MARK not in text_with_code_tag:\n            return []\n        code_index_start = 0\n        soup = BeautifulSoup(html_text, 'lxml')\n        code_tag = soup.find_all(name=['pre', 'blockquote'])\n        code_count = text_with_code_tag.count(self.CODE_MARK)\n        code_list = []\n        for code_index in range(code_index_start, code_index_start + code_count):\n            code = code_tag[code_index].get_text()\n            if code:\n                code_list.append(code)\n        return code_list",
+    "ranges": [
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 233,
+                "end": 272
+            },
+            "description": "Target: BeautifulSoup(html_text, 'lxml')"
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 281,
+                "end": 333
+            },
+            "description": "Target: soup.find_all(name=['pre', 'blockquote'])"
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 513,
+                "end": 551
+            },
+            "description": "Target: code_tag[code_index].get_text()"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 567,
+                "end": 571
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 350,
+                "end": 354
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 380,
+                "end": 394
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 233,
+                "end": 261
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 270,
+                "end": 303
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 350,
+                "end": 354
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 473,
+                "end": 535
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 548,
+                "end": 608
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/boolean_operator",
+            "code1": {
+                "start": 624,
+                "end": 663
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 681,
+                "end": 751
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 807,
+                "end": 852
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/else_clause",
+            "code1": {
+                "start": 865,
+                "end": 892
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "extract codes from the html body\n:param html_text: string, html text\n:return: the list of code"
+    ]
+}

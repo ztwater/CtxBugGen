@@ -1,0 +1,315 @@
+{
+    "code1": "    def get_hostname(ip_address):\n        try:\n            conn = http.client.HTTPConnection(ip_address)\n            conn.request(\"HEAD\", \"/\")\n            response = conn.getresponse()\n            hostname = response.getheader(\"Server\")\n            return hostname\n        except Exception:\n            return None",
+    "code2": "    def get_hostname(ip_address):\n        try:\n            return socket.gethostbyaddr(ip_address)[0]\n        except socket.herror:\n            return None",
+    "code3": "    def get_hostname(ip_address):\n        try:\n            hostname = socket.gethostbyaddr(ip_address)[0]\n            return hostname\n        except socket.herror:\n            return None",
+    "ranges": [
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 59,
+                "end": 105
+            },
+            "description": "Target: socket.gethostbyaddr(ip_address)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 117,
+                "end": 130
+            },
+            "code3": {
+                "start": 149,
+                "end": 162
+            },
+            "description": "Target: socket.herror"
+        },
+        {
+            "name": "INS-expression/assignment",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 59,
+                "end": 105
+            },
+            "description": "Target: socket.gethostbyaddr(ip_address)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 59,
+                "end": 67
+            }
+        },
+        {
+            "name": "INS-token/assignment_operator_literal",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 68,
+                "end": 69
+            }
+        },
+        {
+            "name": "INS-expression/subscript",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 66,
+                "end": 101
+            },
+            "code3": {
+                "start": 70,
+                "end": 105
+            },
+            "description": "Target: socket.gethostbyaddr(ip_address)"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 66,
+                "end": 98
+            },
+            "code3": {
+                "start": 70,
+                "end": 102
+            },
+            "description": "Target: socket.gethostbyaddr(ip_address)"
+        },
+        {
+            "name": "INS-token/integer",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 99,
+                "end": 100
+            },
+            "code3": {
+                "start": 103,
+                "end": 104
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 66,
+                "end": 86
+            },
+            "code3": {
+                "start": 70,
+                "end": 90
+            },
+            "description": "Target: socket.gethostbyaddr(ip_address)"
+        },
+        {
+            "name": "MOV-expression/argument_list",
+            "code1": {
+                "start": 92,
+                "end": 104
+            },
+            "code2": {
+                "start": 86,
+                "end": 98
+            },
+            "code3": {
+                "start": 90,
+                "end": 102
+            },
+            "description": "Target: socket.gethostbyaddr(ip_address)"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 59,
+                "end": 63
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/assignment_operator_literal",
+            "code1": {
+                "start": 64,
+                "end": 65
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 66,
+                "end": 92
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 66,
+                "end": 104
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/assignment",
+            "code1": {
+                "start": 59,
+                "end": 104
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 59,
+                "end": 104
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 117,
+                "end": 142
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 155,
+                "end": 184
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 197,
+                "end": 236
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 280,
+                "end": 289
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,73 @@
+{
+    "code1": "    def sin(self, x):\n        x = x / 180 * self\n        g = 0\n        t = x\n        n = 1\n        while abs(t) > 1e-10:\n            g += t\n            n += 1\n            t = -t * x * x / (2 * n - 1) / (2 * n - 2)\n        return round(g, 10)",
+    "code2": "",
+    "code3": "    def sin(self, x):\n        x = x / 180 * pi\n        g = 0\n        t = x\n        n = 1\n        while fabs(t) >= 1e-15:\n            g += t\n            n += 1\n            t = -t * x * x / (2 * n - 1) / (2 * n - 2)\n        return round(g, 10)",
+    "ranges": [
+        {
+            "name": "UPD-token/comparison_operator_literal",
+            "code1": {
+                "start": 112,
+                "end": 113
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 111,
+                "end": 113
+            },
+            "description": "Target: fabs(t) >= 1e-15"
+        },
+        {
+            "name": "UPD-token/float",
+            "code1": {
+                "start": 114,
+                "end": 119
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 114,
+                "end": 119
+            },
+            "description": "Target: fabs(t) >= 1e-15"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 44,
+                "end": 48
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 44,
+                "end": 46
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 105,
+                "end": 108
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 103,
+                "end": 107
+            },
+            "description": "Target: fabs(t) >= 1e-15"
+        }
+    ],
+    "remains": [
+        "Calculate the sin value of the x-degree angle\n:param x: float\n:return: float"
+    ]
+}

@@ -1,0 +1,99 @@
+{
+    "code1": "    def add_event(event):\n        if not isinstance(event, dict):\n            raise TypeError(\"Event must be provided as a dictionary.\")\n        if 'id' not in event:\n            raise KeyError(\"Event dictionary must contain an 'id' key.\")\n        if event['id'] in events:\n            raise ValueError(f\"Event with id {event['id']} already exists.\")\n        events[event['id']] = event",
+    "code2": "    def add_event(self, event):\n        if not isinstance(event, dict):\n            raise TypeError(\"Event must be provided as a dictionary.\")\n        if 'id' not in event:\n            raise KeyError(\"Event dictionary must contain an 'id' key.\")\n        if event['id'] in [e['id'] for e in self.events]:\n            raise ValueError(f\"Event with id {event['id']} already exists.\")\n        self.events.append(event)",
+    "code3": "    def add_event(self, event):\n        self.events.append(event)",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 17,
+                "end": 24
+            },
+            "code2": {
+                "start": 18,
+                "end": 22
+            },
+            "code3": {
+                "start": 18,
+                "end": 22
+            }
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 359,
+                "end": 386
+            },
+            "code2": {
+                "start": 40,
+                "end": 414
+            },
+            "code3": {
+                "start": 40,
+                "end": 65
+            },
+            "description": "Target: self.events.append(event)"
+        },
+        {
+            "name": "DEL-block/if_statement",
+            "code1": {
+                "start": 34,
+                "end": 136
+            },
+            "code2": {
+                "start": 40,
+                "end": 142
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/if_statement",
+            "code1": {
+                "start": 145,
+                "end": 239
+            },
+            "code2": {
+                "start": 151,
+                "end": 245
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/if_statement",
+            "code1": {
+                "start": 248,
+                "end": 350
+            },
+            "code2": {
+                "start": 254,
+                "end": 380
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/assignment",
+            "code1": {
+                "start": 359,
+                "end": 386
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

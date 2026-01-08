@@ -1,0 +1,135 @@
+{
+    "code1": "    def get_jwt_user(self, request):\n        token = request['headers']['Authorization']\n        user = token['user']\n        if token['jwt'].startswith(user['name']):\n            jwt_str_date = token['jwt'].split(user['name'])[1]\n            jwt_date = datetime.datetime.strptime(jwt_str_date, \"%Y-%m-%d\")\n            if jwt_date < datetime.datetime.now():\n                return None\n        return token",
+    "code2": "    def get_jwt_user(self, request):\n        try:\n            token = request['headers']['Authorization']\n            user = token['user']\n            if token['jwt'].startswith(user['name']):\n                jwt_str_date = token['jwt'].split(user['name'])[1]\n                jwt_date = datetime.datetime.strptime(jwt_str_date, \"%Y-%m-%d\")\n                if jwt_date < datetime.datetime.now():\n                    return None\n            return token\n        except (KeyError, IndexError, ValueError):\n            return None",
+    "code3": "    def get_jwt_user(self, request):\n        token = request['headers']['Authorization']\n        user = token['user']\n        if token['jwt'].startswith(user['name']):\n            jwt_str_date = token['jwt'].split(user['name'])[1]\n            jwt_date = datetime.datetime.strptime(jwt_str_date, \"%Y-%m-%d\")\n            if datetime.datetime.today() - jwt_date >= datetime.timedelta(days=3):\n                return None\n        return token",
+    "ranges": [
+        {
+            "name": "INS-expression/binary_operator",
+            "code1": {
+                "start": 333,
+                "end": 356
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 322,
+                "end": 358
+            },
+            "description": "Target: datetime.datetime.today() - jwt_date >= datetime.timedelta(days=3)"
+        },
+        {
+            "name": "UPD-token/comparison_operator_literal",
+            "code1": {
+                "start": 331,
+                "end": 332
+            },
+            "code2": {
+                "start": 368,
+                "end": 369
+            },
+            "code3": {
+                "start": 359,
+                "end": 361
+            },
+            "description": "Target: datetime.datetime.today() - jwt_date >= datetime.timedelta(days=3)"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 322,
+                "end": 330
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 362,
+                "end": 388
+            },
+            "description": "Target: datetime.datetime.today() - jwt_date >= datetime.timedelta(days=3)"
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 333,
+                "end": 356
+            },
+            "code2": {
+                "start": 370,
+                "end": 393
+            },
+            "code3": {
+                "start": 322,
+                "end": 347
+            },
+            "description": "Target: datetime.datetime.today() - jwt_date >= datetime.timedelta(days=3)"
+        },
+        {
+            "name": "INS-token/-",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 348,
+                "end": 349
+            },
+            "description": "Target: datetime.datetime.today() - jwt_date >= datetime.timedelta(days=3)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 350,
+                "end": 358
+            },
+            "description": "Target: datetime.datetime.today() - jwt_date >= datetime.timedelta(days=3)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 351,
+                "end": 354
+            },
+            "code2": {
+                "start": 388,
+                "end": 391
+            },
+            "code3": {
+                "start": 340,
+                "end": 345
+            },
+            "description": "Target: datetime.datetime.today() - jwt_date >= datetime.timedelta(days=3)"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 322,
+                "end": 330
+            },
+            "code2": {
+                "start": 359,
+                "end": 367
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

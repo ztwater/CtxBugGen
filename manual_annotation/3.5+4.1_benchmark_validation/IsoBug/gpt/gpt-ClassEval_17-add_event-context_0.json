@@ -1,0 +1,135 @@
+{
+    "code1": "    def add_event(self, event):\n        self.events = event",
+    "code2": "",
+    "code3": "    def add_event(self, event):\n        self.events.append(event)",
+    "ranges": [
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 40,
+                "end": 59
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 40,
+                "end": 65
+            },
+            "description": "Target: self.events.append(event)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 40,
+                "end": 58
+            },
+            "description": "Target: self.events.append(event)"
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 58,
+                "end": 65
+            },
+            "description": "Target: self.events.append(event)"
+        },
+        {
+            "name": "MOV-expression/attribute",
+            "code1": {
+                "start": 40,
+                "end": 51
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 40,
+                "end": 51
+            },
+            "description": "Target: self.events.append(event)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 52,
+                "end": 58
+            },
+            "description": "Target: self.events.append(event)"
+        },
+        {
+            "name": "DEL-token/assignment_operator_literal",
+            "code1": {
+                "start": 52,
+                "end": 53
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 54,
+                "end": 59
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/assignment",
+            "code1": {
+                "start": 40,
+                "end": 59
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Add an event to the calendar.\n:param event: The event to be added to the calendar,dict."
+    ]
+}

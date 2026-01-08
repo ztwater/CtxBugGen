@@ -1,0 +1,54 @@
+{
+    "code1": "    def celsius_to_fahrenheit(celsius):\n        return (celsius * 9/5) + 32",
+    "code2": "    def celsius_to_fahrenheit(self, celsius):\n        return (celsius * 9/5) + 32",
+    "code3": "    def celsius_to_fahrenheit(self):\n        return (self.temperature * 9/5) + 32",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 30,
+                "end": 37
+            },
+            "code2": {
+                "start": 30,
+                "end": 34
+            },
+            "code3": {
+                "start": 30,
+                "end": 34
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 56,
+                "end": 63
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 53,
+                "end": 69
+            },
+            "description": "Target: self.temperature"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 56,
+                "end": 63
+            },
+            "code2": {
+                "start": 62,
+                "end": 69
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

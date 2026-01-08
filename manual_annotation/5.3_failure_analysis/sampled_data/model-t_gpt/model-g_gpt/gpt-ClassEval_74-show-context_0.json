@@ -1,0 +1,85 @@
+{
+    "code1": "    def show(type):\n        if type == \"send\":\n            return {\"type\": \"send\", \"status\": \"ready\"}\n        elif type == \"receive\":\n            return {\"type\": \"receive\", \"status\": \"waiting\"}\n        else:\n            return False",
+    "code2": "    def show(self, type):\n        if type == \"send\":\n            return {\"type\": \"send\", \"status\": \"ready\"}\n        elif type == \"receive\":\n            return {\"type\": \"receive\", \"status\": \"waiting\"}\n        else:\n            return False",
+    "code3": "    def show(self, type):\n        if type == \"send\":\n            return self.send_struct\n        elif type == \"receive\":\n            return self.receive_struct\n        else:\n            return False",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 12,
+                "end": 18
+            },
+            "code2": {
+                "start": 13,
+                "end": 17
+            },
+            "code3": {
+                "start": 13,
+                "end": 17
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 66,
+                "end": 101
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 72,
+                "end": 88
+            },
+            "description": "Target: self.send_struct"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 153,
+                "end": 193
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 140,
+                "end": 159
+            },
+            "description": "Target: self.receive_struct"
+        },
+        {
+            "name": "DEL-expression/dictionary",
+            "code1": {
+                "start": 66,
+                "end": 101
+            },
+            "code2": {
+                "start": 72,
+                "end": 107
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/dictionary",
+            "code1": {
+                "start": 153,
+                "end": 193
+            },
+            "code2": {
+                "start": 159,
+                "end": 199
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

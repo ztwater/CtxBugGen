@@ -1,0 +1,39 @@
+{
+    "code1": "    def accuracy(self, predicted_labels, true_labels):\n        self.update(predicted_labels, true_labels)\n        total = len(true_labels)\n        if total == 0:\n            return 0.0\n        return (self.true_positives + self.true_negatives) / total",
+    "code2": "    def accuracy(self, predicted_labels, true_labels):\n        self.update(predicted_labels, true_labels)\n        total = len(true_labels)\n        if total == 0:\n            return 0.0\n        return (self.true_positives + self.true_negatives) / total",
+    "code3": "    def accuracy(self, predicted_labels, true_labels):\n        self.update(predicted_labels, true_labels)\n        total = self.true_positives + self.true_negatives + self.false_positives + self.false_negatives\n        if total == 0:\n            return 0.0\n        return (self.true_positives + self.true_negatives) / total",
+    "ranges": [
+        {
+            "name": "INS-expression/binary_operator",
+            "code1": {
+                "start": 122,
+                "end": 138
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 122,
+                "end": 209
+            },
+            "description": "Target: self.true_positives + self.true_negatives + self.false_positives + self.false_negatives"
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 122,
+                "end": 138
+            },
+            "code2": {
+                "start": 122,
+                "end": 138
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,26 @@
+{
+    "code1": "    def string_to_datetime(self, string):\n        return datetime.datetime.strptime(string, \"%Y-%m-%d\")",
+    "code2": "",
+    "code3": "    def string_to_datetime(self, string):\n        return datetime.datetime.strptime(string, \"%Y-%m-%d %H:%M:%S\")",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 92,
+                "end": 102
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 92,
+                "end": 111
+            },
+            "description": "Target: return datetime.datetime.strptime(string, \"%Y-%m-%d %H:%M:%S\")"
+        }
+    ],
+    "remains": [
+        "Convert the time string to a datetime instance\n:param string: string, string before converting format\n:return: datetime instance"
+    ]
+}

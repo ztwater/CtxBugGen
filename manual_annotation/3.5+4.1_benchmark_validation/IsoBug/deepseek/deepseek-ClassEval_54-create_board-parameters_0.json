@@ -1,0 +1,26 @@
+{
+    "code1": "    def create_board(self, BOARD_SIZE):\n        board = [[random.choice(self.ICONS) for _ in range(self.BOARD_SIZE[1])] for _ in range(self.BOARD_SIZE[0])]\n        return board",
+    "code2": "",
+    "code3": "    def create_board(self):\n        board = [[random.choice(self.ICONS) for _ in range(self.BOARD_SIZE[1])] for _ in range(self.BOARD_SIZE[0])]\n        return board",
+    "ranges": [
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 27,
+                "end": 37
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "create the game board with the given board size and icons\n:return: 2-dimensional list, the game board",
+        "parameters [20,26] ((self))"
+    ]
+}

@@ -1,0 +1,118 @@
+{
+    "code1": "    def format(x):\n        if x is not None:\n            from num2words import num2words\n            return num2words(x)\n        else:\n            return \"\"",
+    "code2": "    def format(self, x):\n        if x is not None:\n            from num2words import num2words\n            return num2words(x)\n        else:\n            return \"\"",
+    "code3": "    def format(self, x):\n        if x is not None:\n            return self.format_string(str(x))\n        else:\n            return \"\"",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 14,
+                "end": 17
+            },
+            "code2": {
+                "start": 15,
+                "end": 19
+            },
+            "code3": {
+                "start": 15,
+                "end": 19
+            }
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 108,
+                "end": 120
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 70,
+                "end": 96
+            },
+            "description": "Target: self.format_string(str(x))"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 70,
+                "end": 88
+            },
+            "description": "Target: self.format_string(str(x))"
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 88,
+                "end": 96
+            },
+            "description": "Target: self.format_string(str(x))"
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 108,
+                "end": 120
+            },
+            "code2": {
+                "start": 114,
+                "end": 126
+            },
+            "code3": {
+                "start": 89,
+                "end": 95
+            },
+            "description": "Target: self.format_string(str(x))"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 108,
+                "end": 117
+            },
+            "code2": {
+                "start": 114,
+                "end": 123
+            },
+            "code3": {
+                "start": 89,
+                "end": 92
+            },
+            "description": "Target: self.format_string(str(x))"
+        },
+        {
+            "name": "DEL-statement/import_from_statement",
+            "code1": {
+                "start": 57,
+                "end": 88
+            },
+            "code2": {
+                "start": 63,
+                "end": 94
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

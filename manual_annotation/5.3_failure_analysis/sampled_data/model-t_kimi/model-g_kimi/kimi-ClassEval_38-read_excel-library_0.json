@@ -1,0 +1,238 @@
+{
+    "code1": "    def read_excel(self, file_name):\n        data = []\n        try:\n            import xlrd\n            workbook = xlrd.open_workbook(file_name)\n            sheet = workbook.sheet_by_index(0)\n            for row in range(sheet.nrows):\n                data.append(sheet.row_values(row))\n            return data\n        except:\n            return None",
+    "code2": "    def read_excel(self, file_name):\n        data = []\n        try:\n            workbook = openpyxl.load_workbook(file_name)\n            sheet = workbook.active\n            for row in sheet.iter_rows(values_only=True):\n                data.append(list(row))\n            workbook.close()\n            return data\n        except:\n            return None",
+    "code3": "    def read_excel(self, file_name):\n        data = []\n        try:\n            workbook = openpyxl.load_workbook(file_name)\n            sheet = workbook.active\n            for row in sheet.iter_rows(values_only=True):\n                data.append(row)\n            workbook.close()\n            return data\n        except:\n            return None",
+    "ranges": [
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 137,
+                "end": 160
+            },
+            "code3": {
+                "start": 137,
+                "end": 160
+            }
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 270,
+                "end": 286
+            },
+            "code3": {
+                "start": 264,
+                "end": 280
+            },
+            "description": "Target: workbook.close()"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 215,
+                "end": 220
+            },
+            "code2": {
+                "start": 184,
+                "end": 199
+            },
+            "code3": {
+                "start": 184,
+                "end": 199
+            },
+            "description": "Target: sheet.iter_rows(values_only=True)"
+        },
+        {
+            "name": "INS-expression/keyword_argument",
+            "code1": {
+                "start": 221,
+                "end": 232
+            },
+            "code2": {
+                "start": 200,
+                "end": 216
+            },
+            "code3": {
+                "start": 200,
+                "end": 216
+            },
+            "description": "Target: sheet.iter_rows(values_only=True)"
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 263,
+                "end": 284
+            },
+            "code2": {
+                "start": 247,
+                "end": 256
+            },
+            "code3": {
+                "start": 235,
+                "end": 251
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 115,
+                "end": 119
+            },
+            "code2": {
+                "start": 91,
+                "end": 99
+            },
+            "code3": {
+                "start": 91,
+                "end": 99
+            },
+            "description": "Target: openpyxl.load_workbook(file_name)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 120,
+                "end": 133
+            },
+            "code2": {
+                "start": 100,
+                "end": 113
+            },
+            "code3": {
+                "start": 100,
+                "end": 113
+            },
+            "description": "Target: openpyxl.load_workbook(file_name)"
+        },
+        {
+            "name": "MOV-expression/attribute",
+            "code1": {
+                "start": 251,
+                "end": 262
+            },
+            "code2": {
+                "start": 235,
+                "end": 246
+            },
+            "code3": {
+                "start": 235,
+                "end": 246
+            }
+        },
+        {
+            "name": "DEL-statement/import_statement",
+            "code1": {
+                "start": 80,
+                "end": 91
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 157,
+                "end": 191
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 215,
+                "end": 220
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 221,
+                "end": 232
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 263,
+                "end": 279
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/argument_list",
+            "code1": {
+                "start": 262,
+                "end": 285
+            },
+            "code2": {
+                "start": 246,
+                "end": 257
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 251,
+                "end": 285
+            },
+            "code2": {
+                "start": 235,
+                "end": 257
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

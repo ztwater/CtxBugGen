@@ -1,0 +1,104 @@
+{
+    "code1": "    def search(self, keyword):\n        results = [item for item in self.data if keyword in str(item)]\n        num_results = len(results)\n        num_pages = (num_results + self.page_size - 1) // self.page_size\n        search_info = {'total_results': num_results, 'items': results, 'total_pages': num_pages}\n        return search_info",
+    "code2": "    def search(self, keyword):\n        results = [item for item in self.data if keyword in str(item)]\n        num_results = len(results)\n        num_pages = (num_results + self.page_size - 1) // self.page_size\n        search_info = {'total_results': num_results, 'items': results, 'total_pages': num_pages}\n        return search_info",
+    "code3": "    def search(self, keyword):\n        results = [item for item in self.data if keyword in str(item)]\n        num_results = len(results)\n        num_pages = (num_results + self.page_size - 1) // self.page_size\n        search_info = {\n            \"keyword\": keyword,\n            \"total_results\": num_results,\n            \"total_pages\": num_pages,\n            \"results\": results\n        }\n        return search_info",
+    "ranges": [
+        {
+            "name": "INS-expression/pair",
+            "code1": {
+                "start": 232,
+                "end": 306
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 358,
+                "end": 376
+            },
+            "description": "Target: {\n            \"keyword\": keyword,\n            \"total_results\": num_results,\n            \"total_pages\": num_pages,\n            \"results\": results\n        }"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 233,
+                "end": 248
+            },
+            "code2": {
+                "start": 233,
+                "end": 248
+            },
+            "code3": {
+                "start": 246,
+                "end": 255
+            },
+            "description": "Target: {\n            \"keyword\": keyword,\n            \"total_results\": num_results,\n            \"total_pages\": num_pages,\n            \"results\": results\n        }"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 250,
+                "end": 261
+            },
+            "code2": {
+                "start": 250,
+                "end": 261
+            },
+            "code3": {
+                "start": 257,
+                "end": 264
+            },
+            "description": "Target: {\n            \"keyword\": keyword,\n            \"total_results\": num_results,\n            \"total_pages\": num_pages,\n            \"results\": results\n        }"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 263,
+                "end": 270
+            },
+            "code2": {
+                "start": 263,
+                "end": 270
+            },
+            "code3": {
+                "start": 278,
+                "end": 293
+            },
+            "description": "Target: {\n            \"keyword\": keyword,\n            \"total_results\": num_results,\n            \"total_pages\": num_pages,\n            \"results\": results\n        }"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 272,
+                "end": 279
+            },
+            "code2": {
+                "start": 272,
+                "end": 279
+            },
+            "code3": {
+                "start": 295,
+                "end": 306
+            },
+            "description": "Target: {\n            \"keyword\": keyword,\n            \"total_results\": num_results,\n            \"total_pages\": num_pages,\n            \"results\": results\n        }"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 281,
+                "end": 294
+            },
+            "code2": {
+                "start": 281,
+                "end": 294
+            },
+            "code3": {
+                "start": 320,
+                "end": 333
+            },
+            "description": "Target: {\n            \"keyword\": keyword,\n            \"total_results\": num_results,\n            \"total_pages\": num_pages,\n            \"results\": results\n        }"
+        }
+    ],
+    "remains": []
+}

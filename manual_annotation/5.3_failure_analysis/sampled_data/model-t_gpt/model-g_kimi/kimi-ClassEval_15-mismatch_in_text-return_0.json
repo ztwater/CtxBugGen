@@ -1,0 +1,39 @@
+{
+    "code1": "    def mismatch_in_text(self, currentPos):\n        for i in range(self.patLen - 1, -1, -1):\n            if self.pattern[i] != self.text[currentPos + i]:\n                return i\n        return -1",
+    "code2": "    def mismatch_in_text(self, currentPos):\n        for i in range(self.patLen - 1, -1, -1):\n            if self.pattern[i] != self.text[currentPos + i]:\n                return i\n        return -1",
+    "code3": "    def mismatch_in_text(self, currentPos):\n        for i in range(self.patLen - 1, -1, -1):\n            if self.pattern[i] != self.text[currentPos + i]:\n                return currentPos + i\n        return -1",
+    "ranges": [
+        {
+            "name": "INS-expression/binary_operator",
+            "code1": {
+                "start": 177,
+                "end": 178
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 177,
+                "end": 191
+            },
+            "description": "Target: return currentPos + i"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 177,
+                "end": 178
+            },
+            "code2": {
+                "start": 177,
+                "end": 178
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

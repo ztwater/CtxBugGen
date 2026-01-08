@@ -1,0 +1,57 @@
+{
+    "code1": "    def check_win(self):\n        box_on_target_count = 0\n        for box in self.boxes:\n            if box in self.targets:\n                box_on_target_count += 1\n        if box_on_target_count == self.boxes.count:\n            self.is_game_over = True\n        return self.is_game_over",
+    "code2": "",
+    "code3": "    def check_win(self):\n        box_on_target_count = 0\n        for box in self.boxes:\n            if box in self.targets:\n                box_on_target_count += 1\n        if box_on_target_count == self.target_count:\n            self.is_game_over = True\n        return self.is_game_over",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 210,
+                "end": 215
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 199,
+                "end": 203
+            },
+            "description": "Target: self.target_count"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 199,
+                "end": 209
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 204,
+                "end": 216
+            },
+            "description": "Target: self.target_count"
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 199,
+                "end": 209
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Check if the game is won. The game is won when all the boxes are placed on target positions.\nAnd update the value of self.is_game_over.\n:return self.is_game_over: True if all the boxes are placed on target positions, or False otherwise."
+    ]
+}

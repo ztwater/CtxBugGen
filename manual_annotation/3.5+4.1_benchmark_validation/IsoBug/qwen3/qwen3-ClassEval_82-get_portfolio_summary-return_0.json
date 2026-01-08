@@ -1,0 +1,42 @@
+{
+    "code1": "    def get_portfolio_summary(self):\n        summary = []\n        for stock in self.portfolio:\n            value = self.get_stock_value(stock)\n            summary.append({\"name\": stock[\"name\"], \"value\": value})\n        portfolio_value = self.calculate_portfolio_value()\n        return summary, portfolio_value",
+    "code2": "",
+    "code3": "    def get_portfolio_summary(self):\n        summary = []\n        for stock in self.portfolio:\n            value = self.get_stock_value(stock)\n            summary.append({\"name\": stock[\"name\"], \"value\": value})\n        portfolio_value = self.calculate_portfolio_value()\n        return portfolio_value, summary",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 285,
+                "end": 292
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 285,
+                "end": 300
+            },
+            "description": "Target: return portfolio_value, summary"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 294,
+                "end": 309
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 302,
+                "end": 309
+            },
+            "description": "Target: return portfolio_value, summary"
+        }
+    ],
+    "remains": [
+        "Get a summary of the portfolio.\n:return: a tuple of the total value of the portfolio and a list of dictionaries with keys \"name\" and \"value\""
+    ]
+}

@@ -1,0 +1,103 @@
+{
+    "code1": "    def get(self, index):\n        size, remainder = self.setNum()\n        start = size // remainder * index + min(size % remainder, index)\n        end = start + size // remainder\n        if index + 1 <= size % remainder:\n            end += 1\n        return self.lst[start:end]",
+    "code2": "",
+    "code3": "    def get(self, index):\n        size, remainder = self.setNum()\n        start = index * size + min(index, remainder)\n        end = start + size\n        if index + 1 <= remainder:\n            end += 1\n        return self.lst[start:end]",
+    "ranges": [
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 74,
+                "end": 118
+            },
+            "description": "Target: remainder"
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 127,
+                "end": 145
+            },
+            "description": "Target: size"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 203,
+                "end": 219
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 170,
+                "end": 179
+            },
+            "description": "Target: remainder"
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 74,
+                "end": 138
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 147,
+                "end": 178
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 203,
+                "end": 219
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "calculate the size of each block and the remainder of the division, and calculate the corresponding start and end positions based on the index of the partition.\n:param index: the index of the partition,int.\n:return: the corresponding block, list."
+    ]
+}

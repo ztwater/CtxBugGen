@@ -1,0 +1,56 @@
+{
+    "code1": "    def total_price() -> float:\n        return sum([item['quantity'] * item['price'] for item in self.shopping_list])",
+    "code2": "",
+    "code3": "    def total_price(self) -> float:\n        return sum([item['quantity'] * item['price'] for item in self.items.values()])",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 19,
+                "end": 21
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 20,
+                "end": 24
+            }
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 101,
+                "end": 120
+            },
+            "description": "Target: self.items.values()"
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 97,
+                "end": 115
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Calculate the total price of all items in the shopping list, which is the quantity of each item multiplied by the price\n:return:float, the total price of all items in the shopping list"
+    ]
+}

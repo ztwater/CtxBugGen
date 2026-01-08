@@ -1,0 +1,24 @@
+{
+    "code1": "    def display(key, value):\n        return \"Normal Guitar Playing -- Chord: %s, Play Tune: %s\" % (key, value)",
+    "code2": "    def display(self, key: str, value: str) -> None:\n        print(\"Normal Guitar Playing -- Chord: %s, Play Tune: %s\" % (key, value))",
+    "code3": "    def display(self, key, value):\n        return \"Normal Guitar Playing -- Chord: %s, Play Tune: %s\" % (key, value)",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 15,
+                "end": 27
+            },
+            "code2": {
+                "start": 16,
+                "end": 20
+            },
+            "code3": {
+                "start": 16,
+                "end": 20
+            },
+            "description": "Target: (self, key, value)"
+        }
+    ],
+    "remains": []
+}

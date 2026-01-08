@@ -1,0 +1,103 @@
+{
+    "code1": "    def BulkItemPromo(order):\n        discount = 0\n        for item in order.cart:\n            if item[1] >= 20:\n                discount += item[1] * item[2] * 0.1\n        return discount",
+    "code2": "",
+    "code3": "    def BulkItemPromo(order):\n        discount = 0\n        for item in order.cart:\n            if item['quantity'] >= 20:\n                discount += item['quantity'] * item['price'] * 0.1\n        return discount",
+    "ranges": [
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 103,
+                "end": 104
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 103,
+                "end": 113
+            },
+            "description": "Target: 'quantity'"
+        },
+        {
+            "name": "INS-expression/subscript",
+            "code1": {
+                "start": 141,
+                "end": 148
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 150,
+                "end": 166
+            },
+            "description": "Target: 'quantity'"
+        },
+        {
+            "name": "INS-expression/subscript",
+            "code1": {
+                "start": 141,
+                "end": 148
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 169,
+                "end": 182
+            },
+            "description": "Target: 'price'"
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 103,
+                "end": 104
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/subscript",
+            "code1": {
+                "start": 141,
+                "end": 148
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/subscript",
+            "code1": {
+                "start": 151,
+                "end": 158
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Calculate the discount based on bulk item quantity in the order.In the same order, if the quantity of a single item reaches 20 or more, each item will enjoy a 10% discount.\n:param order: object, the order to apply the discount to\n:return: float, discount amount"
+    ]
+}

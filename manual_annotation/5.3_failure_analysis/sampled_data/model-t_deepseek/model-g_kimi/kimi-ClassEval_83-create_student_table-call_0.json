@@ -1,0 +1,39 @@
+{
+    "code1": "    def create_student_table(self):\n        conn = sqlite3.connect(self)\n        cursor = conn.cursor()\n        create_table_query = \"\"\"\n        CREATE TABLE IF NOT EXISTS students (\n            id INTEGER PRIMARY KEY,\n            name TEXT,\n            age INTEGER,\n            gender TEXT,\n            grade INTEGER\n        )\n        \"\"\"\n        cursor.execute(create_table_query)\n        conn.commit()\n        conn.close()",
+    "code2": "    def create_student_table(self):\n        conn = sqlite3.connect(self.database_name)\n        cursor = conn.cursor()\n        create_table_query = \"\"\"\n        CREATE TABLE IF NOT EXISTS students (\n            id INTEGER PRIMARY KEY,\n            name TEXT,\n            age INTEGER,\n            gender TEXT,\n            grade INTEGER\n        )\n        \"\"\"\n        cursor.execute(create_table_query)\n        conn.commit()\n        conn.close()",
+    "code3": "    def create_student_table(self):\n        conn = sqlite3.connect(self.database_name)\n        cursor = conn.cursor()\n        create_table_query = \"\"\"\n        CREATE TABLE IF NOT EXISTS students (\n            id INTEGER PRIMARY KEY,\n            name TEXT,\n            age INTEGER,\n            gender TEXT,\n            grade INTEGER\n        )\n        \"\"\"\n        cursor.execute(create_table_query)\n        conn.commit()\n        conn.close()",
+    "ranges": [
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 67,
+                "end": 71
+            },
+            "code2": {
+                "start": 67,
+                "end": 85
+            },
+            "code3": {
+                "start": 67,
+                "end": 85
+            },
+            "description": "Target: sqlite3.connect(self.database_name)"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 67,
+                "end": 71
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

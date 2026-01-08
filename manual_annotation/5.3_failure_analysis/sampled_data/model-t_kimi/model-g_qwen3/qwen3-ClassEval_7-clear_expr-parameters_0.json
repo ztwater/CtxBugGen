@@ -1,0 +1,55 @@
+{
+    "code1": "    def clear_expr(self, expr):\n        self.expr = ''.join(c for c in expr if (c in self.left_brackets or c in self.right_brackets))",
+    "code2": "    def clear_expr(self, expr):\n        self.expr = ''.join(c for c in expr if (c in self.left_brackets or c in self.right_brackets))",
+    "code3": "    def clear_expr(self):\n        self.expr = ''.join(c for c in self.expr if (c in self.left_brackets or c in self.right_brackets))",
+    "ranges": [
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 65,
+                "end": 74
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 25,
+                "end": 29
+            },
+            "code2": {
+                "start": 25,
+                "end": 29
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 71,
+                "end": 75
+            },
+            "code2": {
+                "start": 71,
+                "end": 75
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "parameters [18,24] ((self))"
+    ]
+}

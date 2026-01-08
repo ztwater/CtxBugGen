@@ -1,0 +1,40 @@
+{
+    "code1": "    def remove_stock(self, stock):\n        for pf in self.portfolio:\n            if pf['name'] == stock['name'] and pf['quantity'] >= stock['quantity']:\n                pf['quantity'] -= stock['quantity']\n                if pf['quantity'] == 0:\n                    self.portfolio.remove(pf)\n                return\n        return",
+    "code2": "    def remove_stock(self, stock):\n        for pf in self.portfolio:\n            if pf['name'] == stock['name'] and pf['quantity'] >= stock['quantity']:\n                pf['quantity'] -= stock['quantity']\n                if pf['quantity'] == 0:\n                    self.portfolio.remove(pf)\n                return\n        return",
+    "code3": "    def remove_stock(self, stock):\n        for pf in self.portfolio:\n            if pf['name'] == stock['name'] and pf['quantity'] >= stock['quantity']:\n                pf['quantity'] -= stock['quantity']\n                if pf['quantity'] == 0:\n                    self.portfolio.remove(pf)\n                return True\n        return False",
+    "ranges": [
+        {
+            "name": "INS-token/false",
+            "code1": {
+                "start": 322,
+                "end": 328
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 334,
+                "end": 339
+            },
+            "description": "Target: return False"
+        },
+        {
+            "name": "INS-token/true",
+            "code1": {
+                "start": 307,
+                "end": 313
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 314,
+                "end": 318
+            },
+            "description": "Target: return True"
+        }
+    ],
+    "remains": []
+}

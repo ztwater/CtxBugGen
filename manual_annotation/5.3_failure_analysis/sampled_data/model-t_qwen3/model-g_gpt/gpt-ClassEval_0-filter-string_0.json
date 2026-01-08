@@ -1,0 +1,70 @@
+{
+    "code1": "    def filter(self, request):\n        request_uri = request[\"path\"]\n        method = request[\"method\"]\n        if self.is_start_with(request_uri):\n            return True\n        try:\n            token = self.get_jwt_user(request)\n            user = token[\"user_info\"]\n            if user[\"access_level\"] > 2:\n                self.set_current_user_info_and_log(user)\n                return True\n        except:\n            return False",
+    "code2": "    def filter(self, request):\n        request_uri = request[\"path\"]\n        method = request[\"method\"]\n        if self.is_start_with(request_uri):\n            return True\n        try:\n            token = self.get_jwt_user(request)\n            if token is None:\n                return False\n            user = token[\"user\"]\n            if user[\"access_level\"] > 2:\n                self.set_current_user_info_and_log(user)\n                return True\n        except:\n            return False\n        return False",
+    "code3": "    def filter(self, request):\n        request_uri = request['path']\n        method = request['method']\n        if self.is_start_with(request_uri):\n            return True\n        try:\n            token = self.get_jwt_user(request)\n            user = token['user']\n            if user['level'] > 2:\n                self.set_current_user_info_and_log(user)\n                return True\n        except:\n            return False",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 61,
+                "end": 67
+            },
+            "code2": {
+                "start": 61,
+                "end": 67
+            },
+            "code3": {
+                "start": 61,
+                "end": 67
+            }
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 94,
+                "end": 102
+            },
+            "code2": {
+                "start": 94,
+                "end": 102
+            },
+            "code3": {
+                "start": 94,
+                "end": 102
+            }
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 257,
+                "end": 268
+            },
+            "code2": {
+                "start": 316,
+                "end": 322
+            },
+            "code3": {
+                "start": 257,
+                "end": 263
+            },
+            "description": "Target: 'user'"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 290,
+                "end": 304
+            },
+            "code2": {
+                "start": 344,
+                "end": 358
+            },
+            "code3": {
+                "start": 285,
+                "end": 292
+            },
+            "description": "Target: 'level'"
+        }
+    ],
+    "remains": []
+}

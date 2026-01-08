@@ -1,0 +1,26 @@
+{
+    "code1": "    def LargeOrderPromo(order):\n        return order.total() * 0.07 if len({item['quantity'] for item in order.cart}) >= 10 else 0",
+    "code2": "",
+    "code3": "    def LargeOrderPromo(order):\n        return order.total() * 0.07 if len({item['product'] for item in order.cart}) >= 10 else 0",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 81,
+                "end": 91
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 81,
+                "end": 90
+            },
+            "description": "Target: 'product'"
+        }
+    ],
+    "remains": [
+        "Calculate the discount based on the number of different products in the order.If the quantity of different products in the order reaches 10 or more, the entire order will enjoy a 7% discount.\n:param order: object, the order to apply the discount to\n:return: float, discount amount"
+    ]
+}

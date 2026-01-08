@@ -1,0 +1,103 @@
+{
+    "code1": "    def _check_five_in_a_row(self, row, col, direction):\n        dx, dy = direction\n        count = 1\n        symbol = self.board[row][col]\n        for i in range(1, 5):\n            new_row = row + dx * i\n            new_col = col + dy * i\n            if not (0 <= new_row < self.board_size and 0 <= new_col < self.board_size):\n                return count\n            if self.board[new_row][new_col] != symbol:\n                return count\n            count += 1\n        return count",
+    "code2": "",
+    "code3": "    def _check_five_in_a_row(self, row, col, direction):\n        dx, dy = direction\n        count = 1\n        symbol = self.board[row][col]\n        for i in range(1, 5):\n            new_row = row + dx * i\n            new_col = col + dy * i\n            if not (0 <= new_row < self.board_size and 0 <= new_col < self.board_size):\n                return False\n            if self.board[new_row][new_col] != symbol:\n                return False\n            count += 1\n        return count == 5",
+    "ranges": [
+        {
+            "name": "INS-expression/comparison_operator",
+            "code1": {
+                "start": 479,
+                "end": 484
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 479,
+                "end": 489
+            },
+            "description": "Target: return count == 5"
+        },
+        {
+            "name": "INS-token/false",
+            "code1": {
+                "start": 351,
+                "end": 356
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 351,
+                "end": 356
+            },
+            "description": "Target: return False"
+        },
+        {
+            "name": "INS-token/false",
+            "code1": {
+                "start": 435,
+                "end": 440
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 435,
+                "end": 440
+            },
+            "description": "Target: return False"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 351,
+                "end": 356
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 435,
+                "end": 440
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 479,
+                "end": 484
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "checks if there are five consecutive symbols of the same player in a row starting from a given cell in a given direction (horizontal, vertical, diagonal).\nCounts the number of consecutive symbols in that direction starting from the given cell,\n:param row: int, row of the given cell\n:param col: int, column of the given cell\n:param direction: tuple, (int, int), named as (dx, dy). Row and col will plus several dx and dy repectively.\n:return: True if there are five consecutive symbols of the same player, and False otherwise."
+    ]
+}

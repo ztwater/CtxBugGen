@@ -1,0 +1,116 @@
+{
+    "code1": "    def recv(self, info):\n        if not isinstance(info, dict) or 'address' not in info or 'content' not in info:\n            return -1\n        addr = info['address']\n        content = info['content']\n        if addr not in self.white_list:\n            return False\n        else:\n            self.receive_struct = {'address': addr, 'content': content}\n            return self.receive_struct['content']",
+    "code2": "    def recv(self, info):\n        if not isinstance(info, dict) or 'address' not in info or 'content' not in info:\n            return -1\n        addr = info['address']\n        content = info['content']\n        if addr not in self.white_list:\n            return False\n        else:\n            self.receive_struct = {'address': addr, 'content': content}\n            return self.receive_struct['content']",
+    "code3": "    def recv(self, info):\n        if not isinstance(info, dict) or \"addr\" not in info or \"content\" not in info:\n            return -1\n        addr = info[\"addr\"]\n        content = info[\"content\"]\n        if addr not in self.white_list:\n            return False\n        else:\n            self.receive_struct = {\"addr\": addr, \"content\": content}\n            return self.receive_struct[\"content\"]",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 92,
+                "end": 101
+            },
+            "code2": {
+                "start": 92,
+                "end": 101
+            },
+            "code3": {
+                "start": 89,
+                "end": 98
+            }
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 157,
+                "end": 166
+            },
+            "code2": {
+                "start": 157,
+                "end": 166
+            },
+            "code3": {
+                "start": 154,
+                "end": 160
+            },
+            "description": "Target: \"addr\""
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 191,
+                "end": 200
+            },
+            "code2": {
+                "start": 191,
+                "end": 200
+            },
+            "code3": {
+                "start": 185,
+                "end": 194
+            }
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 67,
+                "end": 76
+            },
+            "code2": {
+                "start": 67,
+                "end": 76
+            },
+            "code3": {
+                "start": 67,
+                "end": 73
+            },
+            "description": "Target: \"addr\""
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 392,
+                "end": 401
+            },
+            "code2": {
+                "start": 392,
+                "end": 401
+            },
+            "code3": {
+                "start": 383,
+                "end": 392
+            }
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 316,
+                "end": 325
+            },
+            "code2": {
+                "start": 316,
+                "end": 325
+            },
+            "code3": {
+                "start": 310,
+                "end": 316
+            },
+            "description": "Target: \"addr\""
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 333,
+                "end": 342
+            },
+            "code2": {
+                "start": 333,
+                "end": 342
+            },
+            "code3": {
+                "start": 324,
+                "end": 333
+            }
+        }
+    ],
+    "remains": []
+}

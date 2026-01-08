@@ -1,0 +1,39 @@
+{
+    "code1": "    def sweep(self, x, y):\n        if (self.minesweeper_map[x][y] == 'X'):\n            return True\n        else:\n            self.player_map[x][y] = self.minesweeper_map[x][y]\n            self.score += 1\n            if self.check_won(self.player_map) == True:\n                return True\n            return self.player_map",
+    "code2": "    def sweep(self, x, y):\n        if (self.minesweeper_map[x][y] == 'X'):\n            return True\n        else:\n            self.player_map[x][y] = self.minesweeper_map[x][y]\n            self.score += 1\n            if self.check_won(self.player_map) == True:\n                return True\n            return self.player_map",
+    "code3": "    def sweep(self, x, y):\n        if (self.minesweeper_map[x][y] == 'X'):\n            return False\n        else:\n            self.player_map[x][y] = self.minesweeper_map[x][y]\n            self.score += 1\n            if self.check_won(self.player_map) == True:\n                return True\n            return self.player_map",
+    "ranges": [
+        {
+            "name": "INS-token/false",
+            "code1": {
+                "start": 94,
+                "end": 98
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 94,
+                "end": 99
+            },
+            "description": "Target: False"
+        },
+        {
+            "name": "DEL-token/true",
+            "code1": {
+                "start": 94,
+                "end": 98
+            },
+            "code2": {
+                "start": 94,
+                "end": 98
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

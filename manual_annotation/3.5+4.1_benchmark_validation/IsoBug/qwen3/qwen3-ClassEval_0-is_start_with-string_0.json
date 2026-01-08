@@ -1,0 +1,72 @@
+{
+    "code1": "    def is_start_with(self, request_uri):\n        start_with = [123, 456]\n        for s in start_with:\n            if request_uri.startswith(s):\n                return True\n        return False",
+    "code2": "",
+    "code3": "    def is_start_with(self, request_uri):\n        start_with = ['/api', '/login']\n        for s in start_with:\n            if request_uri.startswith(s):\n                return True\n        return False",
+    "ranges": [
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 64,
+                "end": 67
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 64,
+                "end": 70
+            },
+            "description": "Target: '/api'"
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 64,
+                "end": 67
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 72,
+                "end": 80
+            },
+            "description": "Target: '/login'"
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 64,
+                "end": 67
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 69,
+                "end": 72
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Check if the request URI starts with certain prefixes.\n:param request_uri: str, the URI of the request\n:return: bool, True if the URI starts with certain prefixes, False otherwise"
+    ]
+}

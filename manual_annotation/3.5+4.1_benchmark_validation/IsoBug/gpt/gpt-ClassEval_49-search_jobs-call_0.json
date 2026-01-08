@@ -1,0 +1,57 @@
+{
+    "code1": "    def search_jobs(self, criteria):\n        matching_jobs = []\n        for job_listing in self.job_listings:\n            if criteria.upper() in job_listing[\"job_title\"].lower() or criteria.capitalize() in [r.upper() for r in job_listing[\"requirements\"]]:\n                matching_jobs.append(job_listing)\n        return matching_jobs",
+    "code2": "",
+    "code3": "    def search_jobs(self, criteria):\n        matching_jobs = []\n        for job_listing in self.job_listings:\n            if criteria.lower() in job_listing[\"job_title\"].lower() or criteria.lower() in [r.lower() for r in job_listing[\"requirements\"]]:\n                matching_jobs.append(job_listing)\n        return matching_jobs",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 134,
+                "end": 139
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 134,
+                "end": 139
+            },
+            "description": "Target: criteria.lower()"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 190,
+                "end": 200
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 190,
+                "end": 195
+            },
+            "description": "Target: criteria.lower()"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 209,
+                "end": 214
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 204,
+                "end": 209
+            }
+        }
+    ],
+    "remains": [
+        "This function is used to search for positions,and return the position information that meets the requirements.\n:param criteria: The requirements of the position,list.\n:return: The position information that meets the requirements,list."
+    ]
+}

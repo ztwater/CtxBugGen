@@ -1,0 +1,39 @@
+{
+    "code1": "    def add_movie(self, name, price, start_time, end_time, n):\n        movie = {\n            'name': name,\n            'price': price,\n            'start_time': datetime.strptime(start_time, '%H:%M'),\n            'end_time': datetime.strptime(end_time, '%H:%M'),\n            'seats': [['O' for _ in range(n)] for _ in range(n)]\n        }\n        self.movies.append(movie)",
+    "code2": "    def add_movie(self, name, price, start_time, end_time, n):\n        movie = {\n            'name': name,\n            'price': price,\n            'start_time': datetime.strptime(start_time, '%H:%M'),\n            'end_time': datetime.strptime(end_time, '%H:%M'),\n            'seats': np.zeros((n, n), dtype=int).tolist()\n        }\n        self.movies.append(movie)",
+    "code3": "    def add_movie(self, name, price, start_time, end_time, n):\n        movie = {\n            'name': name,\n            'price': price,\n            'start_time': datetime.strptime(start_time, '%H:%M'),\n            'end_time': datetime.strptime(end_time, '%H:%M'),\n            'seats': np.zeros((n, n))\n        }\n        self.movies.append(movie)",
+    "ranges": [
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 275,
+                "end": 282
+            },
+            "code2": {
+                "start": 284,
+                "end": 311
+            },
+            "code3": {
+                "start": 284,
+                "end": 300
+            },
+            "description": "Target: np.zeros((n, n))"
+        },
+        {
+            "name": "DEL-expression/list_comprehension",
+            "code1": {
+                "start": 284,
+                "end": 327
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

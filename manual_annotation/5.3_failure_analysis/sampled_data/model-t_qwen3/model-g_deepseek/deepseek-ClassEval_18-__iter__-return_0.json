@@ -1,0 +1,39 @@
+{
+    "code1": "    def __iter__(self):\n        return iter(self.__dict__.items())",
+    "code2": "    def __iter__(self):\n        return iter(self._data.items())",
+    "code3": "    def __iter__(self):\n        return iter(self._data)",
+    "ranges": [
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 44,
+                "end": 65
+            },
+            "code2": {
+                "start": 44,
+                "end": 54
+            },
+            "code3": {
+                "start": 44,
+                "end": 54
+            },
+            "description": "Target: return iter(self._data)"
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 44,
+                "end": 65
+            },
+            "code2": {
+                "start": 44,
+                "end": 62
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

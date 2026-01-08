@@ -1,0 +1,104 @@
+{
+    "code1": "    def select(self, m):\n        if m is None:\n            m = len(self.datas)\n        result = []\n        for permutation in itertools.permutations(self.datas, m):\n            result.append(permutation)\n        return result",
+    "code2": "",
+    "code3": "    def select(self, m=None):\n        if m is None:\n            m = len(self.datas)\n        result = []\n        for permutation in itertools.permutations(self.datas, m):\n            result.append(list(permutation))\n        return result",
+    "ranges": [
+        {
+            "name": "INS-expression/default_parameter",
+            "code1": {
+                "start": 21,
+                "end": 22
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 21,
+                "end": 27
+            }
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 190,
+                "end": 203
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 195,
+                "end": 214
+            },
+            "description": "Target: result.append(list(permutation))"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 196,
+                "end": 213
+            },
+            "description": "Target: result.append(list(permutation))"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 196,
+                "end": 200
+            },
+            "description": "Target: result.append(list(permutation))"
+        },
+        {
+            "name": "MOV-expression/argument_list",
+            "code1": {
+                "start": 190,
+                "end": 203
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 200,
+                "end": 213
+            },
+            "description": "Target: result.append(list(permutation))"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 21,
+                "end": 22
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Generates a list of arrangements by selecting m items from the internal datas.\nIf m is not provided, selects all items.\n:param m: int, the number of items to be chosen (default=None).\n:return: List, a list of arrangements."
+    ]
+}

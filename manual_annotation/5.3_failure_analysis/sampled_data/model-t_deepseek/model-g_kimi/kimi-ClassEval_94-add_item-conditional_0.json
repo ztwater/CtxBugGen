@@ -1,0 +1,39 @@
+{
+    "code1": "    def add_item(self, item_name, price, quantity):\n        if item_name not in self.inventory:\n            self.inventory[item_name] = {'price': price, 'quantity': quantity}",
+    "code2": "    def add_item(self, item_name, price, quantity):\n        if item_name not in self.inventory:\n            self.inventory[item_name] = {'price': price, 'quantity': quantity}",
+    "code3": "    def add_item(self, item_name, price, quantity):\n        if not self.restock_item(item_name, quantity):\n            self.inventory[item_name] = {'price': price, 'quantity': quantity}",
+    "ranges": [
+        {
+            "name": "INS-expression/not_operator",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 63,
+                "end": 105
+            },
+            "description": "Target: not self.restock_item(item_name, quantity)"
+        },
+        {
+            "name": "DEL-expression/comparison_operator",
+            "code1": {
+                "start": 63,
+                "end": 94
+            },
+            "code2": {
+                "start": 63,
+                "end": 94
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

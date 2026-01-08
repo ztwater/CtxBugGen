@@ -1,0 +1,89 @@
+{
+    "code1": "    def parse(self, path, charset):\n        if path:\n            if path.endswith('/'):\n                self.with_end_tag = True\n            path = self.fix_path(path)\n            if path:\n                split = path.split('/')\n                for seg in split:\n                    decoded_seg = seg.encode(charset)\n                    self.segments.append(decoded_seg)",
+    "code2": "",
+    "code3": "    def parse(self, path, charset):\n        if path:\n            if path.endswith('/'):\n                self.with_end_tag = True\n            path = self.fix_path(path)\n            if path:\n                split = path.split('/')\n                for seg in split:\n                    decoded_seg = urllib.parse.unquote(seg, encoding=charset)\n                    self.segments.append(decoded_seg)",
+    "ranges": [
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 301,
+                "end": 307
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 297,
+                "end": 309
+            },
+            "description": "Target: urllib.parse.unquote(seg, encoding=charset)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 297,
+                "end": 300
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 310,
+                "end": 317
+            },
+            "description": "Target: urllib.parse.unquote(seg, encoding=charset)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 308,
+                "end": 315
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 318,
+                "end": 321
+            },
+            "description": "Target: urllib.parse.unquote(seg, encoding=charset)"
+        },
+        {
+            "name": "INS-expression/keyword_argument",
+            "code1": {
+                "start": 307,
+                "end": 316
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 323,
+                "end": 339
+            },
+            "description": "Target: urllib.parse.unquote(seg, encoding=charset)"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 301,
+                "end": 307
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Parses a given path string and populates the list of segments in the UrlPath.\n:param path: str, the path string to parse.\n:param charset: str, the character encoding of the path string."
+    ]
+}

@@ -1,0 +1,26 @@
+{
+    "code1": "    def get_target_temperature(self):\n        return self.current_temperature",
+    "code2": "",
+    "code3": "    def get_target_temperature(self):\n        return self.target_temperature",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 58,
+                "end": 77
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 58,
+                "end": 76
+            },
+            "description": "Target: self.target_temperature"
+        }
+    ],
+    "remains": [
+        "Get the target temperature of an instance of the Thermostat class.\n:return self.current_temperature: int"
+    ]
+}

@@ -1,0 +1,26 @@
+{
+    "code1": "    def select_by_age_range(self, min_age, max_age):\n        condition = f\"age BETWEEN {min_age} AND {max_age}\"\n        return self.select(where=condition)",
+    "code2": "",
+    "code3": "    def select_by_age_range(self, min_age, max_age):\n        condition = f\"age BETWEEN {min_age} AND {max_age}\"\n        return self.select(condition=condition)",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 139,
+                "end": 144
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 139,
+                "end": 148
+            },
+            "description": "Target: condition"
+        }
+    ],
+    "remains": [
+        "Generates a SQL statement to select records within a specified age range.\n:param min_age: int. The minimum age.\n:param max_age: int. The maximum age.\n:return: str. The generated SQL statement."
+    ]
+}

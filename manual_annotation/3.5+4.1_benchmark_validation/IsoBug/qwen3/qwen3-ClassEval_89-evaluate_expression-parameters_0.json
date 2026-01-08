@@ -1,0 +1,131 @@
+{
+    "code1": "    def evaluate_expression(self, expression: str) -> bool:\n        try:\n            if eval(expression) == 24.0:\n                return True\n            else:\n                return False\n        except Exception as e:\n            return True",
+    "code2": "",
+    "code3": "    def evaluate_expression(self, expression):\n        try:\n            if eval(expression) == 24:\n                return True\n            else:\n                return False\n        except Exception as e:\n            return False",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 34,
+                "end": 49
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 34,
+                "end": 44
+            },
+            "description": "Target: (self, expression)"
+        },
+        {
+            "name": "INS-token/integer",
+            "code1": {
+                "start": 108,
+                "end": 112
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 95,
+                "end": 97
+            }
+        },
+        {
+            "name": "INS-token/false",
+            "code1": {
+                "start": 239,
+                "end": 243
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 224,
+                "end": 229
+            }
+        },
+        {
+            "name": "DEL-expression/typed_parameter",
+            "code1": {
+                "start": 34,
+                "end": 49
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/->",
+            "code1": {
+                "start": 51,
+                "end": 53
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/type",
+            "code1": {
+                "start": 54,
+                "end": 58
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/float",
+            "code1": {
+                "start": 108,
+                "end": 112
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/true",
+            "code1": {
+                "start": 239,
+                "end": 243
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Evaluate a mathematical expression and check if the result is 24.\n:param expression: string, mathematical expression\n:return: bool, True if the expression evaluates to 24, False otherwise"
+    ]
+}

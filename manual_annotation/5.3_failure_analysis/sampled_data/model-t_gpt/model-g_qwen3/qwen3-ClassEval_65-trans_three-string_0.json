@@ -1,0 +1,100 @@
+{
+    "code1": "    def trans_three(self, s):\n        if s[0] == '0':\n            return self.trans_two(s[1:])\n        elif s[1:] == '00':\n            return self[int(s[0])] + ' hundred'\n        else:\n            return self[int(s[0])] + ' hundred and ' + self.trans_two(s[1:])",
+    "code2": "    def trans_three(self, s):\n        s = s.zfill(3)\n        if s[0] == '0':\n            return self.trans_two(s[1:])\n        elif s[1:] == '00':\n            return self.NUMBER[int(s[0])] + ' hundred'\n        else:\n            return self.NUMBER[int(s[0])] + ' hundred and ' + self.trans_two(s[1:])",
+    "code3": "    def trans_three(self, s):\n        if s[0] == \"0\":\n            return self.trans_two(s[1:])\n        elif s[1:] == \"00\":\n            return f\"{self.NUMBER[int(s[0])]} HUNDRED\"\n        else:\n            return f\"{self.NUMBER[int(s[0])]} HUNDRED AND {self.trans_two(s[1:])}\"",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 49,
+                "end": 52
+            },
+            "code2": {
+                "start": 72,
+                "end": 75
+            },
+            "code3": {
+                "start": 49,
+                "end": 52
+            }
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 117,
+                "end": 121
+            },
+            "code2": {
+                "start": 140,
+                "end": 144
+            },
+            "code3": {
+                "start": 117,
+                "end": 121
+            }
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 142,
+                "end": 170
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 142,
+                "end": 177
+            },
+            "description": "Target: f\"{self.NUMBER[int(s[0])]} HUNDRED\""
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 204,
+                "end": 261
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 211,
+                "end": 274
+            },
+            "description": "Target: f\"{self.NUMBER[int(s[0])]} HUNDRED AND {self.trans_two(s[1:])}\""
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 142,
+                "end": 170
+            },
+            "code2": {
+                "start": 165,
+                "end": 200
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 204,
+                "end": 261
+            },
+            "code2": {
+                "start": 234,
+                "end": 298
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

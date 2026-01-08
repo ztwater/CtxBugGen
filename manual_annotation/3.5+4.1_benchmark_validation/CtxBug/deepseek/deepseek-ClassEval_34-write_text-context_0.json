@@ -1,0 +1,147 @@
+{
+    "code1": "    def write_text(content, font_size, alignment):\n        try:\n            doc = Document()\n            paragraph = doc.add_paragraph()\n            run = paragraph.add_run(content)\n            font = run.font\n            font.size = Pt(font_size)\n            alignment_value = WD_PARAGRAPH_ALIGNMENT.LEFT if alignment == 'left' else WD_PARAGRAPH_ALIGNMENT.CENTER if alignment == 'center' else WD_PARAGRAPH_ALIGNMENT.RIGHT\n            paragraph.alignment = alignment_value\n            doc.save('output.docx')\n            return True\n        except:\n            return False",
+    "code2": "",
+    "code3": "    def write_text(self, content, font_size=12, alignment='left'):\n        try:\n            doc = Document()\n            paragraph = doc.add_paragraph()\n            run = paragraph.add_run(content)\n            font = run.font\n            font.size = Pt(font_size)\n            alignment_value = self._get_alignment_value(alignment)\n            paragraph.alignment = alignment_value\n            doc.save(self.file_path)\n            return True\n        except:\n            return False",
+    "ranges": [
+        {
+            "name": "MOV-token/identifier",
+            "code1": {
+                "start": 19,
+                "end": 26
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 25,
+                "end": 32
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 28,
+                "end": 37
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 19,
+                "end": 23
+            }
+        },
+        {
+            "name": "INS-expression/default_parameter",
+            "code1": {
+                "start": 39,
+                "end": 48
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 34,
+                "end": 46
+            }
+        },
+        {
+            "name": "INS-expression/default_parameter",
+            "code1": {
+                "start": 39,
+                "end": 48
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 48,
+                "end": 64
+            }
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 278,
+                "end": 422
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 294,
+                "end": 330
+            },
+            "description": "Target: self._get_alignment_value(alignment)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 494,
+                "end": 507
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 402,
+                "end": 416
+            },
+            "description": "Target: self.file_path"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 39,
+                "end": 48
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/conditional_expression",
+            "code1": {
+                "start": 278,
+                "end": 422
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 494,
+                "end": 507
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Writes the specified content to a Word document.\n:param content: str, the text content to write.\n:param font_size: int, optional, the font size of the text (default is 12).\n:param alignment: str, optional, the alignment of the text ('left', 'center', or 'right'; default is 'left').\n:return: bool, True if the write operation is successful, False otherwise."
+    ]
+}

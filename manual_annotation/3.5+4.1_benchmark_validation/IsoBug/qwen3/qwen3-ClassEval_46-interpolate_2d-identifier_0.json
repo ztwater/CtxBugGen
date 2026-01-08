@@ -1,0 +1,42 @@
+{
+    "code1": "    def interpolate_2d(x, y, z, x_interp, y_interp):\n        z_interp = []\n        for xi, yi in zip(x_interp, y_interp):\n            for i in range(len(x) - 1):\n                if x[i] <= xi <= x[i+1]:\n                    for j in range(len(y) - 1):\n                        if y[j] <= yi <= y[j+1]:\n                            z00 = z[i][j]\n                            z01 = z[i][j+1]\n                            z10 = z[i+1][j]\n                            z11 = z[i+1][j+1]\n                            zi = (z00 * (x[i+1] - xi) * (y[j+1] - yi) +\n                                  z00 * (xi - x[i]) * (y[j+1] - yi) +\n                                  z00 * (x[i+1] - xi) * (yi - y[j]) +\n                                  z11 * (xi - x[i]) * (yi - y[j])) / ((x[i+1] - x[i]) * (y[j+1] - y[j]))\n                            z_interp.append(zi)\n                            break\n                    break\n        return z_interp",
+    "code2": "",
+    "code3": "    def interpolate_2d(x, y, z, x_interp, y_interp):\n        z_interp = []\n        for xi, yi in zip(x_interp, y_interp):\n            for i in range(len(x) - 1):\n                if x[i] <= xi <= x[i+1]:\n                    for j in range(len(y) - 1):\n                        if y[j] <= yi <= y[j+1]:\n                            z00 = z[i][j]\n                            z01 = z[i][j+1]\n                            z10 = z[i+1][j]\n                            z11 = z[i+1][j+1]\n                            zi = (z00 * (x[i+1] - xi) * (y[j+1] - yi) +\n                                  z10 * (xi - x[i]) * (y[j+1] - yi) +\n                                  z01 * (x[i+1] - xi) * (yi - y[j]) +\n                                  z11 * (xi - x[i]) * (yi - y[j])) / ((x[i+1] - x[i]) * (y[j+1] - y[j]))\n                            z_interp.append(zi)\n                            break\n                    break\n        return z_interp",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 652,
+                "end": 655
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 652,
+                "end": 655
+            },
+            "description": "Target: z01"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 582,
+                "end": 585
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 582,
+                "end": 585
+            },
+            "description": "Target: z10"
+        }
+    ],
+    "remains": [
+        "Linear interpolation of two-dimensional data\n:param x: The x-coordinate of the data point, list.\n:param y: The y-coordinate of the data point, list.\n:param z: The z-coordinate of the data point, list.\n:param x_interp: The x-coordinate of the interpolation point, list.\n:param y_interp: The y-coordinate of the interpolation point, list.\n:return: The z-coordinate of the interpolation point, list."
+    ]
+}

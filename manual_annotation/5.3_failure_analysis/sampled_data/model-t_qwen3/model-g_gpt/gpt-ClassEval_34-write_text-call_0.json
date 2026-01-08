@@ -1,0 +1,39 @@
+{
+    "code1": "    def write_text(self, content, font_size=12, alignment='left'):\n        try:\n            doc = self.document\n            paragraph = doc.add_paragraph()\n            run = paragraph.add_run(content)\n            font = run.font\n            font.size = Pt(font_size)\n            alignment_value = self._get_alignment_value(alignment)\n            paragraph.alignment = alignment_value\n            doc.save(self.file_path)\n            return True\n        except:\n            return False",
+    "code2": "    def write_text(self, content, font_size=12, alignment='left'):\n        try:\n            doc = Document(self.file_path)\n            paragraph = doc.add_paragraph()\n            run = paragraph.add_run(content)\n            font = run.font\n            font.size = Pt(font_size)\n            alignment_value = self._get_alignment_value(alignment)\n            paragraph.alignment = alignment_value\n            doc.save(self.file_path)\n            return True\n        except:\n            return False",
+    "code3": "    def write_text(self, content, font_size=12, alignment='left'):\n        try:\n            doc = Document()\n            paragraph = doc.add_paragraph()\n            run = paragraph.add_run(content)\n            font = run.font\n            font.size = Pt(font_size)\n            alignment_value = self._get_alignment_value(alignment)\n            paragraph.alignment = alignment_value\n            doc.save(self.file_path)\n            return True\n        except:\n            return False",
+    "ranges": [
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 98,
+                "end": 111
+            },
+            "code2": {
+                "start": 98,
+                "end": 122
+            },
+            "code3": {
+                "start": 98,
+                "end": 108
+            },
+            "description": "Target: Document()"
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 98,
+                "end": 111
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

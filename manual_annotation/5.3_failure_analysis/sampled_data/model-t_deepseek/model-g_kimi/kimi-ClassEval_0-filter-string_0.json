@@ -1,0 +1,24 @@
+{
+    "code1": "    def filter(self, request):\n        request_uri = request['path']\n        method = request['headers']\n        if self.is_start_with(request_uri):\n            return True\n        try:\n            token = self.get_jwt_user(request)\n            user = token['user']\n            if user['level'] > 2:\n                self.set_current_user_info_and_log(user)\n                return True\n        except:\n            return False",
+    "code2": "    def filter(self, request):\n        request_uri = request['path']\n        method = request['headers']\n        if self.is_start_with(request_uri):\n            return True\n        try:\n            token = self.get_jwt_user(request)\n            user = token['user']\n            if user['level'] > 2:\n                self.set_current_user_info_and_log(user)\n                return True\n        except:\n            return False",
+    "code3": "    def filter(self, request):\n        request_uri = request['path']\n        method = request['method']\n        if self.is_start_with(request_uri):\n            return True\n        try:\n            token = self.get_jwt_user(request)\n            user = token['user']\n            if user['level'] > 2:\n                self.set_current_user_info_and_log(user)\n                return True\n        except:\n            return False",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 94,
+                "end": 103
+            },
+            "code2": {
+                "start": 94,
+                "end": 103
+            },
+            "code3": {
+                "start": 94,
+                "end": 102
+            },
+            "description": "Target: 'method'"
+        }
+    ],
+    "remains": []
+}

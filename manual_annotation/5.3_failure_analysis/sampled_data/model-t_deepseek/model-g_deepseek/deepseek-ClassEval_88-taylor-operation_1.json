@@ -1,0 +1,70 @@
+{
+    "code1": "    def taylor(self, x, n):\n        a = 1\n        x = x / 180 * 3.141592653589793\n        count = 1\n        for k in range(1, n):\n            if count % 2 != 0:\n                a -= (x ** (2 * k)) / math.factorial(2 * k)\n            else:\n                a += (x ** (2 * k)) / math.factorial(2 * k)\n            count += 1\n        return a",
+    "code2": "",
+    "code3": "    def taylor(self, x, n):\n        a = 1\n        x = x / 180 * pi\n        count = 1\n        for k in range(1, n):\n            if count % 2 != 0:\n                a -= (x ** (2 * k)) / self.factorial(2 * k)\n            else:\n                a += (x ** (2 * k)) / self.factorial(2 * k)\n            count += 1\n        return a",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 64,
+                "end": 81
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 64,
+                "end": 66
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 199,
+                "end": 203
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 184,
+                "end": 188
+            },
+            "description": "Target: (x ** (2 * k)) / self.factorial(2 * k)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 277,
+                "end": 281
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 262,
+                "end": 266
+            },
+            "description": "Target: (x ** (2 * k)) / self.factorial(2 * k)"
+        },
+        {
+            "name": "DEL-token/float",
+            "code1": {
+                "start": 64,
+                "end": 81
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

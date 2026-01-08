@@ -1,0 +1,39 @@
+{
+    "code1": "    def process_json(self, file_path, remove_key):\n        data = self.read_json(file_path)\n        if data == 0 or data == {}:\n            return 0\n        if remove_key in data:\n            del data[remove_key]\n            self.write_json(data, file_path)\n            return 1\n        else:\n            return 0",
+    "code2": "    def process_json(self, file_path, remove_key):\n        data = self.read_json(file_path)\n        if data == 0 or data == {}:\n            return 0\n        if remove_key in data:\n            del data[remove_key]\n            self.write_json(data, file_path)\n            return 1\n        else:\n            return 0",
+    "code3": "    def process_json(self, file_path, remove_key):\n        data = self.read_json(file_path)\n        if data == 0 or data == -1:\n            return 0\n        if remove_key in data:\n            del data[remove_key]\n            self.write_json(data, file_path)\n            return 1\n        else:\n            return 0",
+    "ranges": [
+        {
+            "name": "INS-expression/unary_operator",
+            "code1": {
+                "start": 124,
+                "end": 126
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 124,
+                "end": 126
+            },
+            "description": "Target: -"
+        },
+        {
+            "name": "DEL-expression/dictionary",
+            "code1": {
+                "start": 124,
+                "end": 126
+            },
+            "code2": {
+                "start": 124,
+                "end": 126
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

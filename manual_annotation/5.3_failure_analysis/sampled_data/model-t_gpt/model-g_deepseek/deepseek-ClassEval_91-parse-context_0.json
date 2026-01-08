@@ -1,0 +1,102 @@
+{
+    "code1": "    def parse(path, charset):\n        if path:\n            if path.endswith('/'):\n                self.trailing_slash = True\n            path = path.rstrip('/')\n            if path:\n                split = path.split('/')\n                for seg in split:\n                    decoded_seg = urllib.parse.unquote(seg, encoding=charset)\n                    self.segments.append(decoded_seg)",
+    "code2": "    def parse(self, path, charset):\n        if path:\n            if path.endswith('/'):\n                self.with_end_tag = True\n            path = path.rstrip('/')\n            if path:\n                split = path.split('/')\n                for seg in split:\n                    decoded_seg = urllib.parse.unquote(seg, encoding=charset)\n                    self.segments.append(decoded_seg)",
+    "code3": "    def parse(self, path, charset):\n        if path:\n            if path.endswith('/'):\n                self.with_end_tag = True\n            path = self.fix_path(path)\n            if path:\n                split = path.split('/')\n                for seg in split:\n                    decoded_seg = urllib.parse.unquote(seg, encoding=charset)\n                    self.segments.append(decoded_seg)",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 13,
+                "end": 28
+            },
+            "code2": {
+                "start": 14,
+                "end": 18
+            },
+            "code3": {
+                "start": 14,
+                "end": 18
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 144,
+                "end": 148
+            },
+            "code2": {
+                "start": 148,
+                "end": 152
+            },
+            "code3": {
+                "start": 148,
+                "end": 152
+            },
+            "description": "Target: self.fix_path(path)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 149,
+                "end": 155
+            },
+            "code2": {
+                "start": 153,
+                "end": 159
+            },
+            "code3": {
+                "start": 153,
+                "end": 161
+            },
+            "description": "Target: self.fix_path(path)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 156,
+                "end": 159
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 162,
+                "end": 166
+            },
+            "description": "Target: self.fix_path(path)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 103,
+                "end": 117
+            },
+            "code2": {
+                "start": 109,
+                "end": 121
+            },
+            "code3": {
+                "start": 109,
+                "end": 121
+            },
+            "description": "Target: self.with_end_tag"
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 156,
+                "end": 159
+            },
+            "code2": {
+                "start": 160,
+                "end": 163
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

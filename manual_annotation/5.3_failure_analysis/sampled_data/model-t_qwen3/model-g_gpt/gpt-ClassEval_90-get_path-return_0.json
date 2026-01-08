@@ -1,0 +1,70 @@
+{
+    "code1": "    def get_path(self):\n        scheme_end = self.url.find(\"://\")\n        if scheme_end != -1:\n            url_without_scheme = self.url[scheme_end + 3:]\n            host_end = url_without_scheme.find(\"/\")\n            if host_end != -1:\n                return url_without_scheme[host_end + 1:]\n        return \"\"",
+    "code2": "    def get_path(self):\n        scheme_end = self.url.find(\"://\")\n        if scheme_end != -1:\n            url_without_scheme = self.url[scheme_end + 3:]\n            host_end = url_without_scheme.find(\"/\")\n            if host_end != -1:\n                return url_without_scheme[host_end + 1:]\n        return \"\"",
+    "code3": "    def get_path(self):\n        scheme_end = self.url.find(\"://\")\n        if scheme_end != -1:\n            url_without_scheme = self.url[scheme_end + 3:]\n            host_end = url_without_scheme.find(\"/\")\n            if host_end != -1:\n                return url_without_scheme[host_end:]\n        return None",
+    "ranges": [
+        {
+            "name": "INS-token/none",
+            "code1": {
+                "start": 309,
+                "end": 311
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 305,
+                "end": 309
+            },
+            "description": "Target: return None"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 279,
+                "end": 291
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 279,
+                "end": 287
+            },
+            "description": "Target: return url_without_scheme[host_end:]"
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 279,
+                "end": 291
+            },
+            "code2": {
+                "start": 279,
+                "end": 291
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 309,
+                "end": 311
+            },
+            "code2": {
+                "start": 309,
+                "end": 311
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

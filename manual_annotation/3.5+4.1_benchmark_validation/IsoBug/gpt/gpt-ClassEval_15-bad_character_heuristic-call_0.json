@@ -1,0 +1,136 @@
+{
+    "code1": "    def bad_character_heuristic(self):\n        positions = []\n        for i in self.textLen + self.patLen - 1:\n            mismatch_index = self.mismatch_in_text(i)\n            if mismatch_index == -1:\n                positions.append(i)\n            else:\n                match_index = self.match_in_pattern(self.text[mismatch_index])\n                i = (mismatch_index - match_index)\n        return positions",
+    "code2": "",
+    "code3": "    def bad_character_heuristic(self):\n        positions = []\n        for i in range(self.textLen - self.patLen + 1):\n            mismatch_index = self.mismatch_in_text(i)\n            if mismatch_index == -1:\n                positions.append(i)\n            else:\n                match_index = self.match_in_pattern(self.text[mismatch_index])\n                i = (mismatch_index - match_index)\n        return positions",
+    "ranges": [
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 79,
+                "end": 116
+            },
+            "description": "Target: range(self.textLen - self.patLen + 1)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 79,
+                "end": 84
+            },
+            "description": "Target: range(self.textLen - self.patLen + 1)"
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 84,
+                "end": 116
+            },
+            "description": "Target: range(self.textLen - self.patLen + 1)"
+        },
+        {
+            "name": "MOV-expression/binary_operator",
+            "code1": {
+                "start": 79,
+                "end": 109
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 85,
+                "end": 115
+            },
+            "description": "Target: range(self.textLen - self.patLen + 1)"
+        },
+        {
+            "name": "INS-token/+",
+            "code1": {
+                "start": 106,
+                "end": 107
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 112,
+                "end": 113
+            },
+            "description": "Target: range(self.textLen - self.patLen + 1)"
+        },
+        {
+            "name": "INS-token/-",
+            "code1": {
+                "start": 92,
+                "end": 93
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 98,
+                "end": 99
+            },
+            "description": "Target: range(self.textLen - self.patLen + 1)"
+        },
+        {
+            "name": "DEL-token/+",
+            "code1": {
+                "start": 92,
+                "end": 93
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/-",
+            "code1": {
+                "start": 106,
+                "end": 107
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Finds all occurrences of the pattern in the text.\n:return: A list of all positions of the pattern in the text, list."
+    ]
+}

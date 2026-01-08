@@ -1,0 +1,100 @@
+{
+    "code1": "    def is_valid_ipv6(ip_address):\n        try:\n            parts = ip_address.split(':')\n            if len(parts) > 8 or len(parts) < 2:\n                return False\n            for part in parts:\n                if part == '':\n                    continue\n                if len(part) > 4 or not all(c in '0123456789abcdefABCDEF' for c in part):\n                    return False\n                if int(part, 16) < 0 or int(part, 16) > 0xFFFF:\n                    return False\n            return True\n        except ValueError:\n            return False",
+    "code2": "    def is_valid_ipv6(ip_address):\n        try:\n            parts = ip_address.split(':')\n            if len(parts) > 8 or len(parts) < 2:\n                return False\n            for part in parts:\n                if part == '':\n                    continue\n                if len(part) > 4 or not all(c in '0123456789abcdefABCDEF' for c in part):\n                    return False\n                if int(part, 16) < 0 or int(part, 16) > 0xFFFF:\n                    return False\n            return True\n        except Exception:\n            return False",
+    "code3": "    def is_valid_ipv6(ip_address):\n        try:\n            socket.inet_pton(socket.AF_INET6, ip_address)\n            return True\n        except socket.error:\n            return False",
+    "ranges": [
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 145,
+                "end": 157
+            },
+            "description": "Target: socket.error"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 60,
+                "end": 89
+            },
+            "code2": {
+                "start": 60,
+                "end": 89
+            },
+            "code3": {
+                "start": 60,
+                "end": 105
+            },
+            "description": "Target: socket.AF_INET6"
+        },
+        {
+            "name": "DEL-expression/assignment",
+            "code1": {
+                "start": 60,
+                "end": 89
+            },
+            "code2": {
+                "start": 60,
+                "end": 89
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/if_statement",
+            "code1": {
+                "start": 102,
+                "end": 167
+            },
+            "code2": {
+                "start": 102,
+                "end": 167
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/for_statement",
+            "code1": {
+                "start": 180,
+                "end": 478
+            },
+            "code2": {
+                "start": 180,
+                "end": 478
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 518,
+                "end": 528
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

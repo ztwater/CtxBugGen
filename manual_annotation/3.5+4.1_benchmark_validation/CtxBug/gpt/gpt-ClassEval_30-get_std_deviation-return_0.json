@@ -1,0 +1,101 @@
+{
+    "code1": "    def get_std_deviation(self):\n        import math\n        mean = sum(self) / len(self)\n        variance = sum((x - mean) ** 2 for x in self) / len(self)\n        std_deviation = math.sqrt(variance)\n        return round(std_deviation, 2)",
+    "code2": "",
+    "code3": "    def get_std_deviation(self):\n        return round(np.std(self.data), 2)",
+    "ranges": [
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 221,
+                "end": 234
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 54,
+                "end": 71
+            },
+            "description": "Target: return round(np.std(self.data), 2)"
+        },
+        {
+            "name": "DEL-statement/import_statement",
+            "code1": {
+                "start": 41,
+                "end": 52
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 61,
+                "end": 89
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 98,
+                "end": 155
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 164,
+                "end": 199
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 221,
+                "end": 234
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Calculate standard deviation, accurate to two digits after the Decimal separator\n:return:float"
+    ]
+}

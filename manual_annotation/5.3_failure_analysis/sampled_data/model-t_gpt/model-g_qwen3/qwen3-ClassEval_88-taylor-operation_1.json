@@ -1,0 +1,429 @@
+{
+    "code1": "    def taylor(self, x, n):\n        a = 1\n        pi = 3.141592653589793\n        x = x / 180 * pi\n        count = 1\n        var_tmp_7 = x\n        for k in range(1, n):\n            var_tmp_7 *= x * x / (2 * k * (2 * k - 1))\n            if count % 2 != 0:\n                a -= var_tmp_7\n            else:\n                a += var_tmp_7\n            count += 1\n        return a",
+    "code2": "    def taylor(self, x, n):\n        a = 1\n        x = x / 180 * pi\n        count = 1\n        var_tmp_7 = x\n        for k in range(1, n):\n            var_tmp_7 *= x * x / (2 * k * (2 * k - 1))\n            if count % 2 != 0:\n                a -= var_tmp_7\n            else:\n                a += var_tmp_7\n            count += 1\n        return a",
+    "code3": "    def taylor(self, x, n):\n        a = 1\n        x = x / 180 * pi\n        count = 1\n        for k in range(1, n):\n            if count % 2 != 0:\n                a -= (x ** (2 * k)) / self.factorial(2 * k)\n            else:\n                a += (x ** (2 * k)) / self.factorial(2 * k)\n            count += 1\n        return a",
+    "ranges": [
+        {
+            "name": "MOV-statement/expression_statement",
+            "code1": {
+                "start": 180,
+                "end": 222
+            },
+            "code2": {
+                "start": 149,
+                "end": 191
+            },
+            "code3": {
+                "start": 162,
+                "end": 205
+            },
+            "description": "Target: (x ** (2 * k)) / self.factorial(2 * k)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 180,
+                "end": 189
+            },
+            "code2": {
+                "start": 149,
+                "end": 158
+            },
+            "code3": {
+                "start": 162,
+                "end": 163
+            }
+        },
+        {
+            "name": "UPD-token/assignment_operator_literal",
+            "code1": {
+                "start": 190,
+                "end": 192
+            },
+            "code2": {
+                "start": 159,
+                "end": 161
+            },
+            "code3": {
+                "start": 164,
+                "end": 166
+            }
+        },
+        {
+            "name": "MOV-expression/binary_operator",
+            "code1": {
+                "start": 202,
+                "end": 221
+            },
+            "code2": {
+                "start": 171,
+                "end": 190
+            },
+            "code3": {
+                "start": 167,
+                "end": 205
+            },
+            "description": "Target: (x ** (2 * k)) / self.factorial(2 * k)"
+        },
+        {
+            "name": "INS-token//",
+            "code1": {
+                "start": 202,
+                "end": 207
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 182,
+                "end": 183
+            },
+            "description": "Target: (x ** (2 * k)) / self.factorial(2 * k)"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 202,
+                "end": 207
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 184,
+                "end": 205
+            },
+            "description": "Target: (x ** (2 * k)) / self.factorial(2 * k)"
+        },
+        {
+            "name": "INS-expression/binary_operator",
+            "code1": {
+                "start": 324,
+                "end": 333
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 245,
+                "end": 283
+            },
+            "description": "Target: (x ** (2 * k)) / self.factorial(2 * k)"
+        },
+        {
+            "name": "INS-expression/parenthesized_expression",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 245,
+                "end": 259
+            },
+            "description": "Target: (x ** (2 * k)) / self.factorial(2 * k)"
+        },
+        {
+            "name": "INS-token//",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 260,
+                "end": 261
+            },
+            "description": "Target: (x ** (2 * k)) / self.factorial(2 * k)"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 262,
+                "end": 283
+            },
+            "description": "Target: (x ** (2 * k)) / self.factorial(2 * k)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 217,
+                "end": 218
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 168,
+                "end": 169
+            },
+            "description": "Target: (x ** (2 * k)) / self.factorial(2 * k)"
+        },
+        {
+            "name": "INS-token/**",
+            "code1": {
+                "start": 217,
+                "end": 218
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 170,
+                "end": 172
+            },
+            "description": "Target: (x ** (2 * k)) / self.factorial(2 * k)"
+        },
+        {
+            "name": "INS-expression/parenthesized_expression",
+            "code1": {
+                "start": 211,
+                "end": 216
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 173,
+                "end": 180
+            },
+            "description": "Target: (x ** (2 * k)) / self.factorial(2 * k)"
+        },
+        {
+            "name": "MOV-expression/binary_operator",
+            "code1": {
+                "start": 193,
+                "end": 222
+            },
+            "code2": {
+                "start": 162,
+                "end": 191
+            },
+            "code3": {
+                "start": 246,
+                "end": 258
+            },
+            "description": "Target: (x ** (2 * k)) / self.factorial(2 * k)"
+        },
+        {
+            "name": "MOV-expression/binary_operator",
+            "code1": {
+                "start": 211,
+                "end": 216
+            },
+            "code2": {
+                "start": 180,
+                "end": 185
+            },
+            "code3": {
+                "start": 174,
+                "end": 179
+            },
+            "description": "Target: (x ** (2 * k)) / self.factorial(2 * k)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 193,
+                "end": 198
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 246,
+                "end": 247
+            },
+            "description": "Target: (x ** (2 * k)) / self.factorial(2 * k)"
+        },
+        {
+            "name": "INS-token/**",
+            "code1": {
+                "start": 193,
+                "end": 198
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 248,
+                "end": 250
+            },
+            "description": "Target: (x ** (2 * k)) / self.factorial(2 * k)"
+        },
+        {
+            "name": "MOV-expression/binary_operator",
+            "code1": {
+                "start": 202,
+                "end": 207
+            },
+            "code2": {
+                "start": 171,
+                "end": 176
+            },
+            "code3": {
+                "start": 252,
+                "end": 257
+            },
+            "description": "Target: (x ** (2 * k)) / self.factorial(2 * k)"
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 50,
+                "end": 72
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 124,
+                "end": 137
+            },
+            "code2": {
+                "start": 93,
+                "end": 106
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/*",
+            "code1": {
+                "start": 208,
+                "end": 209
+            },
+            "code2": {
+                "start": 177,
+                "end": 178
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/-",
+            "code1": {
+                "start": 217,
+                "end": 218
+            },
+            "code2": {
+                "start": 186,
+                "end": 187
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 219,
+                "end": 220
+            },
+            "code2": {
+                "start": 188,
+                "end": 189
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 270,
+                "end": 284
+            },
+            "code2": {
+                "start": 239,
+                "end": 253
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 193,
+                "end": 198
+            },
+            "code2": {
+                "start": 162,
+                "end": 167
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token//",
+            "code1": {
+                "start": 199,
+                "end": 200
+            },
+            "code2": {
+                "start": 168,
+                "end": 169
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 324,
+                "end": 333
+            },
+            "code2": {
+                "start": 293,
+                "end": 302
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,118 @@
+{
+    "code1": "    def del_white_list(addr):\n        if addr not in white_list:\n            return False\n        else:\n            white_list.remove(addr)\n            return white_list",
+    "code2": "",
+    "code3": "    def del_white_list(self, addr):\n        if addr not in self.white_list:\n            return False\n        else:\n            self.white_list.remove(addr)\n            return self.white_list",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 22,
+                "end": 28
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 23,
+                "end": 27
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 53,
+                "end": 63
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 59,
+                "end": 74
+            },
+            "description": "Target: self.white_list"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 159,
+                "end": 169
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 175,
+                "end": 190
+            },
+            "description": "Target: self.white_list"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 116,
+                "end": 126
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 127,
+                "end": 142
+            },
+            "description": "Target: self.white_list.remove(addr)"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 53,
+                "end": 63
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 116,
+                "end": 126
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 159,
+                "end": 169
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Remove an address from the whitelist and do nothing if it does not exist\n:param addr: int, address to be deleted\n:return: new whitelist, return False if the address does not exist"
+    ]
+}

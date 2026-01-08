@@ -1,0 +1,72 @@
+{
+    "code1": "    def book_room(self, room_type, room_number, name):\n        if room_type not in self.available_rooms.keys():\n            return False\n        if room_number <= self.available_rooms[room_type]:\n            if name not in self.booked_rooms.keys():\n                self.booked_rooms[name] = {}\n            self.booked_rooms[name][room_type] = room_number\n            self.available_rooms[room_type] -= room_number\n            return \"Success!\"\n        elif self.available_rooms[room_type] != 0:\n            return self.available_rooms[room_type]\n        else:\n            return False",
+    "code2": "    def book_room(self, room_type, room_number, name):\n        if room_type not in self.available_rooms.keys():\n            return False\n        if room_number <= self.available_rooms[room_type]:\n            if name not in self.booked_rooms.keys():\n                self.booked_rooms[name] = {}\n            self.booked_rooms[name][room_type] = room_number\n            self.available_rooms[room_type] -= room_number\n            return \"Success!\"\n        elif self.available_rooms[room_type] != 0:\n            return self.available_rooms[room_type]\n        else:\n            return False",
+    "code3": "    def book_room(self, room_type, room_number, name):\n        if room_type not in self.available_rooms.keys():\n            return False\n        if room_number <= self.available_rooms[room_type]:\n            if room_type not in self.booked_rooms.keys():\n                self.booked_rooms[room_type] = {}\n            self.booked_rooms[room_type][name] = room_number\n            self.available_rooms[room_type] -= room_number\n            return \"Success!\"\n        elif self.available_rooms[room_type] != 0:\n            return self.available_rooms[room_type]\n        else:\n            return False",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 211,
+                "end": 215
+            },
+            "code2": {
+                "start": 211,
+                "end": 215
+            },
+            "code3": {
+                "start": 211,
+                "end": 220
+            },
+            "description": "Target: room_type"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 330,
+                "end": 339
+            },
+            "code2": {
+                "start": 330,
+                "end": 339
+            },
+            "code3": {
+                "start": 345,
+                "end": 349
+            },
+            "description": "Target: name"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 324,
+                "end": 328
+            },
+            "code2": {
+                "start": 324,
+                "end": 328
+            },
+            "code3": {
+                "start": 334,
+                "end": 343
+            },
+            "description": "Target: room_type"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 283,
+                "end": 287
+            },
+            "code2": {
+                "start": 283,
+                "end": 287
+            },
+            "code3": {
+                "start": 288,
+                "end": 297
+            },
+            "description": "Target: room_type"
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,254 @@
+{
+    "code1": "    def answer(self, expression):\n        if expression == 'pass':\n            return False\n        statistic = {}\n        for c in expression:\n            if c.isdigit() and int(c) in self.nums:\n                statistic[c] = statistic.get(c, 0) + 1\n        nums_used = statistic.copy()\n        for num in self.nums:\n            if nums_used.get(str(num), -100) != -100 and nums_used[str(num)] > 0:\n                nums_used[str(num)] -= 1\n            else:\n                return False\n        if all(count == 0 for count in nums_used.values()) == True:\n            try:\n                if eval(expression) == 24:\n                    return True\n                else:\n                    return False\n            except:\n                return False\n        else:\n            return False",
+    "code2": "",
+    "code3": "    def answer(self, expression):\n        if expression == 'pass':\n            return self.get_my_cards()\n        statistic = {}\n        for c in expression:\n            if c.isdigit() and int(c) in self.nums:\n                statistic[c] = statistic.get(c, 0) + 1\n        nums_used = statistic.copy()\n        for num in self.nums:\n            if nums_used.get(str(num), -100) != -100 and nums_used[str(num)] > 0:\n                nums_used[str(num)] -= 1\n            else:\n                return False\n        if all(count == 0 for count in nums_used.values()) == True:\n            return self.evaluate_expression(expression)\n        else:\n            return False",
+    "ranges": [
+        {
+            "name": "INS-statement/return_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 582,
+                "end": 625
+            },
+            "description": "Target: return self.evaluate_expression(expression)"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 86,
+                "end": 91
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 86,
+                "end": 105
+            },
+            "description": "Target: return self.get_my_cards()"
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 592,
+                "end": 608
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 589,
+                "end": 625
+            },
+            "description": "Target: return self.evaluate_expression(expression)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 592,
+                "end": 596
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 589,
+                "end": 613
+            },
+            "description": "Target: return self.evaluate_expression(expression)"
+        },
+        {
+            "name": "DEL-token/false",
+            "code1": {
+                "start": 86,
+                "end": 91
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 592,
+                "end": 596
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/try",
+            "code1": {
+                "start": 568,
+                "end": 571
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/comparison_operator_literal",
+            "code1": {
+                "start": 609,
+                "end": 611
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 612,
+                "end": 614
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/comparison_operator",
+            "code1": {
+                "start": 592,
+                "end": 614
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/block",
+            "code1": {
+                "start": 636,
+                "end": 647
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/else_clause",
+            "code1": {
+                "start": 664,
+                "end": 702
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/if_statement",
+            "code1": {
+                "start": 589,
+                "end": 702
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/block",
+            "code1": {
+                "start": 589,
+                "end": 702
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/except_clause",
+            "code1": {
+                "start": 715,
+                "end": 751
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/try_statement",
+            "code1": {
+                "start": 568,
+                "end": 751
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Check if a given mathematical expression using the cards can evaluate to 24.\n:param expression: string, mathematical expression using the cards\n:return: bool, True if the expression evaluates to 24, False otherwise"
+    ]
+}

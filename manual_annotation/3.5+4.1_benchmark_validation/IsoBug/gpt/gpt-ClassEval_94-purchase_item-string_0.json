@@ -1,0 +1,72 @@
+{
+    "code1": "    def purchase_item(self, item_name):\n        if item_name in self.inventory:\n            item = self.inventory[item_name]\n            if item[0] > 0 and self.balance >= item['price']:\n                self.balance -= item['price']\n                item[0] -= 1\n                return self.balance\n            else:\n                return False\n        else:\n            return False",
+    "code2": "",
+    "code3": "    def purchase_item(self, item_name):\n        if item_name in self.inventory:\n            item = self.inventory[item_name]\n            if item['quantity'] > 0 and self.balance >= item['price']:\n                self.balance -= item['price']\n                item['quantity'] -= 1\n                return self.balance\n            else:\n                return False\n        else:\n            return False",
+    "ranges": [
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 145,
+                "end": 146
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 145,
+                "end": 155
+            },
+            "description": "Target: 'quantity'"
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 254,
+                "end": 255
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 263,
+                "end": 273
+            },
+            "description": "Target: 'quantity'"
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 145,
+                "end": 146
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 254,
+                "end": 255
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Purchases a product from the vending machine and returns the balance after the purchase and display purchase unsuccessful if the product is out of stock.\n:param item_name: The name of the product to be purchased, str.\n:return: If successful, returns the balance of the vending machine after the product is purchased, float,otherwise,returns False."
+    ]
+}

@@ -1,0 +1,71 @@
+{
+    "code1": "    def convert_to_utf8(self):\n        byte_array = bytearray()\n        for i in range(0, len(self), 8):\n            byte = self[i:i+8]\n            decimal = int(byte, 2)\n            byte_array.append(decimal)\n        return byte_array.decode('utf-8')",
+    "code2": "",
+    "code3": "    def convert_to_utf8(self):\n        byte_array = bytearray()\n        for i in range(0, len(self.binary_string), 8):\n            byte = self.binary_string[i:i+8]\n            decimal = int(byte, 2)\n            byte_array.append(decimal)\n        return byte_array.decode('utf-8')",
+    "ranges": [
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 94,
+                "end": 98
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 94,
+                "end": 112
+            },
+            "description": "Target: range(0, len(self.binary_string), 8)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 124,
+                "end": 128
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 138,
+                "end": 156
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 94,
+                "end": 98
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 124,
+                "end": 128
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Convert the binary string to utf-8 string."
+    ]
+}

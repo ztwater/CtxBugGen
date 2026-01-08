@@ -1,0 +1,56 @@
+{
+    "code1": "    def match(self, pattern, text, flags=0):\n        ans = re.match(pattern, text)\n        if ans:\n            return False\n        else:\n            return True",
+    "code2": "",
+    "code3": "    def match(self, pattern, text):\n        ans = re.match(pattern, text)\n        if ans:\n            return True\n        else:\n            return False",
+    "ranges": [
+        {
+            "name": "MOV-block/block",
+            "code1": {
+                "start": 150,
+                "end": 161
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 102,
+                "end": 113
+            }
+        },
+        {
+            "name": "MOV-block/block",
+            "code1": {
+                "start": 111,
+                "end": 123
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 140,
+                "end": 152
+            }
+        },
+        {
+            "name": "DEL-expression/default_parameter",
+            "code1": {
+                "start": 35,
+                "end": 42
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Check if the text matches the regular expression\n:param pattern: string, Regular expression pattern\n:param text: string, Text to match\n:return: True or False, representing whether the text matches the regular expression or not",
+        "parameters [13,34] ((self, pattern, text))"
+    ]
+}

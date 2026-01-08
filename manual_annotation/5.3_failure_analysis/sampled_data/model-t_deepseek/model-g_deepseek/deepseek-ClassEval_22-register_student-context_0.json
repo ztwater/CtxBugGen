@@ -1,0 +1,85 @@
+{
+    "code1": "    def register_student(student):\n        if student in students:\n            return 0\n        else:\n            students.append(student)\n            return 1",
+    "code2": "    def register_student(self, student):\n        for student in self.students:\n            if student[\"name\"] == student[\"name\"]:\n                return 0\n        self.students.append(student)\n        return 1",
+    "code3": "    def register_student(self, student):\n        if student in self.students:\n            return 0\n        else:\n            self.students.append(student)\n            return 1",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 24,
+                "end": 33
+            },
+            "code2": {
+                "start": 25,
+                "end": 29
+            },
+            "code3": {
+                "start": 25,
+                "end": 29
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 57,
+                "end": 65
+            },
+            "code2": {
+                "start": 64,
+                "end": 77
+            },
+            "code3": {
+                "start": 63,
+                "end": 76
+            },
+            "description": "Target: self.students"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 114,
+                "end": 122
+            },
+            "code2": {
+                "start": 163,
+                "end": 176
+            },
+            "code3": {
+                "start": 125,
+                "end": 138
+            },
+            "description": "Target: self.students.append(student)"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 57,
+                "end": 65
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 114,
+                "end": 122
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

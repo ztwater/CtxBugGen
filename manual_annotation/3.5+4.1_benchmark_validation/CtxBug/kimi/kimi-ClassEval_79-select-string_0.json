@@ -1,0 +1,132 @@
+{
+    "code1": "    def select(self, fields, condition):\n        if fields is None:\n            fields = \"*\"\n        else:\n            fields = \", \".join(fields)\n        sql = \"SELECT \" + fields + \" FROM \" + self\n        if condition is not None:\n            sql += \" WHERE \" + condition\n        return sql + \";\"",
+    "code2": "",
+    "code3": "    def select(self, fields=None, condition=None):\n        if fields is None:\n            fields = \"*\"\n        else:\n            fields = \", \".join(fields)\n        sql = f\"SELECT {fields} FROM {self.table_name}\"\n        if condition is not None:\n            sql += f\" WHERE {condition}\"\n        return sql + \";\"",
+    "ranges": [
+        {
+            "name": "INS-expression/default_parameter",
+            "code1": {
+                "start": 21,
+                "end": 27
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 21,
+                "end": 32
+            }
+        },
+        {
+            "name": "INS-expression/default_parameter",
+            "code1": {
+                "start": 21,
+                "end": 27
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 34,
+                "end": 48
+            }
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 160,
+                "end": 196
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 170,
+                "end": 211
+            },
+            "description": "Target: f\"SELECT {fields} FROM {self.table_name}\""
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 250,
+                "end": 271
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 265,
+                "end": 286
+            },
+            "description": "Target: f\" WHERE {condition}\""
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 21,
+                "end": 27
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 29,
+                "end": 38
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 160,
+                "end": 196
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 250,
+                "end": 271
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Generates a SELECT SQL statement based on the specified fields and conditions.\n:param fields: list, optional. Default is None. The list of fields to be queried.\n:param condition: str, optional. Default is None. The condition expression for the query.\n:return: str. The generated SQL statement."
+    ]
+}

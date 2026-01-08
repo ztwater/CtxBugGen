@@ -1,0 +1,69 @@
+{
+    "code1": "    def send(info):\n        if not isinstance(info, dict) or \"addr\" not in info or \"content\" not in info:\n            return \"info structure is not correct\"\n        data = {\"addr\": info[\"addr\"], \"content\": info[\"content\"]}\n        try:\n            if not data[\"addr\"] or not data[\"content\"]:\n                return \"address or content is empty\"\n            return None\n        except Exception as e:\n            return str(e)",
+    "code2": "    def send(self, info):\n        if not isinstance(info, dict) or \"addr\" not in info or \"content\" not in info:\n            return \"info structure is not correct\"\n        data = {\"addr\": info[\"addr\"], \"content\": info[\"content\"]}\n        try:\n            if not data[\"addr\"] or not data[\"content\"]:\n                return \"address or content is empty\"\n            return None\n        except Exception as e:\n            return str(e)",
+    "code3": "    def send(self, info):\n        if not isinstance(info, dict) or \"addr\" not in info or \"content\" not in info:\n            return \"info structure is not correct\"\n        self.send_struct = {\"addr\": info[\"addr\"], \"content\": info[\"content\"]}",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 12,
+                "end": 18
+            },
+            "code2": {
+                "start": 13,
+                "end": 17
+            },
+            "code3": {
+                "start": 13,
+                "end": 17
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 165,
+                "end": 169
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 171,
+                "end": 187
+            },
+            "description": "Target: self.send_struct"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 165,
+                "end": 169
+            },
+            "code2": {
+                "start": 171,
+                "end": 175
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/try_statement",
+            "code1": {
+                "start": 231,
+                "end": 425
+            },
+            "code2": {
+                "start": 237,
+                "end": 431
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

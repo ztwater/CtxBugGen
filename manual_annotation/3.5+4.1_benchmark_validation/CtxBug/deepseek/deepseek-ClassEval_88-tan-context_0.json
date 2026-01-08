@@ -1,0 +1,242 @@
+{
+    "code1": "    def tan(x):\n        if x % 180 != 0:\n            result = math.sin(math.radians(x)) / math.cos(math.radians(x))\n            return round(result, 10)\n        else:\n            return False",
+    "code2": "",
+    "code3": "    def tan(self, x):\n        if self.cos(x) != 0:\n            result = self.sin(x) / self.cos(x)\n            return round(result, 10)\n        else:\n            return False",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 11,
+                "end": 14
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 12,
+                "end": 16
+            }
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 27,
+                "end": 34
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 33,
+                "end": 44
+            },
+            "description": "Target: self.cos(x)"
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 71,
+                "end": 86
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 72,
+                "end": 83
+            },
+            "description": "Target: self.sin(x)"
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 99,
+                "end": 114
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 86,
+                "end": 97
+            },
+            "description": "Target: self.cos(x)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 71,
+                "end": 75
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 72,
+                "end": 76
+            },
+            "description": "Target: self.sin(x)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 76,
+                "end": 83
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 77,
+                "end": 80
+            },
+            "description": "Target: self.sin(x)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 99,
+                "end": 103
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 86,
+                "end": 90
+            },
+            "description": "Target: self.cos(x)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 104,
+                "end": 111
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 91,
+                "end": 94
+            },
+            "description": "Target: self.cos(x)"
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 27,
+                "end": 34
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 62,
+                "end": 70
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/argument_list",
+            "code1": {
+                "start": 70,
+                "end": 87
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 62,
+                "end": 87
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 90,
+                "end": 98
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/argument_list",
+            "code1": {
+                "start": 98,
+                "end": 115
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 90,
+                "end": 115
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Calculate the tan value of the x-degree angle\n:param x: float\n:return: float"
+    ]
+}

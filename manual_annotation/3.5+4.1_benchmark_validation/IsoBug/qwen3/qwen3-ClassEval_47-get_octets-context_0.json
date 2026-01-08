@@ -1,0 +1,42 @@
+{
+    "code1": "    def get_octets(self):\n        if self.ip_address.split('.') != 4:\n            return self.ip_address.split('.')\n        else:\n            return []",
+    "code2": "",
+    "code3": "    def get_octets(self):\n        if self.is_valid():\n            return self.ip_address.split('.')\n        else:\n            return []",
+    "ranges": [
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 37,
+                "end": 52
+            },
+            "description": "Target: self.is_valid()"
+        },
+        {
+            "name": "DEL-expression/comparison_operator",
+            "code1": {
+                "start": 37,
+                "end": 68
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "If the IP address is valid, the list of four decimal numbers separated by \".\" constituting the IP address is returned; otherwise, an empty list is returned\n:return: list",
+        "call [73,99] (self.ip_address.split('.'))"
+    ]
+}

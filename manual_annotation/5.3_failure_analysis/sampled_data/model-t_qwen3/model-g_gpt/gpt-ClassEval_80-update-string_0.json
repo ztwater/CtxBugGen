@@ -1,0 +1,70 @@
+{
+    "code1": "    def update(table, data, where):\n        update_str = ', '.join(f\"{k} = %s\" for k, v in data.items())\n        query = f\"UPDATE {table} SET {update_str}\"\n        if where:\n            query += \" WHERE \" + ' AND '.join(f\"{k} = %s\" for k, v in where.items())\n        return query",
+    "code2": "    def update(table, data, where):\n        update_str = ', '.join(f\"{k} = %s\" for k, v in data.items())\n        query = f\"UPDATE {table} SET {update_str}\"\n        if where:\n            query += \" WHERE \" + ' AND '.join(f\"{k} = %s\" for k, v in where.items())\n        return query",
+    "code3": "    def update(table, data, where=None):\n        update_str = ', '.join(f\"{k}='{v}'\" for k, v in data.items())\n        query = f\"UPDATE {table} SET {update_str}\"\n        if where:\n            query += \" WHERE \" + ' AND '.join(f\"{k}='{v}'\" for k, v in where.items())\n        return query",
+    "ranges": [
+        {
+            "name": "INS-expression/default_parameter",
+            "code1": {
+                "start": 28,
+                "end": 33
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 28,
+                "end": 38
+            }
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 67,
+                "end": 78
+            },
+            "code2": {
+                "start": 67,
+                "end": 78
+            },
+            "code3": {
+                "start": 72,
+                "end": 84
+            },
+            "description": "Target: f\"{k}='{v}'\""
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 220,
+                "end": 231
+            },
+            "code2": {
+                "start": 220,
+                "end": 231
+            },
+            "code3": {
+                "start": 226,
+                "end": 238
+            },
+            "description": "Target: f\"{k}='{v}'\""
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 28,
+                "end": 33
+            },
+            "code2": {
+                "start": 28,
+                "end": 33
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

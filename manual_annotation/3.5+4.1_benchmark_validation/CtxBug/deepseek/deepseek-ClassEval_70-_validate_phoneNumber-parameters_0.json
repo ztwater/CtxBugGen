@@ -1,0 +1,26 @@
+{
+    "code1": "    def _validate_phoneNumber(phoneNumber: str) -> str:\n        if not phoneNumber:\n            return None\n        if len(phoneNumber) != 11 or not phoneNumber.isdigit():\n            return None\n        return phoneNumber",
+    "code2": "",
+    "code3": "    def _validate_phoneNumber(self, phoneNumber: str) -> str:\n        if not phoneNumber:\n            return None\n        if len(phoneNumber) != 11 or not phoneNumber.isdigit():\n            return None\n        return phoneNumber",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 29,
+                "end": 47
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 30,
+                "end": 34
+            },
+            "description": "Target: (self, phoneNumber: str)"
+        }
+    ],
+    "remains": [
+        "Validate the phone number and return it. If phoneNumber is empty or not an 11 digit number, set to None.\n:param phoneNumber: str, the phone number to validate\n:return: str, the validated phone number or None if invalid"
+    ]
+}

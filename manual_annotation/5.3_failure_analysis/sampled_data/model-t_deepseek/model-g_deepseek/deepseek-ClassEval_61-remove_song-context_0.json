@@ -1,0 +1,195 @@
+{
+    "code1": "    def remove_song(song):\n        if song in self.playlist:\n            for i, song in enumerate(self.playlist):\n                if song == song:\n                    del self.playlist[i]",
+    "code2": "    def remove_song(self, song):\n        if song in self.playlist:\n            for index, song in enumerate(self.playlist):\n                if song == song:\n                    del self.playlist[index]",
+    "code3": "    def remove_song(self, song):\n        if song in self.playlist:\n            self.playlist.remove(song)\n            if self.current_song == song:\n                self.stop()",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 19,
+                "end": 25
+            },
+            "code2": {
+                "start": 20,
+                "end": 24
+            },
+            "code3": {
+                "start": 20,
+                "end": 24
+            }
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 98,
+                "end": 122
+            },
+            "code3": {
+                "start": 79,
+                "end": 105
+            },
+            "description": "Target: self.playlist.remove(song)"
+        },
+        {
+            "name": "INS-block/if_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 118,
+                "end": 175
+            },
+            "description": "Target: self.stop()"
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 88,
+                "end": 112
+            },
+            "code2": {
+                "start": 98,
+                "end": 122
+            },
+            "code3": {
+                "start": 79,
+                "end": 105
+            },
+            "description": "Target: self.playlist.remove(song)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 88,
+                "end": 97
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 79,
+                "end": 99
+            },
+            "description": "Target: self.playlist.remove(song)"
+        },
+        {
+            "name": "MOV-expression/attribute",
+            "code1": {
+                "start": 98,
+                "end": 111
+            },
+            "code2": {
+                "start": 108,
+                "end": 121
+            },
+            "code3": {
+                "start": 79,
+                "end": 92
+            },
+            "description": "Target: self.playlist.remove(song)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 93,
+                "end": 99
+            },
+            "description": "Target: self.playlist.remove(song)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 98,
+                "end": 111
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 100,
+                "end": 104
+            },
+            "description": "Target: self.playlist.remove(song)"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 88,
+                "end": 97
+            },
+            "code2": {
+                "start": 98,
+                "end": 107
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/pattern_list",
+            "code1": {
+                "start": 77,
+                "end": 84
+            },
+            "code2": {
+                "start": 83,
+                "end": 94
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/block",
+            "code1": {
+                "start": 130,
+                "end": 187
+            },
+            "code2": {
+                "start": 140,
+                "end": 201
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/for_statement",
+            "code1": {
+                "start": 73,
+                "end": 187
+            },
+            "code2": {
+                "start": 79,
+                "end": 201
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

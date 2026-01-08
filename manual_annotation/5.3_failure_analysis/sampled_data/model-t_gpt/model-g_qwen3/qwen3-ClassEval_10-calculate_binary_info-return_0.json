@@ -1,0 +1,56 @@
+{
+    "code1": "    def calculate_binary_info(self):\n        zeroes_count = self.binary_string.count('0')\n        ones_count = self.binary_string.count('1')\n        total_length = len(self.binary_string)\n        zeroes_percentage = (zeroes_count / total_length)\n        ones_percentage = (ones_count / total_length)\n        return {'zeros_percentage': zeroes_percentage, 'ones_percentage': ones_percentage, 'total_length': total_length}",
+    "code2": "    def calculate_binary_info(self):\n        zeros_count = self.binary_string.count('0')\n        ones_count = self.binary_string.count('1')\n        total_length = len(self.binary_string)\n        zeros_percentage = zeros_count / total_length if total_length > 0 else 0\n        ones_percentage = ones_count / total_length if total_length > 0 else 0\n        return {'zeros_percentage': zeros_percentage, 'ones_percentage': ones_percentage, 'total_length': total_length}",
+    "code3": "    def calculate_binary_info(self):\n        zeroes_count = self.binary_string.count('0')\n        ones_count = self.binary_string.count('1')\n        total_length = len(self.binary_string)\n        zeroes_percentage = (zeroes_count / total_length)\n        ones_percentage = (ones_count / total_length)\n        return {\n            'Zeroes': zeroes_percentage,\n            'Ones': ones_percentage,\n            'Bit length': total_length\n        }",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 316,
+                "end": 334
+            },
+            "code2": {
+                "start": 363,
+                "end": 381
+            },
+            "code3": {
+                "start": 329,
+                "end": 337
+            },
+            "description": "Target: return {\n            'Zeroes': zeroes_percentage,\n            'Ones': ones_percentage,\n            'Bit length': total_length\n        }"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 355,
+                "end": 372
+            },
+            "code2": {
+                "start": 401,
+                "end": 418
+            },
+            "code3": {
+                "start": 370,
+                "end": 376
+            },
+            "description": "Target: return {\n            'Zeroes': zeroes_percentage,\n            'Ones': ones_percentage,\n            'Bit length': total_length\n        }"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 391,
+                "end": 405
+            },
+            "code2": {
+                "start": 437,
+                "end": 451
+            },
+            "code3": {
+                "start": 407,
+                "end": 419
+            },
+            "description": "Target: return {\n            'Zeroes': zeroes_percentage,\n            'Ones': ones_percentage,\n            'Bit length': total_length\n        }"
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,41 @@
+{
+    "code1": "    def calculate_cylinder_area(self, height):\n        return 2 * (22 / 7) * self.radius * (self.radius + height)",
+    "code2": "",
+    "code3": "    def calculate_cylinder_area(self, height):\n        return 2 * math.pi * self.radius * (self.radius + height)",
+    "ranges": [
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 66,
+                "end": 74
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 66,
+                "end": 73
+            },
+            "description": "Target: math.pi"
+        },
+        {
+            "name": "DEL-expression/parenthesized_expression",
+            "code1": {
+                "start": 66,
+                "end": 74
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "calculate the area of cylinder based on self.radius and height\n:param height: height of cylinder, float\n:return: area of cylinder, float"
+    ]
+}

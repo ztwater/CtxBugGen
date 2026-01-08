@@ -1,0 +1,44 @@
+{
+    "code1": "    def make_move(self, row, col):\n        if self.board[row][col] == 'X':\n            self.board[row][col] = self.current_player\n            self.current_player = 'O' if self.current_player == 'O' else 'X'\n            return True\n        else:\n            return False",
+    "code2": "",
+    "code3": "    def make_move(self, row, col):\n        if self.board[row][col] == ' ':\n            self.board[row][col] = self.current_player\n            self.current_player = 'O' if self.current_player == 'X' else 'X'\n            return True\n        else:\n            return False",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 70,
+                "end": 73
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 70,
+                "end": 73
+            },
+            "description": "Target: ' '"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 194,
+                "end": 197
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 194,
+                "end": 197
+            },
+            "description": "Target: 'X'"
+        }
+    ],
+    "remains": [
+        "Place the current player's mark at the specified position on the board and switch the mark.\n:param row: int, the row index of the position\n:param col: int, the column index of the position\n:return: bool, indicating whether the move was successful or not",
+        "string: [STRING] [164,167] ('O')",
+        "string: [STRING] [203,206] ('X')"
+    ]
+}

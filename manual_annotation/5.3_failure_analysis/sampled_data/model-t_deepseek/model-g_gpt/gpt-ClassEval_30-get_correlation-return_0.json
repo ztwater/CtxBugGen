@@ -1,0 +1,72 @@
+{
+    "code1": "    def get_correlation(self):\n        return self.corr()",
+    "code2": "    def get_correlation(self):\n        return np.corrcoef(self.data)[0, 1]",
+    "code3": "    def get_correlation(self):\n        return np.corrcoef(self.data, rowvar=False)",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 46,
+                "end": 50
+            },
+            "code2": {
+                "start": 46,
+                "end": 48
+            },
+            "code3": {
+                "start": 46,
+                "end": 48
+            },
+            "description": "Target: return np.corrcoef(self.data, rowvar=False)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 51,
+                "end": 55
+            },
+            "code2": {
+                "start": 49,
+                "end": 57
+            },
+            "code3": {
+                "start": 49,
+                "end": 57
+            },
+            "description": "Target: return np.corrcoef(self.data, rowvar=False)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 55,
+                "end": 57
+            },
+            "code2": {
+                "start": 58,
+                "end": 67
+            },
+            "code3": {
+                "start": 58,
+                "end": 67
+            },
+            "description": "Target: return np.corrcoef(self.data, rowvar=False)"
+        },
+        {
+            "name": "INS-expression/keyword_argument",
+            "code1": {
+                "start": 55,
+                "end": 57
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 69,
+                "end": 81
+            },
+            "description": "Target: return np.corrcoef(self.data, rowvar=False)"
+        }
+    ],
+    "remains": []
+}

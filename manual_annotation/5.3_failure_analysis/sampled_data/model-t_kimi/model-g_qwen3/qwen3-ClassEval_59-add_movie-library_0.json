@@ -1,0 +1,101 @@
+{
+    "code1": "    def add_movie(self, name, price, start_time, end_time, n):\n        movie = {\n            'name': name,\n            'price': price,\n            'start_time': start_time,\n            'end_time': end_time,\n            'seats': [[0 for _ in range(n)] for _ in range(n)]\n        }\n        self.movies.append(movie)",
+    "code2": "    def add_movie(self, name, price, start_time, end_time, n):\n        movie = {\n            'name': name,\n            'price': price,\n            'start_time': start_time,\n            'end_time': end_time,\n            'seats': [[0 for _ in range(n)] for _ in range(n)]\n        }\n        self.movies.append(movie)",
+    "code3": "    def add_movie(self, name, price, start_time, end_time, n):\n        movie = {\n            'name': name,\n            'price': price,\n            'start_time': datetime.strptime(start_time, '%H:%M'),\n            'end_time': datetime.strptime(end_time, '%H:%M'),\n            'seats': np.zeros((n, n))\n        }\n        self.movies.append(movie)",
+    "ranges": [
+        {
+            "name": "INS-expression/pair",
+            "code1": {
+                "start": 147,
+                "end": 171
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 147,
+                "end": 199
+            },
+            "description": "Target: datetime.strptime(start_time, '%H:%M')"
+        },
+        {
+            "name": "INS-expression/pair",
+            "code1": {
+                "start": 147,
+                "end": 171
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 213,
+                "end": 261
+            },
+            "description": "Target: datetime.strptime(end_time, '%H:%M')"
+        },
+        {
+            "name": "INS-expression/pair",
+            "code1": {
+                "start": 147,
+                "end": 171
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 275,
+                "end": 300
+            },
+            "description": "Target: np.zeros((n, n))"
+        },
+        {
+            "name": "DEL-expression/pair",
+            "code1": {
+                "start": 147,
+                "end": 171
+            },
+            "code2": {
+                "start": 147,
+                "end": 171
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/pair",
+            "code1": {
+                "start": 185,
+                "end": 205
+            },
+            "code2": {
+                "start": 185,
+                "end": 205
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/pair",
+            "code1": {
+                "start": 219,
+                "end": 269
+            },
+            "code2": {
+                "start": 219,
+                "end": 269
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

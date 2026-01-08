@@ -1,0 +1,26 @@
+{
+    "code1": "    def get_occupied_size(self):\n        occupied_size = 0\n        for email in self.inbox:\n            occupied_size += email[\"sender\"]\n        return occupied_size",
+    "code2": "",
+    "code3": "    def get_occupied_size(self):\n        occupied_size = 0\n        for email in self.inbox:\n            occupied_size += email[\"size\"]\n        return occupied_size",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 127,
+                "end": 135
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 127,
+                "end": 133
+            },
+            "description": "Target: email[\"size\"]"
+        }
+    ],
+    "remains": [
+        "Gets the total size of the emails in the email box.\n:return: The total size of the emails in the email box, float."
+    ]
+}

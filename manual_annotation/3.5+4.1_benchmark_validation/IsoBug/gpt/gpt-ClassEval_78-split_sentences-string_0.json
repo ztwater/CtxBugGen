@@ -1,0 +1,26 @@
+{
+    "code1": "    def split_sentences(self, sentences_string):\n        sentences = re.split(r'(?<=\\.|\\?)\\s', sentences_string)\n        return sentences",
+    "code2": "",
+    "code3": "    def split_sentences(self, sentences_string):\n        sentences = re.split(r'(?<!\\w\\.\\w.)(?<![A-Z][a-z]\\.)(?<=\\.|\\?)\\s', sentences_string)\n        return sentences",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 78,
+                "end": 93
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 78,
+                "end": 122
+            },
+            "description": "Target: r'(?<!\\w\\.\\w.)(?<![A-Z][a-z]\\.)(?<=\\.|\\?)\\s'"
+        }
+    ],
+    "remains": [
+        "Split a string into a list of sentences. Sentences end with . or ? and with a space after that. Please note that Mr. also end with . but are not sentences.\n:param sentences_string: string, string to split\n:return:list, split sentence list"
+    ]
+}

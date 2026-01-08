@@ -1,0 +1,161 @@
+{
+    "code1": "    def count(n, m) -> int:\n        if m == 0 or n == m:\n            return 1\n        return count(n - 1, m - 1) * n // (count(n - 1, m) * m)",
+    "code2": "    def count(n: int, m: int) -> int:\n        if m == 0 or n == m:\n            return 1\n        return CombinationCalculator.count(n - 1, m - 1) * n // (CombinationCalculator.count(n - 1, m) * m)",
+    "code3": "    def count(n: int, m: int) -> int:\n        if m == 0 or n == m:\n            return 1\n        return math.factorial(n) // (math.factorial(n - m) * math.factorial(m))",
+    "ranges": [
+        {
+            "name": "INS-expression/typed_parameter",
+            "code1": {
+                "start": 14,
+                "end": 15
+            },
+            "code2": {
+                "start": 14,
+                "end": 20
+            },
+            "code3": {
+                "start": 14,
+                "end": 20
+            }
+        },
+        {
+            "name": "INS-expression/typed_parameter",
+            "code1": {
+                "start": 14,
+                "end": 15
+            },
+            "code2": {
+                "start": 22,
+                "end": 28
+            },
+            "code3": {
+                "start": 22,
+                "end": 28
+            }
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 93,
+                "end": 116
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 103,
+                "end": 120
+            },
+            "description": "Target: math.factorial(n)"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 121,
+                "end": 136
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 125,
+                "end": 146
+            },
+            "description": "Target: math.factorial(n - m)"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 121,
+                "end": 136
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 149,
+                "end": 166
+            },
+            "description": "Target: math.factorial(m)"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 14,
+                "end": 15
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 17,
+                "end": 18
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 93,
+                "end": 116
+            },
+            "code2": {
+                "start": 103,
+                "end": 148
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 121,
+                "end": 136
+            },
+            "code2": {
+                "start": 153,
+                "end": 190
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 139,
+                "end": 140
+            },
+            "code2": {
+                "start": 193,
+                "end": 194
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

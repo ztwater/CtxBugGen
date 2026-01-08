@@ -1,0 +1,24 @@
+{
+    "code1": "    def cos(self, x):\n        return round(self.taylor(x, 50), 4)",
+    "code2": "    def cos(self, x):\n        return round(self.taylor(x, 50), 4)",
+    "code3": "    def cos(self, x):\n        return round(self.taylor(x, 50), 10)",
+    "ranges": [
+        {
+            "name": "UPD-token/integer",
+            "code1": {
+                "start": 63,
+                "end": 64
+            },
+            "code2": {
+                "start": 63,
+                "end": 64
+            },
+            "code3": {
+                "start": 63,
+                "end": 65
+            },
+            "description": "Target: 10"
+        }
+    ],
+    "remains": []
+}

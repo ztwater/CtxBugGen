@@ -1,0 +1,24 @@
+{
+    "code1": "    def create_table(self):\n        self.cursor.execute(\"CREATE TABLE IF NOT EXISTS tickets (ID INTEGER, movie_name TEXT, author_name TEXT, seat_number TEXT, customer_name TEXT)\")\n        self.connection.commit()",
+    "code2": "    def create_table(self):\n        self.cursor.execute('''\n            CREATE TABLE IF NOT EXISTS tickets (\n                ID INTEGER,\n                movie_name TEXT,\n                author_name TEXT,\n                seat_number TEXT,\n                customer_name TEXT\n            )\n        ''')\n        self.connection.commit()",
+    "code3": "    def create_table(self):\n        self.cursor.execute('''\n            CREATE TABLE IF NOT EXISTS tickets (\n                id INTEGER PRIMARY KEY,\n                movie_name TEXT,\n                theater_name TEXT,\n                seat_number TEXT,\n                customer_name TEXT\n            )\n        ''')\n        self.connection.commit()",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 56,
+                "end": 178
+            },
+            "code2": {
+                "start": 56,
+                "end": 298
+            },
+            "code3": {
+                "start": 56,
+                "end": 311
+            },
+            "description": "Target: '''\n            CREATE TABLE IF NOT EXISTS tickets (\n                id INTEGER PRIMARY KEY,\n                movie_name TEXT,\n                theater_name TEXT,\n                seat_number TEXT,\n                customer_name TEXT\n            )\n        '''"
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,149 @@
+{
+    "code1": "    def FidelityPromo(order):\n        return order.total() * 0.95 if order.customer.fidelity_points > 1000 else order.total()",
+    "code2": "    def FidelityPromo(order):\n        return order.total() * 0.05 if order.customer.fidelity_points > 1000 else 0",
+    "code3": "    def FidelityPromo(order):\n        return order.total() * 0.05 if order.customer['fidelity'] >= 1000 else 0",
+    "ranges": [
+        {
+            "name": "INS-token/integer",
+            "code1": {
+                "start": 112,
+                "end": 125
+            },
+            "code2": {
+                "start": 112,
+                "end": 113
+            },
+            "code3": {
+                "start": 109,
+                "end": 110
+            },
+            "description": "Target: return order.total() * 0.05 if order.customer['fidelity'] >= 1000 else 0"
+        },
+        {
+            "name": "UPD-token/float",
+            "code1": {
+                "start": 61,
+                "end": 65
+            },
+            "code2": {
+                "start": 61,
+                "end": 65
+            },
+            "code3": {
+                "start": 61,
+                "end": 65
+            },
+            "description": "Target: return order.total() * 0.05 if order.customer['fidelity'] >= 1000 else 0"
+        },
+        {
+            "name": "INS-expression/subscript",
+            "code1": {
+                "start": 69,
+                "end": 99
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 69,
+                "end": 95
+            },
+            "description": "Target: return order.total() * 0.05 if order.customer['fidelity'] >= 1000 else 0"
+        },
+        {
+            "name": "UPD-token/comparison_operator_literal",
+            "code1": {
+                "start": 100,
+                "end": 101
+            },
+            "code2": {
+                "start": 100,
+                "end": 101
+            },
+            "code3": {
+                "start": 96,
+                "end": 98
+            },
+            "description": "Target: return order.total() * 0.05 if order.customer['fidelity'] >= 1000 else 0"
+        },
+        {
+            "name": "MOV-expression/attribute",
+            "code1": {
+                "start": 69,
+                "end": 83
+            },
+            "code2": {
+                "start": 69,
+                "end": 83
+            },
+            "code3": {
+                "start": 69,
+                "end": 83
+            },
+            "description": "Target: return order.total() * 0.05 if order.customer['fidelity'] >= 1000 else 0"
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 84,
+                "end": 94
+            },
+            "description": "Target: return order.total() * 0.05 if order.customer['fidelity'] >= 1000 else 0"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 84,
+                "end": 99
+            },
+            "code2": {
+                "start": 84,
+                "end": 99
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 69,
+                "end": 99
+            },
+            "code2": {
+                "start": 69,
+                "end": 99
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 112,
+                "end": 125
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

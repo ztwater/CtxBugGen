@@ -1,0 +1,490 @@
+{
+    "code1": "    def move(direction):\n        new_player_row = player_row\n        new_player_col = player_col\n        if direction == \"w\":\n            new_player_row -= 1\n        elif direction == \"s\":\n            new_player_row += 1\n        elif direction == \"a\":\n            new_player_col -= 1\n        elif direction == \"d\":\n            new_player_col += 1\n        if board[new_player_row][new_player_col] != \"#\":\n            if (new_player_row, new_player_col) in boxes:\n                new_box_row = new_player_row + (new_player_row - player_row)\n                new_box_col = new_player_col + (new_player_col - player_col)\n                if board[new_box_row][new_box_col] != \"#\":\n                    boxes.remove((new_player_row, new_player_col))\n                    boxes.append((new_box_row, new_box_col))\n                    player_row = new_player_row\n                    player_col = new_player_col\n            else:\n                player_row = new_player_row\n                player_col = new_player_col\n        return all(box in targets for box in boxes)",
+    "code2": "",
+    "code3": "    def move(self, direction):\n        new_player_row = self.player_row\n        new_player_col = self.player_col\n        if direction == \"w\":\n            new_player_row -= 1\n        elif direction == \"s\":\n            new_player_row += 1\n        elif direction == \"a\":\n            new_player_col -= 1\n        elif direction == \"d\":\n            new_player_col += 1\n        if self.map[new_player_row][new_player_col] != \"#\":\n            if (new_player_row, new_player_col) in self.boxes:\n                new_box_row = new_player_row + (new_player_row - self.player_row)\n                new_box_col = new_player_col + (new_player_col - self.player_col)\n                if self.map[new_box_row][new_box_col] != \"#\":\n                    self.boxes.remove((new_player_row, new_player_col))\n                    self.boxes.append((new_box_row, new_box_col))\n                    self.player_row = new_player_row\n                    self.player_col = new_player_col\n            else:\n                self.player_row = new_player_row\n                self.player_col = new_player_col\n        return self.check_win()",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 12,
+                "end": 23
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 13,
+                "end": 17
+            }
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 39,
+                "end": 71
+            },
+            "description": "Target: self.player_row"
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 80,
+                "end": 112
+            },
+            "description": "Target: self.player_col"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 1020,
+                "end": 1023
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1087,
+                "end": 1101
+            },
+            "description": "Target: self.check_win()"
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 1020,
+                "end": 1023
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1101,
+                "end": 1103
+            },
+            "description": "Target: self.check_win()"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 358,
+                "end": 363
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 374,
+                "end": 382
+            },
+            "description": "Target: self.map"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 455,
+                "end": 460
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 474,
+                "end": 484
+            },
+            "description": "Target: self.boxes"
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 502,
+                "end": 567
+            },
+            "description": "Target: self.player_row"
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 584,
+                "end": 649
+            },
+            "description": "Target: self.player_col"
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 990,
+                "end": 1022
+            },
+            "description": "Target: self.player_row"
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1039,
+                "end": 1071
+            },
+            "description": "Target: self.player_col"
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 870,
+                "end": 902
+            },
+            "description": "Target: self.player_row"
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 923,
+                "end": 955
+            },
+            "description": "Target: self.player_col"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 635,
+                "end": 640
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 669,
+                "end": 677
+            },
+            "description": "Target: self.map"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 695,
+                "end": 700
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 732,
+                "end": 742
+            },
+            "description": "Target: self.boxes.remove((new_player_row, new_player_col))"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 762,
+                "end": 767
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 804,
+                "end": 814
+            },
+            "description": "Target: self.boxes.append((new_box_row, new_box_col))"
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 33,
+                "end": 60
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 69,
+                "end": 96
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 358,
+                "end": 363
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 455,
+                "end": 460
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 478,
+                "end": 538
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 555,
+                "end": 615
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 635,
+                "end": 640
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 695,
+                "end": 700
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 762,
+                "end": 767
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 823,
+                "end": 850
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 871,
+                "end": 898
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 933,
+                "end": 960
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 977,
+                "end": 1004
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 1020,
+                "end": 1023
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/generator_expression",
+            "code1": {
+                "start": 1023,
+                "end": 1056
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Move the player based on the specified direction and check if the game is won.\n:param direction: str, the direction of the player's movement.\nIt can be 'w', 's', 'a', or 'd' representing up, down, left, or right respectively.\n:return: True if the game is won, False otherwise."
+    ]
+}

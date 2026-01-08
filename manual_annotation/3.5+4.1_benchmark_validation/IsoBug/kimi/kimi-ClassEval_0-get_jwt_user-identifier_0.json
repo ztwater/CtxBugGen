@@ -1,0 +1,227 @@
+{
+    "code1": "    def get_jwt_user(self, request):\n        token = request['headers']['Authorization']\n        user = 42['user']\n        if 42['jwt'].startswith(42['name']):\n            jwt_str_date = 42['jwt'].split(42['name'])[1]\n            jwt_date = datetime.datetime.strptime(42, \"%Y-%m-%d\")\n            if datetime.datetime.today() - jwt_date >= datetime.timedelta(days=3):\n                return None\n        return 42",
+    "code2": "",
+    "code3": "    def get_jwt_user(self, request):\n        token = request['headers']['Authorization']\n        user = token['user']\n        if token['jwt'].startswith(user['name']):\n            jwt_str_date = token['jwt'].split(user['name'])[1]\n            jwt_date = datetime.datetime.strptime(jwt_str_date, \"%Y-%m-%d\")\n            if datetime.datetime.today() - jwt_date >= datetime.timedelta(days=3):\n                return None\n        return token",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 410,
+                "end": 412
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 433,
+                "end": 438
+            },
+            "description": "Target: token"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 104,
+                "end": 106
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 104,
+                "end": 109
+            },
+            "description": "Target: token"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 126,
+                "end": 128
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 129,
+                "end": 134
+            },
+            "description": "Target: token"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 147,
+                "end": 149
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 153,
+                "end": 157
+            },
+            "description": "Target: user"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 268,
+                "end": 270
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 281,
+                "end": 293
+            },
+            "description": "Target: jwt_str_date"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 187,
+                "end": 189
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 195,
+                "end": 200
+            },
+            "description": "Target: token"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 203,
+                "end": 205
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 214,
+                "end": 218
+            },
+            "description": "Target: user"
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 104,
+                "end": 106
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 126,
+                "end": 128
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 147,
+                "end": 149
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 187,
+                "end": 189
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 203,
+                "end": 205
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 268,
+                "end": 270
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 410,
+                "end": 412
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Get the user information from the JWT token in the request.\n:param request: dict, the incoming request details\n:return: dict or None, the user information if the token is valid, None otherwise"
+    ]
+}

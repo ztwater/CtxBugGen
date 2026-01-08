@@ -1,0 +1,164 @@
+{
+    "code1": "    def condition_judge(user_data, bmi_standards):\n        BMI = user_data[\"bmi\"]\n        if user_data[\"gender\"] == \"male\":\n            BMI_range = bmi_standards[0][\"male\"]\n        else:\n            BMI_range = bmi_standards[1][\"female\"]\n        if BMI > BMI_range[1]:\n            return 1\n        elif BMI < BMI_range[0]:\n            return -1\n        else:\n            return 0",
+    "code2": "",
+    "code3": "    def condition_judge(self):\n        BMI = self.get_BMI()\n        if self.sex == \"male\":\n            BMI_range = self.BMI_std[0][\"male\"]\n        else:\n            BMI_range = self.BMI_std[1][\"female\"]\n        if BMI > BMI_range[1]:\n            return 1\n        elif BMI < BMI_range[0]:\n            return -1\n        else:\n            return 0",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 24,
+                "end": 33
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 24,
+                "end": 28
+            }
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 65,
+                "end": 81
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 45,
+                "end": 59
+            },
+            "description": "Target: self.get_BMI()"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 93,
+                "end": 112
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 71,
+                "end": 79
+            },
+            "description": "Target: self.sex"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 148,
+                "end": 161
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 115,
+                "end": 127
+            },
+            "description": "Target: self.BMI_std"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 211,
+                "end": 224
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 177,
+                "end": 189
+            },
+            "description": "Target: self.BMI_std"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 35,
+                "end": 48
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/subscript",
+            "code1": {
+                "start": 65,
+                "end": 81
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/subscript",
+            "code1": {
+                "start": 93,
+                "end": 112
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 148,
+                "end": 161
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 211,
+                "end": 224
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Judge the condition of the user based on the BMI standard.\n:return: 1 if the user is too fat, -1 if the user is too thin, 0 if the user is normal, int."
+    ]
+}

@@ -1,0 +1,39 @@
+{
+    "code1": "    def recv(self, info):\n        if info is None:\n            return -1\n        addr = info[\"addr\"]\n        content = info[\"content\"]\n        if addr not in self.white_list:\n            return False\n        else:\n            self.receive_struct = {\"addr\": addr, \"content\": content}\n            return self.receive_struct[\"content\"]",
+    "code2": "    def recv(self, info):\n        if info is None:\n            return -1\n        addr = info.get(\"addr\")\n        content = info.get(\"content\")\n        if addr not in self.white_list:\n            return False\n        else:\n            self.receive_struct = {\"addr\": addr, \"content\": content}\n            return content",
+    "code3": "    def recv(self, info):\n        if not isinstance(info, dict) or \"addr\" not in info or \"content\" not in info:\n            return -1\n        addr = info[\"addr\"]\n        content = info[\"content\"]\n        if addr not in self.white_list:\n            return False\n        else:\n            self.receive_struct = {\"addr\": addr, \"content\": content}\n            return self.receive_struct[\"content\"]",
+    "ranges": [
+        {
+            "name": "INS-expression/boolean_operator",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 37,
+                "end": 110
+            },
+            "description": "Target: not isinstance(info, dict) or \"addr\" not in info or \"content\" not in info"
+        },
+        {
+            "name": "DEL-expression/comparison_operator",
+            "code1": {
+                "start": 37,
+                "end": 49
+            },
+            "code2": {
+                "start": 37,
+                "end": 49
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

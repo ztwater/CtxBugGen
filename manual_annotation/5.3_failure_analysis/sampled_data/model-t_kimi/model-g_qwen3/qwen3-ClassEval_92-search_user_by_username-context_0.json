@@ -1,0 +1,224 @@
+{
+    "code1": "    def search_user_by_username(username):\n        cursor = \"SELECT * FROM users WHERE username = ?\"\n        user = self.execute_query(cursor, (username,))\n        return user",
+    "code2": "    def search_user_by_username(self, username):\n        cursor = \"SELECT * FROM users WHERE username = ?\"\n        self.cursor.execute(cursor, (username,))\n        user = self.cursor.fetchall()\n        return user",
+    "code3": "    def search_user_by_username(self, username):\n        self.cursor.execute('''\n            SELECT * FROM users WHERE username = ?\n        ''', (username,))\n        user = self.cursor.fetchone()\n        return user",
+    "ranges": [
+        {
+            "name": "MOV-statement/expression_statement",
+            "code1": {
+                "start": 51,
+                "end": 100
+            },
+            "code2": {
+                "start": 164,
+                "end": 193
+            },
+            "code3": {
+                "start": 166,
+                "end": 195
+            },
+            "description": "Target: self.cursor.fetchone()"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 31,
+                "end": 41
+            },
+            "code2": {
+                "start": 32,
+                "end": 36
+            },
+            "code3": {
+                "start": 32,
+                "end": 36
+            }
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 116,
+                "end": 155
+            },
+            "code2": {
+                "start": 115,
+                "end": 155
+            },
+            "code3": {
+                "start": 57,
+                "end": 157
+            },
+            "description": "Target: self.cursor.execute('''\n            SELECT * FROM users WHERE username = ?\n        ''', (username,))"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 51,
+                "end": 57
+            },
+            "code2": {
+                "start": 164,
+                "end": 168
+            },
+            "code3": {
+                "start": 166,
+                "end": 170
+            }
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 60,
+                "end": 100
+            },
+            "code2": {
+                "start": 171,
+                "end": 193
+            },
+            "code3": {
+                "start": 173,
+                "end": 195
+            },
+            "description": "Target: self.cursor.fetchone()"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 121,
+                "end": 134
+            },
+            "code2": {
+                "start": 115,
+                "end": 126
+            },
+            "code3": {
+                "start": 57,
+                "end": 68
+            },
+            "description": "Target: self.cursor.execute('''\n            SELECT * FROM users WHERE username = ?\n        ''', (username,))"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 116,
+                "end": 120
+            },
+            "code2": {
+                "start": 127,
+                "end": 134
+            },
+            "code3": {
+                "start": 69,
+                "end": 76
+            },
+            "description": "Target: self.cursor.execute('''\n            SELECT * FROM users WHERE username = ?\n        ''', (username,))"
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 135,
+                "end": 141
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 77,
+                "end": 143
+            },
+            "description": "Target: self.cursor.execute('''\n            SELECT * FROM users WHERE username = ?\n        ''', (username,))"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 121,
+                "end": 134
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 135,
+                "end": 141
+            },
+            "code2": {
+                "start": 135,
+                "end": 141
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 109,
+                "end": 113
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/assignment_operator_literal",
+            "code1": {
+                "start": 114,
+                "end": 115
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/assignment",
+            "code1": {
+                "start": 109,
+                "end": 155
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 60,
+                "end": 100
+            },
+            "code2": {
+                "start": 66,
+                "end": 106
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

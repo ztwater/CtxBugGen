@@ -1,0 +1,39 @@
+{
+    "code1": "    def mode(self, data):\n        counter = Counter(data)\n        mode_count = max(counter.values())\n        mode = [x for x, count in counter.items() if count == mode_count]\n        return mode[0]",
+    "code2": "    def mode(self, data):\n        counter = Counter(data)\n        mode_count = max(counter.values())\n        mode = [x for x, count in counter.items() if count == mode_count]\n        return mode[0]",
+    "code3": "    def mode(self, data):\n        counter = Counter(data)\n        mode_count = max(counter.values())\n        mode = [x for x, count in counter.items() if count == mode_count]\n        return mode",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 190,
+                "end": 197
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 190,
+                "end": 194
+            },
+            "description": "Target: mode"
+        },
+        {
+            "name": "DEL-expression/subscript",
+            "code1": {
+                "start": 190,
+                "end": 197
+            },
+            "code2": {
+                "start": 190,
+                "end": 197
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

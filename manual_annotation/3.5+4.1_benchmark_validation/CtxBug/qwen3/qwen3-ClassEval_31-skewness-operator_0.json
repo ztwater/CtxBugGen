@@ -1,0 +1,41 @@
+{
+    "code1": "    def skewness(data):\n        n = len(data)\n        mean = sum(data) / n\n        variance = sum((x - mean) ** 2 for x in data) / n\n        std_deviation = math.sqrt(variance)\n        skewness = sum((x - mean) ** 3 for x in data) / n / ((n - 1) * (n - 2) * std_deviation ** 3) if std_deviation != 0 else 0\n        return skewness",
+    "code2": "",
+    "code3": "    def skewness(data):\n        n = len(data)\n        mean = sum(data) / n\n        variance = sum((x - mean) ** 2 for x in data) / n\n        std_deviation = math.sqrt(variance)\n        skewness = sum((x - mean) ** 3 for x in data) * n / ((n - 1) * (n - 2) * std_deviation ** 3) if std_deviation != 0 else 0\n        return skewness",
+    "ranges": [
+        {
+            "name": "INS-token/*",
+            "code1": {
+                "start": 231,
+                "end": 232
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 231,
+                "end": 232
+            },
+            "description": "Target: *"
+        },
+        {
+            "name": "DEL-token//",
+            "code1": {
+                "start": 231,
+                "end": 232
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Calculate the skewness of a set of data.\n:param data: The input data list, list.\n:return: The skewness, float."
+    ]
+}

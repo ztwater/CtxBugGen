@@ -1,0 +1,39 @@
+{
+    "code1": "    def get_job_applicants(self, job):\n        applicants = []\n        for resume in self.resumes:\n            if self.matches_requirements(resume, job):\n                applicants.append(resume)\n        return applicants",
+    "code2": "    def get_job_applicants(self, job):\n        applicants = []\n        for resume in self.resumes:\n            if self.matches_requirements(resume, job):\n                applicants.append(resume)\n        return applicants",
+    "code3": "    def get_job_applicants(self, job):\n        applicants = []\n        for resume in self.resumes:\n            if self.matches_requirements(resume, job[\"requirements\"]):\n                applicants.append(resume)\n        return applicants",
+    "ranges": [
+        {
+            "name": "INS-expression/subscript",
+            "code1": {
+                "start": 148,
+                "end": 151
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 148,
+                "end": 167
+            },
+            "description": "Target: \"requirements\""
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 148,
+                "end": 151
+            },
+            "code2": {
+                "start": 148,
+                "end": 151
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

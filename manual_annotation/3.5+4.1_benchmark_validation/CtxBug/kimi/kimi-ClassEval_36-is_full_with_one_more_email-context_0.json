@@ -1,0 +1,87 @@
+{
+    "code1": "    def is_full_with_one_more_email(size):\n        occupied_size = 0.0\n        return True if occupied_size + size > 1.0 else False",
+    "code2": "",
+    "code3": "    def is_full_with_one_more_email(self, size):\n        occupied_size = self.get_occupied_size()\n        return True if occupied_size + size > self.capacity else False",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 35,
+                "end": 41
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 36,
+                "end": 40
+            }
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 67,
+                "end": 70
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 73,
+                "end": 97
+            },
+            "description": "Target: self.get_occupied_size()"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 117,
+                "end": 120
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 144,
+                "end": 157
+            },
+            "description": "Target: self.capacity"
+        },
+        {
+            "name": "DEL-token/float",
+            "code1": {
+                "start": 67,
+                "end": 70
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/float",
+            "code1": {
+                "start": 117,
+                "end": 120
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Determines whether the email box is full after adding an email of the given size.\n:param size: The size of the email, float.\n:return: True if the email box is full, False otherwise."
+    ]
+}

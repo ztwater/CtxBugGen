@@ -1,0 +1,223 @@
+{
+    "code1": "    def trans_two(s):\n        s = s.zfill(2)\n        ones = [\"zero\", \"one\", \"two\", \"three\", \"four\", \"five\", \"six\", \"seven\", \"eight\", \"nine\"]\n        teens = [\"ten\", \"eleven\", \"twelve\", \"thirteen\", \"fourteen\", \"fifteen\", \"sixteen\", \"seventeen\", \"eighteen\", \"nineteen\"]\n        tens = [\"ten\", \"twenty\", \"thirty\", \"forty\", \"fifty\", \"sixty\", \"seventy\", \"eighty\", \"ninety\"]\n        if s[0] == \"0\":\n            return ones[int(s[-1])]\n        elif s[0] == \"1\":\n            return teens[int(s) - 10]\n        elif s[1] == \"0\":\n            return tens[int(s[0]) - 1]\n        else:\n            return tens[int(s[0]) - 1] + \" \" + ones[int(s[-1])]",
+    "code2": "    def trans_two(self, s):\n        s = s.zfill(2)\n        if s[0] == \"0\":\n            return self.NUMBER[int(s[-1])].lower()\n        elif s[0] == \"1\":\n            return self.NUMBER_TEEN[int(s) - 10].lower()\n        elif s[1] == \"0\":\n            return self.NUMBER_TEN[int(s[0]) - 1].lower()\n        else:\n            return self.NUMBER_TEN[int(s[0]) - 1].lower() + \" \" + self.NUMBER[int(s[-1])].lower()",
+    "code3": "    def trans_two(self, s):\n        s = s.zfill(2)\n        if s[0] == \"0\":\n            return self.NUMBER[int(s[-1])]\n        elif s[0] == \"1\":\n            return self.NUMBER_TEEN[int(s) - 10]\n        elif s[1] == \"0\":\n            return self.NUMBER_TEN[int(s[0]) - 1]\n        else:\n            return self.NUMBER_TEN[int(s[0]) - 1] + \" \" + self.NUMBER[int(s[-1])]",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 17,
+                "end": 20
+            },
+            "code2": {
+                "start": 18,
+                "end": 22
+            },
+            "code3": {
+                "start": 18,
+                "end": 22
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 412,
+                "end": 416
+            },
+            "code2": {
+                "start": 94,
+                "end": 105
+            },
+            "code3": {
+                "start": 94,
+                "end": 105
+            },
+            "description": "Target: self.NUMBER"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 474,
+                "end": 479
+            },
+            "code2": {
+                "start": 171,
+                "end": 187
+            },
+            "code3": {
+                "start": 163,
+                "end": 179
+            },
+            "description": "Target: self.NUMBER_TEEN"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 538,
+                "end": 542
+            },
+            "code2": {
+                "start": 254,
+                "end": 269
+            },
+            "code3": {
+                "start": 238,
+                "end": 253
+            },
+            "description": "Target: self.NUMBER_TEN"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 619,
+                "end": 623
+            },
+            "code2": {
+                "start": 373,
+                "end": 384
+            },
+            "code3": {
+                "start": 341,
+                "end": 352
+            },
+            "description": "Target: self.NUMBER"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 591,
+                "end": 595
+            },
+            "code2": {
+                "start": 326,
+                "end": 341
+            },
+            "code3": {
+                "start": 302,
+                "end": 317
+            },
+            "description": "Target: self.NUMBER_TEN"
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 53,
+                "end": 140
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 149,
+                "end": 267
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 276,
+                "end": 368
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 412,
+                "end": 416
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 474,
+                "end": 479
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 538,
+                "end": 542
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 591,
+                "end": 595
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 619,
+                "end": 623
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

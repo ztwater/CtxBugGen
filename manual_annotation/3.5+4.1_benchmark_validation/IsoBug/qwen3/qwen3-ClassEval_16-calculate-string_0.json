@@ -1,0 +1,26 @@
+{
+    "code1": "    def calculate(self, expression):\n        operand_stack = []\n        operator_stack = []\n        num_buffer = ''\n        for char in expression:\n            if char.isdigit() or char == '.':\n                num_buffer += char\n            else:\n                if num_buffer:\n                    operand_stack.append(float(num_buffer))\n                    num_buffer = ''\n                if char in '+-*/':\n                    while (\n                            operator_stack and\n                            operator_stack[-1] != '(' and\n                            self.precedence(operator_stack[-1]) >= self.precedence(char)\n                    ):\n                        operand_stack, operator_stack = self.apply_operator(operand_stack, operator_stack)\n                    operator_stack.append(char)\n                elif char == '(':\n                    operator_stack.append(char)\n                elif char == ')':\n                    while operator_stack and operator_stack[-1] != '(':\n                        operand_stack, operator_stack = self.apply_operator(operand_stack, operator_stack)\n                    operator_stack.pop()\n        if num_buffer:\n            operand_stack.append(float(num_buffer))\n        while operator_stack:\n            operand_stack, operator_stack = self.apply_operator(operand_stack, operator_stack)\n        return operand_stack[-1] if operand_stack else None",
+    "code2": "",
+    "code3": "    def calculate(self, expression):\n        operand_stack = []\n        operator_stack = []\n        num_buffer = ''\n        for char in expression:\n            if char.isdigit() or char == '.':\n                num_buffer += char\n            else:\n                if num_buffer:\n                    operand_stack.append(float(num_buffer))\n                    num_buffer = ''\n                if char in '+-*/^':\n                    while (\n                            operator_stack and\n                            operator_stack[-1] != '(' and\n                            self.precedence(operator_stack[-1]) >= self.precedence(char)\n                    ):\n                        operand_stack, operator_stack = self.apply_operator(operand_stack, operator_stack)\n                    operator_stack.append(char)\n                elif char == '(':\n                    operator_stack.append(char)\n                elif char == ')':\n                    while operator_stack and operator_stack[-1] != '(':\n                        operand_stack, operator_stack = self.apply_operator(operand_stack, operator_stack)\n                    operator_stack.pop()\n        if num_buffer:\n            operand_stack.append(float(num_buffer))\n        while operator_stack:\n            operand_stack, operator_stack = self.apply_operator(operand_stack, operator_stack)\n        return operand_stack[-1] if operand_stack else None",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 401,
+                "end": 407
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 401,
+                "end": 408
+            },
+            "description": "Target: '+-*/^'"
+        }
+    ],
+    "remains": [
+        "Calculate the value of a given expression\n:param expression: string, given expression\n:return:If successful, returns the value of the expression; otherwise, returns None"
+    ]
+}

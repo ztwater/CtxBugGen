@@ -1,0 +1,39 @@
+{
+    "code1": "    def play(self):\n        if self.playlist and self.current_song:\n            return self.playlist[self.current_song]\n        elif len(self.playlist): \n            return False",
+    "code2": "    def play(self):\n        if self.current_song is not None and 0 <= self.current_song < len(self.playlist):\n            return self.playlist[self.current_song]\n        return False",
+    "code3": "    def play(self):\n        if self.playlist and self.current_song:\n            return self.playlist[0]\n        elif len(self.playlist): \n            return False",
+    "ranges": [
+        {
+            "name": "INS-token/integer",
+            "code1": {
+                "start": 101,
+                "end": 118
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 101,
+                "end": 102
+            },
+            "description": "Target: 0"
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 101,
+                "end": 118
+            },
+            "code2": {
+                "start": 143,
+                "end": 160
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

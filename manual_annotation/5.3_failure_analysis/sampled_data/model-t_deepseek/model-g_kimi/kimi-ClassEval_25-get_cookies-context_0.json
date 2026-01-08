@@ -1,0 +1,85 @@
+{
+    "code1": "    def get_cookies(reponse):\n        cookies = reponse['cookies']\n        with open('cookies_file', 'w') as f:\n            f.write(str(cookies))",
+    "code2": "    def get_cookies(self, reponse):\n        cookies = reponse['cookies']\n        with open(self.cookies_file, 'w') as f:\n            f.write(str(cookies))",
+    "code3": "    def get_cookies(self, reponse):\n        self.cookies = reponse['cookies']\n        self._save_cookies()",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 19,
+                "end": 28
+            },
+            "code2": {
+                "start": 20,
+                "end": 24
+            },
+            "code3": {
+                "start": 20,
+                "end": 24
+            }
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 86,
+                "end": 106
+            },
+            "description": "Target: self._save_cookies()"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 38,
+                "end": 45
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 44,
+                "end": 56
+            },
+            "description": "Target: self.cookies"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 38,
+                "end": 45
+            },
+            "code2": {
+                "start": 44,
+                "end": 51
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/with_statement",
+            "code1": {
+                "start": 75,
+                "end": 145
+            },
+            "code2": {
+                "start": 81,
+                "end": 154
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

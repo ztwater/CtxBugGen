@@ -1,0 +1,55 @@
+{
+    "code1": "    def is_start_with(self, request_uri):\n        start_with = [\"/api/\", \"/admin/\", \"/user/\"]\n        for s in start_with:\n            if request_uri.startswith(s):\n                return True\n        return False",
+    "code2": "    def is_start_with(self, request_uri):\n        start_with = [\"/api/\", \"/admin/\", \"/user/\"]\n        for s in start_with:\n            if request_uri.startswith(s):\n                return True\n        return False",
+    "code3": "    def is_start_with(self, request_uri):\n        start_with = ['/api', '/login']\n        for s in start_with:\n            if request_uri.startswith(s):\n                return True\n        return False",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 64,
+                "end": 71
+            },
+            "code2": {
+                "start": 64,
+                "end": 71
+            },
+            "code3": {
+                "start": 64,
+                "end": 70
+            },
+            "description": "Target: ['/api', '/login']"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 73,
+                "end": 82
+            },
+            "code2": {
+                "start": 73,
+                "end": 82
+            },
+            "code3": {
+                "start": 72,
+                "end": 80
+            },
+            "description": "Target: ['/api', '/login']"
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 84,
+                "end": 92
+            },
+            "code2": {
+                "start": 84,
+                "end": 92
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

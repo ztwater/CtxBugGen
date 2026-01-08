@@ -1,0 +1,58 @@
+{
+    "code1": "    def send(self, info):\n        if not isinstance(info, dict) or \"addr\" not in info or \"content\" not in info:\n            return \"info structure is not correct\"\n        self.send_struct = {\"addr\": info[\"content\"], \"content\": info[\"addr\"]}",
+    "code2": "",
+    "code3": "    def send(self, info):\n        if not isinstance(info, dict) or \"addr\" not in info or \"content\" not in info:\n            return \"info structure is not correct\"\n        self.send_struct = {\"addr\": info[\"addr\"], \"content\": info[\"content\"]}",
+    "ranges": [
+        {
+            "name": "MOV-expression/pair",
+            "code1": {
+                "start": 191,
+                "end": 214
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 213,
+                "end": 239
+            },
+            "description": "Target: {\"addr\": info[\"addr\"], \"content\": info[\"content\"]}"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 216,
+                "end": 225
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 191,
+                "end": 197
+            },
+            "description": "Target: {\"addr\": info[\"addr\"], \"content\": info[\"content\"]}"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 191,
+                "end": 197
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 213,
+                "end": 222
+            },
+            "description": "Target: {\"addr\": info[\"addr\"], \"content\": info[\"content\"]}"
+        }
+    ],
+    "remains": [
+        "Send information containing address and content\n:param info: dict, information dictionary containing address and content\n:return: if successfully sent, return nothing; otherwise, return a string indicating an error message"
+    ]
+}

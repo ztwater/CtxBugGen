@@ -1,0 +1,116 @@
+{
+    "code1": "    def filter(request):\n        request_uri = request['path']\n        method = request['method']\n        if request_uri.startswith('/public') and method == 'GET':\n            return True\n        try:\n            token = request['auth']\n            user = token['user']\n            if user['level'] > 2:\n                pass\n                return True\n        except:\n            return False",
+    "code2": "    def filter(self, request):\n        request_uri = request['path']\n        method = request['method']\n        if request_uri.startswith('/public') and method == 'GET':\n            return True\n        try:\n            token = self.get_jwt_user(request)\n            if token is None:\n                return False\n            user = token['user']\n            if user['level'] > 2:\n                self.set_current_user_info_and_log(user)\n                return True\n        except:\n            return False\n        return False",
+    "code3": "    def filter(self, request):\n        request_uri = request['path']\n        method = request['method']\n        if self.is_start_with(request_uri):\n            return True\n        try:\n            token = self.get_jwt_user(request)\n            user = token['user']\n            if user['level'] > 2:\n                self.set_current_user_info_and_log(user)\n                return True\n        except:\n            return False",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 14,
+                "end": 23
+            },
+            "code2": {
+                "start": 15,
+                "end": 19
+            },
+            "code3": {
+                "start": 15,
+                "end": 19
+            }
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 115,
+                "end": 146
+            },
+            "description": "Target: self.is_start_with(request_uri)"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 221,
+                "end": 236
+            },
+            "code2": {
+                "start": 227,
+                "end": 253
+            },
+            "code3": {
+                "start": 205,
+                "end": 231
+            },
+            "description": "Target: self.get_jwt_user(request)"
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 396,
+                "end": 436
+            },
+            "code3": {
+                "start": 315,
+                "end": 355
+            },
+            "description": "Target: self.set_current_user_info_and_log(user)"
+        },
+        {
+            "name": "DEL-expression/boolean_operator",
+            "code1": {
+                "start": 109,
+                "end": 162
+            },
+            "code2": {
+                "start": 115,
+                "end": 168
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/subscript",
+            "code1": {
+                "start": 221,
+                "end": 236
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/pass_statement",
+            "code1": {
+                "start": 320,
+                "end": 324
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

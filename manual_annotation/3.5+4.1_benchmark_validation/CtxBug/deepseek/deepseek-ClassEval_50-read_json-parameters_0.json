@@ -1,0 +1,26 @@
+{
+    "code1": "    def read_json(file_path):\n        if not os.path.exists(file_path):\n            return 0\n        try:\n            with open(file_path, 'r') as file:\n                data = json.load(file)\n            return data\n        except:\n            return -1",
+    "code2": "",
+    "code3": "    def read_json(self, file_path):\n        if not os.path.exists(file_path):\n            return 0\n        try:\n            with open(file_path, 'r') as file:\n                data = json.load(file)\n            return data\n        except:\n            return -1",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 17,
+                "end": 28
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 18,
+                "end": 22
+            },
+            "description": "Target: (self, file_path)"
+        }
+    ],
+    "remains": [
+        "Read a JSON file and return the data.\n:param file_path: str, the path of the JSON file.\n:return: dict, the data from the JSON file if read successfully, or return -1 if an error occurs during the reading process.\nreturn 0 if the file does not exist."
+    ]
+}

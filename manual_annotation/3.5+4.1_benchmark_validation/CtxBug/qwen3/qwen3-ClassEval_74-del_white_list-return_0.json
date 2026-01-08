@@ -1,0 +1,42 @@
+{
+    "code1": "    def del_white_list(self, addr):\n        if addr not in self.white_list:\n            return\n        else:\n            self.white_list.remove(addr)\n            return",
+    "code2": "",
+    "code3": "    def del_white_list(self, addr):\n        if addr not in self.white_list:\n            return False\n        else:\n            self.white_list.remove(addr)\n            return self.white_list",
+    "ranges": [
+        {
+            "name": "INS-token/false",
+            "code1": {
+                "start": 88,
+                "end": 94
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 95,
+                "end": 100
+            },
+            "description": "Target: return False"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 162,
+                "end": 168
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 175,
+                "end": 190
+            },
+            "description": "Target: return self.white_list"
+        }
+    ],
+    "remains": [
+        "Remove an address from the whitelist and do nothing if it does not exist\n:param addr: int, address to be deleted\n:return: new whitelist, return False if the address does not exist"
+    ]
+}

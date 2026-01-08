@@ -1,0 +1,101 @@
+{
+    "code1": "    def generate_playerMap(self, n, k):\n        arr = [['-' for row in range(n)] for column in range(n)]\n        return arr",
+    "code2": "",
+    "code3": "    def generate_playerMap(self):\n        arr = [['-' for row in range(self.n)] for column in range(self.n)]\n        return arr",
+    "ranges": [
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 101,
+                "end": 102
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 100,
+                "end": 106
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 77,
+                "end": 78
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 71,
+                "end": 77
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 33,
+                "end": 34
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 36,
+                "end": 37
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 77,
+                "end": 78
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 101,
+                "end": 102
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Generates a player map with the given size of the board, the given parameter n is the size of the board,the size of the board is n*n,the parameter k is the number of mines,'-' represents the unknown position.\n:return: The player map, list.",
+        "parameters [26,32] ((self))"
+    ]
+}

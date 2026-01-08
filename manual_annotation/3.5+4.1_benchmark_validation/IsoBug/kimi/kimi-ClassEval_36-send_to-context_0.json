@@ -1,0 +1,57 @@
+{
+    "code1": "    def send_to(self, recv, content, size):\n        if not recv.is_full_with_one_more_email(size):\n            timestamp = datetime.now().strftime(\"%Y-%m-%d %H:%M:%S\")\n            email = {\n                \"sender\": 42,\n                \"receiver\": recv.addr,\n                \"content\": content,\n                \"size\": size,\n                \"time\": timestamp,\n                \"state\": \"unread\"\n            }\n            recv.inbox.append(email)\n            return True\n        else:\n            recv.clear_inbox(size)\n            return False",
+    "code2": "",
+    "code3": "    def send_to(self, recv, content, size):\n        if not recv.is_full_with_one_more_email(size):\n            timestamp = datetime.now().strftime(\"%Y-%m-%d %H:%M:%S\")\n            email = {\n                \"sender\": self.addr,\n                \"receiver\": recv.addr,\n                \"content\": content,\n                \"size\": size,\n                \"time\": timestamp,\n                \"state\": \"unread\"\n            }\n            recv.inbox.append(email)\n            return True\n        else:\n            self.clear_inbox(size)\n            return False",
+    "ranges": [
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 206,
+                "end": 214
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 216,
+                "end": 225
+            },
+            "description": "Target: self.addr"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 495,
+                "end": 499
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 502,
+                "end": 506
+            },
+            "description": "Target: self.clear_inbox(size)"
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 216,
+                "end": 218
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Sends an email to the given email address.\n:param recv: The email address of the receiver, str.\n:param content: The content of the email, str.\n:param size: The size of the email, float.\n:return: True if the email is sent successfully, False if the receiver's email box is full."
+    ]
+}

@@ -1,0 +1,163 @@
+{
+    "code1": "    def process_file():\n        content = open(self.file_path).read()\n        content = ''.join([char for char in content if char.isalpha()])\n        open(self.file_path, 'w').write(content)\n        return content",
+    "code2": "    def process_file(self):\n        content = open(self.file_path).read()\n        content = ''.join([char for char in content if char.isalpha()])\n        open(self.file_path, 'w').write(content)\n        return content",
+    "code3": "    def process_file(self):\n        content = self.read_file()\n        content = ''.join([char for char in content if char.isalpha()])\n        self.write_file(content)\n        return content",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 20,
+                "end": 22
+            },
+            "code2": {
+                "start": 21,
+                "end": 25
+            },
+            "code3": {
+                "start": 21,
+                "end": 25
+            }
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 36,
+                "end": 62
+            },
+            "description": "Target: self.read_file()"
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 143,
+                "end": 167
+            },
+            "description": "Target: self.write_file(content)"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 143,
+                "end": 167
+            },
+            "description": "Target: self.write_file(content)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 143,
+                "end": 158
+            },
+            "description": "Target: self.write_file(content)"
+        },
+        {
+            "name": "MOV-expression/argument_list",
+            "code1": {
+                "start": 181,
+                "end": 190
+            },
+            "code2": {
+                "start": 185,
+                "end": 194
+            },
+            "code3": {
+                "start": 158,
+                "end": 167
+            },
+            "description": "Target: self.write_file(content)"
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 32,
+                "end": 69
+            },
+            "code2": {
+                "start": 36,
+                "end": 73
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 150,
+                "end": 181
+            },
+            "code2": {
+                "start": 154,
+                "end": 185
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 150,
+                "end": 190
+            },
+            "code2": {
+                "start": 154,
+                "end": 194
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 150,
+                "end": 190
+            },
+            "code2": {
+                "start": 154,
+                "end": 194
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

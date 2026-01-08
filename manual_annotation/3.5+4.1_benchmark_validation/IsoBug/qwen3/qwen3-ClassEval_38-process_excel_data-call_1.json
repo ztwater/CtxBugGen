@@ -1,0 +1,371 @@
+{
+    "code1": "    def process_excel_data(self, N, save_file_name):\n        data = self.read_excel(save_file_name)\n        if data is None or N >= len(data[0]):\n            return 0\n        new_data = []\n        for row in data:\n            new_row = list(row[:N]) + [str(row[N]).upper() if N < len(row) else ''] + list(row[N+1:])\n            new_data.append(new_row)\n        new_file_name = save_file_name.split('.')[0] + '_process.xlsx'\n        success = self.write_excel(new_data, new_file_name)\n        return success, new_file_name",
+    "code2": "",
+    "code3": "    def process_excel_data(self, N, save_file_name):\n        data = self.read_excel(save_file_name)\n        if data is None or N >= len(data[0]):\n            return 0\n        new_data = []\n        for row in data:\n            new_row = list(row[:])\n            if not str(row[N]).isdigit():\n                new_row.append(str(row[N]).upper())\n            else:\n                new_row.append(row[N])\n            new_data.append(new_row)\n        new_file_name = save_file_name.split('.')[0] + '_process.xlsx'\n        success = self.write_excel(new_data, new_file_name)\n        return success, new_file_name",
+    "ranges": [
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 226,
+                "end": 248
+            },
+            "description": "Target: list(row[:])"
+        },
+        {
+            "name": "INS-block/if_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 261,
+                "end": 399
+            }
+        },
+        {
+            "name": "INS-expression/not_operator",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 264,
+                "end": 289
+            }
+        },
+        {
+            "name": "INS-block/block",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 307,
+                "end": 342
+            }
+        },
+        {
+            "name": "INS-block/else_clause",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 355,
+                "end": 399
+            }
+        },
+        {
+            "name": "MOV-statement/expression_statement",
+            "code1": {
+                "start": 226,
+                "end": 315
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 307,
+                "end": 342
+            }
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 226,
+                "end": 315
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 307,
+                "end": 342
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 307,
+                "end": 321
+            }
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 321,
+                "end": 342
+            }
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 253,
+                "end": 272
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 322,
+                "end": 341
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 226,
+                "end": 233
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/assignment_operator_literal",
+            "code1": {
+                "start": 234,
+                "end": 235
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 236,
+                "end": 249
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/+",
+            "code1": {
+                "start": 250,
+                "end": 251
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/comparison_operator",
+            "code1": {
+                "start": 276,
+                "end": 288
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/else",
+            "code1": {
+                "start": 289,
+                "end": 293
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 294,
+                "end": 296
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/conditional_expression",
+            "code1": {
+                "start": 253,
+                "end": 296
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/list",
+            "code1": {
+                "start": 252,
+                "end": 297
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 236,
+                "end": 297
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/+",
+            "code1": {
+                "start": 298,
+                "end": 299
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 300,
+                "end": 315
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 236,
+                "end": 315
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/assignment",
+            "code1": {
+                "start": 226,
+                "end": 315
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Change the specified column in the Excel file to uppercase\n:param N: int, The serial number of the column that want to change\n:param save_file_name: str, source file name\n:return:(int, str), The former is the return value of write_excel, while the latter is the saved file name of the processed data"
+    ]
+}

@@ -1,0 +1,190 @@
+{
+    "code1": "    def mrr(data):\n        if type(data) != list and type(data) != tuple:\n            raise Exception(\"the input must be a tuple([0,...,1,...],int) or a iteration of list of tuple\")\n        if len(data) == 0:\n            return 0.0, [0.0]\n        if type(data) == tuple:\n            (sub_list, total_num) = data\n            sub_list = np.array(sub_list)\n            if np.sum(sub_list) == 0:\n                return 0.0, [0.0]\n            else:\n                ranking_array = 1.0 / (np.array(range(len(sub_list))) + 1)\n                mr_np = sub_list * ranking_array\n                mr = 0.0\n                for team in mr_np:\n                    if team > 0:\n                        mr = team\n                        break\n                return mr, [mr]\n        if type(data) == list:\n            separate_result = []\n            for (sub_list, total_num) in data:\n                sub_list = np.array(sub_list)\n                if np.sum(sub_list) == 0:\n                    mr = 0.0\n                else:\n                    ranking_array = 1.0 / (np.array(range(len(sub_list))) + 1)\n                    mr_np = sub_list * ranking_array\n                    mr = 0.0\n                    for team in mr_np:\n                        if team > 0:\n                            mr = team\n                            break\n                separate_result.append(mr)\n            return np.mean(separate_result), separate_result",
+    "code2": "    def mrr(data):\n        if type(data) != list and type(data) != tuple:\n            raise Exception(\"the input must be a tuple([0,...,1,...],int) or a iteration of list of tuple\")\n        if len(data) == 0:\n            return 0.0, [0.0]\n        if type(data) == tuple:\n            (sub_list, total_num) = data\n            sub_list = np.array(sub_list)\n            if np.sum(sub_list) == 0:\n                return 0.0, [0.0]\n            else:\n                ranking_array = 1.0 / (np.array(range(len(sub_list))) + 1)\n                mr_np = sub_list * ranking_array\n                mr = 0.0\n                for team in mr_np:\n                    if team > 0:\n                        mr = team\n                        break\n                return mr, [mr]\n        if type(data) == list:\n            separate_result = []\n            for (sub_list, total_num) in data:\n                sub_list = np.array(sub_list)\n                if np.sum(sub_list) == 0:\n                    mr = 0.0\n                else:\n                    ranking_array = 1.0 / (np.array(range(len(sub_list))) + 1)\n                    mr_np = sub_list * ranking_array\n                    mr = 0.0\n                    for team in mr_np:\n                        if team > 0:\n                            mr = team\n                            break\n                separate_result.append(mr)\n            return np.mean(separate_result), separate_result",
+    "code3": "    def mrr(data):\n        if type(data) != list and type(data) != tuple:\n            raise Exception(\"the input must be a tuple([0,...,1,...],int) or a iteration of list of tuple\")\n        if len(data) == 0:\n            return 0.0, [0.0]\n        if type(data) == tuple:\n            (sub_list, total_num) = data\n            sub_list = np.array(sub_list)\n            if total_num == 0:\n                return 0.0, [0.0]\n            else:\n                ranking_array = 1.0 / (np.array(list(range(len(sub_list)))) + 1)\n                mr_np = sub_list * ranking_array\n                mr = 0.0\n                for team in mr_np:\n                    if team > 0:\n                        mr = team\n                        break\n                return mr, [mr]\n        if type(data) == list:\n            separate_result = []\n            for (sub_list, total_num) in data:\n                sub_list = np.array(sub_list)\n                if total_num == 0:\n                    mr = 0.0\n                else:\n                    ranking_array = 1.0 / (np.array(list(range(len(sub_list)))) + 1)\n                    mr_np = sub_list * ranking_array\n                    mr = 0.0\n                    for team in mr_np:\n                        if team > 0:\n                            mr = team\n                            break\n                separate_result.append(mr)\n            return np.mean(separate_result), separate_result",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 369,
+                "end": 385
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 369,
+                "end": 378
+            },
+            "description": "Target: total_num == 0"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 933,
+                "end": 949
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 932,
+                "end": 941
+            },
+            "description": "Target: total_num == 0"
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 491,
+                "end": 513
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 484,
+                "end": 512
+            }
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 485,
+                "end": 511
+            }
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 485,
+                "end": 489
+            }
+        },
+        {
+            "name": "MOV-expression/argument_list",
+            "code1": {
+                "start": 491,
+                "end": 513
+            },
+            "code2": {
+                "start": 491,
+                "end": 513
+            },
+            "code3": {
+                "start": 489,
+                "end": 511
+            }
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 1058,
+                "end": 1080
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1050,
+                "end": 1078
+            }
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1051,
+                "end": 1077
+            }
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1051,
+                "end": 1055
+            }
+        },
+        {
+            "name": "MOV-expression/argument_list",
+            "code1": {
+                "start": 1058,
+                "end": 1080
+            },
+            "code2": {
+                "start": 1058,
+                "end": 1080
+            },
+            "code3": {
+                "start": 1055,
+                "end": 1077
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 369,
+                "end": 385
+            },
+            "code2": {
+                "start": 369,
+                "end": 385
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 933,
+                "end": 949
+            },
+            "code2": {
+                "start": 933,
+                "end": 949
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

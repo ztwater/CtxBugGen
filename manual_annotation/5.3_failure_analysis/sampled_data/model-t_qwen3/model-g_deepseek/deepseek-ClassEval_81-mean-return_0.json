@@ -1,0 +1,39 @@
+{
+    "code1": "    def mean(data):\n        if len(data) == 0:\n            return 0\n        return sum(data) / len(data)",
+    "code2": "    def mean(data):\n        if len(data) == 0:\n            return 0\n        return sum(data) / len(data)",
+    "code3": "    def mean(data):\n        if len(data) == 0:\n            return None\n        return sum(data) / len(data)",
+    "ranges": [
+        {
+            "name": "INS-token/none",
+            "code1": {
+                "start": 66,
+                "end": 67
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 66,
+                "end": 70
+            },
+            "description": "Target: return None"
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 66,
+                "end": 67
+            },
+            "code2": {
+                "start": 66,
+                "end": 67
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

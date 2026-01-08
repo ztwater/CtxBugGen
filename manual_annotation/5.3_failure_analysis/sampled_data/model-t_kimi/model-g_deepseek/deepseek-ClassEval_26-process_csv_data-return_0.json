@@ -1,0 +1,39 @@
+{
+    "code1": "    def process_csv_data(self, N, save_file_name):\n        title, data = self.read_csv(save_file_name)\n        column_data = [row[N] for row in data]\n        column_data = [row.upper() for row in column_data]\n        new_data = [title, column_data]\n        return new_data",
+    "code2": "    def process_csv_data(self, N, save_file_name):\n        try:\n            title, data = self.read_csv(save_file_name)\n            column_data = [row[N] for row in data]\n            column_data = [row.upper() for row in column_data]\n            new_data = [title[N]] + column_data\n            new_file_name = save_file_name.rsplit('.', 1)[0] + '_process.csv'\n            return self.write_csv([new_data], new_file_name)\n        except:\n            return 0",
+    "code3": "    def process_csv_data(self, N, save_file_name):\n        title, data = self.read_csv(save_file_name)\n        column_data = [row[N] for row in data]\n        column_data = [row.upper() for row in column_data]\n        new_data = [title, column_data]\n        return self.write_csv(new_data, save_file_name.split('.')[0] + '_process.csv')",
+    "ranges": [
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 264,
+                "end": 272
+            },
+            "code2": {
+                "start": 379,
+                "end": 420
+            },
+            "code3": {
+                "start": 264,
+                "end": 335
+            },
+            "description": "Target: return self.write_csv(new_data, save_file_name.split('.')[0] + '_process.csv')"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 264,
+                "end": 272
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,273 @@
+{
+    "code1": "    def simulate_operation():\n        auto_set_mode()\n        use_time = 0\n        if mode == 'heat':\n            while(current_temp < target_temp):\n                current_temp += 1\n                use_time += 1\n        else:\n            while(current_temp > target_temp):\n                current_temp -= 1\n                use_time += 1\n        return use_time",
+    "code2": "",
+    "code3": "    def simulate_operation(self):\n        self.auto_set_mode()\n        use_time = 0\n        if self.mode == 'heat':\n            while(self.current_temperature < self.target_temperature):\n                self.current_temperature += 1\n                use_time += 1\n        else:\n            while(self.current_temperature > self.target_temperature):\n                self.current_temperature -= 1\n                use_time += 1\n        return use_time",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 26,
+                "end": 28
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 27,
+                "end": 31
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 38,
+                "end": 51
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 42,
+                "end": 60
+            },
+            "description": "Target: self.auto_set_mode()"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 86,
+                "end": 90
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 95,
+                "end": 104
+            },
+            "description": "Target: self.mode"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 120,
+                "end": 132
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 134,
+                "end": 158
+            },
+            "description": "Target: self.current_temperature"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 120,
+                "end": 132
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 161,
+                "end": 184
+            },
+            "description": "Target: self.target_temperature"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 165,
+                "end": 177
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 203,
+                "end": 227
+            },
+            "description": "Target: self.current_temperature"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 245,
+                "end": 257
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 295,
+                "end": 319
+            },
+            "description": "Target: self.current_temperature"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 245,
+                "end": 257
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 322,
+                "end": 345
+            },
+            "description": "Target: self.target_temperature"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 290,
+                "end": 302
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 364,
+                "end": 388
+            },
+            "description": "Target: self.current_temperature"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 38,
+                "end": 51
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 86,
+                "end": 90
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 120,
+                "end": 132
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 135,
+                "end": 146
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 165,
+                "end": 177
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 245,
+                "end": 257
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 260,
+                "end": 271
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 290,
+                "end": 302
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "simulate the operation of Thermostat. It will automatically start the auto_set_mode method to set the operating mode,\nand then automatically adjust the current temperature according to the operating mode until the target temperature is reached.\n:return time: int, the time it took to complete the simulation."
+    ]
+}

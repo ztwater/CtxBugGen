@@ -1,0 +1,42 @@
+{
+    "code1": "    def find_longest_word(self, sentence):\n        longest_word = \"\"\n        sentence = sentence.lower()\n        sentence = re.sub('[%s]' % re.escape(string.digits), '', sentence)\n        sentence = re.split(',', sentence)\n        for word in sentence:\n            if word in self.word_list and len(word) > len(longest_word):\n                longest_word = word\n        return longest_word",
+    "code2": "",
+    "code3": "    def find_longest_word(self, sentence):\n        longest_word = \"\"\n        sentence = sentence.lower()\n        sentence = re.sub('[%s]' % re.escape(string.punctuation), '', sentence)\n        sentence = re.split(' ', sentence)\n        for word in sentence:\n            if word in self.word_list and len(word) > len(longest_word):\n                longest_word = word\n        return longest_word",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 208,
+                "end": 211
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 213,
+                "end": 216
+            },
+            "description": "Target: re.split(' ', sentence)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 157,
+                "end": 163
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 157,
+                "end": 168
+            },
+            "description": "Target: string.punctuation"
+        }
+    ],
+    "remains": [
+        "Remove punctuation marks and split a sentence into a list of word. Find the longest splited word that is in the self.word_list.\nWords are strictly case sensitive.\n:param sentence: a sentence str\n:return str: longest splited word that is in the self.word_list. return '' if self.word_list is empty."
+    ]
+}

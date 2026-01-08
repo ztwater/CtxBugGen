@@ -1,0 +1,87 @@
+{
+    "code1": "    def validate_phone_number(phone_number):\n        pattern = phone_number.isdigit() and len(phone_number) == 10\n        return pattern",
+    "code2": "",
+    "code3": "    def validate_phone_number(self, phone_number):\n        pattern = self.generate_phone_number_pattern()\n        return self.match(pattern, phone_number)",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 29,
+                "end": 43
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 30,
+                "end": 34
+            }
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 129,
+                "end": 136
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 121,
+                "end": 154
+            },
+            "description": "Target: self.match(pattern, phone_number)"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 63,
+                "end": 113
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 69,
+                "end": 105
+            },
+            "description": "Target: self.generate_phone_number_pattern()"
+        },
+        {
+            "name": "DEL-expression/boolean_operator",
+            "code1": {
+                "start": 63,
+                "end": 113
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 129,
+                "end": 136
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Verify if the phone number is valid\n:param phone_number: Phone number to be verified\n:return: True or False, indicating whether the phone number is valid"
+    ]
+}

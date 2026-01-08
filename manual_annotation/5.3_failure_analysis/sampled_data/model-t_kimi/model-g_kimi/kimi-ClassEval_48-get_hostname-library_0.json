@@ -1,0 +1,70 @@
+{
+    "code1": "    def get_hostname(ip_address):\n        try:\n            hostname = subprocess.check_output([\"nslookup\", ip_address]).decode().split(\"name = \")[1].split(\"\\n\")[0].rstrip('.')\n            return hostname\n        except (subprocess.CalledProcessError, IndexError):\n            return None",
+    "code2": "    def get_hostname(ip_address):\n        try:\n            return socket.gethostbyaddr(ip_address)[0]\n        except socket.herror:\n            return None",
+    "code3": "    def get_hostname(ip_address):\n        try:\n            hostname = socket.gethostbyaddr(ip_address)[0]\n            return hostname\n        except socket.herror:\n            return None",
+    "ranges": [
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 117,
+                "end": 130
+            },
+            "code3": {
+                "start": 149,
+                "end": 162
+            },
+            "description": "Target: socket.herror"
+        },
+        {
+            "name": "INS-expression/subscript",
+            "code1": {
+                "start": 70,
+                "end": 175
+            },
+            "code2": {
+                "start": 66,
+                "end": 101
+            },
+            "code3": {
+                "start": 70,
+                "end": 105
+            },
+            "description": "Target: socket.gethostbyaddr(ip_address)"
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 70,
+                "end": 175
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/tuple",
+            "code1": {
+                "start": 219,
+                "end": 262
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

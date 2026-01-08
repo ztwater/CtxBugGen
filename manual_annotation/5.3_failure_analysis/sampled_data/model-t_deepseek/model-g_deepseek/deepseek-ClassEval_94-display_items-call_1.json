@@ -1,0 +1,39 @@
+{
+    "code1": "    def display_items(self):\n        if not self.inventory:\n            return False\n        else:\n            items = []\n            for item_name, item_info in self.inventory.items():\n                items.append(f\"{item_name} - ${item_info['price']} [{item_info['quantity']}]\")\n            return items",
+    "code2": "    def display_items(self):\n        if not self.inventory:\n            return False\n        else:\n            items = []\n            for item_name, item_info in self.inventory.items():\n                items.append(f\"{item_name} - ${item_info['price']} [{item_info['quantity']}]\")\n            return items",
+    "code3": "    def display_items(self):\n        if not self.inventory:\n            return False\n        else:\n            items = []\n            for item_name, item_info in self.inventory.items():\n                items.append(f\"{item_name} - ${item_info['price']} [{item_info['quantity']}]\")\n            return \"\\n\".join(items)",
+    "ranges": [
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 300,
+                "end": 305
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 300,
+                "end": 316
+            },
+            "description": "Target: \"\\n\".join(items)"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 300,
+                "end": 305
+            },
+            "code2": {
+                "start": 300,
+                "end": 305
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

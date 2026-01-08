@@ -1,0 +1,130 @@
+{
+    "code1": "    def sell_stock(stock):\n        if stock['quantity'] > self.portfolio.get(stock['name'], 0):\n            return False\n        self.portfolio[stock['name']] -= stock['quantity']\n        if self.portfolio[stock['name']] == 0:\n            del self.portfolio[stock['name']]\n        self.cash_balance += stock['price'] * stock['quantity']\n        return True",
+    "code2": "    def sell_stock(self, stock, quantity):\n        for stock in self.portfolio:\n            if stock['name'] == stock['name']:\n                if quantity > stock['quantity']:\n                    return False\n                stock['quantity'] -= quantity\n                self.cash_balance += stock['price'] * quantity\n                if stock['quantity'] == 0:\n                    self.portfolio.remove(stock)\n                return True\n        return False",
+    "code3": "    def sell_stock(self, stock):\n        if self.remove_stock(stock) == False:\n            return False\n        self.cash_balance += stock['price'] * stock['quantity']\n        return True",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 18,
+                "end": 25
+            },
+            "code2": {
+                "start": 19,
+                "end": 23
+            },
+            "code3": {
+                "start": 19,
+                "end": 23
+            }
+        },
+        {
+            "name": "INS-block/if_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 143,
+                "end": 208
+            },
+            "code3": {
+                "start": 41,
+                "end": 103
+            },
+            "description": "Target: self.remove_stock(stock)"
+        },
+        {
+            "name": "INS-expression/comparison_operator",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 146,
+                "end": 174
+            },
+            "code3": {
+                "start": 44,
+                "end": 77
+            },
+            "description": "Target: self.remove_stock(stock)"
+        },
+        {
+            "name": "MOV-block/block",
+            "code1": {
+                "start": 108,
+                "end": 120
+            },
+            "code2": {
+                "start": 196,
+                "end": 208
+            },
+            "code3": {
+                "start": 91,
+                "end": 103
+            }
+        },
+        {
+            "name": "DEL-expression/comparison_operator",
+            "code1": {
+                "start": 38,
+                "end": 94
+            },
+            "code2": {
+                "start": 337,
+                "end": 359
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/if_statement",
+            "code1": {
+                "start": 35,
+                "end": 120
+            },
+            "code2": {
+                "start": 334,
+                "end": 409
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 129,
+                "end": 179
+            },
+            "code2": {
+                "start": 225,
+                "end": 254
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/if_statement",
+            "code1": {
+                "start": 188,
+                "end": 272
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

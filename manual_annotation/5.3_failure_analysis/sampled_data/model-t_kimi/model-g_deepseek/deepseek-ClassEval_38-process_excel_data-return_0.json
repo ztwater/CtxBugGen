@@ -1,0 +1,70 @@
+{
+    "code1": "    def process_excel_data(self, N, save_file_name):\n        data = self.read_excel(save_file_name)\n        if data is None or N >= len(data[0]):\n            return None\n        new_data = []\n        for row in data:\n            new_row = list(row[:])\n            if not str(row[N]).isdigit():\n                new_row.append(str(row[N]).upper())\n            else:\n                new_row.append(row[N])\n            new_data.append(new_row)\n        new_file_name = save_file_name.split('.')[0] + '_process.xlsx'\n        success = self.write_excel(new_data, new_file_name)\n        return new_file_name",
+    "code2": "    def process_excel_data(self, N, save_file_name):\n        data = self.read_excel(save_file_name)\n        if data is None or N >= len(data[0]):\n            return None\n        new_data = []\n        for row in data:\n            new_row = list(row[:])\n            new_row[N] = str(row[N]).upper()\n            new_data.append(new_row)\n        new_file_name = save_file_name.split('.')[0] + '_process.xlsx'\n        success = self.write_excel(new_data, new_file_name)\n        return (success, new_file_name)",
+    "code3": "    def process_excel_data(self, N, save_file_name):\n        data = self.read_excel(save_file_name)\n        if data is None or N >= len(data[0]):\n            return 0\n        new_data = []\n        for row in data:\n            new_row = list(row[:])\n            if not str(row[N]).isdigit():\n                new_row.append(str(row[N]).upper())\n            else:\n                new_row.append(row[N])\n            new_data.append(new_row)\n        new_file_name = save_file_name.split('.')[0] + '_process.xlsx'\n        success = self.write_excel(new_data, new_file_name)\n        return success, new_file_name",
+    "ranges": [
+        {
+            "name": "INS-expression/expression_list",
+            "code1": {
+                "start": 586,
+                "end": 599
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 583,
+                "end": 605
+            },
+            "description": "Target: return success, new_file_name"
+        },
+        {
+            "name": "INS-token/integer",
+            "code1": {
+                "start": 165,
+                "end": 169
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 165,
+                "end": 166
+            },
+            "description": "Target: return 0"
+        },
+        {
+            "name": "DEL-token/none",
+            "code1": {
+                "start": 165,
+                "end": 169
+            },
+            "code2": {
+                "start": 165,
+                "end": 169
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 586,
+                "end": 599
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

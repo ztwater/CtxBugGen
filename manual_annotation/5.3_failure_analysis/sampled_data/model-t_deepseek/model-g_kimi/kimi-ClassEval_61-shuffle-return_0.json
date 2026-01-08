@@ -1,0 +1,40 @@
+{
+    "code1": "    def shuffle(self):\n        if self.playlist:\n            import random\n            random.shuffle(self.playlist)\n            return\n        else:\n            return",
+    "code2": "    def shuffle(self):\n        if self.playlist:\n            random.shuffle(self.playlist)\n            return True\n        else:\n            return False",
+    "code3": "    def shuffle(self):\n        if self.playlist:\n            import random\n            random.shuffle(self.playlist)\n            return True\n        else:\n            return False",
+    "ranges": [
+        {
+            "name": "INS-token/true",
+            "code1": {
+                "start": 129,
+                "end": 135
+            },
+            "code2": {
+                "start": 110,
+                "end": 114
+            },
+            "code3": {
+                "start": 136,
+                "end": 140
+            },
+            "description": "Target: return True"
+        },
+        {
+            "name": "INS-token/false",
+            "code1": {
+                "start": 162,
+                "end": 168
+            },
+            "code2": {
+                "start": 148,
+                "end": 153
+            },
+            "code3": {
+                "start": 174,
+                "end": 179
+            },
+            "description": "Target: return False"
+        }
+    ],
+    "remains": []
+}

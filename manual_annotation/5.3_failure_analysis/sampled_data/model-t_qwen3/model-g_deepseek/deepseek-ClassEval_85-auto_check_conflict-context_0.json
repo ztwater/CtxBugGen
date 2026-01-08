@@ -1,0 +1,209 @@
+{
+    "code1": "    def auto_check_conflict():\n        if current_temp > target_temp:\n            if operating_mode == 'cool':\n                return True\n            else:\n                operating_mode = 'cool'\n                return False\n        else:\n            if operating_mode == 'heat':\n                return True\n            else:\n                operating_mode = 'heat'\n                return False",
+    "code2": "    def auto_check_conflict(self):\n        if self.current_temperature > self.target_temperature:\n            if self.mode == 'cool':\n                return True\n            else:\n                self.mode = 'cool'\n                return False\n        else:\n            if self.mode == 'heat':\n                return True\n            else:\n                self.mode = 'heat'\n                return False",
+    "code3": "    def auto_check_conflict(self):\n        if self.current_temperature > self.target_temperature:\n            if self.mode == 'cool':\n                return True\n            else:\n                self.auto_set_mode()\n                return False\n        else:\n            if self.mode == 'heat':\n                return True\n            else:\n                self.auto_set_mode()\n                return False",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 27,
+                "end": 29
+            },
+            "code2": {
+                "start": 28,
+                "end": 32
+            },
+            "code3": {
+                "start": 28,
+                "end": 32
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 42,
+                "end": 54
+            },
+            "code2": {
+                "start": 46,
+                "end": 70
+            },
+            "code3": {
+                "start": 46,
+                "end": 70
+            },
+            "description": "Target: self.current_temperature"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 42,
+                "end": 54
+            },
+            "code2": {
+                "start": 73,
+                "end": 96
+            },
+            "code3": {
+                "start": 73,
+                "end": 96
+            },
+            "description": "Target: self.target_temperature"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 85,
+                "end": 99
+            },
+            "code2": {
+                "start": 113,
+                "end": 122
+            },
+            "code3": {
+                "start": 113,
+                "end": 122
+            },
+            "description": "Target: self.mode"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 255,
+                "end": 269
+            },
+            "code2": {
+                "start": 273,
+                "end": 282
+            },
+            "code3": {
+                "start": 275,
+                "end": 284
+            },
+            "description": "Target: self.mode"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 173,
+                "end": 196
+            },
+            "code2": {
+                "start": 196,
+                "end": 214
+            },
+            "code3": {
+                "start": 196,
+                "end": 216
+            },
+            "description": "Target: self.auto_set_mode()"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 343,
+                "end": 366
+            },
+            "code2": {
+                "start": 356,
+                "end": 374
+            },
+            "code3": {
+                "start": 358,
+                "end": 378
+            },
+            "description": "Target: self.auto_set_mode()"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 42,
+                "end": 54
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 57,
+                "end": 68
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 85,
+                "end": 99
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/assignment",
+            "code1": {
+                "start": 173,
+                "end": 196
+            },
+            "code2": {
+                "start": 196,
+                "end": 214
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 255,
+                "end": 269
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/assignment",
+            "code1": {
+                "start": 343,
+                "end": 366
+            },
+            "code2": {
+                "start": 356,
+                "end": 374
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,56 @@
+{
+    "code1": "    def check_in(self, name, room_type, room_number):\n        if room_type not in self.booked_rooms.keys():\n            return False\n        if name in self.booked_rooms[room_type]:\n            if room_number > self.booked_rooms[room_type][name]:\n                return False\n            elif room_number == self.booked_rooms[room_type][name]:\n                self.booked_rooms[room_type].pop(name)\n            else:\n                self.booked_rooms[room_type][name] -= room_number",
+    "code2": "    def check_in(self, name, room_type, room_number):\n        if room_type not in self.booked_rooms:\n            return False\n        if name in self.booked_rooms[room_type]:\n            if room_number > self.booked_rooms[room_type][name]:\n                return False\n            elif room_number == self.booked_rooms[room_type][name]:\n                self.booked_rooms[room_type].pop(name)\n            else:\n                self.booked_rooms[room_type][name] -= room_number",
+    "code3": "    def check_in(self, room_type, room_number, name):\n        if room_type not in self.booked_rooms.keys():\n            return False\n        if name in self.booked_rooms[room_type]:\n            if room_number > self.booked_rooms[room_type][name]:\n                return False\n            elif room_number == self.booked_rooms[room_type][name]:\n                self.booked_rooms[room_type].pop(name)\n            else:\n                self.booked_rooms[room_type][name] -= room_number",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 23,
+                "end": 27
+            },
+            "code2": {
+                "start": 23,
+                "end": 27
+            },
+            "code3": {
+                "start": 23,
+                "end": 32
+            },
+            "description": "Target: (self, room_type, room_number, name)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 29,
+                "end": 38
+            },
+            "code2": {
+                "start": 29,
+                "end": 38
+            },
+            "code3": {
+                "start": 34,
+                "end": 45
+            },
+            "description": "Target: (self, room_type, room_number, name)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 40,
+                "end": 51
+            },
+            "code2": {
+                "start": 40,
+                "end": 51
+            },
+            "code3": {
+                "start": 47,
+                "end": 51
+            },
+            "description": "Target: (self, room_type, room_number, name)"
+        }
+    ],
+    "remains": []
+}

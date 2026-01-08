@@ -1,0 +1,26 @@
+{
+    "code1": "    def sell_stock(self, stock, quantity):\n        if self.remove_stock(stock) == False:\n            return False\n        self.cash_balance += stock['price'] * stock['quantity']\n        return True",
+    "code2": "",
+    "code3": "    def sell_stock(self, stock):\n        if self.remove_stock(stock) == False:\n            return False\n        self.cash_balance += stock['price'] * stock['quantity']\n        return True",
+    "ranges": [
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 32,
+                "end": 40
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Sell a stock and remove it from the portfolio and add the cash to the cash balance.\n:param stock: a dictionary with keys \"name\", \"price\", and \"quantity\"\n:param quantity: the quantity of the stock to sell,int.\n:return: True if the stock was sold successfully, False if the quantity of the stock is not enough.",
+        "parameters [18,31] ((self, stock))"
+    ]
+}

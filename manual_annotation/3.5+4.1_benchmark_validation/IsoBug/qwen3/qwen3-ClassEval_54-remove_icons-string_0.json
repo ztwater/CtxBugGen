@@ -1,0 +1,72 @@
+{
+    "code1": "    def remove_icons(self, pos1, pos2):\n        x1, y1 = pos1\n        x2, y2 = pos2\n        self.board[x1][y1] = 0\n        self.board[x2][y2] = 0",
+    "code2": "",
+    "code3": "    def remove_icons(self, pos1, pos2):\n        x1, y1 = pos1\n        x2, y2 = pos2\n        self.board[x1][y1] = ' '\n        self.board[x2][y2] = ' '",
+    "ranges": [
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 113,
+                "end": 114
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 113,
+                "end": 116
+            },
+            "description": "Target: ' '"
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 144,
+                "end": 145
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 146,
+                "end": 149
+            },
+            "description": "Target: ' '"
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 113,
+                "end": 114
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 144,
+                "end": 145
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "remove the connected icons on the game board\n:param pos1: position tuple(x, y) of the first icon to be removed\n:param pos2: position tuple(x, y) of the second icon to be removed\n:return: None"
+    ]
+}

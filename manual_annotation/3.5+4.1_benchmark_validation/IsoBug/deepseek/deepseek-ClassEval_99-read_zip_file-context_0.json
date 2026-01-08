@@ -1,0 +1,41 @@
+{
+    "code1": "    def read_zip_file(self):\n        try:\n            zip_file = zipfile.ZipFile(\"invalid_file.zip\", 'r')\n            return zip_file\n        except:\n            return None",
+    "code2": "",
+    "code3": "    def read_zip_file(self):\n        try:\n            zip_file = zipfile.ZipFile(self.file_name, 'r')\n            return zip_file\n        except:\n            return None",
+    "ranges": [
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 81,
+                "end": 99
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 81,
+                "end": 95
+            },
+            "description": "Target: self.file_name"
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 81,
+                "end": 99
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Get open file object\n:return:If successful, returns the open file object; otherwise, returns None"
+    ]
+}

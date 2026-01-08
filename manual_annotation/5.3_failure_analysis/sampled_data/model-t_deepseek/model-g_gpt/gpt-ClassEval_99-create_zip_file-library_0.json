@@ -1,0 +1,100 @@
+{
+    "code1": "    def create_zip_file(self, files, output_file_name):\n        try:\n            with shutil.ZipFile(output_file_name, 'w') as zip_file:\n                for file in files:\n                    zip_file.write(file, os.path.basename(file))\n            return True\n        except:\n            return False",
+    "code2": "    def create_zip_file(self, files, output_file_name):\n        try:\n            with zipfile.ZipFile(output_file_name, 'w') as zip_file:\n                for file in files:\n                    zip_file.write(file, os.path.basename(file))\n            return True\n        except:\n            return False",
+    "code3": "    def create_zip_file(self, files, output_file_name):\n        try:\n            with zipfile.ZipFile(output_file_name, 'w') as zip_file:\n                for file in files:\n                    zip_file.write(file)\n            return True\n        except:\n            return False",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 86,
+                "end": 92
+            },
+            "code2": {
+                "start": 86,
+                "end": 93
+            },
+            "code3": {
+                "start": 86,
+                "end": 93
+            },
+            "description": "Target: zipfile.ZipFile(output_file_name, 'w')"
+        },
+        {
+            "name": "MOV-expression/argument_list",
+            "code1": {
+                "start": 229,
+                "end": 235
+            },
+            "code2": {
+                "start": 230,
+                "end": 236
+            },
+            "code3": {
+                "start": 207,
+                "end": 213
+            },
+            "description": "Target: zip_file.write(file)"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 207,
+                "end": 211
+            },
+            "code2": {
+                "start": 208,
+                "end": 212
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 213,
+                "end": 229
+            },
+            "code2": {
+                "start": 214,
+                "end": 230
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 213,
+                "end": 235
+            },
+            "code2": {
+                "start": 214,
+                "end": 236
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/argument_list",
+            "code1": {
+                "start": 206,
+                "end": 236
+            },
+            "code2": {
+                "start": 207,
+                "end": 237
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

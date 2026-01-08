@@ -1,0 +1,43 @@
+{
+    "code1": "    def insert(self, data):\n        fields = \", \".join(data.keys())\n        values = \", \".join([ f\"'{value}'\" for value in data.values() if value is not None])\n        sql = f\"INSERT INTO {self.table_name} ({fields}) VALUES ({values})\"\n        return sql + \"\"",
+    "code2": "",
+    "code3": "    def insert(self, data):\n        fields = \", \".join(data.keys())\n        values = \", \".join([f\"'{value}'\" for value in data.values()])\n        sql = f\"INSERT INTO {self.table_name} ({fields}) VALUES ({values})\"\n        return sql + \";\"",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 257,
+                "end": 259
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 235,
+                "end": 238
+            },
+            "description": "Target: \";\""
+        },
+        {
+            "name": "DEL-block/if_clause",
+            "code1": {
+                "start": 137,
+                "end": 157
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Generates an INSERT SQL statement based on the given data.\n:param data: dict. The data to be inserted, in dictionary form where keys are field names and values are field values.\n:return: str. The generated SQL statement.",
+        "string: [STRING] [96,108] (f\"'{value}'\")",
+        "string: [STRING] [152,213] (f\"INSERT INTO {self.table_name} ({fields}) VALUES ({values})\")"
+    ]
+}

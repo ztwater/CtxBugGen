@@ -1,0 +1,101 @@
+{
+    "code1": "    def get_pos_tag(sentence):\n        pos_tags = []\n        sentence = ''.join(char for char in sentence if char.isalnum() or char.isspace())\n        words = word_tokenize(sentence)\n        tagged_words = pos_tag(words)\n        for tagged_word in tagged_words:\n            pos_tags.append(tagged_word[1])\n        return pos_tags",
+    "code2": "    def get_pos_tag(self, sentence):\n        pos_tags = []\n        sentence = self.remove_punctuation(sentence)\n        words = word_tokenize(sentence)\n        tagged_words = pos_tag(words)\n        for tagged_word in tagged_words:\n            pos_tags.append(tagged_word[1])\n        return pos_tags",
+    "code3": "    def get_pos_tag(self, sentence):\n        pos_tags = []\n        sentence = self.remove_punctuation(sentence)\n        words = word_tokenize(sentence)\n        tagged_words = pos_tag(words)\n        for tagged_word in tagged_words:\n            pos_tags.append(tagged_word[1])\n        return pos_tags",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 19,
+                "end": 29
+            },
+            "code2": {
+                "start": 20,
+                "end": 24
+            },
+            "code3": {
+                "start": 20,
+                "end": 24
+            }
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 79,
+                "end": 142
+            },
+            "code2": {
+                "start": 101,
+                "end": 111
+            },
+            "code3": {
+                "start": 101,
+                "end": 111
+            },
+            "description": "Target: self.remove_punctuation(sentence)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 75,
+                "end": 79
+            },
+            "code2": {
+                "start": 78,
+                "end": 82
+            },
+            "code3": {
+                "start": 78,
+                "end": 82
+            },
+            "description": "Target: self.remove_punctuation(sentence)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 72,
+                "end": 74
+            },
+            "code2": {
+                "start": 83,
+                "end": 101
+            },
+            "code3": {
+                "start": 83,
+                "end": 101
+            },
+            "description": "Target: self.remove_punctuation(sentence)"
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 72,
+                "end": 74
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/generator_expression",
+            "code1": {
+                "start": 79,
+                "end": 142
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,70 @@
+{
+    "code1": "    def write_csv(self, data, file_name):\n        try:\n            with open(file_name, 'w', newline='') as file:\n                writer = [self, data]\n                for var_tmp_6 in writer:\n                    file.write(','.join(map(str, var_tmp_6)) + '\\n')\n            return 1\n        except:\n            return 0",
+    "code2": "    def write_csv(self, file_name):\n        try:\n            with open(file_name, 'w', newline='') as file:\n                writer = [self.self, self.data]\n                for var_tmp_6 in writer:\n                    file.write(','.join(map(str, var_tmp_6)) + '\\n')\n            return 1\n        except:\n            return 0",
+    "code3": "    def write_csv(self, data, file_name):\n        try:\n            with open(file_name, 'w', newline='') as file:\n                writer = csv.writer(file)\n                writer.writerows(data)\n            return 1\n        except:\n            return 0",
+    "ranges": [
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 130,
+                "end": 155
+            },
+            "description": "Target: csv.writer(file)"
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 172,
+                "end": 194
+            },
+            "description": "Target: writer.writerows(data)"
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 130,
+                "end": 151
+            },
+            "code2": {
+                "start": 124,
+                "end": 155
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/for_statement",
+            "code1": {
+                "start": 168,
+                "end": 261
+            },
+            "code2": {
+                "start": 172,
+                "end": 265
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

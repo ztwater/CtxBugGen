@@ -1,0 +1,27 @@
+{
+    "code1": "    def validate_phone_number(self, phone_number):\n        pattern = self.generate_email_pattern()\n        return self.match(pattern, phone_number)",
+    "code2": "",
+    "code3": "    def validate_phone_number(self, phone_number):\n        pattern = self.generate_phone_number_pattern()\n        return self.match(pattern, phone_number)",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 74,
+                "end": 96
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 74,
+                "end": 103
+            },
+            "description": "Target: self.generate_phone_number_pattern()"
+        }
+    ],
+    "remains": [
+        "Verify if the phone number is valid\n:param phone_number: Phone number to be verified\n:return: True or False, indicating whether the phone number is valid",
+        "call [121,154] (self.match(pattern, phone_number))"
+    ]
+}

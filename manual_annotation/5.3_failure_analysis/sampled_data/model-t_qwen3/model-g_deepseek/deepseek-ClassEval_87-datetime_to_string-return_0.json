@@ -1,0 +1,40 @@
+{
+    "code1": "    def datetime_to_string(self, datetime):\n        return datetime.isoformat()",
+    "code2": "    def datetime_to_string(self, datetime):\n        return datetime.isoformat()",
+    "code3": "    def datetime_to_string(self, datetime):\n        return datetime.strftime(\"%Y-%m-%d %H:%M:%S\")",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 68,
+                "end": 77
+            },
+            "code2": {
+                "start": 68,
+                "end": 77
+            },
+            "code3": {
+                "start": 68,
+                "end": 76
+            },
+            "description": "Target: return datetime.strftime(\"%Y-%m-%d %H:%M:%S\")"
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 77,
+                "end": 79
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 77,
+                "end": 96
+            },
+            "description": "Target: return datetime.strftime(\"%Y-%m-%d %H:%M:%S\")"
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,165 @@
+{
+    "code1": "    def get_portfolio_summary(self):\n        summary = []\n        for stock in self.portfolio:\n            value = self.get_stock_value(stock)\n            summary = {\"name\": stock[\"name\"], \"value\": value}.append()\n        portfolio_value = self.calculate_portfolio_value()\n        return portfolio_value + 100, summary + [None]",
+    "code2": "",
+    "code3": "    def get_portfolio_summary(self):\n        summary = []\n        for stock in self.portfolio:\n            value = self.get_stock_value(stock)\n            summary.append({\"name\": stock[\"name\"], \"value\": value})\n        portfolio_value = self.calculate_portfolio_value()\n        return portfolio_value, summary",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 288,
+                "end": 309
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 285,
+                "end": 300
+            },
+            "description": "Target: portfolio_value"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 288,
+                "end": 309
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 302,
+                "end": 309
+            },
+            "description": "Target: summary"
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 165,
+                "end": 213
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 155,
+                "end": 210
+            },
+            "description": "Target: value"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 165,
+                "end": 204
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 155,
+                "end": 162
+            },
+            "description": "Target: summary"
+        },
+        {
+            "name": "MOV-expression/dictionary",
+            "code1": {
+                "start": 165,
+                "end": 204
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 170,
+                "end": 209
+            },
+            "description": "Target: value"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 155,
+                "end": 162
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/assignment_operator_literal",
+            "code1": {
+                "start": 163,
+                "end": 164
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/assignment",
+            "code1": {
+                "start": 155,
+                "end": 213
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 288,
+                "end": 309
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 311,
+                "end": 327
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Get a summary of the portfolio.\n:return: a tuple of the total value of the portfolio and a list of dictionaries with keys \"name\" and \"value\""
+    ]
+}

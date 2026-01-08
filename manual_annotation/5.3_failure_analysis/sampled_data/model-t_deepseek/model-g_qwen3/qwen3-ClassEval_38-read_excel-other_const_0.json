@@ -1,0 +1,39 @@
+{
+    "code1": "    def read_excel(self, file_name):\n        data = []\n        try:\n            workbook = openpyxl.load_workbook(file_name)\n            sheet = workbook.active\n            for row in sheet.iter_rows(values_only=True):\n                data.append(row)\n            workbook.close()\n            return data\n        except:\n            return []",
+    "code2": "    def read_excel(self, file_name):\n        data = []\n        try:\n            workbook = openpyxl.load_workbook(file_name)\n            sheet = workbook.active\n            for row in sheet.iter_rows(values_only=True):\n                data.append(row)\n            workbook.close()\n            return data\n        except:\n            return []",
+    "code3": "    def read_excel(self, file_name):\n        data = []\n        try:\n            workbook = openpyxl.load_workbook(file_name)\n            sheet = workbook.active\n            for row in sheet.iter_rows(values_only=True):\n                data.append(row)\n            workbook.close()\n            return data\n        except:\n            return None",
+    "ranges": [
+        {
+            "name": "INS-token/none",
+            "code1": {
+                "start": 340,
+                "end": 342
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 340,
+                "end": 344
+            },
+            "description": "Target: None"
+        },
+        {
+            "name": "DEL-expression/list",
+            "code1": {
+                "start": 340,
+                "end": 342
+            },
+            "code2": {
+                "start": 340,
+                "end": 342
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

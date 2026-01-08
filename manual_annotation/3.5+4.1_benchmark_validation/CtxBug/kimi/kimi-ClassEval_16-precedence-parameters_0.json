@@ -1,0 +1,26 @@
+{
+    "code1": "    def precedence(operator):\n        precedences = {\n            '+': 1,\n            '-': 1,\n            '*': 2,\n            '/': 2,\n            '^': 3\n        }\n        return precedences.get(operator, 0)",
+    "code2": "",
+    "code3": "    def precedence(self, operator):\n        precedences = {\n            '+': 1,\n            '-': 1,\n            '*': 2,\n            '/': 2,\n            '^': 3\n        }\n        return precedences.get(operator, 0)",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 18,
+                "end": 28
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 19,
+                "end": 23
+            },
+            "description": "Target: (self, operator)"
+        }
+    ],
+    "remains": [
+        "Returns the priority of the specified operator, where the higher the priority, the greater the assignment. The priority of '^' is greater than '/' and '*', and the priority of '/' and '*' is greater than '+' and '-'\n:param operator: string, given operator\n:return: int, the priority of the given operator, otherwise return 0"
+    ]
+}

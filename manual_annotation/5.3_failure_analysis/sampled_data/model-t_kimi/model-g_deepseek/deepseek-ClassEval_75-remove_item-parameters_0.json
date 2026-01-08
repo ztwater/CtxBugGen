@@ -1,0 +1,115 @@
+{
+    "code1": "    def remove_item(self, item_name, quantity):\n        if item_name in self.shopping_items:\n            self.shopping_items[item_name]['quantity'] -= quantity\n        else:\n            pass",
+    "code2": "    def remove_item(self, item, quantity):\n        if item in self.items:\n            self.items[item]['quantity'] -= quantity\n        else:\n            pass",
+    "code3": "    def remove_item(self, item, quantity=1):\n        if item in self.items:\n            self.items[item]['quantity'] -= quantity\n        else:\n            pass",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 26,
+                "end": 35
+            },
+            "code2": {
+                "start": 26,
+                "end": 30
+            },
+            "code3": {
+                "start": 26,
+                "end": 30
+            },
+            "description": "Target: (self, item, quantity=1)"
+        },
+        {
+            "name": "INS-expression/default_parameter",
+            "code1": {
+                "start": 37,
+                "end": 45
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 32,
+                "end": 42
+            },
+            "description": "Target: (self, item, quantity=1)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 59,
+                "end": 68
+            },
+            "code2": {
+                "start": 54,
+                "end": 58
+            },
+            "code3": {
+                "start": 56,
+                "end": 60
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 77,
+                "end": 91
+            },
+            "code2": {
+                "start": 67,
+                "end": 72
+            },
+            "code3": {
+                "start": 69,
+                "end": 74
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 125,
+                "end": 134
+            },
+            "code2": {
+                "start": 97,
+                "end": 101
+            },
+            "code3": {
+                "start": 99,
+                "end": 103
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 110,
+                "end": 124
+            },
+            "code2": {
+                "start": 91,
+                "end": 96
+            },
+            "code3": {
+                "start": 93,
+                "end": 98
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 37,
+                "end": 45
+            },
+            "code2": {
+                "start": 32,
+                "end": 40
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

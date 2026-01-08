@@ -1,0 +1,102 @@
+{
+    "code1": "    def insert_into_database(self, table_name, data):\n        conn = mysql.connector.connect(**self)\n        cursor = conn.cursor()\n        for item in data:\n            insert_query = f\"INSERT INTO {table_name} ({', '.join(item.keys())}) VALUES ({', '.join(['%s'] * len(item))})\"\n            cursor.execute(insert_query, tuple(item.values()))\n        conn.commit()\n        cursor.close()\n        conn.close()",
+    "code2": "",
+    "code3": "    def insert_into_database(self, table_name, data):\n        conn = sqlite3.connect(self.database_name)\n        cursor = conn.cursor()\n        for item in data:\n            insert_query = f\"INSERT INTO {table_name} (name, age) VALUES (?, ?)\"\n            cursor.execute(insert_query, (item['name'], item['age']))\n        conn.commit()\n        conn.close()",
+    "ranges": [
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 62,
+                "end": 104
+            },
+            "description": "Target: sqlite3.connect(self.database_name)"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 185,
+                "end": 280
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 189,
+                "end": 242
+            }
+        },
+        {
+            "name": "INS-expression/tuple",
+            "code1": {
+                "start": 322,
+                "end": 342
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 284,
+                "end": 311
+            },
+            "description": "Target: cursor.execute(insert_query, (item['name'], item['age']))"
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 62,
+                "end": 100
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 322,
+                "end": 342
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 374,
+                "end": 388
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Insert data into the specified table in the database.\n:param table_name: str, the name of the table to insert data into.\n:param data: list, a list of dictionaries where each dictionary represents a row of data."
+    ]
+}

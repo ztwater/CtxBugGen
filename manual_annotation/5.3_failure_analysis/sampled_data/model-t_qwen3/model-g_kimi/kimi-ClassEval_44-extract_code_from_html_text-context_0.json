@@ -1,0 +1,116 @@
+{
+    "code1": "    def extract_code_from_html_text(html_text):\n        text_with_code_tag = html_text\n        if 'code' not in text_with_code_tag:\n            return []\n        code_index_start = 0\n        soup = BeautifulSoup(html_text, 'lxml')\n        code_tag = soup.find_all(name=['pre', 'blockquote'])\n        code_count = text_with_code_tag.count('code')\n        code_list = []\n        for code_index in range(code_index_start, code_index_start + code_count):\n            code = code_tag[code_index].get_text()\n            if code:\n                code_list.append(code)\n        return code_list",
+    "code2": "    def extract_code_from_html_text(self, html_text):\n        if html_text is None or 'code' not in html_text:\n            return []\n        soup = BeautifulSoup(html_text, 'lxml')\n        code_tag = soup.find_all(['pre', 'blockquote'])\n        code_list = []\n        for code_index in code_tag:\n            code = code_index.get_text()\n            if code:\n                code_list.append(code)\n        return code_list",
+    "code3": "    def extract_code_from_html_text(self, html_text):\n        text_with_code_tag = self.format_line_html_text(html_text)\n        if self.CODE_MARK not in text_with_code_tag:\n            return []\n        code_index_start = 0\n        soup = BeautifulSoup(html_text, 'lxml')\n        code_tag = soup.find_all(name=['pre', 'blockquote'])\n        code_count = text_with_code_tag.count(self.CODE_MARK)\n        code_list = []\n        for code_index in range(code_index_start, code_index_start + code_count):\n            code = code_tag[code_index].get_text()\n            if code:\n                code_list.append(code)\n        return code_list",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 35,
+                "end": 46
+            },
+            "code2": {
+                "start": 36,
+                "end": 40
+            },
+            "code3": {
+                "start": 36,
+                "end": 40
+            }
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 77,
+                "end": 86
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 83,
+                "end": 120
+            },
+            "description": "Target: self.format_line_html_text(html_text)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 98,
+                "end": 104
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 132,
+                "end": 146
+            },
+            "description": "Target: self.CODE_MARK"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 338,
+                "end": 344
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 380,
+                "end": 394
+            },
+            "description": "Target: self.CODE_MARK"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 77,
+                "end": 86
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 98,
+                "end": 104
+            },
+            "code2": {
+                "start": 86,
+                "end": 92
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 338,
+                "end": 344
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

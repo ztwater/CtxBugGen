@@ -1,0 +1,114 @@
+{
+    "code1": "    def get_query_params(self):\n        query_start = self.url.find('?')\n        fragment_start = len(self.url)\n        if query_start != -1:\n            query_string = self.url[query_start + 1:fragment_start]\n            params = {}\n            if len(query_string) > 0:\n                param_pairs = query_string.split('&')\n                for pair in param_pairs:\n                    key_value = pair.split('=')\n                    if len(key_value) == 2:\n                        key, value = key_value\n                        params[key] = value\n            return params\n        return None",
+    "code2": "    def get_query_params(self):\n        query_start = self.url.find('?')\n        fragment_start = len(self.url)\n        if query_start != -1:\n            query_string = self.url[query_start + 1:fragment_start]\n            params = {}\n            if len(query_string) > 0:\n                param_pairs = query_string.split('&')\n                for pair in param_pairs:\n                    key_value = pair.split('=')\n                    if len(key_value) == 2:\n                        key, value = key_value\n                        params[key] = value\n            return params\n        return None",
+    "code3": "    def get_query_params(self):\n        query_start = self.url.find(\"?\")\n        fragment_start = self.url.find(\"#\")\n        if query_start != -1:\n            query_string = self.url[query_start + 1:fragment_start]\n            params = {}\n            if len(query_string) > 0:\n                param_pairs = query_string.split(\"&\")\n                for pair in param_pairs:\n                    key_value = pair.split(\"=\")\n                    if len(key_value) == 2:\n                        key, value = key_value\n                        params[key] = value\n            return params\n        return None",
+    "ranges": [
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 98,
+                "end": 101
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 98,
+                "end": 111
+            }
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 68,
+                "end": 71
+            },
+            "code2": {
+                "start": 68,
+                "end": 71
+            },
+            "code3": {
+                "start": 68,
+                "end": 71
+            }
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 102,
+                "end": 110
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 112,
+                "end": 115
+            },
+            "description": "Target: \"#\""
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 321,
+                "end": 324
+            },
+            "code2": {
+                "start": 321,
+                "end": 324
+            },
+            "code3": {
+                "start": 326,
+                "end": 329
+            }
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 410,
+                "end": 413
+            },
+            "code2": {
+                "start": 410,
+                "end": 413
+            },
+            "code3": {
+                "start": 415,
+                "end": 418
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 98,
+                "end": 101
+            },
+            "code2": {
+                "start": 98,
+                "end": 101
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 102,
+                "end": 110
+            },
+            "code2": {
+                "start": 102,
+                "end": 110
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

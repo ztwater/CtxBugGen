@@ -1,0 +1,133 @@
+{
+    "code1": "    def __format_line_feed(text):\n        lines = text.split('\\n')\n        filtered_lines = [line for line in lines if line != '']\n        return '\\n'.join(filtered_lines)",
+    "code2": "    def __format_line_feed(self, text):\n        lines = text.split('\\n')\n        filtered_lines = [line for line in lines if line != '']\n        return '\\n'.join(filtered_lines)",
+    "code3": "    def __format_line_feed(text):\n        return re.sub(re.compile(r'\\n+'), '\\n', text)",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 151,
+                "end": 155
+            },
+            "code2": {
+                "start": 157,
+                "end": 161
+            },
+            "code3": {
+                "start": 49,
+                "end": 51
+            },
+            "description": "Target: re.sub(re.compile(r'\\n+'), '\\n', text)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 146,
+                "end": 150
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 52,
+                "end": 55
+            },
+            "description": "Target: re.sub(re.compile(r'\\n+'), '\\n', text)"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 155,
+                "end": 171
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 56,
+                "end": 74
+            },
+            "description": "Target: re.sub(re.compile(r'\\n+'), '\\n', text)"
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 155,
+                "end": 171
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 76,
+                "end": 80
+            },
+            "description": "Target: re.sub(re.compile(r'\\n+'), '\\n', text)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 156,
+                "end": 170
+            },
+            "code2": {
+                "start": 162,
+                "end": 176
+            },
+            "code3": {
+                "start": 82,
+                "end": 86
+            },
+            "description": "Target: re.sub(re.compile(r'\\n+'), '\\n', text)"
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 42,
+                "end": 66
+            },
+            "code2": {
+                "start": 48,
+                "end": 72
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 75,
+                "end": 130
+            },
+            "code2": {
+                "start": 81,
+                "end": 136
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 146,
+                "end": 150
+            },
+            "code2": {
+                "start": 152,
+                "end": 156
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

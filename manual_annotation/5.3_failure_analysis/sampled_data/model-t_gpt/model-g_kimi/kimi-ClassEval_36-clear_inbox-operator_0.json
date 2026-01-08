@@ -1,0 +1,145 @@
+{
+    "code1": "    def clear_inbox(self, size):\n        if len(self.addr) == 0:\n            return\n        freed_space = 0\n        while freed_space < size < self.inbox:\n            email = self.inbox[0]\n            freed_space += email['size']\n            del self.inbox[0]",
+    "code2": "    def clear_inbox(self, size):\n        if len(self.inbox) == 0:\n            return\n        while self.get_occupied_size() + size > self.capacity and len(self.inbox) > 0:\n            del self.inbox[0]",
+    "code3": "    def clear_inbox(self, size):\n        if len(self.addr) == 0:\n            return\n        freed_space = 0\n        while freed_space < size and self.inbox:\n            email = self.inbox[0]\n            freed_space += email['size']\n            del self.inbox[0]",
+    "ranges": [
+        {
+            "name": "INS-expression/boolean_operator",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 99,
+                "end": 170
+            },
+            "code3": {
+                "start": 122,
+                "end": 155
+            },
+            "description": "Target: and"
+        },
+        {
+            "name": "INS-expression/comparison_operator",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 122,
+                "end": 140
+            }
+        },
+        {
+            "name": "INS-token/logical_operator_literal",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 147,
+                "end": 150
+            },
+            "code3": {
+                "start": 141,
+                "end": 144
+            },
+            "description": "Target: and"
+        },
+        {
+            "name": "MOV-expression/attribute",
+            "code1": {
+                "start": 143,
+                "end": 153
+            },
+            "code2": {
+                "start": 155,
+                "end": 165
+            },
+            "code3": {
+                "start": 145,
+                "end": 155
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 122,
+                "end": 133
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/comparison_operator_literal",
+            "code1": {
+                "start": 134,
+                "end": 135
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 136,
+                "end": 140
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/comparison_operator_literal",
+            "code1": {
+                "start": 141,
+                "end": 142
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/comparison_operator",
+            "code1": {
+                "start": 122,
+                "end": 153
+            },
+            "code2": {
+                "start": 151,
+                "end": 170
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,26 @@
+{
+    "code1": "    def select(self, m=None):\n        if m is None:\n            m = len(self.datas)\n        result = []\n        for permutation in itertools.permutations(self.datas, m):\n            result.append(len(permutation))\n        return result",
+    "code2": "",
+    "code3": "    def select(self, m=None):\n        if m is None:\n            m = len(self.datas)\n        result = []\n        for permutation in itertools.permutations(self.datas, m):\n            result.append(list(permutation))\n        return result",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 196,
+                "end": 199
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 196,
+                "end": 200
+            },
+            "description": "Target: result.append(list(permutation))"
+        }
+    ],
+    "remains": [
+        "Generates a list of arrangements by selecting m items from the internal datas.\nIf m is not provided, selects all items.\n:param m: int, the number of items to be chosen (default=None).\n:return: List, a list of arrangements."
+    ]
+}

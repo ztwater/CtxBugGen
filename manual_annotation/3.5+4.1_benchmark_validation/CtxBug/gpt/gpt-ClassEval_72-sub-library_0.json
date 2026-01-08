@@ -1,0 +1,101 @@
+{
+    "code1": "    def sub(self, pattern, replacement, text):\n        import fnmatch\n        result = \"\"\n        i = 0\n        while i < len(text):\n            match_found = False\n            for j in range(i + 1, len(text) + 1):\n                if fnmatch.fnmatch(text[i:j], pattern):\n                    result += replacement\n                    i = j\n                    match_found = True\n                    break\n            if not match_found:\n                result += text[i]\n                i += 1\n        return result",
+    "code2": "",
+    "code3": "    def sub(self, pattern, replacement, text):\n        return re.sub(pattern, replacement, text)",
+    "ranges": [
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 508,
+                "end": 514
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 62,
+                "end": 96
+            },
+            "description": "Target: re.sub(pattern, replacement, text)"
+        },
+        {
+            "name": "DEL-statement/import_statement",
+            "code1": {
+                "start": 55,
+                "end": 69
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 78,
+                "end": 89
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 98,
+                "end": 103
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/while_statement",
+            "code1": {
+                "start": 112,
+                "end": 492
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 508,
+                "end": 514
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Replace the substring matched by a regular expression with the specified string\n:param pattern: string, Regular expression pattern\n:param replacement: Text to replace with\n:param text: string, Text to be replaced\n:return: string, Text after replacement"
+    ]
+}

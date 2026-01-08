@@ -1,0 +1,39 @@
+{
+    "code1": "    def clear_inbox(self, size):\n        if len(self.addr) == 0:\n            return\n        freed_space = 0\n        while freed_space < size and self.inbox:\n            email = self.inbox[0]\n            freed_space += email[1]\n            del self.inbox[0]",
+    "code2": "    def clear_inbox(self, size):\n        if len(self.inbox) == 0:\n            return\n        freed_space = 0\n        while freed_space < size and self.inbox:\n            email = self.inbox[0]\n            freed_space += email[\"size\"]\n            del self.inbox[0]",
+    "code3": "    def clear_inbox(self, size):\n        if len(self.addr) == 0:\n            return\n        freed_space = 0\n        while freed_space < size and self.inbox:\n            email = self.inbox[0]\n            freed_space += email['size']\n            del self.inbox[0]",
+    "ranges": [
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 224,
+                "end": 225
+            },
+            "code2": {
+                "start": 225,
+                "end": 231
+            },
+            "code3": {
+                "start": 224,
+                "end": 230
+            },
+            "description": "Target: 'size'"
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 224,
+                "end": 225
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

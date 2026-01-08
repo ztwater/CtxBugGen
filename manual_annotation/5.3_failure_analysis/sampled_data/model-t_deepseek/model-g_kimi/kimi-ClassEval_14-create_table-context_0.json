@@ -1,0 +1,130 @@
+{
+    "code1": "    def create_table():\n        conn = sqlite3.connect('books.db')\n        cursor = conn.cursor()\n        cursor.execute('''\n            CREATE TABLE IF NOT EXISTS book (\n                id INTEGER PRIMARY KEY AUTOINCREMENT,\n                title TEXT NOT NULL,\n                author TEXT NOT NULL,\n                year INTEGER\n            )\n        ''')\n        conn.commit()\n        conn.close()",
+    "code2": "    def create_table(self):\n        self.cursor.execute('''\n            CREATE TABLE IF NOT EXISTS book (\n                id INTEGER PRIMARY KEY AUTOINCREMENT,\n                title TEXT NOT NULL,\n                author TEXT NOT NULL,\n                year INTEGER\n            )\n        ''')\n        self.connection.commit()",
+    "code3": "    def create_table(self):\n        self.cursor.execute('''\n            CREATE TABLE IF NOT EXISTS books (\n                id INTEGER PRIMARY KEY,\n                title TEXT,\n                author TEXT,\n                available INTEGER\n            )\n        ''')\n        self.connection.commit()",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 20,
+                "end": 22
+            },
+            "code2": {
+                "start": 21,
+                "end": 25
+            },
+            "code3": {
+                "start": 21,
+                "end": 25
+            }
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 36,
+                "end": 290
+            },
+            "code3": {
+                "start": 36,
+                "end": 264
+            },
+            "description": "Target: self.cursor.execute('''\n            CREATE TABLE IF NOT EXISTS books (\n                id INTEGER PRIMARY KEY,\n                title TEXT,\n                author TEXT,\n                available INTEGER\n            )\n        ''')"
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 299,
+                "end": 323
+            },
+            "code3": {
+                "start": 273,
+                "end": 297
+            },
+            "description": "Target: self.connection.commit()"
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 32,
+                "end": 66
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 75,
+                "end": 97
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 106,
+                "end": 355
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 364,
+                "end": 377
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 386,
+                "end": 398
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

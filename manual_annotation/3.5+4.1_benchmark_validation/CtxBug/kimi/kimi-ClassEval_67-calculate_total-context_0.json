@@ -1,0 +1,87 @@
+{
+    "code1": "    def calculate_total():\n        total = 0\n        for dish in order:\n            total += dish[\"price\"] * dish[\"count\"] * sales[dish[\"dish\"]]\n        return total",
+    "code2": "",
+    "code3": "    def calculate_total(self):\n        total = 0\n        for dish in self.selected_dishes:\n            total += dish[\"price\"] * dish[\"count\"] * self.sales[dish[\"dish\"]]\n        return total",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 23,
+                "end": 25
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 24,
+                "end": 28
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 69,
+                "end": 89
+            },
+            "description": "Target: self.selected_dishes"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 125,
+                "end": 130
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 144,
+                "end": 154
+            },
+            "description": "Target: self.sales"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 65,
+                "end": 70
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 125,
+                "end": 130
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Calculate the total price of dishes that have been ordered. Multiply the count, price and sales.\n:return total: float, the final total price."
+    ]
+}

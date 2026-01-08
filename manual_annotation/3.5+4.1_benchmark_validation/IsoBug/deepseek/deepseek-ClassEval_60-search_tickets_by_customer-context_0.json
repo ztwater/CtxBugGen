@@ -1,0 +1,27 @@
+{
+    "code1": "    def search_tickets_by_customer(self, customer_name):\n        self.cursor.execute('''\n            SELECT * FROM tickets WHERE customer_name != ?\n        ''', (customer_name,))\n        tickets = self.cursor.fetchall()\n        return tickets",
+    "code2": "",
+    "code3": "    def search_tickets_by_customer(self, customer_name):\n        self.cursor.execute('''\n            SELECT * FROM tickets WHERE customer_name = ?\n        ''', (customer_name,))\n        tickets = self.cursor.fetchall()\n        return tickets",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 85,
+                "end": 159
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 85,
+                "end": 158
+            },
+            "description": "Target: self.cursor.execute('''\n            SELECT * FROM tickets WHERE customer_name = ?\n        ''', (customer_name,))"
+        }
+    ],
+    "remains": [
+        "Searches for tickets in the \"tickets\" table by customer name.\n:param customer_name: str, the name of the customer to search for.\n:return: list of tuples, the rows from the \"tickets\" table that match the search criteria.",
+        "call [196,218] (self.cursor.fetchall())"
+    ]
+}

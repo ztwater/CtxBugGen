@@ -1,0 +1,100 @@
+{
+    "code1": "    def get_fragment(self):\n        fragment_start = self.find(\"#\")\n        if fragment_start != -1:\n            return self[fragment_start+1:]\n        return \"\"",
+    "code2": "    def get_fragment(self):\n        fragment_start = self.url.find(\"#\")\n        if fragment_start != -1:\n            return self.url[fragment_start+1:]\n        return \"\"",
+    "code3": "    def get_fragment(self):\n        fragment_start = self.url.find(\"#\")\n        if fragment_start != -1:\n            return self.url[fragment_start + 1:]\n        return None",
+    "ranges": [
+        {
+            "name": "INS-token/none",
+            "code1": {
+                "start": 159,
+                "end": 161
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 169,
+                "end": 173
+            },
+            "description": "Target: return None"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 53,
+                "end": 57
+            },
+            "code2": {
+                "start": 53,
+                "end": 61
+            },
+            "code3": {
+                "start": 53,
+                "end": 61
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 120,
+                "end": 124
+            },
+            "code2": {
+                "start": 124,
+                "end": 132
+            },
+            "code3": {
+                "start": 124,
+                "end": 132
+            },
+            "description": "Target: return self.url[fragment_start + 1:]"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 53,
+                "end": 57
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 120,
+                "end": 124
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 159,
+                "end": 161
+            },
+            "code2": {
+                "start": 167,
+                "end": 169
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

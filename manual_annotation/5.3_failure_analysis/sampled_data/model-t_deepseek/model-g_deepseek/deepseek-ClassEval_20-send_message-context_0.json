@@ -1,0 +1,195 @@
+{
+    "code1": "    def send_message(sender, receiver, message):\n        if sender not in Chat.users or receiver not in Chat.users:\n            return False\n        timestamp = datetime.now().strftime(\"%Y-%m-%d %H:%M:%S\")\n        message_info = {\n            'sender': sender,\n            'receiver': receiver,\n            'message': message,\n            'timestamp': timestamp\n        }\n        Chat.messages.append(message_info)\n        Chat.message_count += 1\n        return True",
+    "code2": "    def send_message(self, sender, receiver, message):\n        if sender not in self.users or receiver not in self.users:\n            return False\n        timestamp = datetime.now().strftime(\"%Y-%m-%d %H:%M:%S\")\n        message_info = {\n            'sender': sender,\n            'receiver': receiver,\n            'message': message,\n            'timestamp': timestamp\n        }\n        self.users[receiver].append(message_info)\n        return True",
+    "code3": "    def send_message(self, sender, receiver, message):\n        if sender not in self.users or receiver not in self.users:\n            return False\n        timestamp = datetime.now().strftime(\"%Y-%m-%d %H:%M:%S\")\n        message_info = {\n            'sender': sender,\n            'receiver': receiver,\n            'message': message,\n            'timestamp': timestamp\n        }\n        self.users[sender].append(message_info)\n        self.users[receiver].append(message_info)\n        return True",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 20,
+                "end": 47
+            },
+            "code2": {
+                "start": 21,
+                "end": 25
+            },
+            "code3": {
+                "start": 21,
+                "end": 25
+            }
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 386,
+                "end": 425
+            },
+            "description": "Target: self.users[sender].append(message_info)"
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 386,
+                "end": 427
+            },
+            "code3": {
+                "start": 434,
+                "end": 475
+            },
+            "description": "Target: self.users[receiver].append(message_info)"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 386,
+                "end": 425
+            },
+            "description": "Target: self.users[sender].append(message_info)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 386,
+                "end": 411
+            },
+            "description": "Target: self.users[sender].append(message_info)"
+        },
+        {
+            "name": "MOV-expression/argument_list",
+            "code1": {
+                "start": 400,
+                "end": 414
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 411,
+                "end": 425
+            },
+            "description": "Target: self.users[sender].append(message_info)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 74,
+                "end": 78
+            },
+            "code2": {
+                "start": 80,
+                "end": 84
+            },
+            "code3": {
+                "start": 80,
+                "end": 84
+            },
+            "description": "Target: self.users"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 104,
+                "end": 108
+            },
+            "code2": {
+                "start": 110,
+                "end": 114
+            },
+            "code3": {
+                "start": 110,
+                "end": 114
+            },
+            "description": "Target: self.users"
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 380,
+                "end": 400
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 380,
+                "end": 414
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 380,
+                "end": 414
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 423,
+                "end": 446
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,39 @@
+{
+    "code1": "    def solve(self):\n        open_list = [(self.initial_state, [])]\n        closed_list = []\n        while open_list:\n            current_state, path = open_list.pop(0)\n            closed_list.append(current_state)\n            if current_state == self.goal_state:\n                return path\n            for move in self.get_possible_moves(current_state):\n                new_state = self.move(current_state, move)\n                if new_state not in closed_list:\n                    open_list.append((new_state, path + [move]))\n        return []",
+    "code2": "    def solve(self):\n        open_list = [(self.initial_state, [])]\n        visited_states = []\n        while open_list:\n            current_state, path = open_list.pop(0)\n            visited_states.append(current_state)\n            if current_state == self.goal_state:\n                return path\n            for move in self.get_possible_moves(current_state):\n                new_state = self.move(current_state, move)\n                if new_state not in visited_states:\n                    open_list.append((new_state, path + [move]))\n        return []",
+    "code3": "    def solve(self):\n        open_list = [(self.initial_state, [])]\n        closed_list = []\n        while open_list:\n            current_state, path = open_list.pop(0)\n            closed_list.append(current_state)\n            if current_state == self.goal_state:\n                return path\n            for move in self.get_possible_moves(current_state):\n                new_state = self.move(current_state, move)\n                if new_state not in closed_list:\n                    open_list.append((new_state, path + [move]))\n        return None",
+    "ranges": [
+        {
+            "name": "INS-token/none",
+            "code1": {
+                "start": 544,
+                "end": 546
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 544,
+                "end": 548
+            },
+            "description": "Target: None"
+        },
+        {
+            "name": "DEL-expression/list",
+            "code1": {
+                "start": 544,
+                "end": 546
+            },
+            "code2": {
+                "start": 553,
+                "end": 555
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,71 @@
+{
+    "code1": "    def add_seconds(self, seconds):\n        new_datetime = self + timedelta(seconds=seconds)\n        format = \"%H:%M:%S\"\n        return new_datetime.strftime(format)",
+    "code2": "",
+    "code3": "    def add_seconds(self, seconds):\n        new_datetime = self.datetime + datetime.timedelta(seconds=seconds)\n        format = \"%H:%M:%S\"\n        return new_datetime.strftime(format)",
+    "ranges": [
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 59,
+                "end": 63
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 59,
+                "end": 72
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 66,
+                "end": 75
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 75,
+                "end": 93
+            },
+            "description": "Target: datetime.timedelta(seconds=seconds)"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 59,
+                "end": 63
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 66,
+                "end": 75
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Add the specified number of seconds to the current time\n:param seconds: int, number of seconds to add\n:return: string, time after adding the specified number of seconds in the format '%H:%M:%S'"
+    ]
+}

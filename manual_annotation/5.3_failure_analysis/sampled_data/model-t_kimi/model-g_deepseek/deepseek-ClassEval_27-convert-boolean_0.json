@@ -1,0 +1,39 @@
+{
+    "code1": "    def convert(self, amount, from_currency, to_currency):\n        if from_currency == to_currency:\n            return amount\n        if from_currency not in self.rates or to_currency not in self.rates:\n            return -1.0\n        from_rate = self.rates[from_currency]\n        to_rate = self.rates[to_currency]\n        converted_amount = (amount / from_rate) * to_rate\n        return converted_amount",
+    "code2": "    def convert(self, amount, from_currency, to_currency):\n        if from_currency == to_currency:\n            return amount\n        if from_currency not in self.rates or to_currency not in self.rates:\n            return -1.0\n        from_rate = self.rates[from_currency]\n        to_rate = self.rates[to_currency]\n        converted_amount = (amount / from_rate) * to_rate\n        return converted_amount",
+    "code3": "    def convert(self, amount, from_currency, to_currency):\n        if from_currency == to_currency:\n            return amount\n        if from_currency not in self.rates or to_currency not in self.rates:\n            return False\n        from_rate = self.rates[from_currency]\n        to_rate = self.rates[to_currency]\n        converted_amount = (amount / from_rate) * to_rate\n        return converted_amount",
+    "ranges": [
+        {
+            "name": "INS-token/false",
+            "code1": {
+                "start": 222,
+                "end": 226
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 222,
+                "end": 227
+            },
+            "description": "Target: False"
+        },
+        {
+            "name": "DEL-expression/unary_operator",
+            "code1": {
+                "start": 222,
+                "end": 226
+            },
+            "code2": {
+                "start": 222,
+                "end": 226
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

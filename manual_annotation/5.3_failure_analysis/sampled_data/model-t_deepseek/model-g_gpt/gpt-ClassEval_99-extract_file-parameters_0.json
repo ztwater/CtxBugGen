@@ -1,0 +1,85 @@
+{
+    "code1": "    def extract_file(zip_file_path, file_name, extract_path):\n        try:\n            with zipfile.ZipFile(zip_file_path, 'r') as zip_file:\n                zip_file.extract(file_name, extract_path)\n            return True\n        except:\n            return False",
+    "code2": "    def extract_file(self, file_name, output_path):\n        try:\n            with zipfile.ZipFile(self.file_name, 'r') as zip_file:\n                zip_file.extract(file_name, output_path)\n            return True\n        except:\n            return False",
+    "code3": "    def extract_file(self, file_name, output_path):\n        try:\n            with zipfile.ZipFile(self.file_name, 'r') as zip_file:\n                zip_file.extract(file_name, output_path)\n            return True\n        except:\n            return False",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 21,
+                "end": 34
+            },
+            "code2": {
+                "start": 21,
+                "end": 25
+            },
+            "code3": {
+                "start": 21,
+                "end": 25
+            },
+            "description": "Target: (self, file_name, output_path)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 47,
+                "end": 59
+            },
+            "code2": {
+                "start": 38,
+                "end": 49
+            },
+            "code3": {
+                "start": 38,
+                "end": 49
+            },
+            "description": "Target: (self, file_name, output_path)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 185,
+                "end": 197
+            },
+            "code2": {
+                "start": 176,
+                "end": 187
+            },
+            "code3": {
+                "start": 176,
+                "end": 187
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 108,
+                "end": 121
+            },
+            "code2": {
+                "start": 98,
+                "end": 112
+            },
+            "code3": {
+                "start": 98,
+                "end": 112
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 108,
+                "end": 121
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

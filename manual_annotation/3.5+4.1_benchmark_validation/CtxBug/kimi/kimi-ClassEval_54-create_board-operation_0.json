@@ -1,0 +1,103 @@
+{
+    "code1": "    def create_board(self):\n        board = [[None for _ in range(self)] for _ in range(self)]\n        return board",
+    "code2": "",
+    "code3": "    def create_board(self):\n        board = [[random.choice(self.ICONS) for _ in range(self.BOARD_SIZE[1])] for _ in range(self.BOARD_SIZE[0])]\n        return board",
+    "ranges": [
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 46,
+                "end": 50
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 46,
+                "end": 71
+            },
+            "description": "Target: [[random.choice(self.ICONS) for _ in range(self.BOARD_SIZE[1])] for _ in range(self.BOARD_SIZE[0])]"
+        },
+        {
+            "name": "INS-expression/subscript",
+            "code1": {
+                "start": 88,
+                "end": 92
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 123,
+                "end": 141
+            },
+            "description": "Target: [[random.choice(self.ICONS) for _ in range(self.BOARD_SIZE[1])] for _ in range(self.BOARD_SIZE[0])]"
+        },
+        {
+            "name": "INS-expression/subscript",
+            "code1": {
+                "start": 66,
+                "end": 70
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 87,
+                "end": 105
+            },
+            "description": "Target: [[random.choice(self.ICONS) for _ in range(self.BOARD_SIZE[1])] for _ in range(self.BOARD_SIZE[0])]"
+        },
+        {
+            "name": "DEL-token/none",
+            "code1": {
+                "start": 46,
+                "end": 50
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 66,
+                "end": 70
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 88,
+                "end": 92
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "create the game board with the given board size and icons\n:return: 2-dimensional list, the game board"
+    ]
+}

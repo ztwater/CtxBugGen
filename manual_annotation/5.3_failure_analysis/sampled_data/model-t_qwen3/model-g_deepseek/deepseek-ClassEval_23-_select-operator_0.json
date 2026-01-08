@@ -1,0 +1,190 @@
+{
+    "code1": "    def _select(self, dataIndex, resultList, resultIndex, result):\n        resultLen = len(resultList)\n        resultCount = resultIndex + 1\n        if resultCount > resultLen:\n            result.append(resultList.copy())\n            return\n        for i in range(dataIndex, len(self.datas) - resultCount + resultLen):\n            resultList[resultIndex] = self.datas[i]\n            self._select(i + 1, resultList, resultIndex + 1, result)",
+    "code2": "    def _select(self, dataIndex: int, resultList: List[str], resultIndex: int, result: List[List[str]]) -> None:\n        resultLen = len(resultList)\n        resultCount = resultIndex + 1\n        if resultCount > resultLen:\n            result.append(resultList.copy())\n            return\n        for i in range(dataIndex, len(self.datas) - resultCount + resultLen):\n            resultList[resultIndex] = self.datas[i]\n            self._select(i + 1, resultList, resultIndex + 1, result)",
+    "code3": "    def _select(self, dataIndex: int, resultList: List[str], resultIndex: int, result: List[List[str]]):\n        resultLen = len(resultList)\n        resultCount = resultIndex + 1\n        if resultCount > resultLen:\n            result.append(resultList.copy())\n            return\n        for i in range(dataIndex, len(self.datas) + resultCount - resultLen):\n            resultList[resultIndex] = self.datas[i]\n            self._select(i + 1, resultList, resultIndex + 1, result)",
+    "ranges": [
+        {
+            "name": "INS-expression/typed_parameter",
+            "code1": {
+                "start": 22,
+                "end": 31
+            },
+            "code2": {
+                "start": 22,
+                "end": 36
+            },
+            "code3": {
+                "start": 22,
+                "end": 36
+            }
+        },
+        {
+            "name": "INS-expression/typed_parameter",
+            "code1": {
+                "start": 22,
+                "end": 31
+            },
+            "code2": {
+                "start": 38,
+                "end": 59
+            },
+            "code3": {
+                "start": 38,
+                "end": 59
+            }
+        },
+        {
+            "name": "INS-expression/typed_parameter",
+            "code1": {
+                "start": 22,
+                "end": 31
+            },
+            "code2": {
+                "start": 61,
+                "end": 77
+            },
+            "code3": {
+                "start": 61,
+                "end": 77
+            }
+        },
+        {
+            "name": "INS-expression/typed_parameter",
+            "code1": {
+                "start": 22,
+                "end": 31
+            },
+            "code2": {
+                "start": 79,
+                "end": 102
+            },
+            "code3": {
+                "start": 79,
+                "end": 102
+            }
+        },
+        {
+            "name": "INS-token/-",
+            "code1": {
+                "start": 305,
+                "end": 306
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 343,
+                "end": 344
+            },
+            "description": "Target: -"
+        },
+        {
+            "name": "INS-token/+",
+            "code1": {
+                "start": 291,
+                "end": 292
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 329,
+                "end": 330
+            },
+            "description": "Target: +"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 22,
+                "end": 31
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 33,
+                "end": 43
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 45,
+                "end": 56
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 58,
+                "end": 64
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/-",
+            "code1": {
+                "start": 291,
+                "end": 292
+            },
+            "code2": {
+                "start": 337,
+                "end": 338
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/+",
+            "code1": {
+                "start": 305,
+                "end": 306
+            },
+            "code2": {
+                "start": 351,
+                "end": 352
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

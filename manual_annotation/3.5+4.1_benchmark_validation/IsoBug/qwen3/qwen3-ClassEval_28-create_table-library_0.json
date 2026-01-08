@@ -1,0 +1,44 @@
+{
+    "code1": "    def create_table(self, table_name, key1, key2):\n        conn = pd.connect(self.database_name)\n        cursor = conn.cursor()\n        create_table_query = f\"CREATE TABLE IF NOT EXISTS {table_name} (id INTEGER PRIMARY KEY, {key1} TEXT, {key2} INTEGER)\"\n        cursor.execute(create_table_query)\n        conn.rollback()\n        conn.close()",
+    "code2": "",
+    "code3": "    def create_table(self, table_name, key1, key2):\n        conn = sqlite3.connect(self.database_name)\n        cursor = conn.cursor()\n        create_table_query = f\"CREATE TABLE IF NOT EXISTS {table_name} (id INTEGER PRIMARY KEY, {key1} TEXT, {key2} INTEGER)\"\n        cursor.execute(create_table_query)\n        conn.commit()\n        conn.close()",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 311,
+                "end": 319
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 316,
+                "end": 322
+            },
+            "description": "Target: conn.commit()"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 67,
+                "end": 69
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 67,
+                "end": 74
+            },
+            "description": "Target: sqlite3.connect(self.database_name)"
+        }
+    ],
+    "remains": [
+        "Create a new table in the database if it doesn't exist.\nAnd make id (INTEGER) as PRIMARY KEY, make key1 as TEXT, key2 as INTEGER\n:param table_name: str, the name of the table to create.\n:param key1: str, the name of the first column in the table.\n:param key2: str, the name of the second column in the table.",
+        "call [120,133] (conn.cursor())",
+        "call [333,345] (conn.close())"
+    ]
+}

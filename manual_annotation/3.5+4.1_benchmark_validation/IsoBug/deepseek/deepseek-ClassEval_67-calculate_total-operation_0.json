@@ -1,0 +1,41 @@
+{
+    "code1": "    def calculate_total(self):\n        total = 0\n        for dish in self.selected_dishes:\n            total += dish[\"price\"] * dish[\"count\"] + self.sales[dish[\"dish\"]]\n        return total",
+    "code2": "",
+    "code3": "    def calculate_total(self):\n        total = 0\n        for dish in self.selected_dishes:\n            total += dish[\"price\"] * dish[\"count\"] * self.sales[dish[\"dish\"]]\n        return total",
+    "ranges": [
+        {
+            "name": "INS-token/*",
+            "code1": {
+                "start": 142,
+                "end": 143
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 142,
+                "end": 143
+            },
+            "description": "Target: dish[\"price\"] * dish[\"count\"] * self.sales[dish[\"dish\"]]"
+        },
+        {
+            "name": "DEL-token/+",
+            "code1": {
+                "start": 142,
+                "end": 143
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Calculate the total price of dishes that have been ordered. Multiply the count, price and sales.\n:return total: float, the final total price."
+    ]
+}

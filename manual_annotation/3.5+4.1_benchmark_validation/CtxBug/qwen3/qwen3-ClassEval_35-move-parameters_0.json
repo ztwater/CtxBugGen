@@ -1,0 +1,26 @@
+{
+    "code1": "    def move(state, direction):\n        i, j = self.find_blank(state)\n        new_state = [row[:] for row in state]\n        if direction == 'up':\n            new_state[i][j], new_state[i - 1][j] = new_state[i - 1][j], new_state[i][j]\n        elif direction == 'down':\n            new_state[i][j], new_state[i + 1][j] = new_state[i + 1][j], new_state[i][j]\n        elif direction == 'left':\n            new_state[i][j], new_state[i][j - 1] = new_state[i][j - 1], new_state[i][j]\n        elif direction == 'right':\n            new_state[i][j], new_state[i][j + 1] = new_state[i][j + 1], new_state[i][j]\n        return new_state",
+    "code2": "",
+    "code3": "    def move(self, state, direction):\n        i, j = self.find_blank(state)\n        new_state = [row[:] for row in state]\n        if direction == 'up':\n            new_state[i][j], new_state[i - 1][j] = new_state[i - 1][j], new_state[i][j]\n        elif direction == 'down':\n            new_state[i][j], new_state[i + 1][j] = new_state[i + 1][j], new_state[i][j]\n        elif direction == 'left':\n            new_state[i][j], new_state[i][j - 1] = new_state[i][j - 1], new_state[i][j]\n        elif direction == 'right':\n            new_state[i][j], new_state[i][j + 1] = new_state[i][j + 1], new_state[i][j]\n        return new_state",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 12,
+                "end": 30
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 13,
+                "end": 17
+            },
+            "description": "Target: (self, state, direction)"
+        }
+    ],
+    "remains": [
+        "Find the blank block, then makes the board moves forward the given direction.\n:param state: a 3*3 size list of Integer, stores the state before moving.\n:param direction: str, only has 4 direction 'up', 'down', 'left', 'right'\n:return new_state: a 3*3 size list of Integer, stores the state after moving."
+    ]
+}

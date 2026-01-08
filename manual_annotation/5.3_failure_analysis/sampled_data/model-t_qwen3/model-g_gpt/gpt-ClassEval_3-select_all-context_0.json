@@ -1,0 +1,70 @@
+{
+    "code1": "    def select_all():\n        result = []\n        for i in range(1, len(self.datas) + 1):\n            result.extend(itertools.permutations(self.datas, i))\n        return result",
+    "code2": "    def select_all(self):\n        result = []\n        for i in range(1, len(self.datas) + 1):\n            result.extend(itertools.permutations(self.datas, i))\n        return result",
+    "code3": "    def select_all(self):\n        result = []\n        for i in range(1, len(self.datas) + 1):\n            result.extend(self.select(i))\n        return result",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 18,
+                "end": 20
+            },
+            "code2": {
+                "start": 19,
+                "end": 23
+            },
+            "code3": {
+                "start": 19,
+                "end": 23
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 116,
+                "end": 125
+            },
+            "code2": {
+                "start": 120,
+                "end": 129
+            },
+            "code3": {
+                "start": 120,
+                "end": 124
+            },
+            "description": "Target: self.select(i)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 126,
+                "end": 138
+            },
+            "code2": {
+                "start": 130,
+                "end": 142
+            },
+            "code3": {
+                "start": 125,
+                "end": 131
+            },
+            "description": "Target: self.select(i)"
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 139,
+                "end": 149
+            },
+            "code2": {
+                "start": 143,
+                "end": 153
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,212 @@
+{
+    "code1": "    def correlation_coefficient(data1, data2):\n        n = len(data1)\n        mean1 = sum(data1) / n\n        mean2 = sum(data2) / n\n        numerator = sum((data1[i] - mean1) * (data2[i] - mean2) for i in range(n))\n        denominator = (sum((data1[i] - mean1) ** 2 for i in range(n)) * sum((data2[i] - mean2) ** 2 for i in range(n))) ** 0.5\n        return numerator / denominator if denominator != 0 else 0",
+    "code2": "    def correlation_coefficient(data1, data2):\n        n = len(data1)\n        mean1 = sum(data1) / n\n        mean2 = sum(data2) / n\n        numerator = sum((data1[i] - mean1) * (data2[i] - mean2) for i in range(n))\n        denominator = (sum((data1[i] - mean1) ** 2 for i in range(n)) * sum((data2[i] - mean2) ** 2 for i in range(n))) ** 0.5\n        return numerator / denominator if denominator != 0 else 0",
+    "code3": "    def correlation_coefficient(data1, data2):\n        n = len(data1)\n        mean1 = sum(data1) / n\n        mean2 = sum(data2) / n\n        numerator = sum((data1[i] - mean1) * (data2[i] - mean2) for i in range(n))\n        denominator = math.sqrt(sum((data1[i] - mean1) ** 2 for i in range(n))) * math.sqrt(sum((data2[i] - mean2) ** 2 for i in range(n)))\n        return numerator / denominator if denominator != 0 else 0",
+    "ranges": [
+        {
+            "name": "MOV-expression/binary_operator",
+            "code1": {
+                "start": 238,
+                "end": 333
+            },
+            "code2": {
+                "start": 238,
+                "end": 333
+            },
+            "code3": {
+                "start": 237,
+                "end": 354
+            },
+            "description": "Target: math.sqrt(sum((data1[i] - mean1) ** 2 for i in range(n))) * math.sqrt(sum((data2[i] - mean2) ** 2 for i in range(n)))"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 238,
+                "end": 284
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 237,
+                "end": 294
+            },
+            "description": "Target: math.sqrt(sum((data1[i] - mean1) ** 2 for i in range(n))) * math.sqrt(sum((data2[i] - mean2) ** 2 for i in range(n)))"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 287,
+                "end": 333
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 297,
+                "end": 354
+            },
+            "description": "Target: math.sqrt(sum((data1[i] - mean1) ** 2 for i in range(n))) * math.sqrt(sum((data2[i] - mean2) ** 2 for i in range(n)))"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 237,
+                "end": 246
+            },
+            "description": "Target: math.sqrt(sum((data1[i] - mean1) ** 2 for i in range(n))) * math.sqrt(sum((data2[i] - mean2) ** 2 for i in range(n)))"
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 246,
+                "end": 294
+            },
+            "description": "Target: math.sqrt(sum((data1[i] - mean1) ** 2 for i in range(n))) * math.sqrt(sum((data2[i] - mean2) ** 2 for i in range(n)))"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 297,
+                "end": 306
+            },
+            "description": "Target: math.sqrt(sum((data1[i] - mean1) ** 2 for i in range(n))) * math.sqrt(sum((data2[i] - mean2) ** 2 for i in range(n)))"
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 306,
+                "end": 354
+            },
+            "description": "Target: math.sqrt(sum((data1[i] - mean1) ** 2 for i in range(n))) * math.sqrt(sum((data2[i] - mean2) ** 2 for i in range(n)))"
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 238,
+                "end": 284
+            },
+            "code2": {
+                "start": 238,
+                "end": 284
+            },
+            "code3": {
+                "start": 247,
+                "end": 293
+            },
+            "description": "Target: math.sqrt(sum((data1[i] - mean1) ** 2 for i in range(n))) * math.sqrt(sum((data2[i] - mean2) ** 2 for i in range(n)))"
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 287,
+                "end": 333
+            },
+            "code2": {
+                "start": 287,
+                "end": 333
+            },
+            "code3": {
+                "start": 307,
+                "end": 353
+            },
+            "description": "Target: math.sqrt(sum((data1[i] - mean1) ** 2 for i in range(n))) * math.sqrt(sum((data2[i] - mean2) ** 2 for i in range(n)))"
+        },
+        {
+            "name": "DEL-expression/parenthesized_expression",
+            "code1": {
+                "start": 237,
+                "end": 334
+            },
+            "code2": {
+                "start": 237,
+                "end": 334
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/**",
+            "code1": {
+                "start": 335,
+                "end": 337
+            },
+            "code2": {
+                "start": 335,
+                "end": 337
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/float",
+            "code1": {
+                "start": 338,
+                "end": 341
+            },
+            "code2": {
+                "start": 338,
+                "end": 341
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 237,
+                "end": 341
+            },
+            "code2": {
+                "start": 237,
+                "end": 341
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

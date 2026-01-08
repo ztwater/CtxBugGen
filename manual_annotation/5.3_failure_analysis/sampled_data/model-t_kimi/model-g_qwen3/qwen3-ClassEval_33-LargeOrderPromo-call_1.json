@@ -1,0 +1,164 @@
+{
+    "code1": "    def LargeOrderPromo(order):\n        return order.total() * 0.07 if len(set(item.product for item in order.cart)) >= 10 else 0",
+    "code2": "    def LargeOrderPromo(order):\n        return order.attr_3 * 0.07 if len(set(item['product'] for item in order.attr_1)) >= 10 else 0",
+    "code3": "    def LargeOrderPromo(order):\n        return order.total() * 0.07 if len({item['product'] for item in order.cart}) >= 10 else 0",
+    "ranges": [
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 75,
+                "end": 115
+            },
+            "code2": {
+                "start": 74,
+                "end": 119
+            },
+            "code3": {
+                "start": 71,
+                "end": 116
+            },
+            "description": "Target: len({item['product'] for item in order.cart})"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 75,
+                "end": 78
+            },
+            "code2": {
+                "start": 74,
+                "end": 77
+            },
+            "code3": {
+                "start": 71,
+                "end": 74
+            },
+            "description": "Target: len({item['product'] for item in order.cart})"
+        },
+        {
+            "name": "MOV-expression/argument_list",
+            "code1": {
+                "start": 74,
+                "end": 116
+            },
+            "code2": {
+                "start": 73,
+                "end": 120
+            },
+            "code3": {
+                "start": 74,
+                "end": 116
+            },
+            "description": "Target: len({item['product'] for item in order.cart})"
+        },
+        {
+            "name": "INS-expression/set_comprehension",
+            "code1": {
+                "start": 75,
+                "end": 115
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 75,
+                "end": 115
+            },
+            "description": "Target: len({item['product'] for item in order.cart})"
+        },
+        {
+            "name": "INS-expression/subscript",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 78,
+                "end": 93
+            },
+            "code3": {
+                "start": 76,
+                "end": 91
+            },
+            "description": "Target: len({item['product'] for item in order.cart})"
+        },
+        {
+            "name": "MOV-block/for_in_clause",
+            "code1": {
+                "start": 92,
+                "end": 114
+            },
+            "code2": {
+                "start": 94,
+                "end": 118
+            },
+            "code3": {
+                "start": 92,
+                "end": 114
+            },
+            "description": "Target: len({item['product'] for item in order.cart})"
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 79,
+                "end": 91
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/generator_expression",
+            "code1": {
+                "start": 78,
+                "end": 115
+            },
+            "code2": {
+                "start": 77,
+                "end": 119
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 71,
+                "end": 74
+            },
+            "code2": {
+                "start": 70,
+                "end": 73
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 71,
+                "end": 116
+            },
+            "code2": {
+                "start": 70,
+                "end": 120
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

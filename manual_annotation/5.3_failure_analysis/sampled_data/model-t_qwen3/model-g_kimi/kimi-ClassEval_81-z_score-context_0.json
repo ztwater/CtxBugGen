@@ -1,0 +1,331 @@
+{
+    "code1": "    def z_score(data):\n        mean = sum(data) / len(data)\n        std_deviation = (sum((x - mean) ** 2 for x in data) / len(data)) ** 0.5\n        if std_deviation is None or std_deviation == 0:\n            return None\n        return [(x - mean) / std_deviation for x in data]",
+    "code2": "    def z_score(data):\n        mean = sum(data) / len(data)\n        std_deviation = (sum((x - mean) ** 2 for x in data) / len(data)) ** 0.5\n        if std_deviation is None or std_deviation == 0:\n            return None\n        return [(x - mean) / std_deviation for x in data]",
+    "code3": "    def z_score(data):\n        mean = Statistics3.mean(data)\n        std_deviation = Statistics3.standard_deviation(data)\n        if std_deviation is None or std_deviation == 0:\n            return None\n        return [(x - mean) / std_deviation for x in data]",
+    "ranges": [
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 31,
+                "end": 60
+            },
+            "description": "Target: Statistics3.mean(data)"
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 69,
+                "end": 121
+            },
+            "description": "Target: Statistics3.standard_deviation(data)"
+        },
+        {
+            "name": "INS-expression/assignment",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 31,
+                "end": 60
+            },
+            "description": "Target: Statistics3.mean(data)"
+        },
+        {
+            "name": "INS-expression/assignment",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 69,
+                "end": 121
+            },
+            "description": "Target: Statistics3.standard_deviation(data)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 31,
+                "end": 35
+            }
+        },
+        {
+            "name": "INS-token/assignment_operator_literal",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 36,
+                "end": 37
+            }
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 50,
+                "end": 59
+            },
+            "code2": {
+                "start": 50,
+                "end": 59
+            },
+            "code3": {
+                "start": 38,
+                "end": 60
+            },
+            "description": "Target: Statistics3.mean(data)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 69,
+                "end": 82
+            }
+        },
+        {
+            "name": "INS-token/assignment_operator_literal",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 83,
+                "end": 84
+            }
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 38,
+                "end": 47
+            },
+            "code2": {
+                "start": 38,
+                "end": 47
+            },
+            "code3": {
+                "start": 85,
+                "end": 121
+            },
+            "description": "Target: Statistics3.standard_deviation(data)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 50,
+                "end": 53
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 38,
+                "end": 54
+            },
+            "description": "Target: Statistics3.mean(data)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 38,
+                "end": 41
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 85,
+                "end": 115
+            },
+            "description": "Target: Statistics3.standard_deviation(data)"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 50,
+                "end": 53
+            },
+            "code2": {
+                "start": 50,
+                "end": 53
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 38,
+                "end": 41
+            },
+            "code2": {
+                "start": 38,
+                "end": 41
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 31,
+                "end": 35
+            },
+            "code2": {
+                "start": 31,
+                "end": 35
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/assignment_operator_literal",
+            "code1": {
+                "start": 36,
+                "end": 37
+            },
+            "code2": {
+                "start": 36,
+                "end": 37
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token//",
+            "code1": {
+                "start": 48,
+                "end": 49
+            },
+            "code2": {
+                "start": 48,
+                "end": 49
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 38,
+                "end": 59
+            },
+            "code2": {
+                "start": 38,
+                "end": 59
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/assignment",
+            "code1": {
+                "start": 31,
+                "end": 59
+            },
+            "code2": {
+                "start": 31,
+                "end": 59
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 31,
+                "end": 59
+            },
+            "code2": {
+                "start": 31,
+                "end": 59
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 68,
+                "end": 139
+            },
+            "code2": {
+                "start": 68,
+                "end": 139
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

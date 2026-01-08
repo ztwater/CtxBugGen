@@ -1,0 +1,114 @@
+{
+    "code1": "    def add_item(self, item, price, quantity=1):\n        if item in self.items:\n            self.items[item]['price'] = price\n            self.items[item]['quantity'] += quantity\n        else:\n            self.items[item] = {'price': price, 'quantity': quantity}",
+    "code2": "    def add_item(self, item, price, quantity=1):\n        if item in self.items:\n            self.items[item]['price'] = price\n            self.items[item]['quantity'] += quantity\n        else:\n            self.items[item] = {'price': price, 'quantity': quantity}",
+    "code3": "    def add_item(self, item, price, quantity=1):\n        if item in self.items:\n            self.items[item] = {'price': price, 'quantity': quantity}\n        else:\n            self.items[item] = {'price': price, 'quantity': quantity}",
+    "ranges": [
+        {
+            "name": "MOV-expression/subscript",
+            "code1": {
+                "start": 138,
+                "end": 154
+            },
+            "code2": {
+                "start": 138,
+                "end": 154
+            },
+            "code3": {
+                "start": 92,
+                "end": 108
+            }
+        },
+        {
+            "name": "UPD-token/assignment_operator_literal",
+            "code1": {
+                "start": 167,
+                "end": 169
+            },
+            "code2": {
+                "start": 167,
+                "end": 169
+            },
+            "code3": {
+                "start": 109,
+                "end": 110
+            }
+        },
+        {
+            "name": "INS-expression/dictionary",
+            "code1": {
+                "start": 138,
+                "end": 166
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 111,
+                "end": 149
+            },
+            "description": "Target: quantity"
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 92,
+                "end": 125
+            },
+            "code2": {
+                "start": 92,
+                "end": 125
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 155,
+                "end": 165
+            },
+            "code2": {
+                "start": 155,
+                "end": 165
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/subscript",
+            "code1": {
+                "start": 138,
+                "end": 166
+            },
+            "code2": {
+                "start": 138,
+                "end": 166
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 170,
+                "end": 178
+            },
+            "code2": {
+                "start": 170,
+                "end": 178
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

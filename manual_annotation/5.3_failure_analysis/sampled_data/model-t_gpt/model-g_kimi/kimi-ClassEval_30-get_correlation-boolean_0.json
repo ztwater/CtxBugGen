@@ -1,0 +1,100 @@
+{
+    "code1": "    def get_correlation(self):\n        return np.corrcoef(self.data, rowvar=self.rowvar)[0, 1]",
+    "code2": "    def get_correlation(self, rowvar):\n        return np.corrcoef(self.data, np.array(rowvar))[0, 1]",
+    "code3": "    def get_correlation(self):\n        return np.corrcoef(self.data, rowvar=False)",
+    "ranges": [
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 46,
+                "end": 88
+            },
+            "code2": {
+                "start": 54,
+                "end": 94
+            },
+            "code3": {
+                "start": 46,
+                "end": 82
+            },
+            "description": "Target: False"
+        },
+        {
+            "name": "INS-token/false",
+            "code1": {
+                "start": 76,
+                "end": 87
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 76,
+                "end": 81
+            },
+            "description": "Target: False"
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 76,
+                "end": 87
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 89,
+                "end": 90
+            },
+            "code2": {
+                "start": 95,
+                "end": 96
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 92,
+                "end": 93
+            },
+            "code2": {
+                "start": 98,
+                "end": 99
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/subscript",
+            "code1": {
+                "start": 46,
+                "end": 94
+            },
+            "code2": {
+                "start": 54,
+                "end": 100
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

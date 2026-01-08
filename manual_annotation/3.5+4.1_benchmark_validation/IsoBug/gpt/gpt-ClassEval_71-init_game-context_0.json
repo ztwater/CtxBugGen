@@ -1,0 +1,95 @@
+{
+    "code1": "    def init_game(self):\n        for row in range(len(self.player_row)):\n            for col in range(len(self.player_row[row])):\n                if self.player_row[row][col] == \"O\":\n                    self.player_row = row\n                    self.player_col = col\n                elif self.player_row[row][col] == \"G\":\n                    self.targets.append((row, col))\n                    self.target_count += 1\n                elif self.player_row[row][col] == \"X\":\n                    self.boxes.append((row, col))",
+    "code2": "",
+    "code3": "    def init_game(self):\n        for row in range(len(self.map)):\n            for col in range(len(self.map[row])):\n                if self.map[row][col] == \"O\":\n                    self.player_row = row\n                    self.player_col = col\n                elif self.map[row][col] == \"G\":\n                    self.targets.append((row, col))\n                    self.target_count += 1\n                elif self.map[row][col] == \"X\":\n                    self.boxes.append((row, col))",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 59,
+                "end": 69
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 59,
+                "end": 62
+            },
+            "description": "Target: self.map"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 111,
+                "end": 121
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 104,
+                "end": 107
+            },
+            "description": "Target: self.map"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 154,
+                "end": 164
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 140,
+                "end": 143
+            },
+            "description": "Target: self.map"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 293,
+                "end": 303
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 272,
+                "end": 275
+            },
+            "description": "Target: self.map"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 443,
+                "end": 453
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 415,
+                "end": 418
+            },
+            "description": "Target: self.map"
+        }
+    ],
+    "remains": [
+        "Initialize the game by setting the positions of the player, targets, and boxes based on the map.",
+        "attribute [182,197] (self.player_row)",
+        "attribute [224,239] (self.player_col)",
+        "call [314,345] (self.targets.append((row, col)))",
+        "attribute [366,383] (self.target_count)",
+        "call [457,486] (self.boxes.append((row, col)))"
+    ]
+}

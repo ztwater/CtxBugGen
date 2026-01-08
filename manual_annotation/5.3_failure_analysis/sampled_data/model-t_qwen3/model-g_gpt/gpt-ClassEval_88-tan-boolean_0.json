@@ -1,0 +1,39 @@
+{
+    "code1": "    def tan(self, x):\n        if self.cos(x) != 0:\n            result = self.sin(x) / self.cos(x)\n            return round(result, 10)\n        else:\n            return float('inf') if self.sin(x) > 0 else float('-inf')",
+    "code2": "    def tan(self, x):\n        if self.cos(x) != 0:\n            result = self.sin(x) / self.cos(x)\n            return round(result, 10)\n        else:\n            return float('inf') if self.sin(x) > 0 else float('-inf')",
+    "code3": "    def tan(self, x):\n        if self.cos(x) != 0:\n            result = self.sin(x) / self.cos(x)\n            return round(result, 10)\n        else:\n            return False",
+    "ranges": [
+        {
+            "name": "INS-token/false",
+            "code1": {
+                "start": 168,
+                "end": 218
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 168,
+                "end": 173
+            },
+            "description": "Target: False"
+        },
+        {
+            "name": "DEL-expression/conditional_expression",
+            "code1": {
+                "start": 168,
+                "end": 218
+            },
+            "code2": {
+                "start": 168,
+                "end": 218
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

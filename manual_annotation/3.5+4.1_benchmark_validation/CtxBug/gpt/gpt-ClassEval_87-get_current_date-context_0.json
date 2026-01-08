@@ -1,0 +1,56 @@
+{
+    "code1": "    def get_current_date():\n        format = \"%Y-%m-%d\"\n        return datetime.datetime.now().strftime(format)",
+    "code2": "",
+    "code3": "    def get_current_date(self):\n        format = \"%Y-%m-%d\"\n        return self.datetime.strftime(format)",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 24,
+                "end": 26
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 25,
+                "end": 29
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 71,
+                "end": 94
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 75,
+                "end": 88
+            },
+            "description": "Target: self.datetime.strftime(format)"
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 71,
+                "end": 94
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Return the current date in the format of \"%Y-%m-%d\"\n:return: string"
+    ]
+}

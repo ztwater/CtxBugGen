@@ -1,0 +1,150 @@
+{
+    "code1": "    def parse(path, charset):\n        if path:\n            if path.endswith('/'):\n                trailing_slash = True\n            path = path.strip('/')\n            if path:\n                split = path.split('/')\n                for seg in split:\n                    decoded_seg = urllib.parse.unquote(seg, encoding=charset)\n                    segments.append(decoded_seg)",
+    "code2": "",
+    "code3": "    def parse(self, path, charset):\n        if path:\n            if path.endswith('/'):\n                self.with_end_tag = True\n            path = self.fix_path(path)\n            if path:\n                split = path.split('/')\n                for seg in split:\n                    decoded_seg = urllib.parse.unquote(seg, encoding=charset)\n                    self.segments.append(decoded_seg)",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 13,
+                "end": 28
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 14,
+                "end": 18
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 98,
+                "end": 112
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 104,
+                "end": 121
+            },
+            "description": "Target: self.with_end_tag"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 139,
+                "end": 143
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 148,
+                "end": 152
+            },
+            "description": "Target: self.fix_path(path)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 144,
+                "end": 149
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 153,
+                "end": 161
+            },
+            "description": "Target: self.fix_path(path)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 150,
+                "end": 153
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 162,
+                "end": 166
+            },
+            "description": "Target: self.fix_path(path)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 348,
+                "end": 356
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 361,
+                "end": 374
+            },
+            "description": "Target: self.segments.append(decoded_seg)"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 98,
+                "end": 112
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 150,
+                "end": 153
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 348,
+                "end": 356
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Parses a given path string and populates the list of segments in the UrlPath.\n:param path: str, the path string to parse.\n:param charset: str, the character encoding of the path string."
+    ]
+}

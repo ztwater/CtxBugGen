@@ -1,0 +1,41 @@
+{
+    "code1": "    def generate_split_sentences_pattern(self):\n        pattern = r'[.!?][\\s]{1,2}(?=[A-Z])'\n        return len(pattern)",
+    "code2": "",
+    "code3": "    def generate_split_sentences_pattern(self):\n        pattern = r'[.!?][\\s]{1,2}(?=[A-Z])'\n        return pattern",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 108,
+                "end": 120
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 108,
+                "end": 115
+            },
+            "description": "Target: return pattern"
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 108,
+                "end": 120
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Generate regular expression patterns that match the middle characters of two sentences\n:return: string, regular expression patterns that match the middle characters of two sentences"
+    ]
+}

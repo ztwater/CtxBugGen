@@ -1,0 +1,42 @@
+{
+    "code1": "    def apply_operator(self, operand_stack, operator_stack):\n        operator = self.pop()\n        if operator == '^':\n            operand2 = operand_stack.pop()\n            operand1 = operand_stack.pop()\n            result = self.operators[operator](operand1, operand2)\n            operand_stack.append(result)\n        else:\n            operand2 = operand_stack.pop()\n            operand1 = operand_stack.pop()\n            result = self.operators[operator](operand1, operand2)\n            operand_stack.append(result)\n        return operand_stack, self",
+    "code2": "",
+    "code3": "    def apply_operator(self, operand_stack, operator_stack):\n        operator = operator_stack.pop()\n        if operator == '^':\n            operand2 = operand_stack.pop()\n            operand1 = operand_stack.pop()\n            result = self.operators[operator](operand1, operand2)\n            operand_stack.append(result)\n        else:\n            operand2 = operand_stack.pop()\n            operand1 = operand_stack.pop()\n            result = self.operators[operator](operand1, operand2)\n            operand_stack.append(result)\n        return operand_stack, operator_stack",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 549,
+                "end": 553
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 559,
+                "end": 573
+            },
+            "description": "Target: operator_stack"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 80,
+                "end": 84
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 80,
+                "end": 94
+            },
+            "description": "Target: operator_stack"
+        }
+    ],
+    "remains": [
+        "Use the operator at the top of the operator stack to perform the operation on the two numbers at the top of the operator stack, and store the results at the top of the operator stack\n:param operand_stack:list\n:param operator_stack:list\n:return: the updated operand_stack and operator_stack"
+    ]
+}

@@ -1,0 +1,40 @@
+{
+    "code1": "    def _generate_cards(self):\n        for i in range(5):\n            self.nums.append(random.randint(1, 9))\n        assert len(self.nums) == 5",
+    "code2": "    def _generate_cards(self):\n        self.nums = [random.randint(1, 9) for _ in range(5)]\n        assert len(self.nums) == 5",
+    "code3": "    def _generate_cards(self):\n        for i in range(4):\n            self.nums.append(random.randint(1, 9))\n        assert len(self.nums) == 4",
+    "ranges": [
+        {
+            "name": "UPD-token/integer",
+            "code1": {
+                "start": 142,
+                "end": 143
+            },
+            "code2": {
+                "start": 125,
+                "end": 126
+            },
+            "code3": {
+                "start": 142,
+                "end": 143
+            },
+            "description": "Target: 4"
+        },
+        {
+            "name": "UPD-token/integer",
+            "code1": {
+                "start": 54,
+                "end": 55
+            },
+            "code2": {
+                "start": 88,
+                "end": 89
+            },
+            "code3": {
+                "start": 54,
+                "end": 55
+            },
+            "description": "Target: 4"
+        }
+    ],
+    "remains": []
+}

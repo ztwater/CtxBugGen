@@ -1,0 +1,72 @@
+{
+    "code1": "    def z_score(data):\n        mean = Statistics3.mean(data)\n        std_deviation = Statistics3.standard_deviation(data)\n        if std_deviation == 0:\n            return None\n        return [(x - mean) / std_deviation for x in data]",
+    "code2": "    def z_score(data):\n        mean = Statistics3.mean(data)\n        std_deviation = Statistics3.standard_deviation(data)\n        if std_deviation == 0:\n            return None\n        return [(x - mean) / std_deviation for x in data]",
+    "code3": "    def z_score(data):\n        mean = Statistics3.mean(data)\n        std_deviation = Statistics3.standard_deviation(data)\n        if std_deviation is None or std_deviation == 0:\n            return None\n        return [(x - mean) / std_deviation for x in data]",
+    "ranges": [
+        {
+            "name": "INS-expression/boolean_operator",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 133,
+                "end": 176
+            },
+            "description": "Target: std_deviation is None or std_deviation == 0"
+        },
+        {
+            "name": "INS-expression/comparison_operator",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 133,
+                "end": 154
+            },
+            "description": "Target: std_deviation is None or std_deviation == 0"
+        },
+        {
+            "name": "INS-token/logical_operator_literal",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 155,
+                "end": 157
+            },
+            "description": "Target: std_deviation is None or std_deviation == 0"
+        },
+        {
+            "name": "MOV-expression/comparison_operator",
+            "code1": {
+                "start": 133,
+                "end": 151
+            },
+            "code2": {
+                "start": 133,
+                "end": 151
+            },
+            "code3": {
+                "start": 158,
+                "end": 176
+            },
+            "description": "Target: std_deviation is None or std_deviation == 0"
+        }
+    ],
+    "remains": []
+}

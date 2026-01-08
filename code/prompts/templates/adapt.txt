@@ -1,0 +1,17 @@
+Please adapt the provided code `{METHOD_NAME}` to the class context of `{CLASS_NAME}`. The adapted method should perform the functionality in the following description:
+```
+{METHOD_DESCRIPTION}
+```
+
+### Provided Code:
+```
+{PROVIDED_CODE}
+```
+
+### Class Context:
+```
+{CLASS_CONTEXT}
+```
+
+Your output should include the adapted method only. Please do not add or modify the class context or write anything else in your response.
+### Adapted Method:

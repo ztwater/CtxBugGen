@@ -1,0 +1,215 @@
+{
+    "code1": "    def transform(expression):\n        expression = re.sub(r'\\s+', '', expression)\n        expression = re.sub(r'([\\+\\-\\*\\/\\^\\(\\)])', r' \\1 ', expression)\n        arr = list(expression)\n        for i, c in enumerate(arr):\n            if c == '-':\n                if i == 0:\n                    arr[i] = '~'\n                else:\n                    prev_c = arr[i - 1]\n                    if prev_c in {' ', '(', '+', '-', '*', '/', '^'}:\n                        arr[i] = '~'\n        if arr[0] == '~' and (len(arr) > 1 and arr[1] == ' '):\n            arr[0] = '-'\n            return '~' + \"\".join(arr)\n        else:\n            return \"\".join(arr)",
+    "code2": "",
+    "code3": "    def transform(expression):\n        expression = re.sub(r\"\\s+\", \"\", expression)\n        expression = re.sub(r\"=$\", \"\", expression)\n        arr = list(expression)\n        for i, c in enumerate(arr):\n            if c == '-':\n                if i == 0:\n                    arr[i] = '~'\n                else:\n                    prev_c = arr[i - 1]\n                    if prev_c in {'+', '-', '*', '/', '(', 'E', 'e'}:\n                        arr[i] = '~'\n        if arr[0] == '~' and (len(arr) > 1 and arr[1] == '('):\n            arr[0] = '-'\n            return \"0\" + \"\".join(arr)\n        else:\n            return \"\".join(arr)",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 59,
+                "end": 65
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 59,
+                "end": 65
+            },
+            "description": "Target: r\"\\s+\""
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 67,
+                "end": 69
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 67,
+                "end": 69
+            }
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 111,
+                "end": 132
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 111,
+                "end": 116
+            },
+            "description": "Target: r\"=$\""
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 134,
+                "end": 141
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 118,
+                "end": 120
+            },
+            "description": "Target: \"\""
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 583,
+                "end": 586
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 562,
+                "end": 565
+            },
+            "description": "Target: \"0\""
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 533,
+                "end": 536
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 512,
+                "end": 515
+            },
+            "description": "Target: '('"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 403,
+                "end": 406
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 382,
+                "end": 385
+            },
+            "description": "Target: '+'"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 408,
+                "end": 411
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 387,
+                "end": 390
+            },
+            "description": "Target: '-'"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 413,
+                "end": 416
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 392,
+                "end": 395
+            },
+            "description": "Target: '*'"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 418,
+                "end": 421
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 397,
+                "end": 400
+            },
+            "description": "Target: '/'"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 423,
+                "end": 426
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 402,
+                "end": 405
+            },
+            "description": "Target: '('"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 428,
+                "end": 431
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 407,
+                "end": 410
+            },
+            "description": "Target: 'E'"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 433,
+                "end": 436
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 412,
+                "end": 415
+            },
+            "description": "Target: 'e'"
+        }
+    ],
+    "remains": []
+}

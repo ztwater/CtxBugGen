@@ -1,0 +1,147 @@
+{
+    "code1": "    def clear_inbox(size):\n        if len(inbox) == 0:\n            return\n        freed_space = 0\n        while freed_space < size and len(inbox) > 0:\n            email = inbox[0]\n            freed_space += email['size']\n            del inbox[0]",
+    "code2": "    def clear_inbox(self, size):\n        if len(self.inbox) == 0:\n            return\n        freed_space = 0\n        while freed_space < size and len(self.inbox) > 0:\n            email = self.inbox[0]\n            freed_space += email['size']\n            del self.inbox[0]",
+    "code3": "    def clear_inbox(self, size):\n        if len(self.addr) == 0:\n            return\n        freed_space = 0\n        while freed_space < size and self.inbox:\n            email = self.inbox[0]\n            freed_space += email['size']\n            del self.inbox[0]",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 19,
+                "end": 25
+            },
+            "code2": {
+                "start": 20,
+                "end": 24
+            },
+            "code3": {
+                "start": 20,
+                "end": 24
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 135,
+                "end": 149
+            },
+            "code2": {
+                "start": 150,
+                "end": 160
+            },
+            "code3": {
+                "start": 145,
+                "end": 155
+            },
+            "description": "Target: self.inbox"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 42,
+                "end": 47
+            },
+            "code2": {
+                "start": 48,
+                "end": 58
+            },
+            "code3": {
+                "start": 48,
+                "end": 57
+            },
+            "description": "Target: self.addr"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 237,
+                "end": 242
+            },
+            "code2": {
+                "start": 258,
+                "end": 268
+            },
+            "code3": {
+                "start": 248,
+                "end": 258
+            },
+            "description": "Target: self.inbox"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 171,
+                "end": 176
+            },
+            "code2": {
+                "start": 187,
+                "end": 197
+            },
+            "code3": {
+                "start": 177,
+                "end": 187
+            },
+            "description": "Target: self.inbox"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 42,
+                "end": 47
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/comparison_operator",
+            "code1": {
+                "start": 135,
+                "end": 149
+            },
+            "code2": {
+                "start": 146,
+                "end": 165
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 171,
+                "end": 176
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 237,
+                "end": 242
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

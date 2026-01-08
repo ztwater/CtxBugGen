@@ -1,0 +1,115 @@
+{
+    "code1": "    def remove_item(item, quantity):\n        if item in shopping_list_items:\n            shopping_list_items[item]['quantity'] -= quantity\n        else:\n            pass",
+    "code2": "    def remove_item(self, item, quantity):\n        if item in self.items:\n            self.items[item]['quantity'] -= quantity\n        else:\n            pass",
+    "code3": "    def remove_item(self, item, quantity=1):\n        if item in self.items:\n            self.items[item]['quantity'] -= quantity\n        else:\n            pass",
+    "ranges": [
+        {
+            "name": "MOV-token/identifier",
+            "code1": {
+                "start": 20,
+                "end": 24
+            },
+            "code2": {
+                "start": 26,
+                "end": 30
+            },
+            "code3": {
+                "start": 26,
+                "end": 30
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 26,
+                "end": 34
+            },
+            "code2": {
+                "start": 20,
+                "end": 24
+            },
+            "code3": {
+                "start": 20,
+                "end": 24
+            }
+        },
+        {
+            "name": "INS-expression/default_parameter",
+            "code1": {
+                "start": 19,
+                "end": 35
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 32,
+                "end": 42
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 56,
+                "end": 75
+            },
+            "code2": {
+                "start": 62,
+                "end": 72
+            },
+            "code3": {
+                "start": 64,
+                "end": 74
+            },
+            "description": "Target: self.items"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 89,
+                "end": 108
+            },
+            "code2": {
+                "start": 86,
+                "end": 96
+            },
+            "code3": {
+                "start": 88,
+                "end": 98
+            },
+            "description": "Target: self.items"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 56,
+                "end": 75
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 89,
+                "end": 108
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

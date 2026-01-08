@@ -1,0 +1,130 @@
+{
+    "code1": "    def answer(self, expression):\n        if expression == 'pass':\n            return self.get_my_cards()\n        statistic = {}\n        for c in expression:\n            if c.isdigit() and int(c) in self.nums:\n                statistic[c] = statistic.get(c, 0) + 1\n        nums_used = statistic.copy()\n        for num in self.nums:\n            if nums_used.get(str(num), 100) != 100 and nums_used[str(num)] > 0:\n                nums_used[str(num)] -= 1\n            else:\n                return False\n        if all(count == 0 for count in nums_used.values()) == True:\n            return self.evaluate_expression(expression) == 24\n        else:\n            return False",
+    "code2": "    def answer(self, expression):\n        if expression == 'pass':\n            return self.get_my_cards()\n        statistic = {}\n        for c in expression:\n            if c.isdigit() and int(c) in self.nums:\n                statistic[c] = statistic.get(c, 0) + 1\n        nums_used = statistic.copy()\n        for num in self.nums:\n            if nums_used.get(str(num), 100) != 100 and nums_used[str(num)] > 0:\n                nums_used[str(num)] -= 1\n            else:\n                return False\n        if all(count == 0 for count in nums_used.values()) == True:\n            return self.evaluate_expression(expression) == 24\n        else:\n            return False",
+    "code3": "    def answer(self, expression):\n        if expression == 'pass':\n            return self.get_my_cards()\n        statistic = {}\n        for c in expression:\n            if c.isdigit() and int(c) in self.nums:\n                statistic[c] = statistic.get(c, 0) + 1\n        nums_used = statistic.copy()\n        for num in self.nums:\n            if nums_used.get(str(num), -100) != -100 and nums_used[str(num)] > 0:\n                nums_used[str(num)] -= 1\n            else:\n                return False\n        if all(count == 0 for count in nums_used.values()) == True:\n            return self.evaluate_expression(expression)\n        else:\n            return False",
+    "ranges": [
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 587,
+                "end": 623
+            },
+            "code2": {
+                "start": 587,
+                "end": 623
+            },
+            "code3": {
+                "start": 589,
+                "end": 625
+            }
+        },
+        {
+            "name": "INS-expression/unary_operator",
+            "code1": {
+                "start": 379,
+                "end": 382
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 380,
+                "end": 384
+            },
+            "description": "Target: -"
+        },
+        {
+            "name": "INS-expression/unary_operator",
+            "code1": {
+                "start": 371,
+                "end": 374
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 371,
+                "end": 375
+            },
+            "description": "Target: -"
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 371,
+                "end": 374
+            },
+            "code2": {
+                "start": 371,
+                "end": 374
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 379,
+                "end": 382
+            },
+            "code2": {
+                "start": 379,
+                "end": 382
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/comparison_operator_literal",
+            "code1": {
+                "start": 624,
+                "end": 626
+            },
+            "code2": {
+                "start": 624,
+                "end": 626
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 627,
+                "end": 629
+            },
+            "code2": {
+                "start": 627,
+                "end": 629
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/comparison_operator",
+            "code1": {
+                "start": 587,
+                "end": 629
+            },
+            "code2": {
+                "start": 587,
+                "end": 629
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

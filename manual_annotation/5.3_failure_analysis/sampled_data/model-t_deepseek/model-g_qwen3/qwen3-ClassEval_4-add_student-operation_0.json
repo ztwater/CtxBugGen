@@ -1,0 +1,40 @@
+{
+    "code1": "    def add_student(self, name, grade, major):\n        self.students[name] = {'grade': grade, 'major': major}",
+    "code2": "    def add_student(self, name, grade, major):\n        self.students[name] = {'grade': grade, 'major': major, 'courses': {}}",
+    "code3": "    def add_student(self, name, grade, major):\n        self.students[name] = {'name': name, 'grade': grade, 'major': major, 'courses': {}}",
+    "ranges": [
+        {
+            "name": "INS-expression/pair",
+            "code1": {
+                "start": 77,
+                "end": 109
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 78,
+                "end": 90
+            },
+            "description": "Target: {'name': name, 'grade': grade, 'major': major, 'courses': {}}"
+        },
+        {
+            "name": "INS-expression/pair",
+            "code1": {
+                "start": 77,
+                "end": 109
+            },
+            "code2": {
+                "start": 110,
+                "end": 123
+            },
+            "code3": {
+                "start": 124,
+                "end": 137
+            },
+            "description": "Target: {'name': name, 'grade': grade, 'major': major, 'courses': {}}"
+        }
+    ],
+    "remains": []
+}

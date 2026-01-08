@@ -1,0 +1,129 @@
+{
+    "code1": "    def read_zip_file(self):\n        try:\n            with open(self, 'rb') as f:\n                data = f.read()\n            if data[:2] == b'PK':\n                zip_file = io.BytesIO(data)\n                return zip_file\n            else:\n                return None\n        except:\n            return None",
+    "code2": "    def read_zip_file(self):\n        try:\n            with open(self.file_name, 'rb') as f:\n                data = f.read()\n            if data[:2] == b'PK':\n                zip_file = io.BytesIO(data)\n                return zip_file\n            else:\n                return None\n        except:\n            return None",
+    "code3": "    def read_zip_file(self):\n        try:\n            zip_file = zipfile.ZipFile(self.file_name, 'r')\n            return zip_file\n        except:\n            return None",
+    "ranges": [
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 54,
+                "end": 101
+            },
+            "description": "Target: zipfile.ZipFile(self.file_name, 'r')"
+        },
+        {
+            "name": "MOV-statement/return_statement",
+            "code1": {
+                "start": 208,
+                "end": 223
+            },
+            "code2": {
+                "start": 218,
+                "end": 233
+            },
+            "code3": {
+                "start": 114,
+                "end": 129
+            }
+        },
+        {
+            "name": "DEL-block/with_statement",
+            "code1": {
+                "start": 54,
+                "end": 113
+            },
+            "code2": {
+                "start": 54,
+                "end": 123
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/comparison_operator",
+            "code1": {
+                "start": 129,
+                "end": 146
+            },
+            "code2": {
+                "start": 139,
+                "end": 156
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 164,
+                "end": 191
+            },
+            "code2": {
+                "start": 174,
+                "end": 201
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/block",
+            "code1": {
+                "start": 164,
+                "end": 223
+            },
+            "code2": {
+                "start": 174,
+                "end": 233
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/else_clause",
+            "code1": {
+                "start": 236,
+                "end": 269
+            },
+            "code2": {
+                "start": 246,
+                "end": 279
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/if_statement",
+            "code1": {
+                "start": 126,
+                "end": 269
+            },
+            "code2": {
+                "start": 136,
+                "end": 279
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

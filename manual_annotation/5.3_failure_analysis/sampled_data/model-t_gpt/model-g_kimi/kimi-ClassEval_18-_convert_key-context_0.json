@@ -1,0 +1,101 @@
+{
+    "code1": "    def _convert_key(key):\n        if isinstance(key, str):\n            return ''.join(word.capitalize() if i else word.lower() for i, word in enumerate(key.split('_')))\n        return key",
+    "code2": "    def _convert_key(key):\n        if isinstance(key, str):\n            return ''.join(word.capitalize() if index else word.lower() for index, word in enumerate(key.split('_')))\n        return key",
+    "code3": "    def _convert_key(self, key):\n        if isinstance(key, str):\n            return self._to_camel_case(key)\n        return key",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 20,
+                "end": 25
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 21,
+                "end": 25
+            }
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 86,
+                "end": 169
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 104,
+                "end": 109
+            },
+            "description": "Target: self._to_camel_case(key)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 82,
+                "end": 86
+            },
+            "code2": {
+                "start": 82,
+                "end": 86
+            },
+            "code3": {
+                "start": 85,
+                "end": 89
+            },
+            "description": "Target: self._to_camel_case(key)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 79,
+                "end": 81
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 90,
+                "end": 104
+            },
+            "description": "Target: self._to_camel_case(key)"
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 79,
+                "end": 81
+            },
+            "code2": {
+                "start": 79,
+                "end": 81
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/generator_expression",
+            "code1": {
+                "start": 86,
+                "end": 169
+            },
+            "code2": {
+                "start": 86,
+                "end": 177
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

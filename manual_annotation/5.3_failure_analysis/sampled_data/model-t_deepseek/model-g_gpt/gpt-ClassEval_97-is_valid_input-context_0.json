@@ -1,0 +1,146 @@
+{
+    "code1": "    def is_valid_input(textnum):\n        textnum = textnum.replace('-', ' ')\n        valid_words = {\n            \"zero\", \"one\", \"two\", \"three\", \"four\", \"five\", \"six\", \"seven\", \"eight\", \"nine\",\n            \"ten\", \"eleven\", \"twelve\", \"thirteen\", \"fourteen\", \"fifteen\", \"sixteen\", \"seventeen\", \"eighteen\", \"nineteen\",\n            \"twenty\", \"thirty\", \"forty\", \"fifty\", \"sixty\", \"seventy\", \"eighty\", \"ninety\", \"hundred\", \"thousand\"\n        }\n        suffix_replacements = {\n            \"th\": \"\", \"st\": \"\", \"nd\": \"\", \"rd\": \"\"\n        }\n        for word in textnum.split():\n            if word in valid_words:\n                continue\n            else:\n                for ending, replacement in suffix_replacements.items():\n                    if word.endswith(ending):\n                        word = \"%s%s\" % (word[:-len(ending)], replacement)\n                if word not in valid_words:\n                    return False\n        return True",
+    "code2": "    def is_valid_input(self, textnum):\n        textnum = textnum.replace('-', ' ')\n        valid_words = {\n            \"zero\", \"one\", \"two\", \"three\", \"four\", \"five\", \"six\", \"seven\", \"eight\", \"nine\",\n            \"ten\", \"eleven\", \"twelve\", \"thirteen\", \"fourteen\", \"fifteen\", \"sixteen\", \"seventeen\", \"eighteen\", \"nineteen\",\n            \"twenty\", \"thirty\", \"forty\", \"fifty\", \"sixty\", \"seventy\", \"eighty\", \"ninety\", \"hundred\", \"thousand\"\n        }\n        suffix_replacements = {\n            \"th\": \"\", \"st\": \"\", \"nd\": \"\", \"rd\": \"\"\n        }\n        for word in textnum.split():\n            if word in valid_words:\n                continue\n            else:\n                for ending, replacement in suffix_replacements.items():\n                    if word.endswith(ending):\n                        word = \"%s%s\" % (word[:-len(ending)], replacement)\n                if word not in valid_words:\n                    return False\n        return True",
+    "code3": "    def is_valid_input(self, textnum):\n        textnum = textnum.replace('-', ' ')\n        for word in textnum.split():\n            if word in self.ordinal_words:\n                continue\n            else:\n                for ending, replacement in self.ordinal_endings:\n                    if word.endswith(ending):\n                        word = \"%s%s\" % (word[:-len(ending)], replacement)\n                if word not in self.numwords:\n                    return False\n        return True",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 22,
+                "end": 31
+            },
+            "code2": {
+                "start": 23,
+                "end": 27
+            },
+            "code3": {
+                "start": 23,
+                "end": 27
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 590,
+                "end": 601
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 143,
+                "end": 161
+            },
+            "description": "Target: self.ordinal_words"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 249,
+                "end": 269
+            },
+            "description": "Target: self.ordinal_endings"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 870,
+                "end": 881
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 423,
+                "end": 436
+            },
+            "description": "Target: self.numwords"
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 85,
+                "end": 436
+            },
+            "code2": {
+                "start": 91,
+                "end": 442
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 445,
+                "end": 529
+            },
+            "code2": {
+                "start": 451,
+                "end": 535
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 590,
+                "end": 601
+            },
+            "code2": {
+                "start": 596,
+                "end": 607
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 689,
+                "end": 716
+            },
+            "code2": {
+                "start": 695,
+                "end": 722
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 870,
+                "end": 881
+            },
+            "code2": {
+                "start": 876,
+                "end": 887
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

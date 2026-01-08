@@ -1,0 +1,44 @@
+{
+    "code1": "    def vigenere_cipher(self, plain_text):\n        encrypted_text = \"\"\n        key_index = 0\n        for char in plain_text:\n            if char.isalpha():\n                shift = ord(self.key[key_index % len(self.key)].lower()) - ord('a')\n                encrypted_char = chr((ord(char.lower()) - ord('a') + shift) % 26 + ord('a'))\n                encrypted_text += encrypted_char.upper() if char.isupper() else encrypted_char\n                key_index += 1\n            else:\n                encrypted_text += char\n        return encrypted_text[::-1]",
+    "code2": "",
+    "code3": "    def vigenere_cipher(self, plain_text):\n        encrypted_text = \"\"\n        key_index = 0\n        for char in plain_text:\n            if char.isalpha():\n                shift = ord(self.key[key_index % len(self.key)].lower()) - ord('a')\n                encrypted_char = chr((ord(char.lower()) - ord('a') + shift) % 26 + ord('a'))\n                encrypted_text += encrypted_char.upper() if char.isupper() else encrypted_char\n                key_index += 1\n            else:\n                encrypted_text += char\n        return encrypted_text",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 531,
+                "end": 551
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 531,
+                "end": 545
+            },
+            "description": "Target: encrypted_text"
+        },
+        {
+            "name": "DEL-expression/subscript",
+            "code1": {
+                "start": 531,
+                "end": 551
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Encrypts the plaintext using the Vigenere cipher.\n:param plaintext: The plaintext to encrypt, str.\n:return: The ciphertext, str.",
+        "identifier: plain_text [113,123] (plain_text)",
+        "identifier: encrypted_text [349,363] (encrypted_text)",
+        "identifier: encrypted_text [493,507] (encrypted_text)"
+    ]
+}

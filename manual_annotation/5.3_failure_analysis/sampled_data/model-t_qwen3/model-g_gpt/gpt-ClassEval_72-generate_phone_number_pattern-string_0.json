@@ -1,0 +1,24 @@
+{
+    "code1": "    def generate_phone_number_pattern(self):\n        pattern = r'\\(?\\d{3}\\)?[-.\\s]?\\d{3}[-.\\s]?\\d{4}'\n        return pattern",
+    "code2": "    def generate_phone_number_pattern(self):\n        pattern = r'\\(?\\d{3}\\)?[-.\\s]?\\d{3}[-.\\s]?\\d{4}'\n        return pattern",
+    "code3": "    def generate_phone_number_pattern(self):\n        pattern = r'\\b\\d{3}-\\d{3}-\\d{4}\\b'\n        return pattern",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 63,
+                "end": 101
+            },
+            "code2": {
+                "start": 63,
+                "end": 101
+            },
+            "code3": {
+                "start": 63,
+                "end": 87
+            },
+            "description": "Target: r'\\b\\d{3}-\\d{3}-\\d{4}\\b'"
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,84 @@
+{
+    "code1": "    def write_csv(data, file_name, newline='utf-8'):\n        try:\n            with open(file_name, 'w', encoding=newline) as file:\n                writer = csv.writer(file)\n                writer.writerows(data)\n            return 1\n        except:\n            return 0",
+    "code2": "    def write_csv(self, file_name, data, newline='utf-8'):\n        try:\n            with open(file_name, 'w', encoding=newline) as file:\n                writer = csv.writer(file)\n                writer.writerows(data)\n            return 1\n        except:\n            return 0",
+    "code3": "    def write_csv(self, data, file_name):\n        try:\n            with open(file_name, 'w', newline='') as file:\n                writer = csv.writer(file)\n                writer.writerows(data)\n            return 1\n        except:\n            return 0",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 35,
+                "end": 50
+            },
+            "code2": {
+                "start": 18,
+                "end": 22
+            },
+            "code3": {
+                "start": 18,
+                "end": 22
+            },
+            "description": "Target: (self, data, file_name)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 104,
+                "end": 112
+            },
+            "code2": {
+                "start": 110,
+                "end": 118
+            },
+            "code3": {
+                "start": 93,
+                "end": 100
+            }
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 113,
+                "end": 120
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 101,
+                "end": 103
+            }
+        },
+        {
+            "name": "DEL-expression/default_parameter",
+            "code1": {
+                "start": 35,
+                "end": 50
+            },
+            "code2": {
+                "start": 41,
+                "end": 56
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 113,
+                "end": 120
+            },
+            "code2": {
+                "start": 119,
+                "end": 126
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

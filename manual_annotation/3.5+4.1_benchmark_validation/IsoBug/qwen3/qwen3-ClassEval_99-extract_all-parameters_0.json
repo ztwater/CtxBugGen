@@ -1,0 +1,131 @@
+{
+    "code1": "    def extract_all(self, output_path: int) -> str:\n        try:\n            with zipfile.ZipFile(self.file_name, 'r') as zip_file:\n                zip_file.extractall(output_path)\n            return \"True\"\n        except:\n            return \"False\"",
+    "code2": "",
+    "code3": "    def extract_all(self, output_path):\n        try:\n            with zipfile.ZipFile(self.file_name, 'r') as zip_file:\n                zip_file.extractall(output_path)\n            return True\n        except:\n            return False",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 26,
+                "end": 42
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 26,
+                "end": 37
+            },
+            "description": "Target: (self, output_path)"
+        },
+        {
+            "name": "INS-token/true",
+            "code1": {
+                "start": 200,
+                "end": 206
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 188,
+                "end": 192
+            }
+        },
+        {
+            "name": "INS-token/false",
+            "code1": {
+                "start": 242,
+                "end": 249
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 228,
+                "end": 233
+            }
+        },
+        {
+            "name": "DEL-expression/typed_parameter",
+            "code1": {
+                "start": 26,
+                "end": 42
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/->",
+            "code1": {
+                "start": 44,
+                "end": 46
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/type",
+            "code1": {
+                "start": 47,
+                "end": 50
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 200,
+                "end": 206
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 242,
+                "end": 249
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Extract all zip files and place them in the specified path\n:param output_path: string, The location of the extracted file\n:return: True or False, representing whether the extraction operation was successful"
+    ]
+}

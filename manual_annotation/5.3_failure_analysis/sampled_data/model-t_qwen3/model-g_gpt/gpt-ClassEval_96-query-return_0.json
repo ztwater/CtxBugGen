@@ -1,0 +1,299 @@
+{
+    "code1": "    def query(self, weather_list, tmp_units):\n        self.weather_list = weather_list\n        if self.city not in weather_list:\n            return f\"City {self.city} not found in the weather information.\"\n        else:\n            self.temperature = self.weather_list[self.city]['temperature']\n            self.weather = self.weather_list[self.city]['weather']\n        if self.weather_list[self.city]['temperature units'] != tmp_units:\n            if tmp_units == 'celsius':\n                self.temperature = (self.temperature - 32) * 5 / 9\n                self.weather_list[self.city]['temperature units'] = 'celsius'\n                return f\"The weather in {self.city} is {self.weather} with a temperature of {self.temperature:.2f}\u00b0C.\"\n            elif tmp_units == 'fahrenheit':\n                self.temperature = (self.temperature * 9 / 5) + 32\n                self.weather_list[self.city]['temperature units'] = 'fahrenheit'\n                return f\"The weather in {self.city} is {self.weather} with a temperature of {self.temperature:.2f}\u00b0F.\"\n        else:\n            return f\"The weather in {self.city} is {self.weather} with a temperature of {self.temperature:.2f}\u00b0{tmp_units.capitalize()}.\"",
+    "code2": "    def query(self, weather_list, tmp_units):\n        self.weather_list = weather_list\n        if self.city not in weather_list:\n            return f\"City {self.city} not found in the weather information.\"\n        else:\n            self.temperature = self.weather_list[self.city]['temperature']\n            self.weather = self.weather_list[self.city]['weather']\n        current_units = self.weather_list[self.city]['temperature units']\n        if current_units != tmp_units:\n            if tmp_units == 'celsius' and current_units == 'fahrenheit':\n                self.temperature = (self.temperature - 32) * 5 / 9\n                self.weather_list[self.city]['temperature units'] = 'celsius'\n                return (self.weather, self.temperature)\n            elif tmp_units == 'fahrenheit' and current_units == 'celsius':\n                self.temperature = (self.temperature * 9 / 5) + 32\n                self.weather_list[self.city]['temperature units'] = 'fahrenheit'\n                return (self.weather, self.temperature)\n            else:\n                return (self.weather, self.temperature)\n        else:\n            return (self.weather, self.temperature)",
+    "code3": "    def query(self, weather_list, tmp_units = 'celsius'):\n        self.weather_list = weather_list\n        if self.city not in weather_list:\n            return False\n        else:\n            self.temperature = self.weather_list[self.city]['temperature']\n            self.weather = self.weather_list[self.city]['weather']\n        if self.weather_list[self.city]['temperature units'] != tmp_units:\n            if tmp_units == 'celsius':\n                return self.fahrenheit_to_celsius(), self.weather\n            elif tmp_units == 'fahrenheit':\n                return self.celsius_to_fahrenheit(), self.weather\n        else:\n            return self.temperature, self.weather",
+    "ranges": [
+        {
+            "name": "INS-expression/default_parameter",
+            "code1": {
+                "start": 34,
+                "end": 43
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 34,
+                "end": 55
+            }
+        },
+        {
+            "name": "INS-token/false",
+            "code1": {
+                "start": 148,
+                "end": 205
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 160,
+                "end": 165
+            },
+            "description": "Target: return False"
+        },
+        {
+            "name": "INS-expression/expression_list",
+            "code1": {
+                "start": 1084,
+                "end": 1203
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 645,
+                "end": 675
+            },
+            "description": "Target: return self.temperature, self.weather"
+        },
+        {
+            "name": "INS-expression/expression_list",
+            "code1": {
+                "start": 644,
+                "end": 740
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 459,
+                "end": 501
+            },
+            "description": "Target: return self.fahrenheit_to_celsius(), self.weather"
+        },
+        {
+            "name": "MOV-expression/attribute",
+            "code1": {
+                "start": 492,
+                "end": 508
+            },
+            "code2": {
+                "start": 1150,
+                "end": 1166
+            },
+            "code3": {
+                "start": 645,
+                "end": 661
+            },
+            "description": "Target: return self.temperature, self.weather"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 1136,
+                "end": 1148
+            },
+            "code3": {
+                "start": 663,
+                "end": 675
+            },
+            "description": "Target: return self.temperature, self.weather"
+        },
+        {
+            "name": "INS-expression/expression_list",
+            "code1": {
+                "start": 955,
+                "end": 1051
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 569,
+                "end": 611
+            },
+            "description": "Target: return self.celsius_to_fahrenheit(), self.weather"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 34,
+                "end": 43
+            },
+            "code2": {
+                "start": 34,
+                "end": 43
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 148,
+                "end": 205
+            },
+            "code2": {
+                "start": 148,
+                "end": 205
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/assignment_operator_literal",
+            "code1": {
+                "start": 509,
+                "end": 510
+            },
+            "code2": {
+                "start": 581,
+                "end": 582
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 511,
+                "end": 542
+            },
+            "code2": {
+                "start": 583,
+                "end": 614
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/assignment",
+            "code1": {
+                "start": 492,
+                "end": 542
+            },
+            "code2": {
+                "start": 564,
+                "end": 614
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 492,
+                "end": 542
+            },
+            "code2": {
+                "start": 564,
+                "end": 614
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 559,
+                "end": 620
+            },
+            "code2": {
+                "start": 631,
+                "end": 692
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 644,
+                "end": 740
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 800,
+                "end": 850
+            },
+            "code2": {
+                "start": 840,
+                "end": 890
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 867,
+                "end": 931
+            },
+            "code2": {
+                "start": 907,
+                "end": 971
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 955,
+                "end": 1051
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 1084,
+                "end": 1203
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

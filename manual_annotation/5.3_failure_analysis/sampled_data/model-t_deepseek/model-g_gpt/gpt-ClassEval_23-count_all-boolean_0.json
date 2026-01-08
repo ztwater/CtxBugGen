@@ -1,0 +1,69 @@
+{
+    "code1": "    def count_all(n) -> int:\n        if n < 0 or n > 63:\n            return float(\"inf\")\n        return (1 << n) - 1 if n != 63 else float(\"inf\")",
+    "code2": "    def count_all(n: int) -> int:\n        if n < 0 or n > 63:\n            return float(\"inf\")\n        return (1 << n) - 1 if n != 63 else float(\"inf\")",
+    "code3": "    def count_all(n: int) -> int:\n        if n < 0 or n > 63:\n            return False\n        return (1 << n) - 1 if n != 63 else float(\"inf\")",
+    "ranges": [
+        {
+            "name": "INS-expression/typed_parameter",
+            "code1": {
+                "start": 18,
+                "end": 19
+            },
+            "code2": {
+                "start": 18,
+                "end": 24
+            },
+            "code3": {
+                "start": 18,
+                "end": 24
+            }
+        },
+        {
+            "name": "INS-token/false",
+            "code1": {
+                "start": 76,
+                "end": 88
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 81,
+                "end": 86
+            },
+            "description": "Target: False"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 18,
+                "end": 19
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 76,
+                "end": 88
+            },
+            "code2": {
+                "start": 81,
+                "end": 93
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

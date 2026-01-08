@@ -1,0 +1,29 @@
+{
+    "code1": "    def fetch(self):\n        if len(self.inbox) == 0:\n            return None\n        for i in range(len(self.inbox)):\n            if self.inbox[i]['status'] == \"unread\":\n                self.inbox[i]['state'] = \"read\"\n                return self.inbox[i]\n        return None",
+    "code2": "",
+    "code3": "    def fetch(self):\n        if len(self.inbox) == 0:\n            return None\n        for i in range(len(self.inbox)):\n            if self.inbox[i]['state'] == \"unread\":\n                self.inbox[i]['state'] = \"read\"\n                return self.inbox[i]\n        return None",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 148,
+                "end": 156
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 148,
+                "end": 155
+            },
+            "description": "Target: 'state'"
+        }
+    ],
+    "remains": [
+        "Retrieves the first unread email in the email box and marks it as read.\n:return: The first unread email in the email box, dict.",
+        "string: [STRING] [160,168] (\"unread\")",
+        "string: [STRING] [200,207] ('state')",
+        "string: [STRING] [211,217] (\"read\")"
+    ]
+}

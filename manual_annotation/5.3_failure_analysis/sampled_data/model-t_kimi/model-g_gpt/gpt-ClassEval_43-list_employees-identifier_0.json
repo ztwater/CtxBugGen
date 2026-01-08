@@ -1,0 +1,132 @@
+{
+    "code1": "    def list_employees(self):\n        employees_list = []\n        if self.employees:\n            for employee_id, employee_info in self.employees.items():\n                employee_data = {}\n                employee_data[\"employee_ID\"] = employee_id\n                for key, value in employee_info.items():\n                    employee_data[key] = value\n                employees_list.append(employee_data)\n        return employees_list",
+    "code2": "    def list_employees(self):\n        employees_list = []\n        if self.employees:\n            for employee_id, employee_info in self.employees.items():\n                employee_data = {}\n                employee_data[\"employee_ID\"] = employee_id\n                for key, value in employee_info.items():\n                    employee_data[key] = value\n                employees_list.append(employee_data)\n        return employees_list",
+    "code3": "    def list_employees(self):\n        employee_data = {}\n        if self.employees:\n            for employee_id, employee_info in self.employees.items():\n                employee_details = {}\n                employee_details[\"employee_ID\"] = employee_id\n                for key, value in employee_info.items():\n                    employee_details[key] = value\n                employee_data[employee_id] = employee_details\n        return employee_data",
+    "ranges": [
+        {
+            "name": "MOV-statement/expression_statement",
+            "code1": {
+                "start": 171,
+                "end": 189
+            },
+            "code2": {
+                "start": 171,
+                "end": 189
+            },
+            "code3": {
+                "start": 38,
+                "end": 56
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 421,
+                "end": 435
+            },
+            "code2": {
+                "start": 421,
+                "end": 435
+            },
+            "code3": {
+                "start": 438,
+                "end": 451
+            },
+            "description": "Target: employee_data"
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 170,
+                "end": 191
+            }
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 377,
+                "end": 422
+            },
+            "description": "Target: employee_details"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 206,
+                "end": 219
+            },
+            "code2": {
+                "start": 206,
+                "end": 219
+            },
+            "code3": {
+                "start": 208,
+                "end": 224
+            },
+            "description": "Target: employee_details"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 326,
+                "end": 339
+            },
+            "code2": {
+                "start": 326,
+                "end": 339
+            },
+            "code3": {
+                "start": 331,
+                "end": 347
+            },
+            "description": "Target: employee_details"
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 38,
+                "end": 57
+            },
+            "code2": {
+                "start": 38,
+                "end": 57
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 369,
+                "end": 405
+            },
+            "code2": {
+                "start": 369,
+                "end": 405
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

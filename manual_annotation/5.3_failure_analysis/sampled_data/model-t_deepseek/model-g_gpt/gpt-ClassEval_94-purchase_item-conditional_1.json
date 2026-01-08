@@ -1,0 +1,72 @@
+{
+    "code1": "    def purchase_item(self, item_name):\n        if item_name in self.inventory:\n            item = self.inventory[item_name]\n            if item['quantity'] > 0:\n                self.balance -= item['price']\n                item['quantity'] -= 1\n                return self.balance\n            else:\n                return False\n        else:\n            return False",
+    "code2": "    def purchase_item(self, item_name):\n        if item_name in self.inventory:\n            item = self.inventory[item_name]\n            if item['quantity'] > 0:\n                self.balance -= item['price']\n                item['quantity'] -= 1\n                return self.balance\n            else:\n                return False\n        else:\n            return False",
+    "code3": "    def purchase_item(self, item_name):\n        if item_name in self.inventory:\n            item = self.inventory[item_name]\n            if item['quantity'] > 0 and self.balance >= item['price']:\n                self.balance -= item['price']\n                item['quantity'] -= 1\n                return self.balance\n            else:\n                return False\n        else:\n            return False",
+    "ranges": [
+        {
+            "name": "INS-expression/boolean_operator",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 140,
+                "end": 194
+            },
+            "description": "Target: item['quantity'] > 0 and self.balance >= item['price']"
+        },
+        {
+            "name": "MOV-expression/comparison_operator",
+            "code1": {
+                "start": 140,
+                "end": 160
+            },
+            "code2": {
+                "start": 140,
+                "end": 160
+            },
+            "code3": {
+                "start": 140,
+                "end": 160
+            },
+            "description": "Target: item['quantity'] > 0 and self.balance >= item['price']"
+        },
+        {
+            "name": "INS-token/logical_operator_literal",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 161,
+                "end": 164
+            },
+            "description": "Target: item['quantity'] > 0 and self.balance >= item['price']"
+        },
+        {
+            "name": "INS-expression/comparison_operator",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 165,
+                "end": 194
+            },
+            "description": "Target: item['quantity'] > 0 and self.balance >= item['price']"
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,180 @@
+{
+    "code1": "    def calculate(expression):\n        operand_stack = []\n        operator_stack = []\n        num_buffer = ''\n        for char in expression:\n            if char.isdigit() or char == '.':\n                num_buffer += char\n            else:\n                if num_buffer:\n                    operand_stack.append(float(num_buffer))\n                    num_buffer = ''\n                if char in '+-*/^':\n                    while (\n                            operator_stack and\n                            operator_stack[-1] != '(' and\n                            precedence(operator_stack[-1]) >= precedence(char)\n                    ):\n                        operand_stack, operator_stack = apply_operator(operand_stack, operator_stack)\n                    operator_stack.append(char)\n                elif char == '(':\n                    operator_stack.append(char)\n                elif char == ')':\n                    while operator_stack and operator_stack[-1] != '(':\n                        operand_stack, operator_stack = apply_operator(operand_stack, operator_stack)\n                    operator_stack.pop()\n        if num_buffer:\n            operand_stack.append(float(num_buffer))\n        while operator_stack:\n            operand_stack, operator_stack = apply_operator(operand_stack, operator_stack)\n        return operand_stack[-1] if operand_stack else None",
+    "code2": "",
+    "code3": "    def calculate(self, expression):\n        operand_stack = []\n        operator_stack = []\n        num_buffer = ''\n        for char in expression:\n            if char.isdigit() or char == '.':\n                num_buffer += char\n            else:\n                if num_buffer:\n                    operand_stack.append(float(num_buffer))\n                    num_buffer = ''\n                if char in '+-*/^':\n                    while (\n                            operator_stack and\n                            operator_stack[-1] != '(' and\n                            self.precedence(operator_stack[-1]) >= self.precedence(char)\n                    ):\n                        operand_stack, operator_stack = self.apply_operator(operand_stack, operator_stack)\n                    operator_stack.append(char)\n                elif char == '(':\n                    operator_stack.append(char)\n                elif char == ')':\n                    while operator_stack and operator_stack[-1] != '(':\n                        operand_stack, operator_stack = self.apply_operator(operand_stack, operator_stack)\n                    operator_stack.pop()\n        if num_buffer:\n            operand_stack.append(float(num_buffer))\n        while operator_stack:\n            operand_stack, operator_stack = self.apply_operator(operand_stack, operator_stack)\n        return operand_stack[-1] if operand_stack else None",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 17,
+                "end": 29
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 18,
+                "end": 22
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 1269,
+                "end": 1283
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1295,
+                "end": 1314
+            },
+            "description": "Target: self.apply_operator(operand_stack, operator_stack)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 565,
+                "end": 575
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 571,
+                "end": 586
+            },
+            "description": "Target: self.precedence(operator_stack[-1])"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 599,
+                "end": 609
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 610,
+                "end": 625
+            },
+            "description": "Target: self.precedence(char)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 695,
+                "end": 709
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 711,
+                "end": 730
+            },
+            "description": "Target: self.apply_operator(operand_stack, operator_stack)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 1033,
+                "end": 1047
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1054,
+                "end": 1073
+            },
+            "description": "Target: self.apply_operator(operand_stack, operator_stack)"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 565,
+                "end": 575
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 599,
+                "end": 609
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 695,
+                "end": 709
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 1033,
+                "end": 1047
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 1269,
+                "end": 1283
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Calculate the value of a given expression\n:param expression: string, given expression\n:return:If successful, returns the value of the expression; otherwise, returns None"
+    ]
+}

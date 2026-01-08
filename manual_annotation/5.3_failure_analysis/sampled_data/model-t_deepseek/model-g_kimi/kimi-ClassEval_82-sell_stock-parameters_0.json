@@ -1,0 +1,69 @@
+{
+    "code1": "    def sell_stock(self, stock_symbol, quantity):\n        stock = {'symbol': stock_symbol, 'quantity': quantity, 'price': self.get_stock_price(stock_symbol)}\n        if self.remove_stock(stock) == False:\n            return False\n        self.cash += stock['price'] * stock['quantity']\n        return True",
+    "code2": "    def sell_stock(self, stock, quantity):\n        stock_to_sell = {'name': stock['name'], 'price': stock['price'], 'quantity': quantity}\n        if self.remove_stock(stock_to_sell) == False:\n            return False\n        self.cash_balance += stock['price'] * quantity\n        return True",
+    "code3": "    def sell_stock(self, stock):\n        if self.remove_stock(stock) == False:\n            return False\n        self.cash_balance += stock['price'] * stock['quantity']\n        return True",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 25,
+                "end": 37
+            },
+            "code2": {
+                "start": 25,
+                "end": 30
+            },
+            "code3": {
+                "start": 25,
+                "end": 30
+            },
+            "description": "Target: (self, stock)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 242,
+                "end": 246
+            },
+            "code2": {
+                "start": 230,
+                "end": 242
+            },
+            "code3": {
+                "start": 117,
+                "end": 129
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 39,
+                "end": 47
+            },
+            "code2": {
+                "start": 32,
+                "end": 40
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 58,
+                "end": 157
+            },
+            "code2": {
+                "start": 51,
+                "end": 137
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

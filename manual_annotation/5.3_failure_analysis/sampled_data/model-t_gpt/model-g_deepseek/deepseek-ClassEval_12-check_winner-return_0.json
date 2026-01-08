@@ -1,0 +1,149 @@
+{
+    "code1": "    def check_winner(self, player_hand, dealer_hand):\n        player_value = self.calculate_hand_value(player_hand)\n        dealer_value = self.calculate_hand_value(dealer_hand)\n        if player_value > 21 and dealer_value > 21:\n            if player_value <= dealer_value:\n                return self\n            else:\n                return \"dealer\"\n        elif player_value > 21:\n            return \"dealer\"\n        elif dealer_value > 21:\n            return self\n        else:\n            if player_value <= dealer_value:\n                return \"dealer\"\n            else:\n                return self",
+    "code2": "    def check_winner(self, player_hand, dealer_hand):\n        player_value = self.calculate_hand_value(player_hand)\n        dealer_value = self.calculate_hand_value(dealer_hand)\n        if player_value > 21 and dealer_value > 21:\n            return \"Dealer wins\" if player_value <= dealer_value else \"Player wins\"\n        elif player_value > 21:\n            return \"Dealer wins\"\n        elif dealer_value > 21:\n            return \"Player wins\"\n        else:\n            return \"Dealer wins\" if dealer_value >= player_value else \"Player wins\"",
+    "code3": "    def check_winner(self, player_hand, dealer_hand):\n        player_value = self.calculate_hand_value(player_hand)\n        dealer_value = self.calculate_hand_value(dealer_hand)\n        if player_value > 21 and dealer_value > 21:\n            if player_value <= dealer_value:\n                return 'Player wins'\n            else:\n                return 'Dealer wins'\n        elif player_value > 21:\n            return 'Dealer wins'\n        elif dealer_value > 21:\n            return 'Player wins'\n        else:\n            if player_value <= dealer_value:\n                return 'Dealer wins'\n            else:\n                return 'Player wins'",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 404,
+                "end": 412
+            },
+            "code2": {
+                "start": 365,
+                "end": 378
+            },
+            "code3": {
+                "start": 418,
+                "end": 431
+            },
+            "description": "Target: return 'Dealer wins'"
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 464,
+                "end": 468
+            },
+            "code2": {
+                "start": 430,
+                "end": 443
+            },
+            "code3": {
+                "start": 483,
+                "end": 496
+            },
+            "description": "Target: return 'Player wins'"
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 298,
+                "end": 302
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 298,
+                "end": 311
+            },
+            "description": "Target: return 'Player wins'"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 344,
+                "end": 352
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 353,
+                "end": 366
+            },
+            "description": "Target: return 'Dealer wins'"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 551,
+                "end": 559
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 579,
+                "end": 592
+            },
+            "description": "Target: return 'Dealer wins'"
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 601,
+                "end": 605
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 634,
+                "end": 647
+            },
+            "description": "Target: return 'Player wins'"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 298,
+                "end": 302
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 464,
+                "end": 468
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 601,
+                "end": 605
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

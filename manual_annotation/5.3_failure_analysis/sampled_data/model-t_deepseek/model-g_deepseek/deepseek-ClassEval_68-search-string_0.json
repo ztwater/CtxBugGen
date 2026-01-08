@@ -1,0 +1,69 @@
+{
+    "code1": "    def search(self, keyword):\n        results = [item for item in self.data if keyword in str(item)]\n        num_results = len(results)\n        num_pages = (num_results + self.page_size - 1) // self.page_size\n        search_info = {\n            'keyword': keyword,\n            'total_results': num_results,\n            'total_pages': num_pages,\n            'items': results\n        }\n        return search_info",
+    "code2": "    def search(self, keyword):\n        results = [item for item in self.data if keyword in str(item)]\n        num_results = len(results)\n        num_pages = (num_results + self.page_size - 1) // self.page_size\n        search_info = {\n            'keyword': keyword,\n            'total_results': num_results,\n            'total_pages': num_pages,\n            'items': results\n        }\n        return search_info",
+    "code3": "    def search(self, keyword):\n        results = [item for item in self.data if keyword in str(item)]\n        num_results = len(results)\n        num_pages = (num_results + self.page_size - 1) // self.page_size\n        search_info = {\n            \"keyword\": keyword,\n            \"total_results\": num_results,\n            \"total_pages\": num_pages,\n            \"results\": results\n        }\n        return search_info",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 246,
+                "end": 255
+            },
+            "code2": {
+                "start": 246,
+                "end": 255
+            },
+            "code3": {
+                "start": 246,
+                "end": 255
+            }
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 278,
+                "end": 293
+            },
+            "code2": {
+                "start": 278,
+                "end": 293
+            },
+            "code3": {
+                "start": 278,
+                "end": 293
+            }
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 320,
+                "end": 333
+            },
+            "code2": {
+                "start": 320,
+                "end": 333
+            },
+            "code3": {
+                "start": 320,
+                "end": 333
+            }
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 358,
+                "end": 365
+            },
+            "code2": {
+                "start": 358,
+                "end": 365
+            },
+            "code3": {
+                "start": 358,
+                "end": 367
+            },
+            "description": "Target: \"results\""
+        }
+    ],
+    "remains": []
+}

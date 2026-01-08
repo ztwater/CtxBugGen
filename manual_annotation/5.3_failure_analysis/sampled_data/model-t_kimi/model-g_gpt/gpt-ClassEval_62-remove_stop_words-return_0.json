@@ -1,0 +1,39 @@
+{
+    "code1": "    def remove_stop_words(self, string_list, stop_word_list):\n        answer = []\n        for string in string_list:\n            string_split = string.split()\n            for word in string_split:\n                if word in stop_word_list:\n                    string_split.remove(word)\n            answer.append(string_split)\n        return [' '.join(words) for words in answer]",
+    "code2": "    def remove_stop_words(self, string_list, stop_word_list):\n        answer = []\n        for string in string_list:\n            string_split = string.split()\n            var_7 = [word for word in string_split if word not in stop_word_list]\n            answer.append(var_7)\n        return [' '.join(words) for words in answer]",
+    "code3": "    def remove_stop_words(self, string_list, stop_word_list):\n        answer = []\n        for string in string_list:\n            string_split = string.split()\n            for word in string_split:\n                if word in stop_word_list:\n                    string_split.remove(word)\n            answer.append(string_split)\n        return answer",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 341,
+                "end": 378
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 341,
+                "end": 347
+            },
+            "description": "Target: return answer"
+        },
+        {
+            "name": "DEL-expression/list_comprehension",
+            "code1": {
+                "start": 341,
+                "end": 378
+            },
+            "code2": {
+                "start": 289,
+                "end": 326
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

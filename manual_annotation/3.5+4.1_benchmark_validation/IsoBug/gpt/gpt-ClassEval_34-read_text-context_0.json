@@ -1,0 +1,41 @@
+{
+    "code1": "    def read_text(self):\n        doc = Document(123)\n        text = []\n        for paragraph in doc.paragraphs:\n            text.append(paragraph.text)\n        return \"\\n\".join(text)",
+    "code2": "",
+    "code3": "    def read_text(self):\n        doc = Document(self.file_path)\n        text = []\n        for paragraph in doc.paragraphs:\n            text.append(paragraph.text)\n        return \"\\n\".join(text)",
+    "ranges": [
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 48,
+                "end": 51
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 48,
+                "end": 62
+            },
+            "description": "Target: self.file_path"
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 48,
+                "end": 51
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Reads the content of a Word document and returns it as a string.\n:return: str, the content of the Word document."
+    ]
+}

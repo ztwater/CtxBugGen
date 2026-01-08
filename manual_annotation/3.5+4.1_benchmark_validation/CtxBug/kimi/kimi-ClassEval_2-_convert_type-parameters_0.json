@@ -1,0 +1,86 @@
+{
+    "code1": "    def _convert_type(self, value):\n        try:\n            return self.types[type(value)](value)\n        except (KeyError, TypeError):\n            return value",
+    "code2": "",
+    "code3": "    def _convert_type(self, arg, value):\n        try:\n            return self.types[arg](value)\n        except (ValueError, KeyError):\n            return value",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 21,
+                "end": 34
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 28,
+                "end": 31
+            },
+            "description": "Target: (self, arg, value)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 115,
+                "end": 123
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 112,
+                "end": 122
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 125,
+                "end": 134
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 124,
+                "end": 132
+            }
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 79,
+                "end": 90
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 84,
+                "end": 87
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 79,
+                "end": 90
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Try to convert the type of input value by searching in self.types.\n:param value: str, the input value in command line\n:return: return corresponding value in self.types if convert successfully, or the input value otherwise"
+    ]
+}

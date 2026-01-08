@@ -1,0 +1,70 @@
+{
+    "code1": "    def search(self, keyword):\n        results = [item for item in self.data if keyword.lower() in item.lower()]\n        num_results = len(results)\n        num_pages = (num_results + self.page_size - 1) // self.page_size\n        search_info = {\n            \"keyword\": keyword,\n            \"total_results\": num_results,\n            \"total_pages\": num_pages,\n            \"results\": results\n        }\n        return search_info",
+    "code2": "    def search(self, keyword):\n        results = [item for item in self.data if keyword.lower() in item.lower()]\n        num_results = len(results)\n        num_pages = (num_results + self.page_size - 1) // self.page_size\n        search_info = {\n            \"keyword\": keyword,\n            \"total_results\": num_results,\n            \"total_pages\": num_pages,\n            \"results\": results\n        }\n        return search_info",
+    "code3": "    def search(self, keyword):\n        results = [item for item in self.data if keyword in str(item)]\n        num_results = len(results)\n        num_pages = (num_results + self.page_size - 1) // self.page_size\n        search_info = {\n            \"keyword\": keyword,\n            \"total_results\": num_results,\n            \"total_pages\": num_pages,\n            \"results\": results\n        }\n        return search_info",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 80,
+                "end": 95
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 80,
+                "end": 87
+            },
+            "description": "Target: [item for item in self.data if keyword in str(item)]"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 80,
+                "end": 95
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 91,
+                "end": 100
+            },
+            "description": "Target: [item for item in self.data if keyword in str(item)]"
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 80,
+                "end": 95
+            },
+            "code2": {
+                "start": 80,
+                "end": 95
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 99,
+                "end": 111
+            },
+            "code2": {
+                "start": 99,
+                "end": 111
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

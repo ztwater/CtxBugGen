@@ -1,0 +1,208 @@
+{
+    "code1": "    def answer(expression):\n        if expression == 'pass':\n            return True\n        statistic = {}\n        for c in expression:\n            if c.isdigit() and int(c) in [1, 2, 3, 4, 5, 6, 7, 8, 9]:\n                statistic[c] = statistic.get(c, 0) + 1\n        nums_used = statistic.copy()\n        for num in [2, 4]:\n            if nums_used.get(str(num), -100) != -100 and nums_used[str(num)] > 0:\n                nums_used[str(num)] -= 1\n            else:\n                return False\n        if all(count == 0 for count in nums_used.values()) == True:\n            return eval(expression) == 24\n        else:\n            return False",
+    "code2": "",
+    "code3": "    def answer(self, expression):\n        if expression == 'pass':\n            return self.get_my_cards()\n        statistic = {}\n        for c in expression:\n            if c.isdigit() and int(c) in self.nums:\n                statistic[c] = statistic.get(c, 0) + 1\n        nums_used = statistic.copy()\n        for num in self.nums:\n            if nums_used.get(str(num), -100) != -100 and nums_used[str(num)] > 0:\n                nums_used[str(num)] -= 1\n            else:\n                return False\n        if all(count == 0 for count in nums_used.values()) == True:\n            return self.evaluate_expression(expression)\n        else:\n            return False",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 14,
+                "end": 26
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 15,
+                "end": 19
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 321,
+                "end": 330
+            },
+            "description": "Target: self.nums"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 80,
+                "end": 84
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 86,
+                "end": 105
+            },
+            "description": "Target: self.get_my_cards()"
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 583,
+                "end": 599
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 589,
+                "end": 625
+            },
+            "description": "Target: self.evaluate_expression(expression)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 583,
+                "end": 587
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 589,
+                "end": 613
+            },
+            "description": "Target: self.evaluate_expression(expression)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 178,
+                "end": 205
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 199,
+                "end": 208
+            },
+            "description": "Target: self.nums"
+        },
+        {
+            "name": "DEL-token/true",
+            "code1": {
+                "start": 80,
+                "end": 84
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/list",
+            "code1": {
+                "start": 178,
+                "end": 205
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/list",
+            "code1": {
+                "start": 318,
+                "end": 324
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 583,
+                "end": 587
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/comparison_operator_literal",
+            "code1": {
+                "start": 600,
+                "end": 602
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 603,
+                "end": 605
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/comparison_operator",
+            "code1": {
+                "start": 583,
+                "end": 605
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

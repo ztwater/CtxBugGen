@@ -1,0 +1,199 @@
+{
+    "code1": "    def move(direction):\n        cur = self.snake[0]\n        x, y = direction\n        new = (\n            ((cur[0] + (x * self.block_size)) % self.width),\n            (cur[1] + (y * self.block_size)) % self.height,\n        )\n        if new == self.food:\n            self.eat_food()\n        if len(self.snake) > 2 and new in self.snake[2:]:\n            self.reset()\n        else:\n            self.snake.insert(0, new)\n            if len(self.snake) > self.length:\n                self.snake.pop()",
+    "code2": "    def move(self, direction):\n        cur = self.positions[0]\n        x, y = direction\n        new = (\n            ((cur[0] + (x * self.BLOCK_SIZE)) % self.SCREEN_WIDTH),\n            (cur[1] + (y * self.BLOCK_SIZE)) % self.SCREEN_HEIGHT,\n        )\n        if new == self.food_position:\n            self.eat_food()\n        elif len(self.positions) > 2 and new in self.positions[2:]:\n            self.reset()\n        else:\n            self.positions.insert(0, new)\n            if len(self.positions) > self.length:\n                self.positions.pop()",
+    "code3": "    def move(self, direction):\n        cur = self.positions[0]\n        x, y = direction\n        new = (\n            ((cur[0] + (x * self.BLOCK_SIZE)) % self.SCREEN_WIDTH),\n            (cur[1] + (y * self.BLOCK_SIZE)) % self.SCREEN_HEIGHT,\n        )\n        if new == self.food_position:\n            self.eat_food()\n        if len(self.positions) > 2 and new in self.positions[2:]:\n            self.reset()\n        else:\n            self.positions.insert(0, new)\n            if len(self.positions) > self.length:\n                self.positions.pop()",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 12,
+                "end": 23
+            },
+            "code2": {
+                "start": 13,
+                "end": 17
+            },
+            "code3": {
+                "start": 13,
+                "end": 17
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 248,
+                "end": 252
+            },
+            "code2": {
+                "start": 272,
+                "end": 285
+            },
+            "code3": {
+                "start": 272,
+                "end": 285
+            },
+            "description": "Target: self.food_position"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 44,
+                "end": 49
+            },
+            "code2": {
+                "start": 50,
+                "end": 59
+            },
+            "code3": {
+                "start": 50,
+                "end": 59
+            },
+            "description": "Target: self.positions"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 207,
+                "end": 213
+            },
+            "code2": {
+                "start": 224,
+                "end": 237
+            },
+            "code3": {
+                "start": 224,
+                "end": 237
+            },
+            "description": "Target: self.SCREEN_HEIGHT"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 329,
+                "end": 334
+            },
+            "code2": {
+                "start": 368,
+                "end": 377
+            },
+            "code3": {
+                "start": 366,
+                "end": 375
+            },
+            "description": "Target: self.positions"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 147,
+                "end": 152
+            },
+            "code2": {
+                "start": 157,
+                "end": 169
+            },
+            "code3": {
+                "start": 157,
+                "end": 169
+            },
+            "description": "Target: self.SCREEN_WIDTH"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 302,
+                "end": 307
+            },
+            "code2": {
+                "start": 337,
+                "end": 346
+            },
+            "code3": {
+                "start": 335,
+                "end": 344
+            },
+            "description": "Target: self.positions"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 396,
+                "end": 401
+            },
+            "code2": {
+                "start": 439,
+                "end": 448
+            },
+            "code3": {
+                "start": 437,
+                "end": 446
+            },
+            "description": "Target: self.positions.insert(0, new)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 441,
+                "end": 446
+            },
+            "code2": {
+                "start": 488,
+                "end": 497
+            },
+            "code3": {
+                "start": 486,
+                "end": 495
+            },
+            "description": "Target: self.positions"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 187,
+                "end": 197
+            },
+            "code2": {
+                "start": 204,
+                "end": 214
+            },
+            "code3": {
+                "start": 204,
+                "end": 214
+            },
+            "description": "Target: self.BLOCK_SIZE"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 484,
+                "end": 489
+            },
+            "code2": {
+                "start": 535,
+                "end": 544
+            },
+            "code3": {
+                "start": 533,
+                "end": 542
+            },
+            "description": "Target: self.positions.pop()"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 127,
+                "end": 137
+            },
+            "code2": {
+                "start": 137,
+                "end": 147
+            },
+            "code3": {
+                "start": 137,
+                "end": 147
+            },
+            "description": "Target: self.BLOCK_SIZE"
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,39 @@
+{
+    "code1": "    def play(self):\n        if self.playlist and self.current_song:\n            return self.playlist[0]\n        elif len(self.playlist): \n            return self.playlist[0]",
+    "code2": "    def play(self):\n        if self.playlist:\n            self.current_song = self.playlist[0]\n            return self.current_song\n        return False",
+    "code3": "    def play(self):\n        if self.playlist and self.current_song:\n            return self.playlist[0]\n        elif len(self.playlist): \n            return False",
+    "ranges": [
+        {
+            "name": "INS-token/false",
+            "code1": {
+                "start": 157,
+                "end": 173
+            },
+            "code2": {
+                "start": 147,
+                "end": 152
+            },
+            "code3": {
+                "start": 157,
+                "end": 162
+            },
+            "description": "Target: False"
+        },
+        {
+            "name": "DEL-expression/subscript",
+            "code1": {
+                "start": 157,
+                "end": 173
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

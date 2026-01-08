@@ -1,0 +1,116 @@
+{
+    "code1": "    def check_won(map):\n        for i in range(len(map)):\n            for j in range(len(map[0])):\n                if map[i][j] == '-' and map[i][j] != 'X':\n                    return False\n        return True",
+    "code2": "    def check_won(self, map):\n        for i in range(len(map)):\n            for j in range(len(map[0])):\n                if map[i][j] == '-' and map[i][j] != 'X':\n                    return False\n        return True",
+    "code3": "    def check_won(self, map):\n        for i in range(self.n):\n            for j in range(self.n):\n                if map[i][j] == '-' and self.minesweeper_map[i][j] != 'X':\n                    return False\n        return True",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 17,
+                "end": 22
+            },
+            "code2": {
+                "start": 18,
+                "end": 22
+            },
+            "code3": {
+                "start": 18,
+                "end": 22
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 47,
+                "end": 55
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 53,
+                "end": 59
+            },
+            "description": "Target: self.n"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 85,
+                "end": 96
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 89,
+                "end": 95
+            },
+            "description": "Target: self.n"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 139,
+                "end": 142
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 138,
+                "end": 158
+            },
+            "description": "Target: self.minesweeper_map"
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 47,
+                "end": 55
+            },
+            "code2": {
+                "start": 53,
+                "end": 61
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 85,
+                "end": 96
+            },
+            "code2": {
+                "start": 91,
+                "end": 102
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 139,
+                "end": 142
+            },
+            "code2": {
+                "start": 145,
+                "end": 148
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

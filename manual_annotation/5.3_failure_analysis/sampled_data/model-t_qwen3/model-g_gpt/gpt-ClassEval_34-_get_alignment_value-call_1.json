@@ -1,0 +1,39 @@
+{
+    "code1": "    def _get_alignment_value(self, alignment):\n        alignment_options = {\n            'left': WD_PARAGRAPH_ALIGNMENT.LEFT,\n            'center': WD_PARAGRAPH_ALIGNMENT.CENTER,\n            'right': WD_PARAGRAPH_ALIGNMENT.RIGHT\n        }\n        return alignment_options.get(alignment, WD_PARAGRAPH_ALIGNMENT.LEFT)",
+    "code2": "    def _get_alignment_value(self, alignment):\n        alignment_options = {\n            'left': WD_PARAGRAPH_ALIGNMENT.LEFT,\n            'center': WD_PARAGRAPH_ALIGNMENT.CENTER,\n            'right': WD_PARAGRAPH_ALIGNMENT.RIGHT\n        }\n        return alignment_options.get(alignment, WD_PARAGRAPH_ALIGNMENT.LEFT)",
+    "code3": "    def _get_alignment_value(self, alignment):\n        alignment_options = {\n            'left': WD_PARAGRAPH_ALIGNMENT.LEFT,\n            'center': WD_PARAGRAPH_ALIGNMENT.CENTER,\n            'right': WD_PARAGRAPH_ALIGNMENT.RIGHT\n        }\n        return alignment_options.get(alignment.lower(), WD_PARAGRAPH_ALIGNMENT.LEFT)",
+    "ranges": [
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 276,
+                "end": 285
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 276,
+                "end": 293
+            },
+            "description": "Target: alignment.lower()"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 276,
+                "end": 285
+            },
+            "code2": {
+                "start": 276,
+                "end": 285
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,41 @@
+{
+    "code1": "    def add(states, stat):\n        BitStatusUtil.check([states, stat])\n        return states + stat",
+    "code2": "",
+    "code3": "    def add(states, stat):\n        BitStatusUtil.check([states, stat])\n        return states | stat",
+    "ranges": [
+        {
+            "name": "INS-token/|",
+            "code1": {
+                "start": 93,
+                "end": 94
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 93,
+                "end": 94
+            },
+            "description": "Target: |"
+        },
+        {
+            "name": "DEL-token/+",
+            "code1": {
+                "start": 93,
+                "end": 94
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Add a status to the current status,and check the parameters wheather they are legal.\n:param states: Current status,int.\n:param stat: Status to be added,int.\n:return: The status after adding the status,int."
+    ]
+}

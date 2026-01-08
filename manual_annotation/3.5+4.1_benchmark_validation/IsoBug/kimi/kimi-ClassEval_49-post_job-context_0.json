@@ -1,0 +1,41 @@
+{
+    "code1": "    def post_job(self, job_title, company, requirements):\n        job = {\"job_title\": job_title, \"company\": company, \"requirements\": requirements}\n        self.job_listings.insert(0, job)",
+    "code2": "",
+    "code3": "    def post_job(self, job_title, company, requirements):\n        job = {\"job_title\": job_title, \"company\": company, \"requirements\": requirements}\n        self.job_listings.append(job)",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 173,
+                "end": 179
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 173,
+                "end": 179
+            },
+            "description": "Target: self.job_listings.append(job)"
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 180,
+                "end": 181
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "This function is used to publish positions,and add the position information to the job_listings list.\n:param job_title: The title of the position,str.\n:param company: The company of the position,str.\n:param requirements: The requirements of the position,list.\n:return: None"
+    ]
+}

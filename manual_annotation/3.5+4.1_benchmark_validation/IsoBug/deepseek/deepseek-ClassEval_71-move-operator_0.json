@@ -1,0 +1,72 @@
+{
+    "code1": "    def move(self, direction):\n        new_player_row = self.player_row\n        new_player_col = self.player_col\n        if direction == \"w\":\n            new_player_row -= 1\n        elif direction == \"s\":\n            new_player_row += 1\n        elif direction == \"a\":\n            new_player_col -= 1\n        elif direction == \"d\":\n            new_player_col += 1\n        if self.map[new_player_row][new_player_col] != \"#\":\n            if (new_player_row, new_player_col) in self.boxes:\n                new_box_row = new_player_row - (new_player_row - self.player_row)\n                new_box_col = new_player_col - (new_player_col - self.player_col)\n                if self.map[new_box_row][new_box_col] != \"#\":\n                    self.boxes.remove((new_player_row, new_player_col))\n                    self.boxes.append((new_box_row, new_box_col))\n                    self.player_row = new_player_row\n                    self.player_col = new_player_col\n            else:\n                self.player_row = new_player_row\n                self.player_col = new_player_col\n        return self.check_win()",
+    "code2": "",
+    "code3": "    def move(self, direction):\n        new_player_row = self.player_row\n        new_player_col = self.player_col\n        if direction == \"w\":\n            new_player_row -= 1\n        elif direction == \"s\":\n            new_player_row += 1\n        elif direction == \"a\":\n            new_player_col -= 1\n        elif direction == \"d\":\n            new_player_col += 1\n        if self.map[new_player_row][new_player_col] != \"#\":\n            if (new_player_row, new_player_col) in self.boxes:\n                new_box_row = new_player_row + (new_player_row - self.player_row)\n                new_box_col = new_player_col + (new_player_col - self.player_col)\n                if self.map[new_box_row][new_box_col] != \"#\":\n                    self.boxes.remove((new_player_row, new_player_col))\n                    self.boxes.append((new_box_row, new_box_col))\n                    self.player_row = new_player_row\n                    self.player_col = new_player_col\n            else:\n                self.player_row = new_player_row\n                self.player_col = new_player_col\n        return self.check_win()",
+    "ranges": [
+        {
+            "name": "INS-token/+",
+            "code1": {
+                "start": 531,
+                "end": 532
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 531,
+                "end": 532
+            },
+            "description": "Target: +"
+        },
+        {
+            "name": "INS-token/+",
+            "code1": {
+                "start": 613,
+                "end": 614
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 613,
+                "end": 614
+            },
+            "description": "Target: +"
+        },
+        {
+            "name": "DEL-token/-",
+            "code1": {
+                "start": 531,
+                "end": 532
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/-",
+            "code1": {
+                "start": 613,
+                "end": 614
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Move the player based on the specified direction and check if the game is won.\n:param direction: str, the direction of the player's movement.\nIt can be 'w', 's', 'a', or 'd' representing up, down, left, or right respectively.\n:return: True if the game is won, False otherwise."
+    ]
+}

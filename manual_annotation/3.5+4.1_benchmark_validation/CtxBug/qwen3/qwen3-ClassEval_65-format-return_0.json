@@ -1,0 +1,195 @@
+{
+    "code1": "    def format(self, x):\n        if x is not None:\n            if isinstance(x, int):\n                return number_to_words(x)\n            elif isinstance(x, float):\n                integer_part = int(x)\n                decimal_part = x - integer_part\n                if decimal_part == 0:\n                    return number_to_words(integer_part)\n                else:\n                    integer_words = number_to_words(integer_part)\n                    decimal_str = str(x).split('.')[1]\n                    decimal_words = \" \".join([digit_to_word(int(d)) for d in decimal_str])\n                    return f\"{integer_words} point {decimal_words}\"\n            else:\n                return str(x)\n        else:\n            return \"\"",
+    "code2": "",
+    "code3": "    def format(self, x):\n        if x is not None:\n            return self.format_string(str(x))\n        else:\n            return \"\"",
+    "ranges": [
+        {
+            "name": "MOV-block/block",
+            "code1": {
+                "start": 684,
+                "end": 697
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 63,
+                "end": 96
+            },
+            "description": "Target: return self.format_string(str(x))"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 691,
+                "end": 697
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 70,
+                "end": 96
+            },
+            "description": "Target: return self.format_string(str(x))"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 70,
+                "end": 88
+            },
+            "description": "Target: return self.format_string(str(x))"
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 88,
+                "end": 96
+            },
+            "description": "Target: return self.format_string(str(x))"
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 691,
+                "end": 697
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 89,
+                "end": 95
+            },
+            "description": "Target: return self.format_string(str(x))"
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 66,
+                "end": 84
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/block",
+            "code1": {
+                "start": 102,
+                "end": 127
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/elif_clause",
+            "code1": {
+                "start": 140,
+                "end": 649
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/else",
+            "code1": {
+                "start": 662,
+                "end": 666
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/else_clause",
+            "code1": {
+                "start": 662,
+                "end": 697
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/if_statement",
+            "code1": {
+                "start": 63,
+                "end": 697
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/block",
+            "code1": {
+                "start": 63,
+                "end": 697
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Converts a number into words format\n:param x: int or float, the number to be converted into words format\n:return: str, the number in words format"
+    ]
+}

@@ -1,0 +1,134 @@
+{
+    "code1": "    def format(self, x):\n        if x is not None:\n            return self.format(x)\n        else:\n            return None",
+    "code2": "    def format(self, x):\n        if x is not None:\n            return self.format_string(str(x))\n        else:\n            return None",
+    "code3": "    def format(self, x):\n        if x is not None:\n            return self.format_string(str(x))\n        else:\n            return \"\"",
+    "ranges": [
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 70,
+                "end": 84
+            },
+            "code2": {
+                "start": 70,
+                "end": 96
+            },
+            "code3": {
+                "start": 70,
+                "end": 96
+            },
+            "description": "Target: return self.format_string(str(x))"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 70,
+                "end": 88
+            },
+            "code3": {
+                "start": 70,
+                "end": 88
+            },
+            "description": "Target: return self.format_string(str(x))"
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 88,
+                "end": 96
+            },
+            "code3": {
+                "start": 88,
+                "end": 96
+            },
+            "description": "Target: return self.format_string(str(x))"
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 118,
+                "end": 122
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 130,
+                "end": 132
+            },
+            "description": "Target: return \"\""
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 70,
+                "end": 84
+            },
+            "code2": {
+                "start": 89,
+                "end": 95
+            },
+            "code3": {
+                "start": 89,
+                "end": 95
+            },
+            "description": "Target: return self.format_string(str(x))"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 70,
+                "end": 81
+            },
+            "code2": {
+                "start": 89,
+                "end": 92
+            },
+            "code3": {
+                "start": 89,
+                "end": 92
+            },
+            "description": "Target: return self.format_string(str(x))"
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 70,
+                "end": 81
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/none",
+            "code1": {
+                "start": 118,
+                "end": 122
+            },
+            "code2": {
+                "start": 130,
+                "end": 134
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

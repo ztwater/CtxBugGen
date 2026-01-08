@@ -1,0 +1,161 @@
+{
+    "code1": "    def check_out(self, room_type, number, available_rooms):\n        if room_type in available_rooms:\n            available_rooms[room_type] += number\n        else:\n            available_rooms[room_type] = number",
+    "code2": "",
+    "code3": "    def check_out(self, room_type, room_number):\n        if room_type in self.available_rooms:\n            self.available_rooms[room_type] += room_number\n        else:\n            self.available_rooms[room_type] = room_number",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 35,
+                "end": 41
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 35,
+                "end": 46
+            },
+            "description": "Target: (self, room_type, room_number)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 85,
+                "end": 100
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 73,
+                "end": 93
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 144,
+                "end": 150
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 142,
+                "end": 153
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 114,
+                "end": 129
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 107,
+                "end": 127
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 206,
+                "end": 212
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 214,
+                "end": 225
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 177,
+                "end": 192
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 180,
+                "end": 200
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 43,
+                "end": 58
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 85,
+                "end": 100
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 114,
+                "end": 129
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 177,
+                "end": 192
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Check out rooms, add number for specific type in available_rooms.\nIf room_type is new, add new type in available_rooms.\n:param room_type: str, check out room type\n:param room_number: int, check out room number"
+    ]
+}

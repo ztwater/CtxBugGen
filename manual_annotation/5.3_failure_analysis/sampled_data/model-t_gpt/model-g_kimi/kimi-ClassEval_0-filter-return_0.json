@@ -1,0 +1,56 @@
+{
+    "code1": "    def filter(self, request):\n        request_uri = request['path']\n        method = request['method']\n        if self.is_start_with(request_uri):\n            return\n        try:\n            token = self.get_jwt_user(request)\n            user = token['user']\n            if user['level'] > 2:\n                self.set_current_user_info_and_log(user)\n                return\n        except:\n            return",
+    "code2": "    def filter(self, request):\n        request_uri = request['path']\n        method = request['method']\n        if self.is_start_with(request_uri):\n            return False\n        try:\n            token = self.get_jwt_user(request)\n            if token is None:\n                return False\n            user = token['user']\n            if user['level'] > 2:\n                self.set_current_user_info_and_log(user)\n                return False\n        except Exception as e:\n            logging.error(f\"Error occurred during filtering: {e}\")\n            return False\n        return True",
+    "code3": "    def filter(self, request):\n        request_uri = request['path']\n        method = request['method']\n        if self.is_start_with(request_uri):\n            return True\n        try:\n            token = self.get_jwt_user(request)\n            user = token['user']\n            if user['level'] > 2:\n                self.set_current_user_info_and_log(user)\n                return True\n        except:\n            return False",
+    "ranges": [
+        {
+            "name": "INS-token/true",
+            "code1": {
+                "start": 160,
+                "end": 166
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 167,
+                "end": 171
+            },
+            "description": "Target: return True"
+        },
+        {
+            "name": "INS-token/false",
+            "code1": {
+                "start": 402,
+                "end": 408
+            },
+            "code2": {
+                "start": 286,
+                "end": 291
+            },
+            "code3": {
+                "start": 419,
+                "end": 424
+            },
+            "description": "Target: return False"
+        },
+        {
+            "name": "INS-token/true",
+            "code1": {
+                "start": 367,
+                "end": 373
+            },
+            "code2": {
+                "start": 583,
+                "end": 587
+            },
+            "code3": {
+                "start": 379,
+                "end": 383
+            },
+            "description": "Target: return True"
+        }
+    ],
+    "remains": []
+}

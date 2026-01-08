@@ -1,0 +1,208 @@
+{
+    "code1": "    def sweep(x, y):\n        if (player_map[x][y] == 'X'):\n            return False\n        else:\n            player_map[x][y] = real_map[x][y]\n            revealed += 1\n            if revealed == total_mines:\n                return True\n            return player_map",
+    "code2": "    def sweep(self, x, y):\n        if self.minesweeper_map[x][y] == 'X':\n            return False\n        else:\n            self.player_map[x][y] = self.minesweeper_map[x][y]\n            self.score += 1\n            if self.score == (self.n * self.n - self.k):\n                return True\n            return self.player_map",
+    "code3": "    def sweep(self, x, y):\n        if (self.minesweeper_map[x][y] == 'X'):\n            return False\n        else:\n            self.player_map[x][y] = self.minesweeper_map[x][y]\n            self.score += 1\n            if self.check_won(self.player_map) == True:\n                return True\n            return self.player_map",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 13,
+                "end": 19
+            },
+            "code2": {
+                "start": 14,
+                "end": 18
+            },
+            "code3": {
+                "start": 14,
+                "end": 18
+            }
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 124,
+                "end": 174
+            },
+            "code3": {
+                "start": 126,
+                "end": 176
+            },
+            "description": "Target: self.minesweeper_map"
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 187,
+                "end": 202
+            },
+            "code3": {
+                "start": 189,
+                "end": 204
+            },
+            "description": "Target: self.score"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 257,
+                "end": 267
+            },
+            "code2": {
+                "start": 307,
+                "end": 322
+            },
+            "code3": {
+                "start": 308,
+                "end": 323
+            },
+            "description": "Target: self.player_map"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 33,
+                "end": 43
+            },
+            "code2": {
+                "start": 38,
+                "end": 58
+            },
+            "code3": {
+                "start": 39,
+                "end": 59
+            },
+            "description": "Target: self.minesweeper_map"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 185,
+                "end": 193
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 220,
+                "end": 251
+            },
+            "description": "Target: self.player_map"
+        },
+        {
+            "name": "INS-token/true",
+            "code1": {
+                "start": 185,
+                "end": 193
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 255,
+                "end": 259
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 33,
+                "end": 43
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 110,
+                "end": 143
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 156,
+                "end": 169
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 185,
+                "end": 193
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 197,
+                "end": 208
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 257,
+                "end": 267
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,41 @@
+{
+    "code1": "    def delete_student_by_name(self, name):\n        conn = sqlite3.connect(\":memory:\")\n        cursor = conn.cursor()\n        delete_query = \"DELETE FROM students WHERE name = ?\"\n        cursor.execute(delete_query, (name,))\n        conn.commit()\n        conn.close()",
+    "code2": "",
+    "code3": "    def delete_student_by_name(self, name):\n        conn = sqlite3.connect(self.database_name)\n        cursor = conn.cursor()\n        delete_query = \"DELETE FROM students WHERE name = ?\"\n        cursor.execute(delete_query, (name,))\n        conn.commit()\n        conn.close()",
+    "ranges": [
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 75,
+                "end": 85
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 75,
+                "end": 93
+            },
+            "description": "Target: sqlite3.connect(self.database_name)"
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 75,
+                "end": 85
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Deletes a student from the \"students\" table by their name.\n:param name: str, the name of the student to delete.\n:return: None"
+    ]
+}

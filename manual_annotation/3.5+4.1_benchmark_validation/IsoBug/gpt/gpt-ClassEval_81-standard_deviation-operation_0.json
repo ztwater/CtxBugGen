@@ -1,0 +1,26 @@
+{
+    "code1": "    def standard_deviation(data):\n        n = len(data)\n        if n < 2:\n            return None\n        mean_value = Statistics3.mean(data)\n        variance = sum((x - mean_value) ** 3 for x in data) / (n - 1)\n        return math.sqrt(variance)",
+    "code2": "",
+    "code3": "    def standard_deviation(data):\n        n = len(data)\n        if n < 2:\n            return None\n        mean_value = Statistics3.mean(data)\n        variance = sum((x - mean_value) ** 2 for x in data) / (n - 1)\n        return math.sqrt(variance)",
+    "ranges": [
+        {
+            "name": "UPD-token/integer",
+            "code1": {
+                "start": 185,
+                "end": 186
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 185,
+                "end": 186
+            },
+            "description": "Target: sum((x - mean_value) ** 2 for x in data) / (n - 1)"
+        }
+    ],
+    "remains": [
+        "calculates the standard deviation of the given list.\n:param data: the given list, list.\n:return: the standard deviation of the given list, float."
+    ]
+}

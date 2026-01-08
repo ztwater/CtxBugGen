@@ -1,0 +1,26 @@
+{
+    "code1": "    def get_minutes(string_time1, string_time2):\n        time1 = self.string_to_datetime(string_time1)\n        time2 = self.string_to_datetime(string_time2)\n        return round((time2 - time1).seconds / 60)",
+    "code2": "",
+    "code3": "    def get_minutes(self, string_time1, string_time2):\n        time1 = self.string_to_datetime(string_time1)\n        time2 = self.string_to_datetime(string_time2)\n        return round((time2 - time1).seconds / 60)",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 19,
+                "end": 47
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 20,
+                "end": 24
+            },
+            "description": "Target: (self, string_time1, string_time2)"
+        }
+    ],
+    "remains": [
+        "Calculate how many minutes have passed between two times, and round the results to the nearest\n:return: int, the number of minutes between two times, rounded off"
+    ]
+}

@@ -1,0 +1,58 @@
+{
+    "code1": "    def sub(self, pattern, replacement, text):\n        return text.replace(pattern, replacement)",
+    "code2": "",
+    "code3": "    def sub(self, pattern, replacement, text):\n        return re.sub(pattern, replacement, text)",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 62,
+                "end": 66
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 62,
+                "end": 64
+            },
+            "description": "Target: return re.sub(pattern, replacement, text)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 67,
+                "end": 74
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 65,
+                "end": 68
+            },
+            "description": "Target: return re.sub(pattern, replacement, text)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 74,
+                "end": 96
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 91,
+                "end": 95
+            },
+            "description": "Target: return re.sub(pattern, replacement, text)"
+        }
+    ],
+    "remains": [
+        "Replace the substring matched by a regular expression with the specified string\n:param pattern: string, Regular expression pattern\n:param replacement: Text to replace with\n:param text: string, Text to be replaced\n:return: string, Text after replacement"
+    ]
+}

@@ -1,0 +1,84 @@
+{
+    "code1": "    def __format_line_feed(text):\n        result = \"\"\n        prev_char = \"\"\n        for char in text:\n            if char == \"\\n\" and prev_char == \"\\n\":\n                continue\n            result += char\n            prev_char = char\n        return result",
+    "code2": "    def __format_line_feed(self, text):\n        result = \"\"\n        prev_char = \"\"\n        for char in text:\n            if char == \"\\n\" and prev_char == \"\\n\":\n                continue\n            result += char\n            prev_char = char\n        return result",
+    "code3": "    def __format_line_feed(text):\n        return re.sub(re.compile(r'\\n+'), '\\n', text)",
+    "ranges": [
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 250,
+                "end": 256
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 49,
+                "end": 87
+            },
+            "description": "Target: re.sub(re.compile(r'\\n+'), '\\n', text)"
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 42,
+                "end": 53
+            },
+            "code2": {
+                "start": 48,
+                "end": 59
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 62,
+                "end": 76
+            },
+            "code2": {
+                "start": 68,
+                "end": 82
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/for_statement",
+            "code1": {
+                "start": 85,
+                "end": 234
+            },
+            "code2": {
+                "start": 91,
+                "end": 240
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 250,
+                "end": 256
+            },
+            "code2": {
+                "start": 256,
+                "end": 262
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

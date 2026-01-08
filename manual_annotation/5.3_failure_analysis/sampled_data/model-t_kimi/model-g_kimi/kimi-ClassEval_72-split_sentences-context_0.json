@@ -1,0 +1,85 @@
+{
+    "code1": "    def split_sentences(text):\n        pattern = [s.strip() for s in text.split('.') if s.strip()]\n        return [s + ('.' if i == len(pattern) - 1 else '') for i, s in enumerate(pattern)]",
+    "code2": "    def split_sentences(self, text):\n        pattern = [s.strip() for s in text.split('.') if s.strip()]\n        return [s + ('.' if i == len(pattern) - 1 else '') for i, s in enumerate(pattern)]",
+    "code3": "    def split_sentences(self, text):\n        pattern = self.generate_split_sentences_pattern()\n        return self.split(pattern, text)",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 23,
+                "end": 29
+            },
+            "code2": {
+                "start": 24,
+                "end": 28
+            },
+            "code3": {
+                "start": 24,
+                "end": 28
+            }
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 114,
+                "end": 189
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 110,
+                "end": 135
+            },
+            "description": "Target: self.split(pattern, text)"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 49,
+                "end": 98
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 55,
+                "end": 94
+            },
+            "description": "Target: self.generate_split_sentences_pattern()"
+        },
+        {
+            "name": "DEL-expression/list_comprehension",
+            "code1": {
+                "start": 49,
+                "end": 98
+            },
+            "code2": {
+                "start": 55,
+                "end": 104
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/list_comprehension",
+            "code1": {
+                "start": 114,
+                "end": 189
+            },
+            "code2": {
+                "start": 120,
+                "end": 195
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

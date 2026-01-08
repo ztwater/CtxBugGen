@@ -1,0 +1,39 @@
+{
+    "code1": "    def display_items(self):\n        if not self.inventory:\n            return\n        else:\n            items = []\n            for item_name, item_info in self.inventory.items():\n                items.append(f\"{item_name} - ${item_info['price']} [{item_info['quantity']}]\")\n            return '\\n'.join(items)",
+    "code2": "    def display_items(self):\n        if not self.inventory:\n            return False\n        else:\n            product_list = []\n            for item_name, item_info in self.inventory.items():\n                product_list.append(f\"{item_name} - ${item_info['price']} [{item_info['quantity']}]\")\n            return product_list",
+    "code3": "    def display_items(self):\n        if not self.inventory:\n            return False\n        else:\n            items = []\n            for item_name, item_info in self.inventory.items():\n                items.append(f\"{item_name} - ${item_info['price']} [{item_info['quantity']}]\")\n            return \"\\n\".join(items)",
+    "ranges": [
+        {
+            "name": "INS-token/false",
+            "code1": {
+                "start": 72,
+                "end": 78
+            },
+            "code2": {
+                "start": 79,
+                "end": 84
+            },
+            "code3": {
+                "start": 79,
+                "end": 84
+            },
+            "description": "Target: return False"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 294,
+                "end": 298
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 300,
+                "end": 304
+            }
+        }
+    ],
+    "remains": []
+}

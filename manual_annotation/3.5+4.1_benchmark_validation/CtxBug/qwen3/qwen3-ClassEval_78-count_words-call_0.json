@@ -1,0 +1,90 @@
+{
+    "code1": "    def count_words(self, sentence):\n        sentence = sentence.strip()\n        words = sentence.split()\n        return len(words)",
+    "code2": "",
+    "code3": "    def count_words(self, sentence):\n        sentence = re.sub(r'[^a-zA-Z\\s]', '', sentence)\n        words = sentence.split()\n        return len(words)",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 56,
+                "end": 64
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 56,
+                "end": 58
+            },
+            "description": "Target: re.sub(r'[^a-zA-Z\\s]', '', sentence)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 65,
+                "end": 70
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 59,
+                "end": 62
+            },
+            "description": "Target: re.sub(r'[^a-zA-Z\\s]', '', sentence)"
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 70,
+                "end": 72
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 63,
+                "end": 77
+            },
+            "description": "Target: re.sub(r'[^a-zA-Z\\s]', '', sentence)"
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 70,
+                "end": 72
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 79,
+                "end": 81
+            },
+            "description": "Target: re.sub(r'[^a-zA-Z\\s]', '', sentence)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 70,
+                "end": 72
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 83,
+                "end": 91
+            },
+            "description": "Target: re.sub(r'[^a-zA-Z\\s]', '', sentence)"
+        }
+    ],
+    "remains": [
+        "Count the number of words in a sentence. Note that words are separated by spaces and that punctuation marks and numbers are not counted as words.\n:param sentence:string, sentence to be counted, where words are separated by spaces\n:return:int, number of words in the sentence"
+    ]
+}

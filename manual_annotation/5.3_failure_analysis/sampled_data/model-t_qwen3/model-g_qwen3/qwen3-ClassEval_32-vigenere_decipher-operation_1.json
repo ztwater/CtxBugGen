@@ -1,0 +1,39 @@
+{
+    "code1": "    def vigenere_decipher(self, ciphertext):\n        decrypted_text = \"\"\n        key_index = 0\n        for char in ciphertext:\n            if char.isalpha():\n                shift = ord(self.key[key_index % len(self.key)].lower()) - ord('a')\n                decrypted_char = chr((ord(char.lower()) - ord('a') - shift) % 26 + ord('a'))\n                decrypted_text += decrypted_char\n                key_index += 1\n            else:\n                decrypted_text += char\n        return decrypted_text",
+    "code2": "    def vigenere_decipher(self, ciphertext):\n        decrypted_text = \"\"\n        key_index = 0\n        for char in ciphertext:\n            if char.isalpha():\n                shift = ord(self.key[key_index % len(self.key)].lower()) - ord('a')\n                decrypted_char = chr((ord(char.lower()) - ord('a') - shift) % 26 + ord('a'))\n                decrypted_text += decrypted_char\n                key_index += 1\n            else:\n                decrypted_text += char\n        return decrypted_text",
+    "code3": "    def vigenere_decipher(self, ciphertext):\n        decrypted_text = \"\"\n        key_index = 0\n        for char in ciphertext:\n            if char.isalpha():\n                shift = ord(self.key[key_index % len(self.key)].lower()) - ord('a')\n                decrypted_char = chr((ord(char.lower()) - ord('a') - shift) % 26 + ord('a'))\n                decrypted_text += decrypted_char.upper() if char.isupper() else decrypted_char\n                key_index += 1\n            else:\n                decrypted_text += char\n        return decrypted_text",
+    "ranges": [
+        {
+            "name": "INS-expression/conditional_expression",
+            "code1": {
+                "start": 369,
+                "end": 383
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 369,
+                "end": 429
+            },
+            "description": "Target: decrypted_char.upper() if char.isupper() else decrypted_char"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 369,
+                "end": 383
+            },
+            "code2": {
+                "start": 369,
+                "end": 383
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

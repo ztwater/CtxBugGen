@@ -1,0 +1,134 @@
+{
+    "code1": "    def calculate_sector_area(self, angle):\n        return (angle / 360) * 3.141592653589793 * (self ** 2)",
+    "code2": "",
+    "code3": "    def calculate_sector_area(self, angle):\n        return self.radius ** 2 * angle / 2",
+    "ranges": [
+        {
+            "name": "INS-token//",
+            "code1": {
+                "start": 93,
+                "end": 94
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 84,
+                "end": 85
+            },
+            "description": "Target: return self.radius ** 2 * angle / 2"
+        },
+        {
+            "name": "INS-token/integer",
+            "code1": {
+                "start": 93,
+                "end": 94
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 86,
+                "end": 87
+            },
+            "description": "Target: return self.radius ** 2 * angle / 2"
+        },
+        {
+            "name": "INS-expression/binary_operator",
+            "code1": {
+                "start": 59,
+                "end": 72
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 59,
+                "end": 75
+            },
+            "description": "Target: return self.radius ** 2 * angle / 2"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 59,
+                "end": 72
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 78,
+                "end": 83
+            },
+            "description": "Target: return self.radius ** 2 * angle / 2"
+        },
+        {
+            "name": "DEL-expression/parenthesized_expression",
+            "code1": {
+                "start": 59,
+                "end": 72
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/float",
+            "code1": {
+                "start": 75,
+                "end": 92
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/*",
+            "code1": {
+                "start": 93,
+                "end": 94
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/parenthesized_expression",
+            "code1": {
+                "start": 95,
+                "end": 106
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "calculate the area of sector based on self.radius and angle\n:param angle: angle of sector, float\n:return: area of sector, float"
+    ]
+}

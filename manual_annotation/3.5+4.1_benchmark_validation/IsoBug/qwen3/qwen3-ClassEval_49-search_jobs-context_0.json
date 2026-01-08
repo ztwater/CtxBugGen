@@ -1,0 +1,26 @@
+{
+    "code1": "    def search_jobs(self, criteria):\n        matching_jobs = []\n        for job_listing in self.resumes:\n            if criteria.lower() in job_listing[\"job_title\"].lower() or criteria.lower() in [r.lower() for r in job_listing[\"requirements\"]]:\n                matching_jobs.append(job_listing)\n        return matching_jobs",
+    "code2": "",
+    "code3": "    def search_jobs(self, criteria):\n        matching_jobs = []\n        for job_listing in self.job_listings:\n            if criteria.lower() in job_listing[\"job_title\"].lower() or criteria.lower() in [r.lower() for r in job_listing[\"requirements\"]]:\n                matching_jobs.append(job_listing)\n        return matching_jobs",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 96,
+                "end": 103
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 96,
+                "end": 108
+            },
+            "description": "Target: self.job_listings"
+        }
+    ],
+    "remains": [
+        "This function is used to search for positions,and return the position information that meets the requirements.\n:param criteria: The requirements of the position,list.\n:return: The position information that meets the requirements,list."
+    ]
+}

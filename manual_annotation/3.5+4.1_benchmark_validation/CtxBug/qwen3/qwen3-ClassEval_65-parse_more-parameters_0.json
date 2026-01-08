@@ -1,0 +1,56 @@
+{
+    "code1": "    def parse_more(self, index):\n        return self.suffixes[index]",
+    "code2": "",
+    "code3": "    def parse_more(self, i):\n        return self.NUMBER_MORE[i]",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 25,
+                "end": 30
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 25,
+                "end": 26
+            },
+            "description": "Target: (self, i)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 62,
+                "end": 67
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 61,
+                "end": 62
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 53,
+                "end": 61
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 49,
+                "end": 60
+            }
+        }
+    ],
+    "remains": [
+        "Parses the thousand/million/billion suffix based on the index\n:param i: int, the index representing the magnitude (thousand, million, billion)\n:return: str, the corresponding suffix for the magnitude"
+    ]
+}

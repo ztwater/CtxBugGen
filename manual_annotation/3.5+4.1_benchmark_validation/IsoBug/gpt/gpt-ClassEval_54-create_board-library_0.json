@@ -1,0 +1,72 @@
+{
+    "code1": "    def create_board(self):\n        board = [[random.randint(0, 9) for _ in range(self.BOARD_SIZE[1])] for _ in range(self.BOARD_SIZE[0])]\n        return board",
+    "code2": "",
+    "code3": "    def create_board(self):\n        board = [[random.choice(self.ICONS) for _ in range(self.BOARD_SIZE[1])] for _ in range(self.BOARD_SIZE[0])]\n        return board",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 53,
+                "end": 60
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 53,
+                "end": 59
+            },
+            "description": "Target: random.choice(self.ICONS)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 61,
+                "end": 62
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 60,
+                "end": 70
+            },
+            "description": "Target: random.choice(self.ICONS)"
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 61,
+                "end": 62
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 64,
+                "end": 65
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "create the game board with the given board size and icons\n:return: 2-dimensional list, the game board"
+    ]
+}

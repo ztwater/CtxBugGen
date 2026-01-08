@@ -1,0 +1,209 @@
+{
+    "code1": "    def count(n, m) -> int:\n        if m == 0 or n == m:\n            return 1\n        return count(n - 1, m - 1) * n // (m * (n - m))",
+    "code2": "    def count(n: int, m: int) -> int:\n        if m == 0 or n == m:\n            return 1\n        return CombinationCalculator.count(n - 1, m - 1) * n // (m * (n - m))",
+    "code3": "    def count(n: int, m: int) -> int:\n        if m == 0 or n == m:\n            return 1\n        return math.factorial(n) // (math.factorial(n - m) * math.factorial(m))",
+    "ranges": [
+        {
+            "name": "INS-expression/typed_parameter",
+            "code1": {
+                "start": 14,
+                "end": 15
+            },
+            "code2": {
+                "start": 14,
+                "end": 20
+            },
+            "code3": {
+                "start": 14,
+                "end": 20
+            }
+        },
+        {
+            "name": "INS-expression/typed_parameter",
+            "code1": {
+                "start": 14,
+                "end": 15
+            },
+            "code2": {
+                "start": 22,
+                "end": 28
+            },
+            "code3": {
+                "start": 22,
+                "end": 28
+            }
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 93,
+                "end": 116
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 103,
+                "end": 120
+            },
+            "description": "Target: math.factorial(n)"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 121,
+                "end": 122
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 125,
+                "end": 146
+            },
+            "description": "Target: math.factorial(n - m)"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 121,
+                "end": 122
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 149,
+                "end": 166
+            },
+            "description": "Target: math.factorial(m)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 125,
+                "end": 139
+            },
+            "description": "Target: math.factorial(n - m)"
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 139,
+                "end": 146
+            },
+            "description": "Target: math.factorial(n - m)"
+        },
+        {
+            "name": "MOV-expression/binary_operator",
+            "code1": {
+                "start": 126,
+                "end": 131
+            },
+            "code2": {
+                "start": 158,
+                "end": 163
+            },
+            "code3": {
+                "start": 140,
+                "end": 145
+            },
+            "description": "Target: math.factorial(n - m)"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 14,
+                "end": 15
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 17,
+                "end": 18
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 93,
+                "end": 116
+            },
+            "code2": {
+                "start": 103,
+                "end": 148
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 121,
+                "end": 122
+            },
+            "code2": {
+                "start": 153,
+                "end": 154
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/parenthesized_expression",
+            "code1": {
+                "start": 125,
+                "end": 132
+            },
+            "code2": {
+                "start": 157,
+                "end": 164
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

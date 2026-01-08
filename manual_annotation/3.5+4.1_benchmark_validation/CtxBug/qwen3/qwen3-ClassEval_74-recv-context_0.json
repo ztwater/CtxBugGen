@@ -1,0 +1,103 @@
+{
+    "code1": "    def recv(info):\n        if not isinstance(info, dict) or \"addr\" not in info or \"content\" not in info:\n            return -1\n        addr = info[\"addr\"]\n        content = info[\"content\"]\n        if addr not in self.whitelist:\n            return False\n        else:\n            received_info = {\"addr\": addr, \"content\": content}\n            return received_info[\"content\"]",
+    "code2": "",
+    "code3": "    def recv(self, info):\n        if not isinstance(info, dict) or \"addr\" not in info or \"content\" not in info:\n            return -1\n        addr = info[\"addr\"]\n        content = info[\"content\"]\n        if addr not in self.white_list:\n            return False\n        else:\n            self.receive_struct = {\"addr\": addr, \"content\": content}\n            return self.receive_struct[\"content\"]",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 12,
+                "end": 18
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 13,
+                "end": 17
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 218,
+                "end": 227
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 224,
+                "end": 234
+            },
+            "description": "Target: self.white_list"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 280,
+                "end": 293
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 287,
+                "end": 306
+            },
+            "description": "Target: self.receive_struct"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 350,
+                "end": 363
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 363,
+                "end": 382
+            },
+            "description": "Target: self.receive_struct"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 280,
+                "end": 293
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 350,
+                "end": 363
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Receive information containing address and content. If the address is on the whitelist, receive the content; otherwise, do not receive it\n:param info: dict, information dictionary containing address and content\n:return: if successfully received, return the content of the infomation; otherwise, return False"
+    ]
+}

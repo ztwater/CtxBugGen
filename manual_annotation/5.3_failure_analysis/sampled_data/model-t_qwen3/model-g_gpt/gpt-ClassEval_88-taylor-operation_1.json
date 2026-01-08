@@ -1,0 +1,421 @@
+{
+    "code1": "    def taylor(self, x, n):\n        a = 1\n        pi = 3.141592653589793\n        x = x / 180 * pi\n        count = 1\n        for k in range(1, n):\n            if count % 2 != 0:\n                a -= (x ** (2 * k)) / (1 if k == 0 else (2 * k) * (2 * k - 1))\n            else:\n                a += (x ** (2 * k)) / (1 if k == 0 else (2 * k) * (2 * k - 1))\n            count += 1\n        return a",
+    "code2": "    def taylor(self, x, n):\n        a = 1\n        pi = pi\n        x = x / 180 * pi\n        count = 1\n        for k in range(1, n):\n            if count % 2 != 0:\n                a -= (x ** (2 * k)) / (1 if k == 0 else (2 * k) * (2 * k - 1))\n            else:\n                a += (x ** (2 * k)) / (1 if k == 0 else (2 * k) * (2 * k - 1))\n            count += 1\n        return a",
+    "code3": "    def taylor(self, x, n):\n        a = 1\n        x = x / 180 * pi\n        count = 1\n        for k in range(1, n):\n            if count % 2 != 0:\n                a -= (x ** (2 * k)) / self.factorial(2 * k)\n            else:\n                a += (x ** (2 * k)) / self.factorial(2 * k)\n            count += 1\n        return a",
+    "ranges": [
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 215,
+                "end": 255
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 184,
+                "end": 205
+            },
+            "description": "Target: (x ** (2 * k)) / self.factorial(2 * k)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 184,
+                "end": 198
+            },
+            "description": "Target: (x ** (2 * k)) / self.factorial(2 * k)"
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 198,
+                "end": 205
+            },
+            "description": "Target: (x ** (2 * k)) / self.factorial(2 * k)"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 312,
+                "end": 352
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 262,
+                "end": 283
+            },
+            "description": "Target: (x ** (2 * k)) / self.factorial(2 * k)"
+        },
+        {
+            "name": "MOV-expression/binary_operator",
+            "code1": {
+                "start": 234,
+                "end": 239
+            },
+            "code2": {
+                "start": 219,
+                "end": 224
+            },
+            "code3": {
+                "start": 199,
+                "end": 204
+            },
+            "description": "Target: (x ** (2 * k)) / self.factorial(2 * k)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 262,
+                "end": 276
+            },
+            "description": "Target: (x ** (2 * k)) / self.factorial(2 * k)"
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 276,
+                "end": 283
+            },
+            "description": "Target: (x ** (2 * k)) / self.factorial(2 * k)"
+        },
+        {
+            "name": "MOV-expression/binary_operator",
+            "code1": {
+                "start": 331,
+                "end": 336
+            },
+            "code2": {
+                "start": 316,
+                "end": 321
+            },
+            "code3": {
+                "start": 277,
+                "end": 282
+            },
+            "description": "Target: (x ** (2 * k)) / self.factorial(2 * k)"
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 50,
+                "end": 72
+            },
+            "code2": {
+                "start": 50,
+                "end": 57
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 216,
+                "end": 217
+            },
+            "code2": {
+                "start": 201,
+                "end": 202
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/comparison_operator",
+            "code1": {
+                "start": 221,
+                "end": 227
+            },
+            "code2": {
+                "start": 206,
+                "end": 212
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/else",
+            "code1": {
+                "start": 228,
+                "end": 232
+            },
+            "code2": {
+                "start": 213,
+                "end": 217
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/parenthesized_expression",
+            "code1": {
+                "start": 233,
+                "end": 240
+            },
+            "code2": {
+                "start": 218,
+                "end": 225
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/*",
+            "code1": {
+                "start": 241,
+                "end": 242
+            },
+            "code2": {
+                "start": 226,
+                "end": 227
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/parenthesized_expression",
+            "code1": {
+                "start": 243,
+                "end": 254
+            },
+            "code2": {
+                "start": 228,
+                "end": 239
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 233,
+                "end": 254
+            },
+            "code2": {
+                "start": 218,
+                "end": 239
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/conditional_expression",
+            "code1": {
+                "start": 216,
+                "end": 254
+            },
+            "code2": {
+                "start": 201,
+                "end": 239
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/parenthesized_expression",
+            "code1": {
+                "start": 215,
+                "end": 255
+            },
+            "code2": {
+                "start": 200,
+                "end": 240
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 313,
+                "end": 314
+            },
+            "code2": {
+                "start": 298,
+                "end": 299
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/comparison_operator",
+            "code1": {
+                "start": 318,
+                "end": 324
+            },
+            "code2": {
+                "start": 303,
+                "end": 309
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/else",
+            "code1": {
+                "start": 325,
+                "end": 329
+            },
+            "code2": {
+                "start": 310,
+                "end": 314
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/parenthesized_expression",
+            "code1": {
+                "start": 330,
+                "end": 337
+            },
+            "code2": {
+                "start": 315,
+                "end": 322
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/*",
+            "code1": {
+                "start": 338,
+                "end": 339
+            },
+            "code2": {
+                "start": 323,
+                "end": 324
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/parenthesized_expression",
+            "code1": {
+                "start": 340,
+                "end": 351
+            },
+            "code2": {
+                "start": 325,
+                "end": 336
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 330,
+                "end": 351
+            },
+            "code2": {
+                "start": 315,
+                "end": 336
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/conditional_expression",
+            "code1": {
+                "start": 313,
+                "end": 351
+            },
+            "code2": {
+                "start": 298,
+                "end": 336
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/parenthesized_expression",
+            "code1": {
+                "start": 312,
+                "end": 352
+            },
+            "code2": {
+                "start": 297,
+                "end": 337
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,58 @@
+{
+    "code1": "    def get_portfolio_summary(self):\n        summary = []\n        for stock in self.cash_balance:\n            value = self.get_stock_value(stock)\n            summary.append({\"name\": stock[\"name\"], \"value\": value})\n        portfolio_value = self.portfolio\n        return portfolio_value, summary",
+    "code2": "",
+    "code3": "    def get_portfolio_summary(self):\n        summary = []\n        for stock in self.portfolio:\n            value = self.get_stock_value(stock)\n            summary.append({\"name\": stock[\"name\"], \"value\": value})\n        portfolio_value = self.calculate_portfolio_value()\n        return portfolio_value, summary",
+    "ranges": [
+        {
+            "name": "MOV-expression/attribute",
+            "code1": {
+                "start": 240,
+                "end": 254
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 79,
+                "end": 93
+            },
+            "description": "Target: self.portfolio"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 240,
+                "end": 254
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 237,
+                "end": 269
+            },
+            "description": "Target: self.calculate_portfolio_value()"
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 79,
+                "end": 96
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Get a summary of the portfolio.\n:return: a tuple of the total value of the portfolio and a list of dictionaries with keys \"name\" and \"value\"",
+        "call [115,142] (self.get_stock_value(stock))"
+    ]
+}

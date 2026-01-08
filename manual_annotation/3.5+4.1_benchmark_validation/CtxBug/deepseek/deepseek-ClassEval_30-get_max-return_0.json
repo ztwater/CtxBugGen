@@ -1,0 +1,72 @@
+{
+    "code1": "    def get_max(self):\n        return max(self)",
+    "code2": "",
+    "code3": "    def get_max(self):\n        return np.max(self.data)",
+    "ranges": [
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 38,
+                "end": 41
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 38,
+                "end": 44
+            },
+            "description": "Target: return np.max(self.data)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 42,
+                "end": 46
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 45,
+                "end": 54
+            },
+            "description": "Target: return np.max(self.data)"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 38,
+                "end": 41
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 42,
+                "end": 46
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Calculate the maximum value in the data\n:return:float"
+    ]
+}

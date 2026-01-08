@@ -1,0 +1,41 @@
+{
+    "code1": "    def fahrenheit_to_celsius(self):\n        return (self - 32) * 5/9",
+    "code2": "",
+    "code3": "    def fahrenheit_to_celsius(self):\n        return (self.temperature - 32) * 5/9",
+    "ranges": [
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 53,
+                "end": 57
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 53,
+                "end": 69
+            },
+            "description": "Target: return (self.temperature - 32) * 5/9"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 53,
+                "end": 57
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Convert the temperature from Fahrenheit to Celsius.\n:return: the temperature in Celsius, float."
+    ]
+}

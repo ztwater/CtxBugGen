@@ -1,0 +1,136 @@
+{
+    "code1": "    def add_stock(self, stock):\n        for pf in self.portfolio:\n            if pf['name'] == stock['name']:\n                pf['quantity'] += stock['quantity']\n                return\n        self.portfolio = stock",
+    "code2": "",
+    "code3": "    def add_stock(self, stock):\n        for pf in self.portfolio:\n            if pf['name'] == stock['name']:\n                pf['quantity'] += stock['quantity']\n                return\n        self.portfolio.append(stock)",
+    "ranges": [
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 193,
+                "end": 215
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 193,
+                "end": 221
+            },
+            "description": "Target: self.portfolio.append(stock)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 193,
+                "end": 214
+            },
+            "description": "Target: self.portfolio.append(stock)"
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 214,
+                "end": 221
+            },
+            "description": "Target: self.portfolio.append(stock)"
+        },
+        {
+            "name": "MOV-expression/attribute",
+            "code1": {
+                "start": 193,
+                "end": 207
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 193,
+                "end": 207
+            },
+            "description": "Target: self.portfolio.append(stock)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 208,
+                "end": 214
+            },
+            "description": "Target: self.portfolio.append(stock)"
+        },
+        {
+            "name": "DEL-token/assignment_operator_literal",
+            "code1": {
+                "start": 208,
+                "end": 209
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 210,
+                "end": 215
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/assignment",
+            "code1": {
+                "start": 193,
+                "end": 215
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Add a stock to the portfolio.\n:param stock: a dictionary with keys \"name\", \"price\", and \"quantity\"",
+        "attribute [50,64] (self.portfolio)"
+    ]
+}

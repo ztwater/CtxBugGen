@@ -1,0 +1,147 @@
+{
+    "code1": "    def book_room(self, room_type, room_number, name):\n        if room_type not in self.available_rooms.keys():\n            return False\n        if room_number <= self.available_rooms[room_type]:\n            if room_type not in self.booked_rooms.keys():\n                self.booked_rooms[room_type] = {}\n            self.booked_rooms[room_type][name] = room_number\n            self.available_rooms[room_type] -= room_number\n            return 1\n        elif self.available_rooms[room_type] != 0:\n            return \"Remaining: \" + str(self.available_rooms[room_type])\n        else:\n            return False",
+    "code2": "",
+    "code3": "    def book_room(self, room_type, room_number, name):\n        if room_type not in self.available_rooms.keys():\n            return False\n        if room_number <= self.available_rooms[room_type]:\n            if room_type not in self.booked_rooms.keys():\n                self.booked_rooms[room_type] = {}\n            self.booked_rooms[room_type][name] = room_number\n            self.available_rooms[room_type] -= room_number\n            return \"Success!\"\n        elif self.available_rooms[room_type] != 0:\n            return self.available_rooms[room_type]\n        else:\n            return False",
+    "ranges": [
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 443,
+                "end": 444
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 443,
+                "end": 453
+            },
+            "description": "Target: return \"Success!\""
+        },
+        {
+            "name": "MOV-expression/subscript",
+            "code1": {
+                "start": 535,
+                "end": 566
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 524,
+                "end": 555
+            },
+            "description": "Target: return self.available_rooms[room_type]"
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 443,
+                "end": 444
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 515,
+                "end": 528
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/+",
+            "code1": {
+                "start": 529,
+                "end": 530
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 531,
+                "end": 534
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/argument_list",
+            "code1": {
+                "start": 534,
+                "end": 567
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 531,
+                "end": 567
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 515,
+                "end": 567
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Check if there are any rooms of the specified type available.\nif rooms are adequate, modify available_rooms and booked_rooms and finish booking, or fail to book otherwise.\n:param room_type: str\n:param room_number: int, the expected number of specified type rooms to be booked\n:param name: str, guest name\n:return: if number of rooms about to be booked doesn't exceed the remaining rooms, return str 'Success!'\nif exceeds but quantity of available rooms is not equal to zero, return int(the remaining quantity of this room type).\nif exceeds and quantity is zero or the room_type isn't in available_room, return False."
+    ]
+}

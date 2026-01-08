@@ -1,0 +1,74 @@
+{
+    "code1": "    def write_xml(self, file_name):\n        try:\n            tree = self.root\n            tree.write(file_name)\n            return True\n        except:\n            return False",
+    "code2": "",
+    "code3": "    def write_xml(self, file_name):\n        try:\n            tree = ET.ElementTree(self.root)\n            tree.write(file_name)\n            return True\n        except:\n            return False",
+    "ranges": [
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 68,
+                "end": 77
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 68,
+                "end": 93
+            },
+            "description": "Target: ET.ElementTree(self.root)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 68,
+                "end": 82
+            },
+            "description": "Target: ET.ElementTree(self.root)"
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 82,
+                "end": 93
+            },
+            "description": "Target: ET.ElementTree(self.root)"
+        },
+        {
+            "name": "MOV-expression/attribute",
+            "code1": {
+                "start": 68,
+                "end": 77
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 83,
+                "end": 92
+            },
+            "description": "Target: ET.ElementTree(self.root)"
+        }
+    ],
+    "remains": [
+        "Writes the XML data to the specified file.\n:param file_name: string, the name of the file to write the XML data.\n:return: bool, True if the write operation is successful, False otherwise."
+    ]
+}

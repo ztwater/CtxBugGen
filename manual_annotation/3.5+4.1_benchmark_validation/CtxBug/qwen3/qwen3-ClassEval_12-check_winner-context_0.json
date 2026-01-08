@@ -1,0 +1,87 @@
+{
+    "code1": "    def check_winner(player_hand, dealer_hand):\n        player_value = sum(player_hand)\n        dealer_value = sum(dealer_hand)\n        if player_value > 21 and dealer_value > 21:\n            if player_value <= dealer_value:\n                return 'Player wins'\n            else:\n                return 'Dealer wins'\n        elif player_value > 21:\n            return 'Dealer wins'\n        elif dealer_value > 21:\n            return 'Player wins'\n        else:\n            if player_value <= dealer_value:\n                return 'Dealer wins'\n            else:\n                return 'Player wins'",
+    "code2": "",
+    "code3": "    def check_winner(self, player_hand, dealer_hand):\n        player_value = self.calculate_hand_value(player_hand)\n        dealer_value = self.calculate_hand_value(dealer_hand)\n        if player_value > 21 and dealer_value > 21:\n            if player_value <= dealer_value:\n                return 'Player wins'\n            else:\n                return 'Dealer wins'\n        elif player_value > 21:\n            return 'Dealer wins'\n        elif dealer_value > 21:\n            return 'Player wins'\n        else:\n            if player_value <= dealer_value:\n                return 'Dealer wins'\n            else:\n                return 'Player wins'",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 20,
+                "end": 46
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 21,
+                "end": 25
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 71,
+                "end": 74
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 77,
+                "end": 102
+            },
+            "description": "Target: self.calculate_hand_value(player_hand)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 111,
+                "end": 114
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 139,
+                "end": 164
+            },
+            "description": "Target: self.calculate_hand_value(dealer_hand)"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 71,
+                "end": 74
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 111,
+                "end": 114
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Determines the winner of a game by comparing the hand values of the player and dealer.\nrule:\nIf both players have hand values that are equal to or less than 21, the winner is the one whose hand value is closer to 21.\nOtherwise, the winner is the one with the lower hand value.\n:param player_hand: list\n:param dealer_hand: list\n:return: the result of the game, only two certain str: 'Dealer wins' or 'Player wins'"
+    ]
+}

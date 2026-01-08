@@ -1,0 +1,118 @@
+{
+    "code1": "    def filter(self, request):\n        request_uri = request['path']\n        method = request['method']\n        if not self.is_start_with(request_uri):\n            return True\n        try:\n            token = None\n            user = token['user']\n            if user['level'] > 2:\n                self.set_current_user_info_and_log(None)\n                return True\n        except:\n            return False",
+    "code2": "",
+    "code3": "    def filter(self, request):\n        request_uri = request['path']\n        method = request['method']\n        if self.is_start_with(request_uri):\n            return True\n        try:\n            token = self.get_jwt_user(request)\n            user = token['user']\n            if user['level'] > 2:\n                self.set_current_user_info_and_log(user)\n                return True\n        except:\n            return False",
+    "ranges": [
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 119,
+                "end": 150
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 115,
+                "end": 146
+            },
+            "description": "Target: self.is_start_with(request_uri)"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 209,
+                "end": 213
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 205,
+                "end": 231
+            },
+            "description": "Target: self.get_jwt_user(request)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 332,
+                "end": 336
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 350,
+                "end": 354
+            },
+            "description": "Target: self.set_current_user_info_and_log(user)"
+        },
+        {
+            "name": "DEL-token/not",
+            "code1": {
+                "start": 115,
+                "end": 118
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/not_operator",
+            "code1": {
+                "start": 115,
+                "end": 150
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/none",
+            "code1": {
+                "start": 209,
+                "end": 213
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/none",
+            "code1": {
+                "start": 332,
+                "end": 336
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Filter the incoming request based on certain rules and conditions.\n:param request: dict, the incoming request details\n:return: bool, True if the request is allowed, False otherwise"
+    ]
+}

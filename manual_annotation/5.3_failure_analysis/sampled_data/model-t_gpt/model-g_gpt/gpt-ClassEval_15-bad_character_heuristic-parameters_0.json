@@ -1,0 +1,234 @@
+{
+    "code1": "    def bad_character_heuristic(text, pattern):\n        positions = []\n        for i in range(len(text) - len(pattern) + 1):\n            mismatch_index = self.mismatch_in_text(i)\n            if mismatch_index == -1:\n                positions.append(i)\n            else:\n                match_index = self.match_in_pattern(pattern[mismatch_index])\n                i += max(1, mismatch_index - match_index)\n        return positions",
+    "code2": "    def bad_character_heuristic(self):\n        positions = []\n        i = 0\n        while i <= self.textLen - self.patLen:\n            mismatch_index = self.mismatch_in_text(i)\n            if mismatch_index == -1:\n                positions.append(i)\n                i += 1\n            else:\n                match_index = self.match_in_pattern(self.text[mismatch_index])\n                i += max(1, mismatch_index - match_index)\n        return positions",
+    "code3": "    def bad_character_heuristic(self):\n        positions = []\n        for i in range(self.textLen - self.patLen + 1):\n            mismatch_index = self.mismatch_in_text(i)\n            if mismatch_index == -1:\n                positions.append(i)\n            else:\n                match_index = self.match_in_pattern(self.text[mismatch_index])\n                i = (mismatch_index - match_index)\n        return positions",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 32,
+                "end": 36
+            },
+            "code2": {
+                "start": 32,
+                "end": 36
+            },
+            "code3": {
+                "start": 32,
+                "end": 36
+            },
+            "description": "Target: (self)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 94,
+                "end": 103
+            },
+            "code2": {
+                "start": 95,
+                "end": 107
+            },
+            "code3": {
+                "start": 85,
+                "end": 97
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 94,
+                "end": 103
+            },
+            "code2": {
+                "start": 110,
+                "end": 121
+            },
+            "code3": {
+                "start": 100,
+                "end": 111
+            }
+        },
+        {
+            "name": "UPD-token/assignment_operator_literal",
+            "code1": {
+                "start": 365,
+                "end": 367
+            },
+            "code2": {
+                "start": 388,
+                "end": 390
+            },
+            "code3": {
+                "start": 360,
+                "end": 361
+            }
+        },
+        {
+            "name": "INS-expression/parenthesized_expression",
+            "code1": {
+                "start": 368,
+                "end": 404
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 362,
+                "end": 392
+            }
+        },
+        {
+            "name": "MOV-expression/binary_operator",
+            "code1": {
+                "start": 375,
+                "end": 403
+            },
+            "code2": {
+                "start": 398,
+                "end": 426
+            },
+            "code3": {
+                "start": 363,
+                "end": 391
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 322,
+                "end": 329
+            },
+            "code2": {
+                "start": 343,
+                "end": 352
+            },
+            "code3": {
+                "start": 315,
+                "end": 324
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 38,
+                "end": 45
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 94,
+                "end": 103
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 106,
+                "end": 118
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 322,
+                "end": 329
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 368,
+                "end": 371
+            },
+            "code2": {
+                "start": 391,
+                "end": 394
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 372,
+                "end": 373
+            },
+            "code2": {
+                "start": 395,
+                "end": 396
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/argument_list",
+            "code1": {
+                "start": 371,
+                "end": 404
+            },
+            "code2": {
+                "start": 394,
+                "end": 427
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 368,
+                "end": 404
+            },
+            "code2": {
+                "start": 391,
+                "end": 427
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,39 @@
+{
+    "code1": "    def get_fragment(self):\n        fragment_start = self.url.find(\"#\")\n        if fragment_start != -1:\n            return self.url[fragment_start + 1:]\n        return \"\"",
+    "code2": "    def get_fragment(self):\n        fragment_start = self.url.find(\"#\")\n        if fragment_start != -1:\n            return self.url[fragment_start + 1:]\n        return \"\"",
+    "code3": "    def get_fragment(self):\n        fragment_start = self.url.find(\"#\")\n        if fragment_start != -1:\n            return self.url[fragment_start + 1:]\n        return None",
+    "ranges": [
+        {
+            "name": "INS-token/none",
+            "code1": {
+                "start": 169,
+                "end": 171
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 169,
+                "end": 173
+            },
+            "description": "Target: None"
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 169,
+                "end": 171
+            },
+            "code2": {
+                "start": 169,
+                "end": 171
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

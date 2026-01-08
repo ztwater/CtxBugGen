@@ -1,0 +1,43 @@
+{
+    "code1": "    def mismatch_in_text(self, currentPos):\n        for i in range(self.textLen - 1, -1, -1):\n            if self.text[i] != self.text[currentPos + i]:\n                return currentPos + i\n        return -1",
+    "code2": "",
+    "code3": "    def mismatch_in_text(self, currentPos):\n        for i in range(self.patLen - 1, -1, -1):\n            if self.pattern[i] != self.text[currentPos + i]:\n                return currentPos + i\n        return -1",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 72,
+                "end": 79
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 72,
+                "end": 78
+            },
+            "description": "Target: self.patLen"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 114,
+                "end": 118
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 113,
+                "end": 120
+            },
+            "description": "Target: self.pattern"
+        }
+    ],
+    "remains": [
+        "Determines the position of the first dismatch between the pattern and the text.\n:param currentPos: The current position in the text, int.\n:return: The position of the first dismatch between the pattern and the text, int,otherwise -1.",
+        "attribute [127,136] (self.text)"
+    ]
+}

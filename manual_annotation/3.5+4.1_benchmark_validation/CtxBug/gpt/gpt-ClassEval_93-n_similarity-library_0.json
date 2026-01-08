@@ -1,0 +1,586 @@
+{
+    "code1": "    def n_similarity(vector_list_1, vector_list_2):\n        if not (len(vector_list_1) and len(vector_list_2)):\n            raise ZeroDivisionError('At least one of the passed list is empty.')\n        vector_list_1 = np.array(vector_list_1)\n        vector_list_2 = np.array(vector_list_2)\n        var_0_norm = np.linalg.norm(vector_list_1, axis=1, keepdims=True)\n        var_1_norm = np.linalg.norm(vector_list_2, axis=1, keepdims=True)\n        var_0_normalized = vector_list_1 / var_0_norm\n        var_1_normalized = vector_list_2 / var_1_norm\n        similarity = np.dot(var_0_normalized, var_1_normalized.T)\n        return similarity",
+    "code2": "",
+    "code3": "    def n_similarity(vector_list_1, vector_list_2):\n        if not (len(vector_list_1) and len(vector_list_2)):\n            raise ZeroDivisionError('At least one of the passed list is empty.')\n        return dot(matutils.unitvec(array(vector_list_1).mean(axis=0)),\n                   matutils.unitvec(array(vector_list_2).mean(axis=0)))",
+    "ranges": [
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 626,
+                "end": 636
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 208,
+                "end": 336
+            },
+            "description": "Target: array(vector_list_2).mean(axis=0)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 208,
+                "end": 211
+            },
+            "description": "Target: dot(matutils.unitvec(array(vector_list_1).mean(axis=0)),\n                   matutils.unitvec(array(vector_list_2).mean(axis=0)))"
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 211,
+                "end": 336
+            },
+            "description": "Target: array(vector_list_2).mean(axis=0)"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 212,
+                "end": 263
+            },
+            "description": "Target: array(vector_list_1).mean(axis=0)"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 284,
+                "end": 335
+            },
+            "description": "Target: array(vector_list_2).mean(axis=0)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 212,
+                "end": 228
+            },
+            "description": "Target: matutils.unitvec(array(vector_list_1).mean(axis=0))"
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 228,
+                "end": 263
+            },
+            "description": "Target: array(vector_list_1).mean(axis=0)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 284,
+                "end": 300
+            },
+            "description": "Target: matutils.unitvec(array(vector_list_2).mean(axis=0))"
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 300,
+                "end": 335
+            },
+            "description": "Target: array(vector_list_2).mean(axis=0)"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 229,
+                "end": 262
+            },
+            "description": "Target: array(vector_list_1).mean(axis=0)"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 301,
+                "end": 334
+            },
+            "description": "Target: array(vector_list_2).mean(axis=0)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 229,
+                "end": 254
+            },
+            "description": "Target: array(vector_list_1).mean(axis=0)"
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 254,
+                "end": 262
+            },
+            "description": "Target: array(vector_list_1).mean(axis=0)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 301,
+                "end": 326
+            },
+            "description": "Target: array(vector_list_2).mean(axis=0)"
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 326,
+                "end": 334
+            },
+            "description": "Target: array(vector_list_2).mean(axis=0)"
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 217,
+                "end": 240
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 229,
+                "end": 249
+            },
+            "description": "Target: array(vector_list_1).mean(axis=0)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 250,
+                "end": 254
+            },
+            "description": "Target: array(vector_list_1).mean(axis=0)"
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 265,
+                "end": 288
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 301,
+                "end": 321
+            },
+            "description": "Target: array(vector_list_2).mean(axis=0)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 322,
+                "end": 326
+            },
+            "description": "Target: array(vector_list_2).mean(axis=0)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 217,
+                "end": 225
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 229,
+                "end": 234
+            },
+            "description": "Target: array(vector_list_1).mean(axis=0)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 265,
+                "end": 273
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 301,
+                "end": 306
+            },
+            "description": "Target: array(vector_list_2).mean(axis=0)"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 201,
+                "end": 214
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/assignment_operator_literal",
+            "code1": {
+                "start": 215,
+                "end": 216
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/assignment",
+            "code1": {
+                "start": 201,
+                "end": 240
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 201,
+                "end": 240
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 249,
+                "end": 262
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/assignment_operator_literal",
+            "code1": {
+                "start": 263,
+                "end": 264
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/assignment",
+            "code1": {
+                "start": 249,
+                "end": 288
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 249,
+                "end": 288
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 297,
+                "end": 362
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 371,
+                "end": 436
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 445,
+                "end": 490
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 499,
+                "end": 544
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 553,
+                "end": 610
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 217,
+                "end": 225
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 265,
+                "end": 273
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 626,
+                "end": 636
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Compute cosine similarity between two sets of vectors.\n:param vector_list_1: list of numpy vector\n:param vector_list_2: list of numpy vector\n:return: numpy.ndarray, Similarities between vector_list_1 and vector_list_2."
+    ]
+}

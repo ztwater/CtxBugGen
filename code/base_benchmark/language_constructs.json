@@ -1,0 +1,161 @@
+{
+    "block": {
+        "definition": [
+            "function_definition",
+            "class_definition",
+            "decorated_definition"
+        ],
+        "conditional": [
+            "if_statement",
+            "if_clause",
+            "elif_clause",
+            "else_clause"
+        ],
+        "loop": [
+            "for_statement",
+            "while_statement",
+            "for_in_clause"
+        ],
+        "exception": [
+            "try_statement",
+            "except_clause"
+        ],
+        "context_manager": [
+            "with_statement"
+        ],
+        "basic_block": [
+            "module",
+            "empty_root",
+            "block"
+        ]
+    },
+    "statement": {
+        "import": [
+            "import_statement",
+            "import_from_statement",
+            "aliased_import"
+        ],
+        "expression": [
+            "expression_statement",
+            "assert_statement"
+        ],
+        "flow_control": [
+            "return_statement",
+            "continue_statement",
+            "raise_statement",
+            "break_statement",
+            "pass_statement"
+        ],
+        "cleanup": [
+            "delete_statement"
+        ]
+    },
+    "expression": {
+        "operation": [
+            "assignment",
+            "comparison_operator",
+            "binary_operator",
+            "boolean_operator",
+            "not_operator",
+            "unary_operator"
+        ],
+        "data_structure": [
+            "list",
+            "dictionary",
+            "tuple",
+            "subscript",
+            "attribute",
+            "expression_list",
+            "pair",
+            "slice",
+            "set"
+        ],
+        "func_call": [
+            "call",
+            "argument_list",
+            "keyword_argument",
+            "lambda"
+        ],
+        "comprehension": [
+            "list_comprehension",
+            "generator_expression",
+            "dictionary_comprehension",
+            "set_comprehension"
+        ],
+        "pattern_matching": [
+            "pattern_list",
+            "as_pattern",
+            "list_splat_pattern",
+            "tuple_pattern"
+        ],
+        "special_form": [
+            "conditional_expression",
+            "parenthesized_expression",
+            "with_clause",
+            "with_item"
+        ],
+        "parameter": [
+            "parameters",
+            "lambda_parameters",
+            "typed_parameter",
+            "default_parameter"
+        ],
+        "type_system": [
+            "type",
+            "generic_type",
+            "type_parameter"
+        ]
+    },
+    "token": {
+        "literal": [
+            "integer",
+            "float",
+            "string",
+            "true",
+            "false",
+            "none"
+        ],
+        "identifier": [
+            "identifier",
+            "dotted_name",
+            "as_pattern_target"
+        ],
+        "keyword": [
+            "while",
+            "continue",
+            "break",
+            "elif",
+            "else",
+            "try",
+            "except",
+            "raise",
+            "import",
+            "assert",
+            "as",
+            ";",
+            "del",
+            "pass"
+        ],
+        "operator": [
+            "+",
+            "-",
+            "*",
+            "/",
+            "//",
+            "**",
+            "%",
+            "<<",
+            "|",
+            "->",
+            "^",
+            "&",
+            "assignment_operator_literal",
+            "comparison_operator_literal",
+            "logical_operator_literal",
+            "is not",
+            "not in",
+            "is",
+            "not"
+        ]
+    }
+}

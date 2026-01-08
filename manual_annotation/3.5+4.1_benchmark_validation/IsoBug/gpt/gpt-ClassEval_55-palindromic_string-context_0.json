@@ -1,0 +1,149 @@
+{
+    "code1": "    def palindromic_string(self):\n        max_length = 0\n        new_input_string = \"\"\n        output_string = \"\"\n        for i in self.input_string[:-len(self.input_string) + 1]:\n            new_input_string += i + \"|\"\n        new_input_string += self.input_string[0]\n        for i in range(len(new_input_string)):\n            length = self.palindromic_length(i, 0, new_input_string)\n            if max_length < length:\n                max_length = length\n                start = i\n        for i in new_input_string[start - max_length:start + max_length + 1]:\n            if i == \"|\":\n                output_string += i\n        return output_string",
+    "code2": "",
+    "code3": "    def palindromic_string(self):\n        max_length = 0\n        new_input_string = \"\"\n        output_string = \"\"\n        for i in self.input_string[:len(self.input_string) - 1]:\n            new_input_string += i + \"|\"\n        new_input_string += self.input_string[-1]\n        for i in range(len(new_input_string)):\n            length =self.palindromic_length(i, 1, new_input_string)\n            if max_length < length:\n                max_length = length\n                start = i\n        for i in new_input_string[start - max_length:start + max_length + 1]:\n            if i != \"|\":\n                output_string += i\n        return output_string",
+    "ranges": [
+        {
+            "name": "INS-expression/unary_operator",
+            "code1": {
+                "start": 266,
+                "end": 267
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 265,
+                "end": 267
+            }
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 151,
+                "end": 173
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 150,
+                "end": 172
+            },
+            "description": "Target: self.input_string"
+        },
+        {
+            "name": "INS-token/-",
+            "code1": {
+                "start": 150,
+                "end": 173
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 173,
+                "end": 174
+            }
+        },
+        {
+            "name": "UPD-token/comparison_operator_literal",
+            "code1": {
+                "start": 578,
+                "end": 580
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 577,
+                "end": 579
+            }
+        },
+        {
+            "name": "UPD-token/integer",
+            "code1": {
+                "start": 364,
+                "end": 365
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 363,
+                "end": 364
+            },
+            "description": "Target: self.palindromic_length(i, 1, new_input_string)"
+        },
+        {
+            "name": "DEL-token/-",
+            "code1": {
+                "start": 150,
+                "end": 151
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/unary_operator",
+            "code1": {
+                "start": 150,
+                "end": 173
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/+",
+            "code1": {
+                "start": 174,
+                "end": 175
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 266,
+                "end": 267
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Finds the longest palindromic substring in the given string.\n:return: The longest palindromic substring, str.",
+        "attribute [131,148] (self.input_string)",
+        "attribute [247,264] (self.input_string)"
+    ]
+}

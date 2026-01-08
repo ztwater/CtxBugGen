@@ -1,0 +1,116 @@
+{
+    "code1": "    def is_valid_input(textnum):\n        textnum = textnum.replace('-', ' ')\n        for word in textnum.split():\n            if word in number_words:\n                continue\n            else:\n                for ending, replacement in suffixes.items():\n                    if word.endswith(ending):\n                        word = \"%s%s\" % (word[:-len(ending)], replacement)\n                if word not in number_words:\n                    return False\n        return True",
+    "code2": "    def is_valid_input(self, textnum):\n        textnum = textnum.replace('-', ' ')\n        for word in textnum.split():\n            if word in self.numwords:\n                continue\n            else:\n                for ending, replacement in self.ordinal_endings:\n                    if word.endswith(ending):\n                        word = \"%s%s\" % (word[:-len(ending)], replacement)\n                if word not in self.numwords:\n                    return False\n        return True",
+    "code3": "    def is_valid_input(self, textnum):\n        textnum = textnum.replace('-', ' ')\n        for word in textnum.split():\n            if word in self.ordinal_words:\n                continue\n            else:\n                for ending, replacement in self.ordinal_endings:\n                    if word.endswith(ending):\n                        word = \"%s%s\" % (word[:-len(ending)], replacement)\n                if word not in self.numwords:\n                    return False\n        return True",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 22,
+                "end": 31
+            },
+            "code2": {
+                "start": 23,
+                "end": 27
+            },
+            "code3": {
+                "start": 23,
+                "end": 27
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 137,
+                "end": 149
+            },
+            "code2": {
+                "start": 143,
+                "end": 156
+            },
+            "code3": {
+                "start": 143,
+                "end": 161
+            },
+            "description": "Target: self.ordinal_words"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 244,
+                "end": 264
+            },
+            "code3": {
+                "start": 249,
+                "end": 269
+            },
+            "description": "Target: self.ordinal_endings"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 407,
+                "end": 419
+            },
+            "code2": {
+                "start": 418,
+                "end": 431
+            },
+            "code3": {
+                "start": 423,
+                "end": 436
+            },
+            "description": "Target: self.numwords"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 137,
+                "end": 149
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 237,
+                "end": 253
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 407,
+                "end": 419
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,100 @@
+{
+    "code1": "    def lemmatize_sentence(self, sentence):\n        lemmatized_words = []\n        sentence = self.remove_punctuation(sentence)\n        words = word_tokenize(sentence)\n        tagged_words = pos_tag(words)\n        for word, tag in tagged_words:\n            if tag.startswith('J'):\n                lemmatized_word = self.lemmatizer.lemmatize(word, pos='a')\n            elif tag.startswith('V'):\n                lemmatized_word = self.lemmatizer.lemmatize(word, pos='v')\n            elif tag.startswith('N'):\n                lemmatized_word = self.lemmatizer.lemmatize(word, pos='n')\n            else:\n                lemmatized_word = self.lemmatizer.lemmatize(word)\n            lemmatized_words.append(lemmatized_word)\n        return lemmatized_words",
+    "code2": "    def lemmatize_sentence(self, sentence):\n        lemmatized_words = []\n        sentence = self.remove_punctuation(sentence)\n        words = word_tokenize(sentence)\n        tagged_words = pos_tag(words)\n        for word, tag in tagged_words:\n            if tag.startswith('J'):\n                lemmatized_word = self.lemmatizer.lemmatize(word, pos='a')\n            elif tag.startswith('V'):\n                lemmatized_word = self.lemmatizer.lemmatize(word, pos='v')\n            elif tag.startswith('N'):\n                lemmatized_word = self.lemmatizer.lemmatize(word, pos='n')\n            else:\n                lemmatized_word = self.lemmatizer.lemmatize(word)\n            lemmatized_words.append(lemmatized_word)\n        return lemmatized_words",
+    "code3": "    def lemmatize_sentence(self, sentence):\n        lemmatized_words = []\n        sentence = self.remove_punctuation(sentence)\n        words = word_tokenize(sentence)\n        tagged_words = pos_tag(words)\n        for word, tag in tagged_words:\n            if tag.startswith('V'):\n                lemmatized_word = self.lemmatizer.lemmatize(word, pos='v')\n            elif tag.startswith('J'):\n                lemmatized_word = self.lemmatizer.lemmatize(word, pos='a')\n            elif tag.startswith('R'):\n                lemmatized_word = self.lemmatizer.lemmatize(word, pos='r')\n            else:\n                lemmatized_word = self.lemmatizer.lemmatize(word)\n            lemmatized_words.append(lemmatized_word)\n        return lemmatized_words",
+    "ranges": [
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 372,
+                "end": 391
+            },
+            "code2": {
+                "start": 372,
+                "end": 391
+            },
+            "code3": {
+                "start": 259,
+                "end": 278
+            }
+        },
+        {
+            "name": "MOV-block/block",
+            "code1": {
+                "start": 409,
+                "end": 467
+            },
+            "code2": {
+                "start": 409,
+                "end": 467
+            },
+            "code3": {
+                "start": 296,
+                "end": 354
+            }
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 259,
+                "end": 278
+            },
+            "code2": {
+                "start": 259,
+                "end": 278
+            },
+            "code3": {
+                "start": 372,
+                "end": 391
+            }
+        },
+        {
+            "name": "MOV-block/block",
+            "code1": {
+                "start": 296,
+                "end": 354
+            },
+            "code2": {
+                "start": 296,
+                "end": 354
+            },
+            "code3": {
+                "start": 409,
+                "end": 467
+            }
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 500,
+                "end": 503
+            },
+            "code2": {
+                "start": 500,
+                "end": 503
+            },
+            "code3": {
+                "start": 500,
+                "end": 503
+            },
+            "description": "Target: 'R'"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 576,
+                "end": 579
+            },
+            "code2": {
+                "start": 576,
+                "end": 579
+            },
+            "code3": {
+                "start": 576,
+                "end": 579
+            },
+            "description": "Target: 'r'"
+        }
+    ],
+    "remains": []
+}

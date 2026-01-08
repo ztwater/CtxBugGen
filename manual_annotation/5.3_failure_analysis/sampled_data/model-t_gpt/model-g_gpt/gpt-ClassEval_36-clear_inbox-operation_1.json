@@ -1,0 +1,39 @@
+{
+    "code1": "    def clear_inbox(self, size):\n        if len(self.addr) == 0:\n            return\n        freed_space = 0\n        while freed_space < size and self.inbox:\n            email = self.inbox[0]\n            freed_space += email.size\n            del self.inbox[0]",
+    "code2": "    def clear_inbox(self, size):\n        if not self.inbox:\n            return\n        freed_space = 0\n        while freed_space < size and self.inbox:\n            email = self.inbox[0]\n            freed_space += email[\"size\"]\n            del self.inbox[0]",
+    "code3": "    def clear_inbox(self, size):\n        if len(self.addr) == 0:\n            return\n        freed_space = 0\n        while freed_space < size and self.inbox:\n            email = self.inbox[0]\n            freed_space += email['size']\n            del self.inbox[0]",
+    "ranges": [
+        {
+            "name": "INS-expression/subscript",
+            "code1": {
+                "start": 218,
+                "end": 228
+            },
+            "code2": {
+                "start": 213,
+                "end": 226
+            },
+            "code3": {
+                "start": 218,
+                "end": 231
+            },
+            "description": "Target: email['size']"
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 218,
+                "end": 228
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

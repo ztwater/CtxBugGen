@@ -1,0 +1,102 @@
+{
+    "code1": "    def add_heading(heading, level):\n        try:\n            doc = Document()\n            doc.add_heading(heading, level)\n            doc.save('document.docx')\n            return True\n        except:\n            return False",
+    "code2": "",
+    "code3": "    def add_heading(self, heading, level=1):\n        try:\n            doc = Document(self.file_path)\n            doc.add_heading(heading, level)\n            doc.save(self.file_path)\n            return True\n        except:\n            return False",
+    "ranges": [
+        {
+            "name": "MOV-token/identifier",
+            "code1": {
+                "start": 20,
+                "end": 27
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 26,
+                "end": 33
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 29,
+                "end": 34
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 20,
+                "end": 24
+            }
+        },
+        {
+            "name": "INS-expression/default_parameter",
+            "code1": {
+                "start": 19,
+                "end": 35
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 35,
+                "end": 42
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 144,
+                "end": 159
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 166,
+                "end": 180
+            },
+            "description": "Target: self.file_path"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 76,
+                "end": 78
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 85,
+                "end": 99
+            },
+            "description": "Target: self.file_path"
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 144,
+                "end": 159
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Adds a heading to the Word document.\n:param heading: str, the text of the heading.\n:param level: int, optional, the level of the heading (1, 2, 3, etc.; default is 1).\n:return: bool, True if the heading is successfully added, False otherwise."
+    ]
+}

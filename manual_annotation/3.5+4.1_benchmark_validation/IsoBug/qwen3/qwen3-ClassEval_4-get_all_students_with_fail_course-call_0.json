@@ -1,0 +1,26 @@
+{
+    "code1": "    def get_all_students_with_fail_course(self):\n        students = []\n        for name, student in self.students.items():\n            for course, score in student['courses'].keys():\n                if score < 60:\n                    students.append(name)\n                    break\n        return students",
+    "code2": "",
+    "code3": "    def get_all_students_with_fail_course(self):\n        students = []\n        for name, student in self.students.items():\n            for course, score in student['courses'].items():\n                if score < 60:\n                    students.append(name)\n                    break\n        return students",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 175,
+                "end": 179
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 175,
+                "end": 180
+            },
+            "description": "Target: student['courses'].items()"
+        }
+    ],
+    "remains": [
+        "Get all students who have any score blow 60\n:return: list of str ,student name"
+    ]
+}

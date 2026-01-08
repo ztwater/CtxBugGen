@@ -1,0 +1,24 @@
+{
+    "code1": "    def n_similarity(vector_list_1, vector_list_2):\n        if not (len(vector_list_1) and len(vector_list_2)):\n            raise ZeroDivisionError(\"At least one of the input lists is empty.\")\n        return dot(matutils.unitvec(array(vector_list_1).mean(axis=0)),\n                   matutils.unitvec(array(vector_list_2).mean(axis=0)))",
+    "code2": "    def n_similarity(vector_list_1, vector_list_2):\n        if not (len(vector_list_1) and len(vector_list_2)):\n            raise ZeroDivisionError(\"At least one of the input lists is empty.\")\n        return dot(matutils.unitvec(array(vector_list_1).mean(axis=0)),\n                   matutils.unitvec(array(vector_list_2).mean(axis=0)))",
+    "code3": "    def n_similarity(vector_list_1, vector_list_2):\n        if not (len(vector_list_1) and len(vector_list_2)):\n            raise ZeroDivisionError('At least one of the passed list is empty.')\n        return dot(matutils.unitvec(array(vector_list_1).mean(axis=0)),\n                   matutils.unitvec(array(vector_list_2).mean(axis=0)))",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 148,
+                "end": 191
+            },
+            "code2": {
+                "start": 148,
+                "end": 191
+            },
+            "code3": {
+                "start": 148,
+                "end": 191
+            },
+            "description": "Target: 'At least one of the passed list is empty.'"
+        }
+    ],
+    "remains": []
+}

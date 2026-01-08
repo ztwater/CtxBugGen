@@ -1,0 +1,28 @@
+{
+    "code1": "    def merge_pdfs(self, output_filepath):\n        pdf_writer = PyPDF2.PdfFileWriter()\n        for reader in self.readers:\n            for page_num in range(len(reader.pages)):\n                page = reader.pages[page_num]\n                pdf_writer.add_page(page)\n        with open(output_filepath, 'wb') as out:\n            pdf_writer.write(out)\n        return f\"Merged PDFs saved at {output_filepath}\"",
+    "code2": "",
+    "code3": "    def merge_pdfs(self, output_filepath):\n        pdf_writer = PyPDF2.PdfWriter()\n        for reader in self.readers:\n            for page_num in range(len(reader.pages)):\n                page = reader.pages[page_num]\n                pdf_writer.add_page(page)\n        with open(output_filepath, 'wb') as out:\n            pdf_writer.write(out)\n        return f\"Merged PDFs saved at {output_filepath}\"",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 71,
+                "end": 84
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 71,
+                "end": 80
+            },
+            "description": "Target: PyPDF2.PdfWriter()"
+        }
+    ],
+    "remains": [
+        "Read files in self.readers which stores handles to multiple PDF files.\nMerge them to one pdf and update the page number, then save in disk.\n:param output_filepath: str, ouput file path to save to\n:return: str, \"Merged PDFs saved at {output_filepath}\" if successfully merged",
+        "call [235,260] (pdf_writer.add_page(page))",
+        "call [322,343] (pdf_writer.write(out))"
+    ]
+}

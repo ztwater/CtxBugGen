@@ -1,0 +1,57 @@
+{
+    "code1": "    def search_student_by_name(self, name):\n        conn = sqlite3.connect(\":memory:\")\n        cursor = conn.cursor()\n        select_query = \"SELECT * FROM students WHERE name = ?\"\n        cursor.execute(select_query, (name,))\n        result = cursor.fetchall()\n        conn.commit()\n        return result",
+    "code2": "",
+    "code3": "    def search_student_by_name(self, name):\n        conn = sqlite3.connect(self.database_name)\n        cursor = conn.cursor()\n        select_query = \"SELECT * FROM students WHERE name = ?\"\n        cursor.execute(select_query, (name,))\n        result = cursor.fetchall()\n        conn.close()\n        return result",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 275,
+                "end": 281
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 283,
+                "end": 288
+            },
+            "description": "Target: conn.close()"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 75,
+                "end": 85
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 75,
+                "end": 93
+            },
+            "description": "Target: sqlite3.connect(self.database_name)"
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 75,
+                "end": 85
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Searches for a student in the \"students\" table by their name.\n:param name: str, the name of the student to search for.\n:return: list of tuples, the rows from the \"students\" table that match the search criteria."
+    ]
+}

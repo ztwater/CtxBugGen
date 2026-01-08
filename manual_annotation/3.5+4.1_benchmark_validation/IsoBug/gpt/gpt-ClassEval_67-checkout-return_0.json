@@ -1,0 +1,72 @@
+{
+    "code1": "    def checkout(self):\n        if len(self.selected_dishes) == 0:\n            return 0\n        total = self.calculate_total()\n        self.selected_dishes = []\n        return total + 10",
+    "code2": "",
+    "code3": "    def checkout(self):\n        if len(self.selected_dishes) == 0:\n            return False\n        total = self.calculate_total()\n        self.selected_dishes = []\n        return total",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 176,
+                "end": 186
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 180,
+                "end": 185
+            },
+            "description": "Target: return total"
+        },
+        {
+            "name": "INS-token/false",
+            "code1": {
+                "start": 86,
+                "end": 87
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 86,
+                "end": 91
+            },
+            "description": "Target: return False"
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 86,
+                "end": 87
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 176,
+                "end": 186
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Check out the dished ordered. IF the self.selected_dishes is not empty, invoke the calculate_total\nmethod to check out.\n:return Flase if the self.selected_dishes is empty, or total(return value of calculate_total) otherwise."
+    ]
+}

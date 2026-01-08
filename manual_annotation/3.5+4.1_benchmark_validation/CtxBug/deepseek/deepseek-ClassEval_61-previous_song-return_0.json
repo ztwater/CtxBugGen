@@ -1,0 +1,58 @@
+{
+    "code1": "    def previous_song(self):\n        if self.current_song:\n            current_index = self.playlist.index(self.current_song)\n            if current_index > 0:\n                self.current_song = self.playlist[current_index - 1]\n                return\n            else:\n                return\n        else:\n            return",
+    "code2": "",
+    "code3": "    def previous_song(self):\n        if self.current_song:\n            current_index = self.playlist.index(self.current_song)\n            if current_index > 0:\n                self.current_song = self.playlist[current_index - 1]\n                return True\n            else:\n                return False\n        else:\n            return False",
+    "ranges": [
+        {
+            "name": "INS-token/false",
+            "code1": {
+                "start": 319,
+                "end": 325
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 337,
+                "end": 342
+            },
+            "description": "Target: return False"
+        },
+        {
+            "name": "INS-token/true",
+            "code1": {
+                "start": 245,
+                "end": 251
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 252,
+                "end": 256
+            },
+            "description": "Target: return True"
+        },
+        {
+            "name": "INS-token/false",
+            "code1": {
+                "start": 286,
+                "end": 292
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 298,
+                "end": 303
+            },
+            "description": "Target: return False"
+        }
+    ],
+    "remains": [
+        "Switches to the previous song in the playlist.\n:return: True if the previous song was switched to, False if there was no previous song."
+    ]
+}

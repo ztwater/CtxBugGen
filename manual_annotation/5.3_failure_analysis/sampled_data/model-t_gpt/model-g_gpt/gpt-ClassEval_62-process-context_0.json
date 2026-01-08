@@ -1,0 +1,85 @@
+{
+    "code1": "    def process(string_list):\n        stop_word_list = {'a', 'an', 'the'}\n        words_list = [word for word in string_list if word not in stop_word_list]\n        return words_list",
+    "code2": "    def process(self, string_list):\n        stop_word_list = {'a', 'an', 'the'}\n        words_list = [word for word in string_list if word not in stop_word_list]\n        return words_list",
+    "code3": "    def process(self, string_list):\n        stop_word_list = self.construct_stop_word_list()\n        words_list = self.remove_stop_words(string_list, stop_word_list)\n        return words_list",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 15,
+                "end": 28
+            },
+            "code2": {
+                "start": 16,
+                "end": 20
+            },
+            "code3": {
+                "start": 16,
+                "end": 20
+            }
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 44,
+                "end": 92
+            },
+            "description": "Target: self.construct_stop_word_list()"
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 101,
+                "end": 165
+            },
+            "description": "Target: self.remove_stop_words(string_list, stop_word_list)"
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 38,
+                "end": 73
+            },
+            "code2": {
+                "start": 44,
+                "end": 79
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 82,
+                "end": 155
+            },
+            "code2": {
+                "start": 88,
+                "end": 161
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

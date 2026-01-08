@@ -1,0 +1,179 @@
+{
+    "code1": "    def vigenere_cipher(plaintext, key):\n        ciphertext = \"\"\n        key_index = 0\n        for char in plaintext:\n            if char.isalpha():\n                shift = ord(key[key_index % len(key)].lower()) - ord('a')\n                encrypted_char = chr((ord(char.lower()) - ord('a') + shift) % 26 + ord('a'))\n                ciphertext += encrypted_char.upper() if char.isupper() else encrypted_char\n                key_index += 1\n            else:\n                ciphertext += char\n        return ciphertext",
+    "code2": "",
+    "code3": "    def vigenere_cipher(self, plain_text):\n        encrypted_text = \"\"\n        key_index = 0\n        for char in plain_text:\n            if char.isalpha():\n                shift = ord(self.key[key_index % len(self.key)].lower()) - ord('a')\n                encrypted_char = chr((ord(char.lower()) - ord('a') + shift) % 26 + ord('a'))\n                encrypted_text += encrypted_char.upper() if char.isupper() else encrypted_char\n                key_index += 1\n            else:\n                encrypted_text += char\n        return encrypted_text",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 24,
+                "end": 33
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 24,
+                "end": 28
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 35,
+                "end": 38
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 30,
+                "end": 40
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 107,
+                "end": 116
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 113,
+                "end": 123
+            },
+            "description": "Target: plain_text"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 506,
+                "end": 516
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 531,
+                "end": 545
+            },
+            "description": "Target: encrypted_text"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 49,
+                "end": 59
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 51,
+                "end": 65
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 332,
+                "end": 342
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 349,
+                "end": 363
+            },
+            "description": "Target: encrypted_text"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 472,
+                "end": 482
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 493,
+                "end": 507
+            },
+            "description": "Target: encrypted_text"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 177,
+                "end": 180
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 184,
+                "end": 192
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 197,
+                "end": 200
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 209,
+                "end": 217
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 177,
+                "end": 180
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 197,
+                "end": 200
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Encrypts the plaintext using the Vigenere cipher.\n:param plaintext: The plaintext to encrypt, str.\n:return: The ciphertext, str."
+    ]
+}

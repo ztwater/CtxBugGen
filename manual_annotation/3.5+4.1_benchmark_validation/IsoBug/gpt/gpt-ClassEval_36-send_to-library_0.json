@@ -1,0 +1,103 @@
+{
+    "code1": "    def send_to(self, recv, content, size):\n        if not recv.is_full_with_one_more_email(int(size)):\n            timestamp = datetime.now().strftime(\"%Y/%m/%d %H:%M:%S\")\n            email = {\n                \"sender\": self.addr,\n                \"receiver\": recv.addr,\n                \"content\": content,\n                \"size\": size,\n                \"time\": timestamp,\n                \"state\": \"unread\"\n            }\n            recv.inbox.append(email)\n            return True\n        else:\n            self.clear_inbox(size)\n            return False",
+    "code2": "",
+    "code3": "    def send_to(self, recv, content, size):\n        if not recv.is_full_with_one_more_email(size):\n            timestamp = datetime.now().strftime(\"%Y-%m-%d %H:%M:%S\")\n            email = {\n                \"sender\": self.addr,\n                \"receiver\": recv.addr,\n                \"content\": content,\n                \"size\": size,\n                \"time\": timestamp,\n                \"state\": \"unread\"\n            }\n            recv.inbox.append(email)\n            return True\n        else:\n            self.clear_inbox(size)\n            return False",
+    "ranges": [
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 92,
+                "end": 101
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 59,
+                "end": 97
+            },
+            "description": "Target: recv.is_full_with_one_more_email(size)"
+        },
+        {
+            "name": "MOV-expression/attribute",
+            "code1": {
+                "start": 59,
+                "end": 91
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 59,
+                "end": 91
+            },
+            "description": "Target: recv.is_full_with_one_more_email(size)"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 152,
+                "end": 171
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 147,
+                "end": 166
+            },
+            "description": "Target: datetime.now().strftime(\"%Y-%m-%d %H:%M:%S\")"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 92,
+                "end": 95
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/argument_list",
+            "code1": {
+                "start": 91,
+                "end": 102
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 59,
+                "end": 102
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Sends an email to the given email address.\n:param recv: The email address of the receiver, str.\n:param content: The content of the email, str.\n:param size: The size of the email, float.\n:return: True if the email is sent successfully, False if the receiver's email box is full."
+    ]
+}

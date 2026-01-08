@@ -1,0 +1,26 @@
+{
+    "code1": "    def get_product_quantity(self, product_id):\n        if product_id in self.inventory:\n            return self.inventory[product_id]['name']\n        else:\n            return False",
+    "code2": "",
+    "code3": "    def get_product_quantity(self, product_id):\n        if product_id in self.inventory:\n            return self.inventory[product_id]['quantity']\n        else:\n            return False",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 135,
+                "end": 141
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 135,
+                "end": 145
+            },
+            "description": "Target: return self.inventory[product_id]['quantity']"
+        }
+    ],
+    "remains": [
+        "Get the quantity of specific product by product_id.\n:param product_id, int\n:return: if the product_id is in inventory then return the corresponding quantity,\nor False otherwise."
+    ]
+}

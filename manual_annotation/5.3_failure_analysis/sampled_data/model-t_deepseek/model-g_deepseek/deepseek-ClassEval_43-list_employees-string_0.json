@@ -1,0 +1,24 @@
+{
+    "code1": "    def list_employees(self):\n        employee_data = {}\n        if self.employees:\n            for employee_id, employee_info in self.employees.items():\n                employee_details = {}\n                employee_details['id'] = employee_id\n                for key, value in employee_info.items():\n                    employee_details[key] = value\n                employee_data[employee_id] = employee_details\n        return employee_data",
+    "code2": "    def list_employees(self):\n        employees_info = {}\n        if self.employees:\n            for emp_id, emp_info in self.employees.items():\n                emp_dict = {}\n                emp_dict['id'] = emp_id\n                for key, value in emp_info.items():\n                    emp_dict[key] = value\n                employees_info[emp_id] = emp_dict\n        return employees_info",
+    "code3": "    def list_employees(self):\n        employee_data = {}\n        if self.employees:\n            for employee_id, employee_info in self.employees.items():\n                employee_details = {}\n                employee_details[\"employee_ID\"] = employee_id\n                for key, value in employee_info.items():\n                    employee_details[key] = value\n                employee_data[employee_id] = employee_details\n        return employee_data",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 225,
+                "end": 229
+            },
+            "code2": {
+                "start": 200,
+                "end": 204
+            },
+            "code3": {
+                "start": 225,
+                "end": 238
+            },
+            "description": "Target: \"employee_ID\""
+        }
+    ],
+    "remains": []
+}

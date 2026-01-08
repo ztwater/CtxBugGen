@@ -1,0 +1,57 @@
+{
+    "code1": "    def update_currency_rate(currency, new_rate):\n        if currency not in self.currency_rates:\n            return False\n        self.currency_rates[currency] = new_rate",
+    "code2": "",
+    "code3": "    def update_currency_rate(self, currency, new_rate):\n        if currency not in self.rates:\n            return False\n        self.rates[currency] = new_rate",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 28,
+                "end": 48
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 29,
+                "end": 33
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 82,
+                "end": 96
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 88,
+                "end": 93
+            },
+            "description": "Target: self.rates"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 136,
+                "end": 150
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 133,
+                "end": 138
+            },
+            "description": "Target: self.rates"
+        }
+    ],
+    "remains": [
+        "Update the exchange rate for a certain currency\n:param currency:string\n:param new_rate:float\n:return:If successful, returns None; if unsuccessful, returns False"
+    ]
+}

@@ -1,0 +1,87 @@
+{
+    "code1": "    def is_valid_input(self, textnum):\n        textnum = textnum.lower().strip()\n        for word in textnum.split():\n            if word in self.ordinal_words:\n                continue\n            else:\n                for ending, replacement in self.ordinal_endings:\n                    if word.endswith(ending):\n                        word = \"%s%s\" % (word[:-len(ending)], replacement)\n                if word not in self.numwords:\n                    return False\n        return True",
+    "code2": "    def is_valid_input(self, textnum):\n        textnum = textnum.lower().strip()\n        for word in textnum.split():\n            if word in self.ordinal_words:\n                continue\n            else:\n                for ending, replacement in self.ordinal_endings:\n                    if word.endswith(ending):\n                        word = \"%s%s\" % (word[:-len(ending)], replacement)\n                if word not in self.numwords:\n                    return False\n        return True",
+    "code3": "    def is_valid_input(self, textnum):\n        textnum = textnum.replace('-', ' ')\n        for word in textnum.split():\n            if word in self.ordinal_words:\n                continue\n            else:\n                for ending, replacement in self.ordinal_endings:\n                    if word.endswith(ending):\n                        word = \"%s%s\" % (word[:-len(ending)], replacement)\n                if word not in self.numwords:\n                    return False\n        return True",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 73,
+                "end": 78
+            },
+            "code2": {
+                "start": 73,
+                "end": 78
+            },
+            "code3": {
+                "start": 57,
+                "end": 64
+            },
+            "description": "Target: textnum.replace('-', ' ')"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 57,
+                "end": 72
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 65,
+                "end": 72
+            },
+            "description": "Target: textnum.replace('-', ' ')"
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 78,
+                "end": 80
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 73,
+                "end": 76
+            },
+            "description": "Target: textnum.replace('-', ' ')"
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 78,
+                "end": 80
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 78,
+                "end": 81
+            },
+            "description": "Target: textnum.replace('-', ' ')"
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 57,
+                "end": 72
+            },
+            "code2": {
+                "start": 57,
+                "end": 72
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

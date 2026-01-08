@@ -1,0 +1,24 @@
+{
+    "code1": "    def process_file(self):\n        content = self.read_file()\n        content = ''.join([char for char in content if char.isalpha()])\n        self.write_file(content)\n        return",
+    "code2": "    def process_file(self):\n        content = self.read_file()\n        content = ''.join([char for char in content if char.isalpha()])\n        self.write_file(content)",
+    "code3": "    def process_file(self):\n        content = self.read_file()\n        content = ''.join([char for char in content if char.isalpha()])\n        self.write_file(content)\n        return content",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 176,
+                "end": 182
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 183,
+                "end": 190
+            },
+            "description": "Target: return content"
+        }
+    ],
+    "remains": []
+}

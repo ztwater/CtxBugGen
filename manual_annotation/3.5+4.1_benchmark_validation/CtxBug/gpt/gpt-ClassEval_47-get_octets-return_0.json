@@ -1,0 +1,57 @@
+{
+    "code1": "    def get_octets(self):\n        if self.is_valid():\n            return self.split(\".\")\n        else:\n            return []",
+    "code2": "",
+    "code3": "    def get_octets(self):\n        if self.is_valid():\n            return self.ip_address.split('.')\n        else:\n            return []",
+    "ranges": [
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 73,
+                "end": 77
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 73,
+                "end": 88
+            },
+            "description": "Target: return self.ip_address.split('.')"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 84,
+                "end": 87
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 95,
+                "end": 98
+            },
+            "description": "Target: return self.ip_address.split('.')"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 73,
+                "end": 77
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "If the IP address is valid, the list of four decimal numbers separated by \".\" constituting the IP address is returned; otherwise, an empty list is returned\n:return: list"
+    ]
+}

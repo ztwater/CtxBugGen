@@ -1,0 +1,56 @@
+{
+    "code1": "    def all_not_signed_in():\n        not_signed_in_users = []\n        for username, signed_in in signed_in_users.items():\n            if not signed_in:\n                not_signed_in_users.append(username)\n        return not_signed_in_users",
+    "code2": "",
+    "code3": "    def all_not_signed_in(self):\n        not_signed_in_users = []\n        for username, signed_in in self.users.items():\n            if not signed_in:\n                not_signed_in_users.append(username)\n        return not_signed_in_users",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 25,
+                "end": 27
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 26,
+                "end": 30
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 97,
+                "end": 112
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 101,
+                "end": 111
+            },
+            "description": "Target: self.users.items()"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 97,
+                "end": 112
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Get a list of usernames that are not signed in.\n:return: list[str], a list of usernames that are not signed in."
+    ]
+}

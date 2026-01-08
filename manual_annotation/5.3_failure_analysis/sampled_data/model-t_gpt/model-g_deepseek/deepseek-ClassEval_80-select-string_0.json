@@ -1,0 +1,146 @@
+{
+    "code1": "    def select(table, columns, where):\n        if columns != []:\n            columns = ', '.join(columns)\n        query = f'SELECT {columns} FROM {table}'\n        if where:\n            query += ' WHERE ' + ' AND '.join(f'{k} = {v}' for k, v in where.items())\n        return query",
+    "code2": "    def select(table, columns, where):\n        columns = ', '.join(columns) if columns else '*'\n        query = f\"SELECT {columns} FROM {table}\"\n        if where:\n            query += \" WHERE \" + ' AND '.join(f\"{k}='{v}'\" for k, v in where.items())\n        return query",
+    "code3": "    def select(table, columns='*', where=None):\n        if columns != '*':\n            columns = ', '.join(columns)\n        query = f\"SELECT {columns} FROM {table}\"\n        if where:\n            query += \" WHERE \" + ' AND '.join(f\"{k}='{v}'\" for k, v in where.items())\n        return query",
+    "ranges": [
+        {
+            "name": "INS-expression/default_parameter",
+            "code1": {
+                "start": 22,
+                "end": 29
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 22,
+                "end": 33
+            }
+        },
+        {
+            "name": "INS-expression/default_parameter",
+            "code1": {
+                "start": 22,
+                "end": 29
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 35,
+                "end": 45
+            }
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 61,
+                "end": 63
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 70,
+                "end": 73
+            },
+            "description": "Target: '*'"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 122,
+                "end": 154
+            },
+            "code2": {
+                "start": 112,
+                "end": 144
+            },
+            "code3": {
+                "start": 132,
+                "end": 164
+            },
+            "description": "Target: f\"SELECT {columns} FROM {table}\""
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 194,
+                "end": 203
+            },
+            "code2": {
+                "start": 184,
+                "end": 193
+            },
+            "code3": {
+                "start": 204,
+                "end": 213
+            }
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 219,
+                "end": 231
+            },
+            "code2": {
+                "start": 209,
+                "end": 221
+            },
+            "code3": {
+                "start": 229,
+                "end": 241
+            },
+            "description": "Target: f\"{k}='{v}'\""
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 22,
+                "end": 29
+            },
+            "code2": {
+                "start": 22,
+                "end": 29
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 31,
+                "end": 36
+            },
+            "code2": {
+                "start": 31,
+                "end": 36
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/list",
+            "code1": {
+                "start": 61,
+                "end": 63
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

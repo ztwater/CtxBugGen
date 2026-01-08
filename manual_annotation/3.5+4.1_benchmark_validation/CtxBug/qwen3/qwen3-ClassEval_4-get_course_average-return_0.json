@@ -1,0 +1,41 @@
+{
+    "code1": "    def get_course_average(self, course):\n        total = 0\n        count = 0\n        for student in self.students.values():\n            if course in student['courses']:\n                score = student['courses'][course]\n                if score is not None:\n                    total += score\n                    count += 1\n        return total / count if count > 0 else 0",
+    "code2": "",
+    "code3": "    def get_course_average(self, course):\n        total = 0\n        count = 0\n        for student in self.students.values():\n            if course in student['courses']:\n                score = student['courses'][course]\n                if score is not None:\n                    total += score\n                    count += 1\n        return total / count if count > 0 else None",
+    "ranges": [
+        {
+            "name": "INS-token/none",
+            "code1": {
+                "start": 372,
+                "end": 373
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 372,
+                "end": 376
+            },
+            "description": "Target: return total / count if count > 0 else None"
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 372,
+                "end": 373
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Get the average score of a specific course.\n:param course: str, course name\n:return: float, average scores of this course if anyone have score of this course, or None if nobody have records."
+    ]
+}

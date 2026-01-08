@@ -1,0 +1,118 @@
+{
+    "code1": "    def search(keyword):\n        results = [item for item in data if keyword in str(item)]\n        num_results = len(results)\n        num_pages = (num_results + 10 - 1) // 10\n        search_info = {\n            \"keyword\": keyword,\n            \"total_results\": num_results,\n            \"total_pages\": num_pages,\n            \"results\": results\n        }\n        return search_info",
+    "code2": "",
+    "code3": "    def search(self, keyword):\n        results = [item for item in self.data if keyword in str(item)]\n        num_results = len(results)\n        num_pages = (num_results + self.page_size - 1) // self.page_size\n        search_info = {\n            \"keyword\": keyword,\n            \"total_results\": num_results,\n            \"total_pages\": num_pages,\n            \"results\": results\n        }\n        return search_info",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 14,
+                "end": 23
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 15,
+                "end": 19
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 172,
+                "end": 174
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 195,
+                "end": 209
+            },
+            "description": "Target: self.page_size"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 67,
+                "end": 76
+            },
+            "description": "Target: self.data"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 161,
+                "end": 163
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 172,
+                "end": 186
+            },
+            "description": "Target: self.page_size"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 61,
+                "end": 65
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 161,
+                "end": 163
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 172,
+                "end": 174
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Search for items in the data that contain the given keyword.\n:param keyword: str, the keyword to search for\n:return: dict, containing search information such as total results and matching items"
+    ]
+}

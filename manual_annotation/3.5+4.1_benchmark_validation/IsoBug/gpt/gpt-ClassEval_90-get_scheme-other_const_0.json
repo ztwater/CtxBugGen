@@ -1,0 +1,41 @@
+{
+    "code1": "    def get_scheme(self):\n        scheme_end = self.url.find(\"://\")\n        if scheme_end != -1:\n            return self.url[:scheme_end]\n        return 0",
+    "code2": "",
+    "code3": "    def get_scheme(self):\n        scheme_end = self.url.find(\"://\")\n        if scheme_end != -1:\n            return self.url[:scheme_end]\n        return None",
+    "ranges": [
+        {
+            "name": "INS-token/none",
+            "code1": {
+                "start": 153,
+                "end": 154
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 153,
+                "end": 157
+            },
+            "description": "Target: None"
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 153,
+                "end": 154
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "get the scheme of the URL\n:return: string, If successful, return the scheme of the URL"
+    ]
+}

@@ -1,0 +1,26 @@
+{
+    "code1": "    def get_events(self, date):\n        events_on_date = []\n        for event in self.events:\n            if event['date'].date() != date.date():\n                events_on_date.append(event)\n        return events_on_date",
+    "code2": "",
+    "code3": "    def get_events(self, date):\n        events_on_date = []\n        for event in self.events:\n            if event['date'].date() == date.date():\n                events_on_date.append(event)\n        return events_on_date",
+    "ranges": [
+        {
+            "name": "UPD-token/comparison_operator_literal",
+            "code1": {
+                "start": 130,
+                "end": 132
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 130,
+                "end": 132
+            },
+            "description": "Target: event['date'].date() == date.date()"
+        }
+    ],
+    "remains": [
+        "Get all events on a given date.\n:param date: The date to get events for,datetime.\n:return: A list of events on the given date,list."
+    ]
+}

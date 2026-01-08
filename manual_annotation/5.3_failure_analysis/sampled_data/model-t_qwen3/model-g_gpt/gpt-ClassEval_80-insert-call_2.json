@@ -1,0 +1,55 @@
+{
+    "code1": "    def insert(table, data):\n        keys = ', '.join(data.keys())\n        values = ', '.join(f\"'{value}'\" if isinstance(value, str) else str(value) for value in data.values())\n        return f\"INSERT INTO {table} ({keys}) VALUES ({values})\"",
+    "code2": "    def insert(table, data):\n        keys = ', '.join(data.keys())\n        values = ', '.join(f\"'{value}'\" if isinstance(value, str) else str(value) for value in data.values())\n        return f\"INSERT INTO {table} ({keys}) VALUES ({values})\"",
+    "code3": "    def insert(table, data):\n        keys = ', '.join(data.keys())\n        values = ', '.join(f\"'{v}'\" for v in data.values())\n        return f\"INSERT INTO {table} ({keys}) VALUES ({values})\"",
+    "ranges": [
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 94,
+                "end": 148
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 94,
+                "end": 102
+            },
+            "description": "Target: ', '.join(f\"'{v}'\" for v in data.values())"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 153,
+                "end": 158
+            },
+            "code2": {
+                "start": 153,
+                "end": 158
+            },
+            "code3": {
+                "start": 107,
+                "end": 108
+            },
+            "description": "Target: ', '.join(f\"'{v}'\" for v in data.values())"
+        },
+        {
+            "name": "DEL-expression/conditional_expression",
+            "code1": {
+                "start": 94,
+                "end": 148
+            },
+            "code2": {
+                "start": 94,
+                "end": 148
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,56 @@
+{
+    "code1": "    def text2int(self, textnum):\n        textnum = textnum.replace('-', ' ')\n        current = result = 0\n        curstring = \"\"\n        onnumber = False\n        for word in textnum.split():\n            if word in self.ordinal_words:\n                scale, increment = self.ordinal_words[word]\n                current = current * scale + increment\n                onnumber = True\n            else:\n                for ending, replacement in self.ordinal_endings:\n                    if word.endswith(ending):\n                        word = \"%s%s\" % (word[:-len(ending)], replacement)\n                if word not in self.numwords:\n                    if onnumber:\n                        curstring += repr(result + current) + \" \"\n                    curstring += word + \" \"\n                    result = current = 0\n                    onnumber = False\n                else:\n                    scale, increment = self.numwords[word]\n                    current = current * scale + increment\n                    if scale > 100:\n                        result += current\n                        current = 0\n                    onnumber = True\n        if onnumber:\n            curstring += repr(result + current)\n        return curstring",
+    "code2": "    def text2int(self, textnum):\n        textnum = textnum.replace('-', ' ')\n        current = result = 0\n        curstring = \"\"\n        onnumber = False\n        for word in textnum.split():\n            if word in self.ordinal_words:\n                scale, increment = self.ordinal_words[word]\n                current = current * scale + increment\n                onnumber = True\n            else:\n                for ending, replacement in self.ordinal_endings:\n                    if word.endswith(ending):\n                        word = \"%s%s\" % (word[:-len(ending)], replacement)\n                if word not in self.numwords:\n                    if onnumber:\n                        curstring += repr(result + current) + \" \"\n                    curstring += word + \" \"\n                    result = current = 0\n                    onnumber = False\n                else:\n                    scale, increment = self.numwords[word]\n                    current = current * scale + increment\n                    if scale > 100:\n                        result += current\n                        current = 0\n                    onnumber = True\n        if onnumber:\n            curstring += repr(result + current)\n        return curstring",
+    "code3": "    def text2int(self, textnum):\n        textnum = textnum.replace('-', ' ')\n        current = result = 0\n        curstring = \"\"\n        onnumber = False\n        for word in textnum.split():\n            if word in self.ordinal_words:\n                scale, increment = (1, self.ordinal_words[word])\n                current = current * scale + increment\n                onnumber = True\n            else:\n                for ending, replacement in self.ordinal_endings:\n                    if word.endswith(ending):\n                        word = \"%s%s\" % (word[:-len(ending)], replacement)\n                if word not in self.numwords:\n                    if onnumber:\n                        curstring += repr(result + current) + \" \"\n                    curstring += word + \" \"\n                    result = current = 0\n                    onnumber = False\n                else:\n                    scale, increment = self.numwords[word]\n                    current = current * scale + increment\n                    if scale > 100:\n                        result += current\n                        current = 0\n                    onnumber = True\n        if onnumber:\n            curstring += repr(result + current)\n        return curstring",
+    "ranges": [
+        {
+            "name": "INS-expression/tuple",
+            "code1": {
+                "start": 269,
+                "end": 293
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 269,
+                "end": 298
+            },
+            "description": "Target: (1, self.ordinal_words[word])"
+        },
+        {
+            "name": "INS-token/integer",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 270,
+                "end": 271
+            },
+            "description": "Target: (1, self.ordinal_words[word])"
+        },
+        {
+            "name": "MOV-expression/subscript",
+            "code1": {
+                "start": 269,
+                "end": 293
+            },
+            "code2": {
+                "start": 269,
+                "end": 293
+            },
+            "code3": {
+                "start": 273,
+                "end": 297
+            },
+            "description": "Target: (1, self.ordinal_words[word])"
+        }
+    ],
+    "remains": []
+}

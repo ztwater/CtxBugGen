@@ -1,0 +1,86 @@
+{
+    "code1": "    def sell_stock(self, stock):\n        if stock['quantity'] > self.var_tmp_3[stock['name']]['quantity']:\n            return False\n        self.cash_balance += stock['price'] * stock['quantity']\n        return True",
+    "code2": "    def sell_stock(self, stock, quantity):\n        for stock in self.portfolio:\n            if stock['name'] == stock['name']:\n                if quantity > stock['quantity']:\n                    return False\n                stock['quantity'] -= quantity\n                self.cash_balance += stock['price'] * quantity\n                if stock['quantity'] == 0:\n                    self.portfolio.remove(stock)\n                return True\n        return False",
+    "code3": "    def sell_stock(self, stock):\n        if self.remove_stock(stock) == False:\n            return False\n        self.cash_balance += stock['price'] * stock['quantity']\n        return True",
+    "ranges": [
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 44,
+                "end": 61
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 44,
+                "end": 68
+            },
+            "description": "Target: self.remove_stock(stock) == False"
+        },
+        {
+            "name": "UPD-token/comparison_operator_literal",
+            "code1": {
+                "start": 62,
+                "end": 63
+            },
+            "code2": {
+                "start": 155,
+                "end": 156
+            },
+            "code3": {
+                "start": 69,
+                "end": 71
+            },
+            "description": "Target: self.remove_stock(stock) == False"
+        },
+        {
+            "name": "INS-token/false",
+            "code1": {
+                "start": 44,
+                "end": 61
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 72,
+                "end": 77
+            },
+            "description": "Target: self.remove_stock(stock) == False"
+        },
+        {
+            "name": "DEL-expression/subscript",
+            "code1": {
+                "start": 44,
+                "end": 61
+            },
+            "code2": {
+                "start": 157,
+                "end": 174
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/subscript",
+            "code1": {
+                "start": 64,
+                "end": 105
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

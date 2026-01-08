@@ -1,0 +1,73 @@
+{
+    "code1": "    def z_score(data):\n        mean = Statistics3.median(data)\n        std_deviation = Statistics3.mean(data)\n        if std_deviation is None or std_deviation == 0:\n            return None\n        return [(x - mean) / std_deviation for x in data]",
+    "code2": "",
+    "code3": "    def z_score(data):\n        mean = Statistics3.mean(data)\n        std_deviation = Statistics3.standard_deviation(data)\n        if std_deviation is None or std_deviation == 0:\n            return None\n        return [(x - mean) / std_deviation for x in data]",
+    "ranges": [
+        {
+            "name": "MOV-statement/expression_statement",
+            "code1": {
+                "start": 31,
+                "end": 62
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 69,
+                "end": 121
+            },
+            "description": "Target: Statistics3.standard_deviation(data)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 71,
+                "end": 84
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 31,
+                "end": 35
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 31,
+                "end": 35
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 69,
+                "end": 82
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 50,
+                "end": 56
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 97,
+                "end": 115
+            },
+            "description": "Target: Statistics3.standard_deviation(data)"
+        }
+    ],
+    "remains": [
+        "calculates the z-score of the given list.\n:param data: the given list, list.\n:return: the z-score of the given list, list.",
+        "call [38,60] (Statistics3.mean(data))"
+    ]
+}

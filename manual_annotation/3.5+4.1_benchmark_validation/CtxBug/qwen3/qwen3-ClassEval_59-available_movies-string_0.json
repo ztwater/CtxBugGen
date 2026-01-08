@@ -1,0 +1,103 @@
+{
+    "code1": "    def available_movies(self, start_time, end_time):\n        start_time = datetime.strptime(start_time, '%H:%M')\n        end_time = datetime.strptime(end_time, '%H:%M')\n        available_movies = []\n        for movie in self.movies:\n            if start_time <= movie[1] and movie[2] <= end_time:\n                available_movies.append(movie[0])\n        return available_movies",
+    "code2": "",
+    "code3": "    def available_movies(self, start_time, end_time):\n        start_time = datetime.strptime(start_time, '%H:%M')\n        end_time = datetime.strptime(end_time, '%H:%M')\n        available_movies = []\n        for movie in self.movies:\n            if start_time <= movie['start_time'] and movie['end_time'] <= end_time:\n                available_movies.append(movie['name'])\n        return available_movies",
+    "ranges": [
+        {
+            "name": "INS-expression/comparison_operator",
+            "code1": {
+                "start": 249,
+                "end": 271
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 249,
+                "end": 282
+            },
+            "description": "Target: 'start_time'"
+        },
+        {
+            "name": "INS-expression/comparison_operator",
+            "code1": {
+                "start": 249,
+                "end": 271
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 287,
+                "end": 316
+            },
+            "description": "Target: 'end_time'"
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 344,
+                "end": 345
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 364,
+                "end": 370
+            },
+            "description": "Target: 'name'"
+        },
+        {
+            "name": "DEL-expression/comparison_operator",
+            "code1": {
+                "start": 249,
+                "end": 271
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/comparison_operator",
+            "code1": {
+                "start": 276,
+                "end": 296
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 344,
+                "end": 345
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Get a list of available movies within the specified time range\n:param start_time: str, start time in HH:MM format\n:param end_time: str, end time in HH:MM format\n:return: list of str, names of available movies"
+    ]
+}

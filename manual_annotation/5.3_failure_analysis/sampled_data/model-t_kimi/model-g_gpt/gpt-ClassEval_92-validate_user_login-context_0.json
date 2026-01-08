@@ -1,0 +1,55 @@
+{
+    "code1": "    def validate_user_login(username, password):\n        user = database.get(username)\n        if user is not None and user[1] == password:\n            return True\n        return False",
+    "code2": "    def validate_user_login(self, username, password):\n        user = self.search_user_by_username(username)\n        if user is not None and user[2] == password:\n            return True\n        return False",
+    "code3": "    def validate_user_login(self, username, password):\n        user = self.search_user_by_username(username)\n        if user is not None and user[1] == password:\n            return True\n        return False",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 27,
+                "end": 47
+            },
+            "code2": {
+                "start": 28,
+                "end": 32
+            },
+            "code3": {
+                "start": 28,
+                "end": 32
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 64,
+                "end": 72
+            },
+            "code2": {
+                "start": 70,
+                "end": 74
+            },
+            "code3": {
+                "start": 70,
+                "end": 74
+            },
+            "description": "Target: self.search_user_by_username(username)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 73,
+                "end": 76
+            },
+            "code2": {
+                "start": 75,
+                "end": 98
+            },
+            "code3": {
+                "start": 75,
+                "end": 98
+            },
+            "description": "Target: self.search_user_by_username(username)"
+        }
+    ],
+    "remains": []
+}

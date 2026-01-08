@@ -1,0 +1,147 @@
+{
+    "code1": "    def play(self):\n        if self.playlist and self.current_song:\n            return self.playlist[0]\n        elif not self.playlist or not self.current_song:\n            return False",
+    "code2": "    def play(self):\n        if self.playlist and self.current_song is not None:\n            return self.playlist[self.current_song]\n        return False",
+    "code3": "    def play(self):\n        if self.playlist and self.current_song:\n            return self.playlist[0]\n        elif len(self.playlist): \n            return False",
+    "ranges": [
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 117,
+                "end": 135
+            },
+            "description": "Target: len(self.playlist)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 117,
+                "end": 120
+            },
+            "description": "Target: len(self.playlist)"
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 120,
+                "end": 135
+            },
+            "description": "Target: len(self.playlist)"
+        },
+        {
+            "name": "MOV-expression/attribute",
+            "code1": {
+                "start": 121,
+                "end": 134
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 121,
+                "end": 134
+            },
+            "description": "Target: len(self.playlist)"
+        },
+        {
+            "name": "DEL-token/not",
+            "code1": {
+                "start": 117,
+                "end": 120
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/not_operator",
+            "code1": {
+                "start": 117,
+                "end": 134
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/logical_operator_literal",
+            "code1": {
+                "start": 135,
+                "end": 137
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/not_operator",
+            "code1": {
+                "start": 138,
+                "end": 159
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/boolean_operator",
+            "code1": {
+                "start": 117,
+                "end": 159
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

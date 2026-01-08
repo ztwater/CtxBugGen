@@ -1,0 +1,129 @@
+{
+    "code1": "    def get_upcoming_events(self, n, from_date=None):\n        now = from_date if from_date else datetime.now()\n        upcoming_events = []\n        for event in self.events:\n            if event['start_time'] >= now:\n                upcoming_events.append(event)\n            if len(upcoming_events) == n:\n                break\n        return upcoming_events",
+    "code2": "    def get_upcoming_events(self, date, n):\n        upcoming_events = []\n        for event in self.events:\n            if event['start_time'] >= date:\n                upcoming_events.append(event)\n            if len(upcoming_events) == n:\n                break\n        return upcoming_events",
+    "code3": "    def get_upcoming_events(self, num_events):\n        now = datetime.now()\n        upcoming_events = []\n        for event in self.events:\n            if event['start_time'] >= now:\n                upcoming_events.append(event)\n            if len(upcoming_events) == num_events:\n                break\n        return upcoming_events",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 34,
+                "end": 35
+            },
+            "code2": {
+                "start": 34,
+                "end": 38
+            },
+            "code3": {
+                "start": 34,
+                "end": 44
+            },
+            "description": "Target: (self, num_events)"
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 96,
+                "end": 110
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 61,
+                "end": 75
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 302,
+                "end": 303
+            },
+            "code2": {
+                "start": 236,
+                "end": 237
+            },
+            "code3": {
+                "start": 267,
+                "end": 277
+            }
+        },
+        {
+            "name": "DEL-expression/default_parameter",
+            "code1": {
+                "start": 37,
+                "end": 51
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 68,
+                "end": 77
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 81,
+                "end": 90
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/else",
+            "code1": {
+                "start": 91,
+                "end": 95
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/conditional_expression",
+            "code1": {
+                "start": 68,
+                "end": 110
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

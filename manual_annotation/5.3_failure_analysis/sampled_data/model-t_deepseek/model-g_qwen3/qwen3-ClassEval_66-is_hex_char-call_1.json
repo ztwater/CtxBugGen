@@ -1,0 +1,39 @@
+{
+    "code1": "    def is_hex_char(char):\n        return char.isdigit() or ('a' <= char <= 'f')",
+    "code2": "    def is_hex_char(self, char):\n        return char.isdigit() or ('a' <= char <= 'f')",
+    "code3": "    def is_hex_char(char):\n        return char.isdigit() or ('a' <= char.lower() <= 'f')",
+    "ranges": [
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 61,
+                "end": 64
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 68,
+                "end": 80
+            },
+            "description": "Target: char.lower()"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 68,
+                "end": 72
+            },
+            "code2": {
+                "start": 74,
+                "end": 78
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

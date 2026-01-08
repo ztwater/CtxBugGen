@@ -1,0 +1,427 @@
+{
+    "code1": "    def query(weather_list, tmp_units):\n        city = weather_list\n        if city not in weather_list:\n            return False\n        else:\n            temperature = weather_list[city]['temperature']\n            weather = weather_list[city]['weather']\n        if weather_list[city]['temperature units'] != tmp_units:\n            if tmp_units == 'celsius':\n                return (temperature - 32) * 5/9, weather\n            elif tmp_units == 'fahrenheit':\n                return temperature * 9/5 + 32, weather\n        else:\n            return temperature, weather",
+    "code2": "",
+    "code3": "    def query(self, weather_list, tmp_units = 'celsius'):\n        self.weather_list = weather_list\n        if self.city not in weather_list:\n            return False\n        else:\n            self.temperature = self.weather_list[self.city]['temperature']\n            self.weather = self.weather_list[self.city]['weather']\n        if self.weather_list[self.city]['temperature units'] != tmp_units:\n            if tmp_units == 'celsius':\n                return self.fahrenheit_to_celsius(), self.weather\n            elif tmp_units == 'fahrenheit':\n                return self.celsius_to_fahrenheit(), self.weather\n        else:\n            return self.temperature, self.weather",
+    "ranges": [
+        {
+            "name": "MOV-token/identifier",
+            "code1": {
+                "start": 14,
+                "end": 26
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 20,
+                "end": 32
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 28,
+                "end": 37
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 14,
+                "end": 18
+            }
+        },
+        {
+            "name": "INS-expression/default_parameter",
+            "code1": {
+                "start": 13,
+                "end": 38
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 34,
+                "end": 55
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 48,
+                "end": 52
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 66,
+                "end": 83
+            },
+            "description": "Target: self.weather_list"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 79,
+                "end": 83
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 110,
+                "end": 119
+            },
+            "description": "Target: self.city"
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 192,
+                "end": 254
+            },
+            "description": "Target: self.city"
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 267,
+                "end": 321
+            },
+            "description": "Target: self.city"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 267,
+                "end": 279
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 333,
+                "end": 350
+            },
+            "description": "Target: self.weather_list"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 267,
+                "end": 279
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 351,
+                "end": 360
+            },
+            "description": "Target: self.city"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 549,
+                "end": 560
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 645,
+                "end": 661
+            },
+            "description": "Target: self.temperature"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 549,
+                "end": 560
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 663,
+                "end": 675
+            },
+            "description": "Target: self.weather"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 383,
+                "end": 407
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 459,
+                "end": 487
+            },
+            "description": "Target: self.fahrenheit_to_celsius()"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 383,
+                "end": 407
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 489,
+                "end": 501
+            },
+            "description": "Target: self.weather"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 484,
+                "end": 506
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 569,
+                "end": 597
+            },
+            "description": "Target: self.celsius_to_fahrenheit()"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 484,
+                "end": 506
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 599,
+                "end": 611
+            },
+            "description": "Target: self.weather"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 48,
+                "end": 52
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 79,
+                "end": 83
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 156,
+                "end": 203
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 216,
+                "end": 255
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 267,
+                "end": 279
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 280,
+                "end": 284
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 383,
+                "end": 407
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 409,
+                "end": 416
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 484,
+                "end": 506
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 508,
+                "end": 515
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 549,
+                "end": 560
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 562,
+                "end": 569
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Query the weather system for the weather and temperature of the city,and convert the temperature units based on the input parameter.\n:param weather_list: a dictionary of weather information for different cities,dict.\n:param tmp_units: the temperature units to convert to, str.\n:return: the temperature and weather of the city, tuple."
+    ]
+}

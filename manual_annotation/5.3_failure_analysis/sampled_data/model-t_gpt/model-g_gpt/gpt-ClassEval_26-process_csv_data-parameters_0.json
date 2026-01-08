@@ -1,0 +1,56 @@
+{
+    "code1": "    def process_csv_data(save_file_name, N):\n        title, data = self.read_csv(save_file_name)\n        column_data = [row[N] for row in data]\n        column_data = [row.upper() for row in column_data]\n        new_data = [title, column_data]\n        return self.write_csv(new_data, save_file_name.split('.')[0] + '_process.csv')",
+    "code2": "    def process_csv_data(self, N, save_file_name):\n        title, data = self.read_csv(save_file_name)\n        column_data = [row[N] for row in data]\n        column_data = [row.upper() for row in column_data]\n        new_data = [[title[N]]] + [[row] for row in column_data]\n        new_file_name = save_file_name.split('.')[0] + '_process.csv'\n        return self.write_csv(new_data, new_file_name)",
+    "code3": "    def process_csv_data(self, N, save_file_name):\n        title, data = self.read_csv(save_file_name)\n        column_data = [row[N] for row in data]\n        column_data = [row.upper() for row in column_data]\n        new_data = [title, column_data]\n        return self.write_csv(new_data, save_file_name.split('.')[0] + '_process.csv')",
+    "ranges": [
+        {
+            "name": "MOV-token/identifier",
+            "code1": {
+                "start": 25,
+                "end": 39
+            },
+            "code2": {
+                "start": 34,
+                "end": 48
+            },
+            "code3": {
+                "start": 34,
+                "end": 48
+            },
+            "description": "Target: (self, N, save_file_name)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 41,
+                "end": 42
+            },
+            "code2": {
+                "start": 25,
+                "end": 29
+            },
+            "code3": {
+                "start": 25,
+                "end": 29
+            },
+            "description": "Target: (self, N, save_file_name)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 24,
+                "end": 43
+            },
+            "code2": {
+                "start": 31,
+                "end": 32
+            },
+            "code3": {
+                "start": 31,
+                "end": 32
+            },
+            "description": "Target: (self, N, save_file_name)"
+        }
+    ],
+    "remains": []
+}

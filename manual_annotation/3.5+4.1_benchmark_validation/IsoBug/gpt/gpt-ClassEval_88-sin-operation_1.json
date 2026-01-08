@@ -1,0 +1,72 @@
+{
+    "code1": "    def sin(self, x):\n        x = x / 180 * pi\n        g = 0\n        t = x\n        n = 1\n        while fabs(t) >= 1e-15:\n            g += t\n            n += 1\n            t = -t * x * x * n / (2 * n - 2)\n        return round(g, 10)",
+    "code2": "",
+    "code3": "    def sin(self, x):\n        x = x / 180 * pi\n        g = 0\n        t = x\n        n = 1\n        while fabs(t) >= 1e-15:\n            g += t\n            n += 1\n            t = -t * x * x / (2 * n - 1) / (2 * n - 2)\n        return round(g, 10)",
+    "ranges": [
+        {
+            "name": "INS-token//",
+            "code1": {
+                "start": 186,
+                "end": 187
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 186,
+                "end": 187
+            },
+            "description": "Target: -t * x * x / (2 * n - 1) / (2 * n - 2)"
+        },
+        {
+            "name": "INS-expression/parenthesized_expression",
+            "code1": {
+                "start": 186,
+                "end": 187
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 188,
+                "end": 199
+            },
+            "description": "Target: -t * x * x / (2 * n - 1) / (2 * n - 2)"
+        },
+        {
+            "name": "DEL-token/*",
+            "code1": {
+                "start": 186,
+                "end": 187
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 188,
+                "end": 189
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Calculate the sin value of the x-degree angle\n:param x: float\n:return: float"
+    ]
+}

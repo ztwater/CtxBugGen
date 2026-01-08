@@ -1,0 +1,160 @@
+{
+    "code1": "    def palindromic_string(self):\n        max_length = 0\n        new_input_string = ''\n        output_string = ''\n        for i in self[:-1]:\n            new_input_string += i + '#'\n        new_input_string += self[-1]\n        for i in range(len(new_input_string)):\n            length =self.palindromic_length(i, 1, new_input_string)\n            if max_length < length:\n                max_length = length\n                start = i\n        for i in new_input_string[start - max_length:start + max_length + 1]:\n            if i != '#':\n                output_string += i\n        return output_string",
+    "code2": "    def palindromic_string(self):\n        self = self.input_string\n        max_length = 0\n        new_input_string = ''\n        output_string = ''\n        for i in self[:-1]:\n            new_input_string += i + '#'\n        new_input_string += self[-1]\n        for i in range(len(new_input_string)):\n            length = self.palindromic_length(i, 1, new_input_string)\n            if max_length < length:\n                max_length = length\n                start = i\n        for i in new_input_string[start - max_length:start + max_length + 1]:\n            if i != '#':\n                output_string += i\n        return output_string",
+    "code3": "    def palindromic_string(self):\n        max_length = 0\n        new_input_string = \"\"\n        output_string = \"\"\n        for i in self.input_string[:len(self.input_string) - 1]:\n            new_input_string += i + \"|\"\n        new_input_string += self.input_string[-1]\n        for i in range(len(new_input_string)):\n            length =self.palindromic_length(i, 1, new_input_string)\n            if max_length < length:\n                max_length = length\n                start = i\n        for i in new_input_string[start - max_length:start + max_length + 1]:\n            if i != \"|\":\n                output_string += i\n        return output_string",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 84,
+                "end": 86
+            },
+            "code2": {
+                "start": 117,
+                "end": 119
+            },
+            "code3": {
+                "start": 84,
+                "end": 86
+            }
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 111,
+                "end": 113
+            },
+            "code2": {
+                "start": 144,
+                "end": 146
+            },
+            "code3": {
+                "start": 111,
+                "end": 113
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 131,
+                "end": 135
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 131,
+                "end": 148
+            }
+        },
+        {
+            "name": "INS-expression/binary_operator",
+            "code1": {
+                "start": 137,
+                "end": 139
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 150,
+                "end": 176
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 210,
+                "end": 214
+            },
+            "code2": {
+                "start": 49,
+                "end": 66
+            },
+            "code3": {
+                "start": 247,
+                "end": 264
+            }
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 530,
+                "end": 533
+            },
+            "code2": {
+                "start": 564,
+                "end": 567
+            },
+            "code3": {
+                "start": 580,
+                "end": 583
+            },
+            "description": "Target: \"|\""
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 178,
+                "end": 181
+            },
+            "code2": {
+                "start": 211,
+                "end": 214
+            },
+            "code3": {
+                "start": 215,
+                "end": 218
+            },
+            "description": "Target: \"|\""
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 131,
+                "end": 135
+            },
+            "code2": {
+                "start": 164,
+                "end": 168
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/unary_operator",
+            "code1": {
+                "start": 137,
+                "end": 139
+            },
+            "code2": {
+                "start": 170,
+                "end": 172
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 210,
+                "end": 214
+            },
+            "code2": {
+                "start": 243,
+                "end": 247
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

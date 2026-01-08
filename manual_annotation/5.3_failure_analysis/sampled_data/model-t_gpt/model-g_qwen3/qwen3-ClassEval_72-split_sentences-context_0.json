@@ -1,0 +1,101 @@
+{
+    "code1": "    def split_sentences(text):\n        pattern = text.split('. ')\n        return pattern",
+    "code2": "    def split_sentences(self, text):\n        pattern = text.split('. ')\n        pattern[:-1] = [sentence.rstrip('.') for sentence in pattern[:-1]]\n        return pattern",
+    "code3": "    def split_sentences(self, text):\n        pattern = self.generate_split_sentences_pattern()\n        return self.split(pattern, text)",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 23,
+                "end": 29
+            },
+            "code2": {
+                "start": 24,
+                "end": 28
+            },
+            "code3": {
+                "start": 24,
+                "end": 28
+            }
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 81,
+                "end": 88
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 110,
+                "end": 135
+            },
+            "description": "Target: self.split(pattern, text)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 49,
+                "end": 53
+            },
+            "code2": {
+                "start": 55,
+                "end": 59
+            },
+            "code3": {
+                "start": 55,
+                "end": 59
+            },
+            "description": "Target: self.generate_split_sentences_pattern()"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 54,
+                "end": 59
+            },
+            "code2": {
+                "start": 60,
+                "end": 65
+            },
+            "code3": {
+                "start": 60,
+                "end": 92
+            },
+            "description": "Target: self.generate_split_sentences_pattern()"
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 60,
+                "end": 64
+            },
+            "code2": {
+                "start": 66,
+                "end": 70
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 81,
+                "end": 88
+            },
+            "code2": {
+                "start": 162,
+                "end": 169
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

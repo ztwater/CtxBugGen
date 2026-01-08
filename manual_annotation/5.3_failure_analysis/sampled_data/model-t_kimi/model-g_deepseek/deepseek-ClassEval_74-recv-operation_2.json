@@ -1,0 +1,84 @@
+{
+    "code1": "    def recv(self, info):\n        if not isinstance(info, dict) or \"addr\" not in info or \"content\" not in info:\n            return -1\n        addr = info[\"addr\"]\n        content = info[\"content\"]\n        if addr not in self.whitelist:\n            return False\n        else:\n            self.buffer = info\n            return self.buffer[\"content\"]",
+    "code2": "    def recv(self, info):\n        if not isinstance(info, dict) or \"addr\" not in info or \"content\" not in info:\n            return False\n        addr = info[\"addr\"]\n        content = info[\"content\"]\n        if addr not in self.white_list:\n            return False\n        else:\n            self.receive_struct = info\n            return self.receive_struct[\"content\"]",
+    "code3": "    def recv(self, info):\n        if not isinstance(info, dict) or \"addr\" not in info or \"content\" not in info:\n            return -1\n        addr = info[\"addr\"]\n        content = info[\"content\"]\n        if addr not in self.white_list:\n            return False\n        else:\n            self.receive_struct = {\"addr\": addr, \"content\": content}\n            return self.receive_struct[\"content\"]",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 224,
+                "end": 233
+            },
+            "code2": {
+                "start": 227,
+                "end": 237
+            },
+            "code3": {
+                "start": 224,
+                "end": 234
+            }
+        },
+        {
+            "name": "INS-expression/dictionary",
+            "code1": {
+                "start": 300,
+                "end": 304
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 309,
+                "end": 343
+            },
+            "description": "Target: {\"addr\": addr, \"content\": content}"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 291,
+                "end": 297
+            },
+            "code2": {
+                "start": 295,
+                "end": 309
+            },
+            "code3": {
+                "start": 292,
+                "end": 306
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 329,
+                "end": 335
+            },
+            "code2": {
+                "start": 341,
+                "end": 355
+            },
+            "code3": {
+                "start": 368,
+                "end": 382
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 300,
+                "end": 304
+            },
+            "code2": {
+                "start": 312,
+                "end": 316
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

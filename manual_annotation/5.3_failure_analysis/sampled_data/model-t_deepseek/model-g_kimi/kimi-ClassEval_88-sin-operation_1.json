@@ -1,0 +1,102 @@
+{
+    "code1": "    def sin(self, x):\n        x = x / 180 * pi\n        g = 0\n        t = x\n        n = 1\n        while fabs(t) >= 1e-15:\n            g += t\n            n += 1\n            t = -t * x * x / (n * 2 - 1) / (n * 2)\n        return round(g, 10)",
+    "code2": "    def sin(self, x):\n        x = x / 180 * pi\n        g = 0\n        t = x\n        n = 1\n        while fabs(t) >= 1e-15:\n            g += t\n            n += 1\n            t = -t * x * x / (n * 2 - 1) / (n * 2)\n        return round(g, 10)",
+    "code3": "    def sin(self, x):\n        x = x / 180 * pi\n        g = 0\n        t = x\n        n = 1\n        while fabs(t) >= 1e-15:\n            g += t\n            n += 1\n            t = -t * x * x / (2 * n - 1) / (2 * n - 2)\n        return round(g, 10)",
+    "ranges": [
+        {
+            "name": "INS-expression/binary_operator",
+            "code1": {
+                "start": 203,
+                "end": 204
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 203,
+                "end": 208
+            },
+            "description": "Target: -t * x * x / (2 * n - 1) / (2 * n - 2)"
+        },
+        {
+            "name": "INS-token/-",
+            "code1": {
+                "start": 203,
+                "end": 204
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 209,
+                "end": 210
+            },
+            "description": "Target: -t * x * x / (2 * n - 1) / (2 * n - 2)"
+        },
+        {
+            "name": "MOV-token/*/*",
+            "code1": {
+                "start": 191,
+                "end": 192
+            },
+            "code2": {
+                "start": 191,
+                "end": 192
+            },
+            "code3": {
+                "start": 191,
+                "end": 192
+            },
+            "description": "Target: -t * x * x / (2 * n - 1) / (2 * n - 2)"
+        },
+        {
+            "name": "MOV-token/identifier",
+            "code1": {
+                "start": 189,
+                "end": 190
+            },
+            "code2": {
+                "start": 189,
+                "end": 190
+            },
+            "code3": {
+                "start": 193,
+                "end": 194
+            },
+            "description": "Target: -t * x * x / (2 * n - 1) / (2 * n - 2)"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 203,
+                "end": 204
+            },
+            "code2": {
+                "start": 203,
+                "end": 204
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/*",
+            "code1": {
+                "start": 205,
+                "end": 206
+            },
+            "code2": {
+                "start": 205,
+                "end": 206
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

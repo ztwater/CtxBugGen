@@ -1,0 +1,70 @@
+{
+    "code1": "    def tan(self, x):\n        if self.cos(x) != 0:\n            result = self.sin(x) / self.cos(x)\n            return result\n        else:\n            return None",
+    "code2": "    def tan(self, x):\n        if self.cos(x) != 0:\n            return self.sin(x) / self.cos(x)\n        else:\n            return None",
+    "code3": "    def tan(self, x):\n        if self.cos(x) != 0:\n            result = self.sin(x) / self.cos(x)\n            return round(result, 10)\n        else:\n            return False",
+    "ranges": [
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 117,
+                "end": 123
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 117,
+                "end": 134
+            },
+            "description": "Target: return round(result, 10)"
+        },
+        {
+            "name": "INS-token/false",
+            "code1": {
+                "start": 157,
+                "end": 161
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 168,
+                "end": 173
+            },
+            "description": "Target: return False"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 117,
+                "end": 123
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/none",
+            "code1": {
+                "start": 157,
+                "end": 161
+            },
+            "code2": {
+                "start": 129,
+                "end": 133
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

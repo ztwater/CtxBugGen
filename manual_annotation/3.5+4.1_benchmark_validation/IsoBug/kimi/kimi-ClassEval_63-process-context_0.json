@@ -1,0 +1,147 @@
+{
+    "code1": "    def process(self, string_list):\n        words_list = []\n        for string in string_list:\n            processed_string = re.sub(r'[^a-zA-Z]', '', string.lower())\n            words = processed_string.split()\n            words_list.append(words)\n        word_frequency_dict = {}\n        for words in words_list:\n            for word in words:\n                if word in word_frequency_dict:\n                    word_frequency_dict[word] += 2\n                else:\n                    word_frequency_dict[word] = 1\n        sorted_word_frequency = dict(sorted(word_frequency_dict.items(), key=lambda x: x[0]))\n        top_5_word_frequency = dict(list(sorted_word_frequency.items())[:5])\n        return top_5_word_frequency",
+    "code2": "",
+    "code3": "    def process(self, string_list):\n        words_list = self.process_data(string_list)\n        word_frequency_dict = self.calculate_word_frequency(words_list)\n        return word_frequency_dict",
+    "ranges": [
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 44,
+                "end": 87
+            },
+            "description": "Target: self.process_data(string_list)"
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 96,
+                "end": 159
+            },
+            "description": "Target: self.calculate_word_frequency(words_list)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 703,
+                "end": 723
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 175,
+                "end": 194
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 44,
+                "end": 59
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/for_statement",
+            "code1": {
+                "start": 68,
+                "end": 248
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 257,
+                "end": 281
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/for_statement",
+            "code1": {
+                "start": 290,
+                "end": 516
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 525,
+                "end": 610
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 619,
+                "end": 687
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "keep only English letters and spaces in the string, then convert the string to lower case, and then split the string into a list of words. Calculate the word frequency of each word in the list of words list, and sort the word frequency dictionary by value in descending order.\n:param string_list: a list of strings\n:return: top 5 word frequency dictionary, a dictionary of word frequency, key is word, value is frequency"
+    ]
+}

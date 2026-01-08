@@ -1,0 +1,39 @@
+{
+    "code1": "    def validate_phone_number(self, phone_number):\n        pattern = self.generate_phone_number_pattern()\n        return pattern.match(phone_number) is not None",
+    "code2": "    def validate_phone_number(self, phone_number):\n        pattern = self.generate_phone_number_pattern()\n        return pattern.match(phone_number) is not None",
+    "code3": "    def validate_phone_number(self, phone_number):\n        pattern = self.generate_phone_number_pattern()\n        return self.match(pattern, phone_number)",
+    "ranges": [
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 121,
+                "end": 160
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 121,
+                "end": 154
+            },
+            "description": "Target: return self.match(pattern, phone_number)"
+        },
+        {
+            "name": "DEL-expression/comparison_operator",
+            "code1": {
+                "start": 121,
+                "end": 160
+            },
+            "code2": {
+                "start": 121,
+                "end": 160
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

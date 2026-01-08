@@ -1,0 +1,57 @@
+{
+    "code1": "    def extract_file(self, file_name, output_path):\n        try:\n            with zipfile.ZipFile(file_name, 'r') as zip_file:\n                zip_file.extract(self.file_name, output_path)\n            return True\n        except:\n            return False",
+    "code2": "",
+    "code3": "    def extract_file(self, file_name, output_path):\n        try:\n            with zipfile.ZipFile(self.file_name, 'r') as zip_file:\n                zip_file.extract(file_name, output_path)\n            return True\n        except:\n            return False",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 160,
+                "end": 174
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 165,
+                "end": 174
+            },
+            "description": "Target: zip_file.extract(file_name, output_path)"
+        },
+        {
+            "name": "MOV-expression/attribute",
+            "code1": {
+                "start": 160,
+                "end": 174
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 98,
+                "end": 112
+            },
+            "description": "Target: zipfile.ZipFile(self.file_name, 'r')"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 98,
+                "end": 107
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Extract the file with the specified name from the zip file and place it in the specified path\n:param file_name:string, The name of the file to be uncompressed\n:param output_path:string, The location of the extracted file\n:return: True or False, representing whether the extraction operation was successful"
+    ]
+}

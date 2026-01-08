@@ -1,0 +1,264 @@
+{
+    "code1": "    def prepare(self, expression):\n        op_stack = deque([','])\n        arr = list(expression)\n        current_index = 0\n        count = 0\n        for i, current_op in enumerate(arr):\n            if self.is_operator(current_op):\n                if current_index > 0:\n                    self.postfix_stack.append(\"\".join(arr[count: count + current_index]))\n                peek_op = op_stack[-1]\n                if current_op == ')':\n                    while op_stack[-1] != '(':\n                        self.postfix_stack.append(str(op_stack.pop()))\n                    op_stack.pop()\n                else:\n                    while peek_op != '(' and peek_op != ',' and self.compare(peek_op, current_op):\n                        self.postfix_stack.append(str(op_stack.pop()))\n                        peek_op = op_stack[-1]\n                    op_stack.append(current_op)\n                current_index = 0\n                count = i + 1\n            else:\n                current_index += 1\n        if current_index > 1 or (current_index == 1 and not self.is_operator(arr[count])):\n            self.postfix_stack.append(\"\".join(arr[count: count + current_index]))\n        while op_stack[-1] != ',':\n            self.postfix_stack.append(str(op_stack.pop()))",
+    "code2": "    def prepare(self, expression):\n        op_stack = deque([','])\n        arr = list(expression)\n        current_index = 0\n        count = 0\n        for i, current_op in enumerate(arr):\n            if self.is_operator(current_op):\n                if current_index > 0:\n                    self.postfix_stack.append(\"\".join(arr[count: count + current_index]))\n                peek_op = op_stack[-1]\n                if current_op == ')':\n                    while op_stack[-1] != '(':\n                        self.postfix_stack.append(str(op_stack.pop()))\n                    op_stack.pop()\n                else:\n                    while peek_op != '(' and peek_op != ',' and self.compare(peek_op, current_op):\n                        self.postfix_stack.append(str(op_stack.pop()))\n                        peek_op = op_stack[-1]\n                    op_stack.append(current_op)\n                current_index = 0\n                count = i + 1\n            else:\n                current_index += 1\n        if current_index > 1 or (current_index == 1 and not self.is_operator(arr[count])):\n            self.postfix_stack.append(\"\".join(arr[count: count + current_index]))\n        while op_stack[-1] != ',':\n            self.postfix_stack.append(str(op_stack.pop()))",
+    "code3": "    def prepare(self, expression):\n        op_stack = deque([','])\n        arr = list(expression)\n        current_index = 0\n        count = 0\n        for i, current_op in enumerate(arr):\n            if self.is_operator(current_op):\n                if count > 0:\n                    self.postfix_stack.append(\"\".join(arr[current_index: current_index + count]))\n                peek_op = op_stack[-1]\n                if current_op == ')':\n                    while op_stack[-1] != '(':\n                        self.postfix_stack.append(str(op_stack.pop()))\n                    op_stack.pop()\n                else:\n                    while current_op != '(' and peek_op != ',' and self.compare(current_op, peek_op):\n                        self.postfix_stack.append(str(op_stack.pop()))\n                        peek_op = op_stack[-1]\n                    op_stack.append(current_op)\n                count = 0\n                current_index = i + 1\n            else:\n                count += 1\n        if count > 1 or (count == 1 and not self.is_operator(arr[current_index])):\n            self.postfix_stack.append(\"\".join(arr[current_index: current_index + count]))\n        while op_stack[-1] != ',':\n            self.postfix_stack.append(str(op_stack.pop()))",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 1005,
+                "end": 1018
+            },
+            "code2": {
+                "start": 1005,
+                "end": 1018
+            },
+            "code3": {
+                "start": 1000,
+                "end": 1005
+            },
+            "description": "Target: count"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 1027,
+                "end": 1040
+            },
+            "code2": {
+                "start": 1027,
+                "end": 1040
+            },
+            "code3": {
+                "start": 1014,
+                "end": 1019
+            },
+            "description": "Target: count"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 251,
+                "end": 264
+            },
+            "code2": {
+                "start": 251,
+                "end": 264
+            },
+            "code3": {
+                "start": 251,
+                "end": 256
+            },
+            "description": "Target: count"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 893,
+                "end": 906
+            },
+            "code2": {
+                "start": 893,
+                "end": 906
+            },
+            "code3": {
+                "start": 896,
+                "end": 901
+            },
+            "description": "Target: count"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 927,
+                "end": 932
+            },
+            "code2": {
+                "start": 927,
+                "end": 932
+            },
+            "code3": {
+                "start": 922,
+                "end": 935
+            },
+            "description": "Target: current_index"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 975,
+                "end": 988
+            },
+            "code2": {
+                "start": 975,
+                "end": 988
+            },
+            "code3": {
+                "start": 978,
+                "end": 983
+            },
+            "description": "Target: count"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 1075,
+                "end": 1080
+            },
+            "code2": {
+                "start": 1075,
+                "end": 1080
+            },
+            "code3": {
+                "start": 1054,
+                "end": 1067
+            },
+            "description": "Target: current_index"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 1135,
+                "end": 1140
+            },
+            "code2": {
+                "start": 1135,
+                "end": 1140
+            },
+            "code3": {
+                "start": 1122,
+                "end": 1135
+            },
+            "description": "Target: current_index"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 1142,
+                "end": 1147
+            },
+            "code2": {
+                "start": 1142,
+                "end": 1147
+            },
+            "code3": {
+                "start": 1137,
+                "end": 1150
+            },
+            "description": "Target: current_index"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 1150,
+                "end": 1163
+            },
+            "code2": {
+                "start": 1150,
+                "end": 1163
+            },
+            "code3": {
+                "start": 1153,
+                "end": 1158
+            },
+            "description": "Target: count"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 638,
+                "end": 645
+            },
+            "code2": {
+                "start": 638,
+                "end": 645
+            },
+            "code3": {
+                "start": 638,
+                "end": 648
+            },
+            "description": "Target: current_op"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 689,
+                "end": 696
+            },
+            "code2": {
+                "start": 689,
+                "end": 696
+            },
+            "code3": {
+                "start": 692,
+                "end": 702
+            },
+            "description": "Target: current_op"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 698,
+                "end": 708
+            },
+            "code2": {
+                "start": 698,
+                "end": 708
+            },
+            "code3": {
+                "start": 704,
+                "end": 711
+            },
+            "description": "Target: peek_op"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 328,
+                "end": 333
+            },
+            "code2": {
+                "start": 328,
+                "end": 333
+            },
+            "code3": {
+                "start": 320,
+                "end": 333
+            },
+            "description": "Target: current_index"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 335,
+                "end": 340
+            },
+            "code2": {
+                "start": 335,
+                "end": 340
+            },
+            "code3": {
+                "start": 335,
+                "end": 348
+            },
+            "description": "Target: current_index"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 343,
+                "end": 356
+            },
+            "code2": {
+                "start": 343,
+                "end": 356
+            },
+            "code3": {
+                "start": 351,
+                "end": 356
+            },
+            "description": "Target: count"
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,87 @@
+{
+    "code1": "    def match_in_pattern(char):\n        for i in range(len(pattern) - 1, -1, -1):\n            if char == pattern[i]:\n                return i\n        return -1",
+    "code2": "",
+    "code3": "    def match_in_pattern(self, char):\n        for i in range(self.patLen - 1, -1, -1):\n            if char == self.pattern[i]:\n                return i\n        return -1",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 24,
+                "end": 30
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 25,
+                "end": 29
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 55,
+                "end": 67
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 61,
+                "end": 72
+            },
+            "description": "Target: self.patLen"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 105,
+                "end": 112
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 110,
+                "end": 122
+            },
+            "description": "Target: self.pattern"
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 55,
+                "end": 67
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 105,
+                "end": 112
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Finds the rightmost occurrence of a character in the pattern.\n:param char: The character to be searched for, str.\n:return: The index of the rightmost occurrence of the character in the pattern, int."
+    ]
+}

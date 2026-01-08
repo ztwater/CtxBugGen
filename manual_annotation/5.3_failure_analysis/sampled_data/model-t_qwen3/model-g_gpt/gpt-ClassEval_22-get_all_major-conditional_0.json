@@ -1,0 +1,71 @@
+{
+    "code1": "    def get_all_major(self):\n        major_list = []\n        for student in self.students:\n            if \"major\" in student:\n                major_list.append(student[\"major\"])\n        return major_list",
+    "code2": "    def get_all_major(self):\n        major_list = []\n        for student in self.students:\n            if \"major\" in student:\n                major_list.append(student[\"major\"])\n        return major_list",
+    "code3": "    def get_all_major(self):\n        major_list = []\n        for student in self.students:\n            if student[\"major\"] not in major_list:\n                major_list.append(student[\"major\"])\n        return major_list",
+    "ranges": [
+        {
+            "name": "INS-expression/subscript",
+            "code1": {
+                "start": 106,
+                "end": 113
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 106,
+                "end": 122
+            },
+            "description": "Target: student[\"major\"] not in major_list"
+        },
+        {
+            "name": "INS-token/not in",
+            "code1": {
+                "start": 106,
+                "end": 113
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 123,
+                "end": 129
+            },
+            "description": "Target: student[\"major\"] not in major_list"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 117,
+                "end": 124
+            },
+            "code2": {
+                "start": 117,
+                "end": 124
+            },
+            "code3": {
+                "start": 130,
+                "end": 140
+            },
+            "description": "Target: student[\"major\"] not in major_list"
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 106,
+                "end": 113
+            },
+            "code2": {
+                "start": 106,
+                "end": 113
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,85 @@
+{
+    "code1": "    def delete(table, where):\n        query = f'DELETE FROM {table}'\n        if where:\n            query += ' WHERE ' + ' AND '.join(f'{k} = {v!r}' for k, v in where.items())\n        return query",
+    "code2": "    def delete(table, where):\n        query = f'DELETE FROM {table}'\n        if where:\n            query += ' WHERE ' + ' AND '.join(f\"{k}='{v}'\" for k, v in where.items())\n        return query",
+    "code3": "    def delete(table, where=None):\n        query = f\"DELETE FROM {table}\"\n        if where:\n            query += \" WHERE \" + ' AND '.join(f\"{k}='{v}'\" for k, v in where.items())\n        return query",
+    "ranges": [
+        {
+            "name": "INS-expression/default_parameter",
+            "code1": {
+                "start": 22,
+                "end": 27
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 22,
+                "end": 32
+            }
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 46,
+                "end": 68
+            },
+            "code2": {
+                "start": 46,
+                "end": 68
+            },
+            "code3": {
+                "start": 51,
+                "end": 73
+            },
+            "description": "Target: f\"DELETE FROM {table}\""
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 108,
+                "end": 117
+            },
+            "code2": {
+                "start": 108,
+                "end": 117
+            },
+            "code3": {
+                "start": 113,
+                "end": 122
+            }
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 133,
+                "end": 147
+            },
+            "code2": {
+                "start": 133,
+                "end": 145
+            },
+            "code3": {
+                "start": 138,
+                "end": 150
+            },
+            "description": "Target: f\"{k}='{v}'\""
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 22,
+                "end": 27
+            },
+            "code2": {
+                "start": 22,
+                "end": 27
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

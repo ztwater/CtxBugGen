@@ -1,0 +1,31 @@
+Please adapt the provided code `{METHOD_NAME}` to the class context of `{CLASS_NAME}`. The adapted method should perform the functionality in the following description:
+```
+{METHOD_DESCRIPTION}
+```
+
+### Provided Code:
+```
+{PROVIDED_CODE}
+```
+
+### Class Context:
+```
+{CLASS_CONTEXT}
+```
+
+Your output should be a json including two fields:
+- adapted_method: The adapted method, please do not add/modify the class context or write anything else in this field.
+- explanation: A brief explanation of your adaptation.
+
+The format is as follows:
+```json
+[
+    {{
+        "adapted_method": "def ...",
+        "explanation": "I have modified ... to ... because ... / No adaptations have been made because the provided code is correct."
+    }}
+]
+```
+
+### Output:
+

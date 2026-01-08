@@ -1,0 +1,86 @@
+{
+    "code1": "    def get_binary(self, extra_param=None):\n        if self.is_valid():\n            binary_octets = []\n            for octet in self.get_octets():\n                binary_octets.append(format(int(octet) + 1, '08b'))\n            return '.'.join(binary_octets)\n        else:\n            return ''",
+    "code2": "",
+    "code3": "    def get_binary(self):\n        if self.is_valid():\n            binary_octets = []\n            for octet in self.get_octets():\n                binary_octets.append(format(int(octet), '08b'))\n            return '.'.join(binary_octets)\n        else:\n            return ''",
+    "ranges": [
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 191,
+                "end": 201
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 173,
+                "end": 183
+            }
+        },
+        {
+            "name": "DEL-expression/default_parameter",
+            "code1": {
+                "start": 25,
+                "end": 41
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/+",
+            "code1": {
+                "start": 202,
+                "end": 203
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 204,
+                "end": 205
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 191,
+                "end": 205
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "If the IP address is valid, return the binary form of the IP address; otherwise, return ''\n:return: string",
+        "parameters [18,24] ((self))"
+    ]
+}

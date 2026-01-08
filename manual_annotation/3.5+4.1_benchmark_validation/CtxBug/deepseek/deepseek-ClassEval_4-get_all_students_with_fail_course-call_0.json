@@ -1,0 +1,41 @@
+{
+    "code1": "    def get_all_students_with_fail_course(self):\n        students = []\n        for name, student in self.students.items():\n            for course, score in student.items():\n                if score < 60:\n                    students.append(name)\n                    break\n        return students",
+    "code2": "",
+    "code3": "    def get_all_students_with_fail_course(self):\n        students = []\n        for name, student in self.students.items():\n            for course, score in student['courses'].items():\n                if score < 60:\n                    students.append(name)\n                    break\n        return students",
+    "ranges": [
+        {
+            "name": "INS-expression/subscript",
+            "code1": {
+                "start": 156,
+                "end": 163
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 156,
+                "end": 174
+            },
+            "description": "Target: student['courses'].items()"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 156,
+                "end": 163
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Get all students who have any score blow 60\n:return: list of str ,student name"
+    ]
+}

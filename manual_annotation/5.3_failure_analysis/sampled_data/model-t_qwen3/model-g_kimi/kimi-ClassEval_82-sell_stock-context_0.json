@@ -1,0 +1,145 @@
+{
+    "code1": "    def sell_stock(stock):\n        if stock['quantity'] < quantity:\n            return False\n        cash += stock['price'] * quantity\n        return True",
+    "code2": "    def sell_stock(self, stock, quantity):\n        for stock in self.portfolio:\n            if stock['name'] == stock['name']:\n                if stock['quantity'] < quantity:\n                    return False\n                stock['quantity'] -= quantity\n                self.cash_balance += stock['price'] * quantity\n                if stock['quantity'] == 0:\n                    self.portfolio.remove(stock)\n                return True\n        return False",
+    "code3": "    def sell_stock(self, stock):\n        if self.remove_stock(stock) == False:\n            return False\n        self.cash_balance += stock['price'] * stock['quantity']\n        return True",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 18,
+                "end": 25
+            },
+            "code2": {
+                "start": 19,
+                "end": 23
+            },
+            "code3": {
+                "start": 19,
+                "end": 23
+            }
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 38,
+                "end": 55
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 44,
+                "end": 68
+            },
+            "description": "Target: self.remove_stock(stock)"
+        },
+        {
+            "name": "UPD-token/comparison_operator_literal",
+            "code1": {
+                "start": 56,
+                "end": 57
+            },
+            "code2": {
+                "start": 164,
+                "end": 165
+            },
+            "code3": {
+                "start": 69,
+                "end": 71
+            }
+        },
+        {
+            "name": "INS-token/false",
+            "code1": {
+                "start": 38,
+                "end": 55
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 72,
+                "end": 77
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 101,
+                "end": 105
+            },
+            "code2": {
+                "start": 271,
+                "end": 288
+            },
+            "code3": {
+                "start": 112,
+                "end": 129
+            },
+            "description": "Target: self.cash_balance"
+        },
+        {
+            "name": "MOV-expression/subscript",
+            "code1": {
+                "start": 38,
+                "end": 55
+            },
+            "code2": {
+                "start": 225,
+                "end": 242
+            },
+            "code3": {
+                "start": 150,
+                "end": 167
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 58,
+                "end": 66
+            },
+            "code2": {
+                "start": 166,
+                "end": 174
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 101,
+                "end": 105
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 126,
+                "end": 134
+            },
+            "code2": {
+                "start": 309,
+                "end": 317
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

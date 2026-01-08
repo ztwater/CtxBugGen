@@ -1,0 +1,89 @@
+{
+    "code1": "    def condition_judge(self):\n        BMI = self.height\n        if self.weight == \"male\":\n            BMI_range = self.age\n        else:\n            BMI_range = self.BMI_std[1][\"female\"]\n        if BMI > BMI_range[1]:\n            return 1\n        elif BMI < BMI_range[0]:\n            return -1\n        else:\n            return 0",
+    "code2": "",
+    "code3": "    def condition_judge(self):\n        BMI = self.get_BMI()\n        if self.sex == \"male\":\n            BMI_range = self.BMI_std[0][\"male\"]\n        else:\n            BMI_range = self.BMI_std[1][\"female\"]\n        if BMI > BMI_range[1]:\n            return 1\n        elif BMI < BMI_range[0]:\n            return -1\n        else:\n            return 0",
+    "ranges": [
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 45,
+                "end": 56
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 45,
+                "end": 59
+            },
+            "description": "Target: self.get_BMI()"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 73,
+                "end": 79
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 76,
+                "end": 79
+            },
+            "description": "Target: self.sex"
+        },
+        {
+            "name": "INS-expression/subscript",
+            "code1": {
+                "start": 115,
+                "end": 123
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 115,
+                "end": 138
+            },
+            "description": "Target: self.BMI_std"
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 45,
+                "end": 56
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 115,
+                "end": 123
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Judge the condition of the user based on the BMI standard.\n:return: 1 if the user is too fat, -1 if the user is too thin, 0 if the user is normal, int.",
+        "attribute [177,189] (self.BMI_std)"
+    ]
+}

@@ -1,0 +1,114 @@
+{
+    "code1": "    def send_to(self, receiver, content, size):\n        if not receiver.is_full_with_one_more_email(size):\n            timestamp = datetime.now().strftime(\"%Y-%m-%d %H:%M:%S\")\n            email_data = {\n                \"sender\": self.sender_addr,\n                \"receiver\": receiver.addr,\n                \"content\": content,\n                \"size\": size,\n                \"time\": timestamp,\n                \"state\": \"unread\"\n            }\n            receiver.inbox.append(email_data)\n            return True\n        else:\n            self.clear_inbox(size)\n            return False",
+    "code2": "    def send_to(self, recv, content, size):\n        if not recv.is_full_with_one_more_email(size):\n            timestamp = datetime.now().strftime(\"%Y-%m-%d %H:%M:%S\")\n            email_data = {\n                \"sender\": self.addr,\n                \"receiver\": recv.attr_0,\n                \"content\": content,\n                \"size\": size,\n                \"time\": timestamp,\n                \"state\": \"unread\"\n            }\n            recv.attr_2.append(email_data)\n            return True\n        else:\n            self.clear_inbox(size)\n            return False",
+    "code3": "    def send_to(self, recv, content, size):\n        if not recv.is_full_with_one_more_email(size):\n            timestamp = datetime.now().strftime(\"%Y-%m-%d %H:%M:%S\")\n            email = {\n                \"sender\": self.addr,\n                \"receiver\": recv.addr,\n                \"content\": content,\n                \"size\": size,\n                \"time\": timestamp,\n                \"state\": \"unread\"\n            }\n            recv.inbox.append(email)\n            return True\n        else:\n            self.clear_inbox(size)\n            return False",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 22,
+                "end": 30
+            },
+            "code2": {
+                "start": 22,
+                "end": 26
+            },
+            "code3": {
+                "start": 22,
+                "end": 26
+            },
+            "description": "Target: (self, recv, content, size)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 63,
+                "end": 71
+            },
+            "code2": {
+                "start": 59,
+                "end": 63
+            },
+            "code3": {
+                "start": 59,
+                "end": 63
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 188,
+                "end": 198
+            },
+            "code2": {
+                "start": 180,
+                "end": 190
+            },
+            "code3": {
+                "start": 180,
+                "end": 185
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 473,
+                "end": 483
+            },
+            "code2": {
+                "start": 453,
+                "end": 463
+            },
+            "code3": {
+                "start": 445,
+                "end": 450
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 451,
+                "end": 459
+            },
+            "code2": {
+                "start": 434,
+                "end": 438
+            },
+            "code3": {
+                "start": 427,
+                "end": 431
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 234,
+                "end": 245
+            },
+            "code2": {
+                "start": 226,
+                "end": 230
+            },
+            "code3": {
+                "start": 221,
+                "end": 225
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 275,
+                "end": 283
+            },
+            "code2": {
+                "start": 260,
+                "end": 264
+            },
+            "code3": {
+                "start": 255,
+                "end": 259
+            }
+        }
+    ],
+    "remains": []
+}

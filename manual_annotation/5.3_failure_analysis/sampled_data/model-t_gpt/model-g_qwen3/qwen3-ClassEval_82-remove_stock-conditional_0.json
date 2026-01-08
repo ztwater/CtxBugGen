@@ -1,0 +1,72 @@
+{
+    "code1": "    def remove_stock(self, stock):\n        for pf in self.portfolio:\n            if pf['name'] == stock['name']:\n                pf['quantity'] -= stock['quantity']\n                if pf['quantity'] == 0:\n                    self.portfolio.remove(pf)\n                return True\n        return False",
+    "code2": "    def remove_stock(self, stock):\n        for pf in self.portfolio:\n            if pf['name'] == stock['name']:\n                pf['quantity'] -= stock['quantity']\n                if pf['quantity'] <= 0:\n                    self.portfolio.remove(pf)\n                return True\n        return False",
+    "code3": "    def remove_stock(self, stock):\n        for pf in self.portfolio:\n            if pf['name'] == stock['name'] and pf['quantity'] >= stock['quantity']:\n                pf['quantity'] -= stock['quantity']\n                if pf['quantity'] == 0:\n                    self.portfolio.remove(pf)\n                return True\n        return False",
+    "ranges": [
+        {
+            "name": "INS-expression/boolean_operator",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 84,
+                "end": 151
+            },
+            "description": "Target: pf['name'] == stock['name'] and pf['quantity'] >= stock['quantity']"
+        },
+        {
+            "name": "MOV-expression/comparison_operator",
+            "code1": {
+                "start": 84,
+                "end": 111
+            },
+            "code2": {
+                "start": 84,
+                "end": 111
+            },
+            "code3": {
+                "start": 84,
+                "end": 111
+            },
+            "description": "Target: pf['name'] == stock['name'] and pf['quantity'] >= stock['quantity']"
+        },
+        {
+            "name": "INS-token/logical_operator_literal",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 112,
+                "end": 115
+            },
+            "description": "Target: pf['name'] == stock['name'] and pf['quantity'] >= stock['quantity']"
+        },
+        {
+            "name": "INS-expression/comparison_operator",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 116,
+                "end": 151
+            },
+            "description": "Target: pf['name'] == stock['name'] and pf['quantity'] >= stock['quantity']"
+        }
+    ],
+    "remains": []
+}

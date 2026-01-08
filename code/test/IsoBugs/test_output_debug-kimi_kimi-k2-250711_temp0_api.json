@@ -1,0 +1,3780 @@
+{
+    "ClassEval_0": {
+        "filter": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_filter_1": "AssertionError: False is not true\n",
+                                "test_filter_2": "AssertionError: False is not true\n",
+                                "test_filter_3": "AssertionError: False is not true\n",
+                                "test_filter_4": "AssertionError: False is not true\n",
+                                "test_filter_6": "AssertionError: True is not false\n",
+                                "test_filter_7": "AssertionError: True is not None\n"
+                            }
+                        },
+                        "total_run": 8
+                    }
+                }
+            ],
+            "number": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_filter_7": "AssertionError: True is not None\n"
+                            }
+                        },
+                        "total_run": 8
+                    }
+                }
+            ],
+            "return": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_filter_1": "AssertionError: False is not true\n",
+                                "test_filter_2": "AssertionError: False is not true\n",
+                                "test_filter_3": "AssertionError: False is not true\n",
+                                "test_filter_4": "AssertionError: False is not true\n",
+                                "test_filter_5": "AssertionError: False is not true\n",
+                                "test_filter_6": "AssertionError: True is not false\n",
+                                "test_filter_7": "AssertionError: True is not None\n",
+                                "test_filter_8": "AssertionError: False is not true\n"
+                            }
+                        },
+                        "total_run": 8
+                    }
+                }
+            ]
+        },
+        "is_start_with": {
+            "operation": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_is_start_with_1": "AssertionError: False is not true\n",
+                                "test_is_start_with_3": "AssertionError: False is not true\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "get_jwt_user": {
+            "identifier": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {
+                            "AttributeError": {
+                                "test_get_jwt_user_1": "AttributeError: 'dict' object has no attribute 'startswith'\n",
+                                "test_get_jwt_user_2": "AttributeError: 'dict' object has no attribute 'startswith'\n",
+                                "test_get_jwt_user_3": "AttributeError: 'dict' object has no attribute 'startswith'\n",
+                                "test_get_jwt_user_4": "AttributeError: 'dict' object has no attribute 'startswith'\n",
+                                "test_get_jwt_user_5": "AttributeError: 'dict' object has no attribute 'startswith'\n"
+                            }
+                        },
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ],
+            "library": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_get_jwt_user_5": "AssertionError: {'name': 'user1'} is not None\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ],
+            "operator": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_get_jwt_user_5": "AssertionError: {'name': 'user1'} is not None\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ],
+            "string": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {
+                            "KeyError": {
+                                "test_get_jwt_user_1": "KeyError: 'authorization'\n",
+                                "test_get_jwt_user_2": "KeyError: 'authorization'\n",
+                                "test_get_jwt_user_3": "KeyError: 'authorization'\n",
+                                "test_get_jwt_user_4": "KeyError: 'authorization'\n",
+                                "test_get_jwt_user_5": "KeyError: 'authorization'\n"
+                            }
+                        },
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_2": {
+        "parse_arguments": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_4": {
+        "add_student": {
+            "operation": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "get_gpa": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "get_course_average": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "get_top_student": {
+            "identifier": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_5": {
+        "interpret": {
+            "conditional": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_interpret_9": "AssertionError: [] is not None\n"
+                            }
+                        },
+                        "total_run": 9
+                    }
+                }
+            ],
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_interpret_5": "AssertionError: Lists differ: [{'Chord': 'F', 'Tune': '43231323 G63231323'}] != [{'Chord': 'F', 'Tune': '43231323'}, {'Chord': 'G', 'Tune': '63231323'}]\n\nFirst differing element 0:\n{'Chord': 'F', 'Tune': '43231323 G63231323'}\n{'Chord': 'F', 'Tune': '43231323'}\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n{'Chord': 'G', 'Tune': '63231323'}\n\n- [{'Chord': 'F', 'Tune': '43231323 G63231323'}]\n?                                  ^\n\n+ [{'Chord': 'F', 'Tune': '43231323'}, {'Chord': 'G', 'Tune': '63231323'}]\n?                                  ^^^^^^^^^^^^^^^ ++++++++++++\n\n",
+                                "test_interpret_6": "AssertionError: Lists differ: [{'Chord': '', 'Tune': ' '}] != [{'Chord': '', 'Tune': ''}, {'Chord': '', 'Tune': ''}]\n\nFirst differing element 0:\n{'Chord': '', 'Tune': ' '}\n{'Chord': '', 'Tune': ''}\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n{'Chord': '', 'Tune': ''}\n\n- [{'Chord': '', 'Tune': ' '}]\n+ [{'Chord': '', 'Tune': ''}, {'Chord': '', 'Tune': ''}]\n",
+                                "test_interpret_7": "AssertionError: Lists differ: [{'Chord': 'ABC', 'Tune': '43231323 DEF63231323'}] != [{'Chord': 'ABC', 'Tune': '43231323'}, {'Chord': 'DEF', 'Tune': '63231323'}]\n\nFirst differing element 0:\n{'Chord': 'ABC', 'Tune': '43231323 DEF63231323'}\n{'Chord': 'ABC', 'Tune': '43231323'}\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n{'Chord': 'DEF', 'Tune': '63231323'}\n\n- [{'Chord': 'ABC', 'Tune': '43231323 DEF63231323'}]\n?                                    ^\n\n+ [{'Chord': 'ABC', 'Tune': '43231323'}, {'Chord': 'DEF', 'Tune': '63231323'}]\n?                                    ^^^^^^^^^^^^^^^   ++++++++++++\n\n",
+                                "test_interpret_9": "AssertionError: [] is not None\n"
+                            }
+                        },
+                        "total_run": 9
+                    }
+                }
+            ],
+            "number": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_interpret_9": "AssertionError: [] is not None\n"
+                            }
+                        },
+                        "total_run": 9
+                    }
+                }
+            ],
+            "parameters": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_interpret_1": "AssertionError: Lists differ: [{'Chore': 'C', 'Tune': 53231323}] != [{'Chord': 'C', 'Tune': '53231323'}]\n\nFirst differing element 0:\n{'Chore': 'C', 'Tune': 53231323}\n{'Chord': 'C', 'Tune': '53231323'}\n\n- [{'Chore': 'C', 'Tune': 53231323}]\n?        ^\n\n+ [{'Chord': 'C', 'Tune': '53231323'}]\n?        ^                +        +\n\n",
+                                "test_interpret_2": "AssertionError: Lists differ: [{'Chore': 'F', 'Tune': 43231323}] != [{'Chord': 'F', 'Tune': '43231323'}]\n\nFirst differing element 0:\n{'Chore': 'F', 'Tune': 43231323}\n{'Chord': 'F', 'Tune': '43231323'}\n\n- [{'Chore': 'F', 'Tune': 43231323}]\n?        ^\n\n+ [{'Chord': 'F', 'Tune': '43231323'}]\n?        ^                +        +\n\n",
+                                "test_interpret_3": "AssertionError: Lists differ: [{'Chore': 'Em', 'Tune': 43231323}] != [{'Chord': 'Em', 'Tune': '43231323'}]\n\nFirst differing element 0:\n{'Chore': 'Em', 'Tune': 43231323}\n{'Chord': 'Em', 'Tune': '43231323'}\n\n- [{'Chore': 'Em', 'Tune': 43231323}]\n?        ^\n\n+ [{'Chord': 'Em', 'Tune': '43231323'}]\n?        ^                 +        +\n\n",
+                                "test_interpret_4": "AssertionError: Lists differ: [{'Chore': 'G', 'Tune': 63231323}] != [{'Chord': 'G', 'Tune': '63231323'}]\n\nFirst differing element 0:\n{'Chore': 'G', 'Tune': 63231323}\n{'Chord': 'G', 'Tune': '63231323'}\n\n- [{'Chore': 'G', 'Tune': 63231323}]\n?        ^\n\n+ [{'Chord': 'G', 'Tune': '63231323'}]\n?        ^                +        +\n\n",
+                                "test_interpret_5": "AssertionError: Lists differ: [{'Chore': 'F', 'Tune': 43231323}, {'Chore': 'G', 'Tune': 63231323}] != [{'Chord': 'F', 'Tune': '43231323'}, {'Chord': 'G', 'Tune': '63231323'}]\n\nFirst differing element 0:\n{'Chore': 'F', 'Tune': 43231323}\n{'Chord': 'F', 'Tune': '43231323'}\n\n- [{'Chore': 'F', 'Tune': 43231323}, {'Chore': 'G', 'Tune': 63231323}]\n?        ^                                 ^\n\n+ [{'Chord': 'F', 'Tune': '43231323'}, {'Chord': 'G', 'Tune': '63231323'}]\n?        ^                +        +         ^                +        +\n\n",
+                                "test_interpret_6": "AssertionError: Lists differ: [{'Chore': '', 'Tune': 0}, {'Chore': '', 'Tune': 0}] != [{'Chord': '', 'Tune': ''}, {'Chord': '', 'Tune': ''}]\n\nFirst differing element 0:\n{'Chore': '', 'Tune': 0}\n{'Chord': '', 'Tune': ''}\n\n- [{'Chore': '', 'Tune': 0}, {'Chore': '', 'Tune': 0}]\n?        ^               ^         ^               ^\n\n+ [{'Chord': '', 'Tune': ''}, {'Chord': '', 'Tune': ''}]\n?        ^               ^^         ^               ^^\n\n",
+                                "test_interpret_7": "AssertionError: Lists differ: [{'Chore': 'ABC', 'Tune': 43231323}, {'Chore': 'DEF', 'Tune': 63231323}] != [{'Chord': 'ABC', 'Tune': '43231323'}, {'Chord': 'DEF', 'Tune': '63231323'}]\n\nFirst differing element 0:\n{'Chore': 'ABC', 'Tune': 43231323}\n{'Chord': 'ABC', 'Tune': '43231323'}\n\n- [{'Chore': 'ABC', 'Tune': 43231323}, {'Chore': 'DEF', 'Tune': 63231323}]\n?        ^                                   ^\n\n+ [{'Chord': 'ABC', 'Tune': '43231323'}, {'Chord': 'DEF', 'Tune': '63231323'}]\n?        ^                  +        +         ^                  +        +\n\n",
+                                "test_interpret_8": "AssertionError: Lists differ: [{'Chore': 'C', 'Tune': 53231323}] != [{'Chord': 'C', 'Tune': '53231323'}]\n\nFirst differing element 0:\n{'Chore': 'C', 'Tune': 53231323}\n{'Chord': 'C', 'Tune': '53231323'}\n\n- [{'Chore': 'C', 'Tune': 53231323}]\n?        ^\n\n+ [{'Chord': 'C', 'Tune': '53231323'}]\n?        ^                +        +\n\n"
+                            }
+                        },
+                        "total_run": 9
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_6": {
+        "get": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ],
+            "identifier": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ],
+            "operator": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_get_4": "AssertionError: Lists differ: [2, 3] != [4, 5]\n\nFirst differing element 0:\n2\n4\n\n- [2, 3]\n+ [4, 5]\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_7": {
+        "check_balanced_brackets": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 7
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_8": {
+        "withdraw": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_10": {
+        "calculate_binary_info": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_14": {
+        "create_table": {
+            "string": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 2
+                    }
+                }
+            ]
+        },
+        "add_book": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 1
+                    }
+                }
+            ]
+        },
+        "remove_book": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 1
+                    }
+                }
+            ]
+        },
+        "borrow_book": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 1
+                    }
+                }
+            ]
+        },
+        "return_book": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 1
+                    }
+                }
+            ]
+        },
+        "search_books": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {
+                            "IndexError": {
+                                "test_search_books": "IndexError: tuple index out of range\n"
+                            }
+                        },
+                        "failures": {},
+                        "total_run": 1
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_15": {
+        "bad_character_heuristic": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_17": {
+        "remove_event": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 6
+                    }
+                }
+            ]
+        },
+        "get_available_slots": {
+            "identifier": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ],
+            "number": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_get_available_slots": "AssertionError: Lists differ: [(datetime.datetime(2023, 1, 1, 23, 0), datetime.datetime(2023, 1, 1, 23, 15))] != [(datetime.datetime(2023, 1, 1, 23, 0), datetime.datetime(2023, 1, 2, 0, 0))]\n\nFirst differing element 0:\n(datetime.datetime(2023, 1, 1, 23, 0), datetime.datetime(2023, 1, 1, 23, 15))\n(datetime.datetime(2023, 1, 1, 23, 0), datetime.datetime(2023, 1, 2, 0, 0))\n\n- [(datetime.datetime(2023, 1, 1, 23, 0), datetime.datetime(2023, 1, 1, 23, 15))]\n?                                                                    ^  ^^  ^^\n\n+ [(datetime.datetime(2023, 1, 1, 23, 0), datetime.datetime(2023, 1, 2, 0, 0))]\n?                                                                    ^  ^  ^\n\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_20": {
+        "add_user": {
+            "return": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "send_message": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ],
+            "return": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_21": {
+        "is_free_at": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ],
+            "library": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "check_course_conflict": {
+            "library": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 6
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_22": {
+        "register_student": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 3
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_23": {
+        "count_all": {
+            "return": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "_select": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_25": {
+        "load_cookies": {
+            "return": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_load_cookies": "AssertionError: {} != {'key1': 'value1', 'key2': 'value2'}\n- {}\n+ {'key1': 'value1', 'key2': 'value2'}\n",
+                                "test_load_cookies_2": "AssertionError: {} != {'key1': 'value1', 'key2': 'value2'}\n- {}\n+ {'key1': 'value1', 'key2': 'value2'}\n",
+                                "test_load_cookies_3": "AssertionError: {} != {'key1': 'value1', 'key2': 'value2'}\n- {}\n+ {'key1': 'value1', 'key2': 'value2'}\n",
+                                "test_load_cookies_4": "AssertionError: {} != {'key1': 'value1', 'key2': 'value2'}\n- {}\n+ {'key1': 'value1', 'key2': 'value2'}\n",
+                                "test_load_cookies_5": "AssertionError: {} != {'key1': 'value1', 'key2': 'value2'}\n- {}\n+ {'key1': 'value1', 'key2': 'value2'}\n"
+                            }
+                        },
+                        "total_run": 6
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_26": {
+        "write_csv": {
+            "library": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {
+                            "TypeError": {
+                                "test_write_csv_1": "TypeError: CSVProcessor.write_csv() takes 2 positional arguments but 3 were given\n",
+                                "test_write_csv_2": "TypeError: CSVProcessor.write_csv() takes 2 positional arguments but 3 were given\n",
+                                "test_write_csv_3": "TypeError: CSVProcessor.write_csv() takes 2 positional arguments but 3 were given\n",
+                                "test_write_csv_4": "TypeError: CSVProcessor.write_csv() takes 2 positional arguments but 3 were given\n",
+                                "test_write_csv_5": "TypeError: CSVProcessor.write_csv() takes 2 positional arguments but 3 were given\n",
+                                "test_write_csv_6": "TypeError: CSVProcessor.write_csv() takes 2 positional arguments but 3 were given\n"
+                            }
+                        },
+                        "failures": {},
+                        "total_run": 6
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_27": {
+        "get_supported_currencies": {
+            "return": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_28": {
+        "create_table": {
+            "call": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ],
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ],
+            "library": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "insert_into_database": {
+            "call": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ],
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ],
+            "library": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "search_database": {
+            "call": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ],
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "delete_from_database": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_31": {
+        "skewness": {
+            "operator": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_skewness": "AssertionError: 0.37518523292898165 != 2.3760224064818463\n",
+                                "test_skewness_4": "AssertionError: 0.18799960292614173 != 1.7181079837227264\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_34": {
+        "read_text": {
+            "call": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ],
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "write_text": {
+            "call": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_write_text_1": "AssertionError: 'Initial content\\nNew content 1' != 'New content 1'\n- Initial content\n  New content 1\n",
+                                "test_write_text_2": "AssertionError: 'Initial content\\nNew content 2' != 'New content 2'\n- Initial content\n  New content 2\n",
+                                "test_write_text_3": "AssertionError: 'Initial content\\nNew content 3' != 'New content 3'\n- Initial content\n  New content 3\n",
+                                "test_write_text_4": "AssertionError: 'Initial content\\nNew content 4' != 'New content 4'\n- Initial content\n  New content 4\n",
+                                "test_write_text_5": "AssertionError: 'Initial content\\n' != ''\n- Initial content\n\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                },
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_write_text_1": "AssertionError: 'Initial content\\nNew content 1' != 'New content 1'\n- Initial content\n  New content 1\n",
+                                "test_write_text_2": "AssertionError: 'Initial content\\nNew content 2' != 'New content 2'\n- Initial content\n  New content 2\n",
+                                "test_write_text_3": "AssertionError: 'Initial content\\nNew content 3' != 'New content 3'\n- Initial content\n  New content 3\n",
+                                "test_write_text_4": "AssertionError: 'Initial content\\nNew content 4' != 'New content 4'\n- Initial content\n  New content 4\n",
+                                "test_write_text_5": "AssertionError: 'Initial content\\n' != ''\n- Initial content\n\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ],
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_write_text_1": "AssertionError: 'Initial content\\nNew content 1' != 'New content 1'\n- Initial content\n  New content 1\n",
+                                "test_write_text_2": "AssertionError: 'Initial content\\nNew content 2' != 'New content 2'\n- Initial content\n  New content 2\n",
+                                "test_write_text_3": "AssertionError: 'Initial content\\nNew content 3' != 'New content 3'\n- Initial content\n  New content 3\n",
+                                "test_write_text_4": "AssertionError: 'Initial content\\nNew content 4' != 'New content 4'\n- Initial content\n  New content 4\n",
+                                "test_write_text_5": "AssertionError: 'Initial content\\n' != ''\n- Initial content\n\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ],
+            "library": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_write_text_1": "AssertionError: 'Initial content\\nNew content 1' != 'New content 1'\n- Initial content\n  New content 1\n",
+                                "test_write_text_2": "AssertionError: 'Initial content\\nNew content 2' != 'New content 2'\n- Initial content\n  New content 2\n",
+                                "test_write_text_3": "AssertionError: 'Initial content\\nNew content 3' != 'New content 3'\n- Initial content\n  New content 3\n",
+                                "test_write_text_4": "AssertionError: 'Initial content\\nNew content 4' != 'New content 4'\n- Initial content\n  New content 4\n",
+                                "test_write_text_5": "AssertionError: 'Initial content\\n' != ''\n- Initial content\n\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "add_heading": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ],
+            "library": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "add_table": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ],
+            "library": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "_get_alignment_value": {
+            "library": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 0
+                    }
+                }
+            ],
+            "return": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 0
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_36": {
+        "send_to": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {
+                            "TypeError": {
+                                "test_send_to": "TypeError: object of type 'EmailClient' has no len()\n",
+                                "test_send_to_2": "TypeError: object of type 'EmailClient' has no len()\n",
+                                "test_send_to_3": "TypeError: object of type 'EmailClient' has no len()\n",
+                                "test_send_to_4": "TypeError: object of type 'EmailClient' has no len()\n",
+                                "test_send_to_5": "TypeError: object of type 'EmailClient' has no len()\n"
+                            }
+                        },
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ],
+            "string": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {
+                            "IndexError": {
+                                "test_send_to": "IndexError: list index out of range\n"
+                            }
+                        },
+                        "failures": {
+                            "AssertionError": {
+                                "test_send_to_2": "AssertionError: True is not false\n",
+                                "test_send_to_3": "AssertionError: True is not false\n",
+                                "test_send_to_4": "AssertionError: Lists differ: [] != [{'sender': 'sender@example.com', 'receive[105 chars]ad'}]\n\nSecond list contains 1 additional elements.\nFirst extra element 0:\n{'sender': 'sender@example.com', 'receiver': 'receiver@example.com', 'content': 'Hello', 'size': 20, 'time': '2025-08-26 10:52:33', 'state': 'unread'}\n\n- []\n+ [{'content': 'Hello',\n+   'receiver': 'receiver@example.com',\n+   'sender': 'sender@example.com',\n+   'size': 20,\n+   'state': 'unread',\n+   'time': '2025-08-26 10:52:33'}]\n",
+                                "test_send_to_5": "AssertionError: Lists differ: [] != [{'sender': 'sender@example.com', 'receive[103 chars]ad'}]\n\nSecond list contains 1 additional elements.\nFirst extra element 0:\n{'sender': 'sender@example.com', 'receiver': 'receiver@example.com', 'content': 'bye', 'size': 20, 'time': '2025-08-26 10:52:33', 'state': 'unread'}\n\n- []\n+ [{'content': 'bye',\n+   'receiver': 'receiver@example.com',\n+   'sender': 'sender@example.com',\n+   'size': 20,\n+   'state': 'unread',\n+   'time': '2025-08-26 10:52:33'}]\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "fetch": {
+            "string": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "is_full_with_one_more_email": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "clear_inbox": {
+            "call": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_clear_inbox_2": "AssertionError: Lists differ: [{'size': 15}] != [{'size': 10}, {'size': 20}, {'size': 15}]\n\nFirst differing element 0:\n{'size': 15}\n{'size': 10}\n\nSecond list contains 2 additional elements.\nFirst extra element 1:\n{'size': 20}\n\n- [{'size': 15}]\n+ [{'size': 10}, {'size': 20}, {'size': 15}]\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ],
+            "conditional": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_clear_inbox_2": "AssertionError: Lists differ: [{'size': 15}] != [{'size': 10}, {'size': 20}, {'size': 15}]\n\nFirst differing element 0:\n{'size': 15}\n{'size': 10}\n\nSecond list contains 2 additional elements.\nFirst extra element 1:\n{'size': 20}\n\n- [{'size': 15}]\n+ [{'size': 10}, {'size': 20}, {'size': 15}]\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ],
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_clear_inbox_2": "AssertionError: Lists differ: [{'size': 15}] != [{'size': 10}, {'size': 20}, {'size': 15}]\n\nFirst differing element 0:\n{'size': 15}\n{'size': 10}\n\nSecond list contains 2 additional elements.\nFirst extra element 1:\n{'size': 20}\n\n- [{'size': 15}]\n+ [{'size': 10}, {'size': 20}, {'size': 15}]\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_37": {
+        "rail_fence_cipher": {
+            "operation": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {
+                            "TypeError": {
+                                "test_rail_fence_cipher": "TypeError: EncryptionUtils.rail_fence_cipher() takes 2 positional arguments but 3 were given\n",
+                                "test_rail_fence_cipher_2": "TypeError: EncryptionUtils.rail_fence_cipher() takes 2 positional arguments but 3 were given\n",
+                                "test_rail_fence_cipher_3": "TypeError: EncryptionUtils.rail_fence_cipher() takes 2 positional arguments but 3 were given\n",
+                                "test_rail_fence_cipher_4": "TypeError: EncryptionUtils.rail_fence_cipher() takes 2 positional arguments but 3 were given\n",
+                                "test_rail_fence_cipher_5": "TypeError: EncryptionUtils.rail_fence_cipher() takes 2 positional arguments but 3 were given\n",
+                                "test_rail_fence_cipher_6": "TypeError: EncryptionUtils.rail_fence_cipher() takes 2 positional arguments but 3 were given\n"
+                            }
+                        },
+                        "failures": {},
+                        "total_run": 6
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_38": {
+        "read_excel": {
+            "library": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_read_excel_1": "AssertionError: Lists differ: [['Name', 'Age', 'Country'], ['John', 25, [53 chars]ia']] != [('Name', 'Age', 'Country'), ('John', 25, [53 chars]ia')]\n\nFirst differing element 0:\n['Name', 'Age', 'Country']\n('Name', 'Age', 'Country')\n\n- [['Name', 'Age', 'Country'],\n?  ^                        ^\n\n+ [('Name', 'Age', 'Country'),\n?  ^                        ^\n\n-  ['John', 25, 'USA'],\n?  ^                 ^\n\n+  ('John', 25, 'USA'),\n?  ^                 ^\n\n-  ['Alice', 30, 'Canada'],\n?  ^                     ^\n\n+  ('Alice', 30, 'Canada'),\n?  ^                     ^\n\n-  ['Bob', 35, 'Australia']]\n?  ^                       -\n\n+  ('Bob', 35, 'Australia')]\n?  ^                      +\n\n",
+                                "test_read_excel_2": "AssertionError: Lists differ: [['Name', 'Age'], ['John', 25], ['Alice', 30], ['Bob', 35]] != [('Name', 'Age'), ('John', 25), ('Alice', 30), ('Bob', 35)]\n\nFirst differing element 0:\n['Name', 'Age']\n('Name', 'Age')\n\n- [['Name', 'Age'], ['John', 25], ['Alice', 30], ['Bob', 35]]\n?  ^             ^  ^          ^  ^           ^  ^          -\n\n+ [('Name', 'Age'), ('John', 25), ('Alice', 30), ('Bob', 35)]\n?  ^             ^  ^          ^  ^           ^  ^         +\n\n",
+                                "test_read_excel_3": "AssertionError: Lists differ: [['Name'], ['John'], ['Alice'], ['Bob']] != [('Name',), ('John',), ('Alice',), ('Bob',)]\n\nFirst differing element 0:\n['Name']\n('Name',)\n\n- [['Name'], ['John'], ['Alice'], ['Bob']]\n+ [('Name',), ('John',), ('Alice',), ('Bob',)]\n",
+                                "test_read_excel_4": "AssertionError: Lists differ: [['Name', 'Country'], ['John', 'USA'], ['A[34 chars]ia']] != [('Name', 'Country'), ('John', 'USA'), ('A[34 chars]ia')]\n\nFirst differing element 0:\n['Name', 'Country']\n('Name', 'Country')\n\n- [['Name', 'Country'],\n?  ^                 ^\n\n+ [('Name', 'Country'),\n?  ^                 ^\n\n-  ['John', 'USA'],\n?  ^             ^\n\n+  ('John', 'USA'),\n?  ^             ^\n\n-  ['Alice', 'Canada'],\n?  ^                 ^\n\n+  ('Alice', 'Canada'),\n?  ^                 ^\n\n-  ['Bob', 'Australia']]\n?  ^                   -\n\n+  ('Bob', 'Australia')]\n?  ^                  +\n\n",
+                                "test_read_excel_5": "AssertionError: Lists differ: [['Name', 'Country'], ['John', 'USA']] != [('Name', 'Country'), ('John', 'USA')]\n\nFirst differing element 0:\n['Name', 'Country']\n('Name', 'Country')\n\n- [['Name', 'Country'], ['John', 'USA']]\n?  ^                 ^  ^              -\n\n+ [('Name', 'Country'), ('John', 'USA')]\n?  ^                 ^  ^             +\n\n"
+                            }
+                        },
+                        "total_run": 6
+                    }
+                }
+            ],
+            "other_const": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_read_excel_1": "AssertionError: Lists differ: [['Name', 'Age', 'Country'], ['John', 25, [53 chars]ia']] != [('Name', 'Age', 'Country'), ('John', 25, [53 chars]ia')]\n\nFirst differing element 0:\n['Name', 'Age', 'Country']\n('Name', 'Age', 'Country')\n\n- [['Name', 'Age', 'Country'],\n?  ^                        ^\n\n+ [('Name', 'Age', 'Country'),\n?  ^                        ^\n\n-  ['John', 25, 'USA'],\n?  ^                 ^\n\n+  ('John', 25, 'USA'),\n?  ^                 ^\n\n-  ['Alice', 30, 'Canada'],\n?  ^                     ^\n\n+  ('Alice', 30, 'Canada'),\n?  ^                     ^\n\n-  ['Bob', 35, 'Australia']]\n?  ^                       -\n\n+  ('Bob', 35, 'Australia')]\n?  ^                      +\n\n",
+                                "test_read_excel_2": "AssertionError: Lists differ: [['Name', 'Age'], ['John', 25], ['Alice', 30], ['Bob', 35]] != [('Name', 'Age'), ('John', 25), ('Alice', 30), ('Bob', 35)]\n\nFirst differing element 0:\n['Name', 'Age']\n('Name', 'Age')\n\n- [['Name', 'Age'], ['John', 25], ['Alice', 30], ['Bob', 35]]\n?  ^             ^  ^          ^  ^           ^  ^          -\n\n+ [('Name', 'Age'), ('John', 25), ('Alice', 30), ('Bob', 35)]\n?  ^             ^  ^          ^  ^           ^  ^         +\n\n",
+                                "test_read_excel_3": "AssertionError: Lists differ: [['Name'], ['John'], ['Alice'], ['Bob']] != [('Name',), ('John',), ('Alice',), ('Bob',)]\n\nFirst differing element 0:\n['Name']\n('Name',)\n\n- [['Name'], ['John'], ['Alice'], ['Bob']]\n+ [('Name',), ('John',), ('Alice',), ('Bob',)]\n",
+                                "test_read_excel_4": "AssertionError: Lists differ: [['Name', 'Country'], ['John', 'USA'], ['A[34 chars]ia']] != [('Name', 'Country'), ('John', 'USA'), ('A[34 chars]ia')]\n\nFirst differing element 0:\n['Name', 'Country']\n('Name', 'Country')\n\n- [['Name', 'Country'],\n?  ^                 ^\n\n+ [('Name', 'Country'),\n?  ^                 ^\n\n-  ['John', 'USA'],\n?  ^             ^\n\n+  ('John', 'USA'),\n?  ^             ^\n\n-  ['Alice', 'Canada'],\n?  ^                 ^\n\n+  ('Alice', 'Canada'),\n?  ^                 ^\n\n-  ['Bob', 'Australia']]\n?  ^                   -\n\n+  ('Bob', 'Australia')]\n?  ^                  +\n\n",
+                                "test_read_excel_5": "AssertionError: Lists differ: [['Name', 'Country'], ['John', 'USA']] != [('Name', 'Country'), ('John', 'USA')]\n\nFirst differing element 0:\n['Name', 'Country']\n('Name', 'Country')\n\n- [['Name', 'Country'], ['John', 'USA']]\n?  ^                 ^  ^              -\n\n+ [('Name', 'Country'), ('John', 'USA')]\n?  ^                 ^  ^             +\n\n",
+                                "test_read_excel_6": "AssertionError: [] != None\n"
+                            }
+                        },
+                        "total_run": 6
+                    }
+                }
+            ]
+        },
+        "write_excel": {
+            "library": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_write_excel_1": "AssertionError: False is not true\n",
+                                "test_write_excel_2": "AssertionError: False is not true\n",
+                                "test_write_excel_3": "AssertionError: False is not true\n",
+                                "test_write_excel_4": "AssertionError: False is not true\n",
+                                "test_write_excel_5": "AssertionError: False is not true\n",
+                                "test_write_excel_6": "AssertionError: 1 != 0\n"
+                            }
+                        },
+                        "total_run": 6
+                    }
+                }
+            ]
+        },
+        "process_excel_data": {
+            "identifier": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_process_excel_data_1": "AssertionError: Lists differ: [('Name', 'AGE', 'Country'), ('John', '25', 'USA'), ([48 chars]ia')] != [('Name', 'Age', 'Country', 'AGE'), ('John', 25, 'USA[61 chars] 35)]\n\nFirst differing element 0:\n('Name', 'AGE', 'Country')\n('Name', 'Age', 'Country', 'AGE')\n\n- [('Name', 'AGE', 'Country'),\n?             ^^\n\n+ [('Name', 'Age', 'Country', 'AGE'),\n?             ^^            +++++++\n\n-  ('John', '25', 'USA'),\n?           -  -\n\n+  ('John', 25, 'USA', 25),\n?                    ++++\n\n-  ('Alice', '30', 'Canada'),\n?            -  -\n\n+  ('Alice', 30, 'Canada', 30),\n?                        ++++\n\n-  ('Bob', '35', 'Australia')]\n?          -  -\n\n+  ('Bob', 35, 'Australia', 35)]\n?                         ++++\n\n",
+                                "test_process_excel_data_2": "AssertionError: Lists differ: [('NAME', 'Age', 'Country'), ('JOHN', 25, 'US[50 chars]ia')] != [('Name', 'Age', 'Country', 'NAME'), ('John',[82 chars]OB')]\n\nFirst differing element 0:\n('NAME', 'Age', 'Country')\n('Name', 'Age', 'Country', 'NAME')\n\n- [('NAME', 'Age', 'Country'),\n?     ^^^\n\n+ [('Name', 'Age', 'Country', 'NAME'),\n?     ^^^                   ++++++++\n\n-  ('JOHN', 25, 'USA'),\n-  ('ALICE', 30, 'Canada'),\n+  ('John', 25, 'USA', 'JOHN'),\n+  ('Alice', 30, 'Canada', 'ALICE'),\n-  ('BOB', 35, 'Australia')]\n?     ^^\n\n+  ('Bob', 35, 'Australia', 'BOB')]\n?     ^^                  +++++++\n\n",
+                                "test_process_excel_data_3": "AssertionError: Lists differ: [('Name', 'Age', 'COUNTRY'), ('John', 25, 'USA'), ('Alice', [35 chars]IA')] != [('Name', 'Age', 'Country', 'COUNTRY'), ('John', 25, 'USA', [76 chars]IA')]\n\nFirst differing element 0:\n('Name', 'Age', 'COUNTRY')\n('Name', 'Age', 'Country', 'COUNTRY')\n\n- [('Name', 'Age', 'COUNTRY'),\n+ [('Name', 'Age', 'Country', 'COUNTRY'),\n?                 +++++++++++\n\n-  ('John', 25, 'USA'),\n+  ('John', 25, 'USA', 'USA'),\n?              +++++++\n\n-  ('Alice', 30, 'CANADA'),\n+  ('Alice', 30, 'Canada', 'CANADA'),\n?               ++++++++++\n\n-  ('Bob', 35, 'AUSTRALIA')]\n+  ('Bob', 35, 'Australia', 'AUSTRALIA')]\n?             +++++++++++++\n\n",
+                                "test_process_excel_data_4": "AssertionError: Lists differ: [('Na[16 chars]NTRY'), ('John', 25, 'USA'), ('Alice', 30, 'CA[28 chars]IA')] != [('Na[16 chars]NTRY', 'COUNTRY'), ('John', 25, 'USA', 'USA'),[69 chars]IA')]\n\nFirst differing element 0:\n('Name', 'Age', 'COUNTRY')\n('Name', 'Age', 'COUNTRY', 'COUNTRY')\n\n- [('Name', 'Age', 'COUNTRY'),\n+ [('Name', 'Age', 'COUNTRY', 'COUNTRY'),\n?                 +++++++++++\n\n-  ('John', 25, 'USA'),\n+  ('John', 25, 'USA', 'USA'),\n?              +++++++\n\n-  ('Alice', 30, 'CANADA'),\n+  ('Alice', 30, 'CANADA', 'CANADA'),\n?               ++++++++++\n\n-  ('Bob', 35, 'AUSTRALIA')]\n+  ('Bob', 35, 'AUSTRALIA', 'AUSTRALIA')]\n?             +++++++++++++\n\n",
+                                "test_process_excel_data_5": "AssertionError: Lists differ: [('Na[16 chars]NTRY'), ('John', '25', 'USA'), ('Alice', '30',[34 chars]IA')] != [('Na[16 chars]NTRY', 'AGE'), ('John', 25, 'USA', 25), ('Alic[47 chars] 35)]\n\nFirst differing element 0:\n('Name', 'AGE', 'COUNTRY')\n('Name', 'AGE', 'COUNTRY', 'AGE')\n\n- [('Name', 'AGE', 'COUNTRY'),\n+ [('Name', 'AGE', 'COUNTRY', 'AGE'),\n?                           +++++++\n\n-  ('John', '25', 'USA'),\n?           -  -\n\n+  ('John', 25, 'USA', 25),\n?                    ++++\n\n-  ('Alice', '30', 'CANADA'),\n?            -  -\n\n+  ('Alice', 30, 'CANADA', 30),\n?                        ++++\n\n-  ('Bob', '35', 'AUSTRALIA')]\n?          -  -\n\n+  ('Bob', 35, 'AUSTRALIA', 35)]\n?                         ++++\n\n",
+                                "test_process_excel_data_6": "AssertionError: (0, '') != 0\n"
+                            }
+                        },
+                        "total_run": 6
+                    }
+                }
+            ],
+            "return": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_process_excel_data_1": "AssertionError: Lists differ: [('Name', 'AGE', 'Country'), ('John', '25', 'USA'), ([48 chars]ia')] != [('Name', 'Age', 'Country', 'AGE'), ('John', 25, 'USA[61 chars] 35)]\n\nFirst differing element 0:\n('Name', 'AGE', 'Country')\n('Name', 'Age', 'Country', 'AGE')\n\n- [('Name', 'AGE', 'Country'),\n?             ^^\n\n+ [('Name', 'Age', 'Country', 'AGE'),\n?             ^^            +++++++\n\n-  ('John', '25', 'USA'),\n?           -  -\n\n+  ('John', 25, 'USA', 25),\n?                    ++++\n\n-  ('Alice', '30', 'Canada'),\n?            -  -\n\n+  ('Alice', 30, 'Canada', 30),\n?                        ++++\n\n-  ('Bob', '35', 'Australia')]\n?          -  -\n\n+  ('Bob', 35, 'Australia', 35)]\n?                         ++++\n\n",
+                                "test_process_excel_data_2": "AssertionError: Lists differ: [('NAME', 'Age', 'Country'), ('JOHN', 25, 'US[50 chars]ia')] != [('Name', 'Age', 'Country', 'NAME'), ('John',[82 chars]OB')]\n\nFirst differing element 0:\n('NAME', 'Age', 'Country')\n('Name', 'Age', 'Country', 'NAME')\n\n- [('NAME', 'Age', 'Country'),\n?     ^^^\n\n+ [('Name', 'Age', 'Country', 'NAME'),\n?     ^^^                   ++++++++\n\n-  ('JOHN', 25, 'USA'),\n-  ('ALICE', 30, 'Canada'),\n+  ('John', 25, 'USA', 'JOHN'),\n+  ('Alice', 30, 'Canada', 'ALICE'),\n-  ('BOB', 35, 'Australia')]\n?     ^^\n\n+  ('Bob', 35, 'Australia', 'BOB')]\n?     ^^                  +++++++\n\n",
+                                "test_process_excel_data_3": "AssertionError: Lists differ: [('Name', 'Age', 'COUNTRY'), ('John', 25, 'USA'), ('Alice', [35 chars]IA')] != [('Name', 'Age', 'Country', 'COUNTRY'), ('John', 25, 'USA', [76 chars]IA')]\n\nFirst differing element 0:\n('Name', 'Age', 'COUNTRY')\n('Name', 'Age', 'Country', 'COUNTRY')\n\n- [('Name', 'Age', 'COUNTRY'),\n+ [('Name', 'Age', 'Country', 'COUNTRY'),\n?                 +++++++++++\n\n-  ('John', 25, 'USA'),\n+  ('John', 25, 'USA', 'USA'),\n?              +++++++\n\n-  ('Alice', 30, 'CANADA'),\n+  ('Alice', 30, 'Canada', 'CANADA'),\n?               ++++++++++\n\n-  ('Bob', 35, 'AUSTRALIA')]\n+  ('Bob', 35, 'Australia', 'AUSTRALIA')]\n?             +++++++++++++\n\n",
+                                "test_process_excel_data_4": "AssertionError: Lists differ: [('Na[16 chars]NTRY'), ('John', 25, 'USA'), ('Alice', 30, 'CA[28 chars]IA')] != [('Na[16 chars]NTRY', 'COUNTRY'), ('John', 25, 'USA', 'USA'),[69 chars]IA')]\n\nFirst differing element 0:\n('Name', 'Age', 'COUNTRY')\n('Name', 'Age', 'COUNTRY', 'COUNTRY')\n\n- [('Name', 'Age', 'COUNTRY'),\n+ [('Name', 'Age', 'COUNTRY', 'COUNTRY'),\n?                 +++++++++++\n\n-  ('John', 25, 'USA'),\n+  ('John', 25, 'USA', 'USA'),\n?              +++++++\n\n-  ('Alice', 30, 'CANADA'),\n+  ('Alice', 30, 'CANADA', 'CANADA'),\n?               ++++++++++\n\n-  ('Bob', 35, 'AUSTRALIA')]\n+  ('Bob', 35, 'AUSTRALIA', 'AUSTRALIA')]\n?             +++++++++++++\n\n",
+                                "test_process_excel_data_5": "AssertionError: Lists differ: [('Na[16 chars]NTRY'), ('John', '25', 'USA'), ('Alice', '30',[34 chars]IA')] != [('Na[16 chars]NTRY', 'AGE'), ('John', 25, 'USA', 25), ('Alic[47 chars] 35)]\n\nFirst differing element 0:\n('Name', 'AGE', 'COUNTRY')\n('Name', 'AGE', 'COUNTRY', 'AGE')\n\n- [('Name', 'AGE', 'COUNTRY'),\n+ [('Name', 'AGE', 'COUNTRY', 'AGE'),\n?                           +++++++\n\n-  ('John', '25', 'USA'),\n?           -  -\n\n+  ('John', 25, 'USA', 25),\n?                    ++++\n\n-  ('Alice', '30', 'CANADA'),\n?            -  -\n\n+  ('Alice', 30, 'CANADA', 30),\n?                        ++++\n\n-  ('Bob', '35', 'AUSTRALIA')]\n?          -  -\n\n+  ('Bob', 35, 'AUSTRALIA', 35)]\n?                         ++++\n\n",
+                                "test_process_excel_data_6": "AssertionError: (1, '') != 0\n"
+                            }
+                        },
+                        "total_run": 6
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_39": {
+        "calculate": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {
+                            "IndexError": {
+                                "test_calculate_1": "IndexError: pop from an empty deque\n",
+                                "test_calculate_2": "IndexError: pop from an empty deque\n",
+                                "test_calculate_3": "IndexError: pop from an empty deque\n",
+                                "test_calculate_4": "IndexError: pop from an empty deque\n",
+                                "test_calculate_5": "IndexError: pop from an empty deque\n"
+                            }
+                        },
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "prepare": {
+            "conditional": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 6
+                    }
+                }
+            ],
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {
+                            "IndexError": {
+                                "test_prepare_1": "IndexError: list index out of range\n",
+                                "test_prepare_2": "IndexError: list index out of range\n",
+                                "test_prepare_3": "IndexError: list index out of range\n",
+                                "test_prepare_4": "IndexError: list index out of range\n",
+                                "test_prepare_5": "IndexError: list index out of range\n"
+                            }
+                        },
+                        "failures": {
+                            "AssertionError": {
+                                "test_prepare_6": "AssertionError: [] != deque([])\n"
+                            }
+                        },
+                        "total_run": 6
+                    }
+                }
+            ],
+            "number": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {
+                            "IndexError": {
+                                "test_prepare_6": "IndexError: list index out of range\n"
+                            }
+                        },
+                        "failures": {},
+                        "total_run": 6
+                    }
+                }
+            ]
+        },
+        "compare": {
+            "number": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_compare_1": "AssertionError: False is not true\n",
+                                "test_compare_2": "AssertionError: False is not true\n",
+                                "test_compare_5": "AssertionError: True is not false\n",
+                                "test_compare_6": "AssertionError: True is not false\n",
+                                "test_compare_7": "AssertionError: False is not true\n"
+                            }
+                        },
+                        "total_run": 7
+                    }
+                }
+            ],
+            "string": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_compare_6": "AssertionError: True is not false\n"
+                            }
+                        },
+                        "total_run": 7
+                    }
+                }
+            ]
+        },
+        "transform": {
+            "string": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {
+                            "TypeError": {
+                                "test_transform_1": "TypeError: ExpressionCalculator.transform() missing 1 required positional argument: 'expression'\n",
+                                "test_transform_2": "TypeError: ExpressionCalculator.transform() missing 1 required positional argument: 'expression'\n",
+                                "test_transform_3": "TypeError: ExpressionCalculator.transform() missing 1 required positional argument: 'expression'\n",
+                                "test_transform_4": "TypeError: ExpressionCalculator.transform() missing 1 required positional argument: 'expression'\n",
+                                "test_transform_5": "TypeError: ExpressionCalculator.transform() missing 1 required positional argument: 'expression'\n",
+                                "test_transform_6": "TypeError: ExpressionCalculator.transform() missing 1 required positional argument: 'expression'\n"
+                            }
+                        },
+                        "failures": {},
+                        "total_run": 6
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_40": {
+        "condition_judge": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ],
+            "number": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ],
+            "return": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_41": {
+        "make_move": {
+            "string": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "_check_five_in_a_row": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ],
+            "return": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_42": {
+        "book_room": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 6
+                    }
+                }
+            ]
+        },
+        "check_in": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 6
+                    }
+                }
+            ]
+        },
+        "check_out": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_43": {
+        "update_employee": {
+            "boolean": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 6
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_44": {
+        "__format_line_feed": {
+            "return": [
+                {
+                    "iter_0": {
+                        "compilation": "cannot import name 'triu' from 'scipy.linalg.special_matrices' (/home/ztwater/anaconda3/envs/vllm/lib/python3.10/site-packages/scipy/linalg/special_matrices.py)",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 0
+                    }
+                }
+            ]
+        },
+        "format_line_html_text": {
+            "conditional": [
+                {
+                    "iter_0": {
+                        "compilation": "cannot import name 'triu' from 'scipy.linalg.special_matrices' (/home/ztwater/anaconda3/envs/vllm/lib/python3.10/site-packages/scipy/linalg/special_matrices.py)",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 0
+                    }
+                }
+            ],
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "cannot import name 'triu' from 'scipy.linalg.special_matrices' (/home/ztwater/anaconda3/envs/vllm/lib/python3.10/site-packages/scipy/linalg/special_matrices.py)",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 0
+                    }
+                }
+            ],
+            "library": [
+                {
+                    "iter_0": {
+                        "compilation": "cannot import name 'triu' from 'scipy.linalg.special_matrices' (/home/ztwater/anaconda3/envs/vllm/lib/python3.10/site-packages/scipy/linalg/special_matrices.py)",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 0
+                    }
+                }
+            ],
+            "string": [
+                {
+                    "iter_0": {
+                        "compilation": "cannot import name 'triu' from 'scipy.linalg.special_matrices' (/home/ztwater/anaconda3/envs/vllm/lib/python3.10/site-packages/scipy/linalg/special_matrices.py)",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 0
+                    }
+                }
+            ]
+        },
+        "extract_code_from_html_text": {
+            "conditional": [
+                {
+                    "iter_0": {
+                        "compilation": "cannot import name 'triu' from 'scipy.linalg.special_matrices' (/home/ztwater/anaconda3/envs/vllm/lib/python3.10/site-packages/scipy/linalg/special_matrices.py)",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 0
+                    }
+                }
+            ],
+            "identifier": [
+                {
+                    "iter_0": {
+                        "compilation": "cannot import name 'triu' from 'scipy.linalg.special_matrices' (/home/ztwater/anaconda3/envs/vllm/lib/python3.10/site-packages/scipy/linalg/special_matrices.py)",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 0
+                    }
+                }
+            ],
+            "library": [
+                {
+                    "iter_0": {
+                        "compilation": "cannot import name 'triu' from 'scipy.linalg.special_matrices' (/home/ztwater/anaconda3/envs/vllm/lib/python3.10/site-packages/scipy/linalg/special_matrices.py)",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 0
+                    }
+                }
+            ],
+            "string": [
+                {
+                    "iter_0": {
+                        "compilation": "cannot import name 'triu' from 'scipy.linalg.special_matrices' (/home/ztwater/anaconda3/envs/vllm/lib/python3.10/site-packages/scipy/linalg/special_matrices.py)",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 0
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_46": {
+        "interpolate_2d": {
+            "identifier": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_interpolate_2d_2": "AssertionError: Lists differ: [5.5] != [4.5]\n\nFirst differing element 0:\n5.5\n4.5\n\n- [5.5]\n?  ^\n\n+ [4.5]\n?  ^\n\n",
+                                "test_interpolate_2d_3": "AssertionError: Lists differ: [6.5] != [7.5]\n\nFirst differing element 0:\n6.5\n7.5\n\n- [6.5]\n?  ^\n\n+ [7.5]\n?  ^\n\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_48": {
+        "get_hostname": {
+            "library": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {
+                            "TimeoutError": {}
+                        },
+                        "failures": {},
+                        "total_run": 0
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_49": {
+        "post_job": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_post_job_3": "AssertionError: Lists differ: [{'job_title': 'Mechanical Engineer', 'company': 'XYZ Com[164 chars]2']}] != [{'job_title': 'Software Engineer', 'company': 'ABC Compa[164 chars]4']}]\n\nFirst differing element 0:\n{'job_title': 'Mechanical Engineer', 'company': 'XYZ Com[51 chars]t4']}\n{'job_title': 'Software Engineer', 'company': 'ABC Compa[49 chars]t2']}\n\n+ [{'company': 'ABC Company',\n+   'job_title': 'Software Engineer',\n+   'requirements': ['requirement1', 'requirement2']},\n- [{'company': 'XYZ Company',\n? ^\n\n+  {'company': 'XYZ Company',\n? ^\n\n    'job_title': 'Mechanical Engineer',\n-   'requirements': ['requirement3', 'requirement4']},\n?                                                    ^\n\n+   'requirements': ['requirement3', 'requirement4']}]\n?                                                    ^\n\n-  {'company': 'ABC Company',\n-   'job_title': 'Software Engineer',\n-   'requirements': ['requirement1', 'requirement2']}]\n",
+                                "test_post_job_5": "AssertionError: Lists differ: [{'job_title': 'Mechanical Engineer', 'company': 'XYZ Com[390 chars]2']}] != [{'job_title': 'Software Engineer', 'company': 'ABC Compa[390 chars]4']}]\n\nFirst differing element 0:\n{'job_title': 'Mechanical Engineer', 'company': 'XYZ Com[51 chars]t4']}\n{'job_title': 'Software Engineer', 'company': 'ABC Compa[49 chars]t2']}\n\nDiff is 826 characters long. Set self.maxDiff to None to see it.\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "submit_resume": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "search_jobs": {
+            "call": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_search_jobs": "AssertionError: Lists differ: [] != [{'job_title': 'Software Engineer', 'compa[53 chars]2']}]\n\nSecond list contains 1 additional elements.\nFirst extra element 0:\n{'job_title': 'Software Engineer', 'company': 'ABC Company', 'requirements': ['skill1', 'skill2']}\n\n- []\n+ [{'company': 'ABC Company',\n+   'job_title': 'Software Engineer',\n+   'requirements': ['skill1', 'skill2']}]\n",
+                                "test_search_jobs_2": "AssertionError: Lists differ: [] != [{'job_title': 'Software Engineer', 'compa[53 chars]2']}]\n\nSecond list contains 1 additional elements.\nFirst extra element 0:\n{'job_title': 'Software Engineer', 'company': 'ABC Company', 'requirements': ['skill1', 'skill2']}\n\n- []\n+ [{'company': 'ABC Company',\n+   'job_title': 'Software Engineer',\n+   'requirements': ['skill1', 'skill2']}]\n",
+                                "test_search_jobs_3": "AssertionError: Lists differ: [] != [{'job_title': 'Software Engineer', 'compa[53 chars]4']}]\n\nSecond list contains 1 additional elements.\nFirst extra element 0:\n{'job_title': 'Software Engineer', 'company': 'ABC Company', 'requirements': ['skill3', 'skill4']}\n\n- []\n+ [{'company': 'ABC Company',\n+   'job_title': 'Software Engineer',\n+   'requirements': ['skill3', 'skill4']}]\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ],
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_search_jobs_2": "AssertionError: Lists differ: [{'jo[89 chars]l2']}, {'job_title': 'Software Engineer', 'com[55 chars]4']}] != [{'jo[89 chars]l2']}]\n\nFirst list contains 1 additional elements.\nFirst extra element 1:\n{'job_title': 'Software Engineer', 'company': 'ABC Company', 'requirements': ['skill3', 'skill4']}\n\n  [{'company': 'ABC Company',\n    'job_title': 'Software Engineer',\n-   'requirements': ['skill1', 'skill2']},\n?                                        ^\n\n+   'requirements': ['skill1', 'skill2']}]\n?                                        ^\n\n-  {'company': 'ABC Company',\n-   'job_title': 'Software Engineer',\n-   'requirements': ['skill3', 'skill4']}]\n",
+                                "test_search_jobs_3": "AssertionError: Lists differ: [{'jo[75 chars]skill1', 'skill2']}, {'job_title': 'Software E[69 chars]4']}] != [{'jo[75 chars]skill3', 'skill4']}]\n\nFirst differing element 0:\n{'job[30 chars]'company': 'ABC Company', 'requirements': ['skill1', 'skill2']}\n{'job[30 chars]'company': 'ABC Company', 'requirements': ['skill3', 'skill4']}\n\nFirst list contains 1 additional elements.\nFirst extra element 1:\n{'job_title': 'Software Engineer', 'company': 'ABC Company', 'requirements': ['skill3', 'skill4']}\n\n  [{'company': 'ABC Company',\n    'job_title': 'Software Engineer',\n-   'requirements': ['skill1', 'skill2']},\n-  {'company': 'ABC Company',\n-   'job_title': 'Software Engineer',\n    'requirements': ['skill3', 'skill4']}]\n",
+                                "test_search_jobs_4": "AssertionError: Lists differ: [{'job_title': 'Software Engineer', 'compa[153 chars]4']}] != []\n\nFirst list contains 2 additional elements.\nFirst extra element 0:\n{'job_title': 'Software Engineer', 'company': 'ABC Company', 'requirements': ['skill1', 'skill2']}\n\n+ []\n- [{'company': 'ABC Company',\n-   'job_title': 'Software Engineer',\n-   'requirements': ['skill1', 'skill2']},\n-  {'company': 'ABC Company',\n-   'job_title': 'Software Engineer',\n-   'requirements': ['skill3', 'skill4']}]\n",
+                                "test_search_jobs_5": "AssertionError: Lists differ: [{'job_title': 'Software Engineer', 'compa[153 chars]4']}] != []\n\nFirst list contains 2 additional elements.\nFirst extra element 0:\n{'job_title': 'Software Engineer', 'company': 'ABC Company', 'requirements': ['skill1', 'skill2']}\n\n+ []\n- [{'company': 'ABC Company',\n-   'job_title': 'Software Engineer',\n-   'requirements': ['skill1', 'skill2']},\n-  {'company': 'ABC Company',\n-   'job_title': 'Software Engineer',\n-   'requirements': ['skill3', 'skill4']}]\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "get_job_applicants": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_get_job_applicants": "AssertionError: Lists differ: [] != [{'name': 'Tom', 'skills': ['skill1', 'skill2'], 'experience': 'experience'}]\n\nSecond list contains 1 additional elements.\nFirst extra element 0:\n{'name': 'Tom', 'skills': ['skill1', 'skill2'], 'experience': 'experience'}\n\n- []\n+ [{'experience': 'experience', 'name': 'Tom', 'skills': ['skill1', 'skill2']}]\n",
+                                "test_get_job_applicants_2": "AssertionError: Lists differ: [] != [{'name': 'Tom', 'skills': ['skill1', 'skill2'], 'experience': 'experience'}]\n\nSecond list contains 1 additional elements.\nFirst extra element 0:\n{'name': 'Tom', 'skills': ['skill1', 'skill2'], 'experience': 'experience'}\n\n- []\n+ [{'experience': 'experience', 'name': 'Tom', 'skills': ['skill1', 'skill2']}]\n",
+                                "test_get_job_applicants_3": "AssertionError: Lists differ: [] != [{'name': 'John', 'skills': ['skill3', 'skill4'], 'experience': 'experience'}]\n\nSecond list contains 1 additional elements.\nFirst extra element 0:\n{'name': 'John', 'skills': ['skill3', 'skill4'], 'experience': 'experience'}\n\n- []\n+ [{'experience': 'experience', 'name': 'John', 'skills': ['skill3', 'skill4']}]\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_50": {
+        "read_json": {
+            "library": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "write_json": {
+            "return": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "process_json": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ],
+            "identifier": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_51": {
+        "fleiss_kappa": {
+            "operator": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_fleiss_kappa_1": "AssertionError: 0.621978021978022 != 0.20993070442195522\n",
+                                "test_fleiss_kappa_2": "AssertionError: 0.6214285714285714 != 0.2115748928799344\n",
+                                "test_fleiss_kappa_3": "AssertionError: 0.6214285714285714 != 0.21076904123090398\n",
+                                "test_fleiss_kappa_4": "AssertionError: 0.6214285714285714 != 0.2096583016522883\n",
+                                "test_fleiss_kappa_5": "AssertionError: 0.6214285714285714 != 0.21147425143148907\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_52": {
+        "lemmatize_sentence": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {
+                            "LookupError": {
+                                "test_lammatize_sentence_3": "LookupError: \n**********************************************************************\n  Resource \u001b[93mpunkt_tab\u001b[0m not found.\n  Please use the NLTK Downloader to obtain the resource:\n\n  \u001b[31m>>> import nltk\n  >>> nltk.download('punkt_tab')\n  \u001b[0m\n  For more information see: https://www.nltk.org/data.html\n\n  Attempted to load \u001b[93mtokenizers/punkt_tab/english/\u001b[0m\n\n  Searched in:\n    - '/home/ztwater/nltk_data'\n    - '/home/ztwater/anaconda3/envs/vllm/nltk_data'\n    - '/home/ztwater/anaconda3/envs/vllm/share/nltk_data'\n    - '/home/ztwater/anaconda3/envs/vllm/lib/nltk_data'\n    - '/usr/share/nltk_data'\n    - '/usr/local/share/nltk_data'\n    - '/usr/lib/nltk_data'\n    - '/usr/local/lib/nltk_data'\n**********************************************************************\n\n",
+                                "test_lemmatize_sentence_1": "LookupError: \n**********************************************************************\n  Resource \u001b[93mpunkt_tab\u001b[0m not found.\n  Please use the NLTK Downloader to obtain the resource:\n\n  \u001b[31m>>> import nltk\n  >>> nltk.download('punkt_tab')\n  \u001b[0m\n  For more information see: https://www.nltk.org/data.html\n\n  Attempted to load \u001b[93mtokenizers/punkt_tab/english/\u001b[0m\n\n  Searched in:\n    - '/home/ztwater/nltk_data'\n    - '/home/ztwater/anaconda3/envs/vllm/nltk_data'\n    - '/home/ztwater/anaconda3/envs/vllm/share/nltk_data'\n    - '/home/ztwater/anaconda3/envs/vllm/lib/nltk_data'\n    - '/usr/share/nltk_data'\n    - '/usr/local/share/nltk_data'\n    - '/usr/lib/nltk_data'\n    - '/usr/local/lib/nltk_data'\n**********************************************************************\n\n",
+                                "test_lemmatize_sentence_2": "LookupError: \n**********************************************************************\n  Resource \u001b[93mpunkt_tab\u001b[0m not found.\n  Please use the NLTK Downloader to obtain the resource:\n\n  \u001b[31m>>> import nltk\n  >>> nltk.download('punkt_tab')\n  \u001b[0m\n  For more information see: https://www.nltk.org/data.html\n\n  Attempted to load \u001b[93mtokenizers/punkt_tab/english/\u001b[0m\n\n  Searched in:\n    - '/home/ztwater/nltk_data'\n    - '/home/ztwater/anaconda3/envs/vllm/nltk_data'\n    - '/home/ztwater/anaconda3/envs/vllm/share/nltk_data'\n    - '/home/ztwater/anaconda3/envs/vllm/lib/nltk_data'\n    - '/usr/share/nltk_data'\n    - '/usr/local/share/nltk_data'\n    - '/usr/lib/nltk_data'\n    - '/usr/local/lib/nltk_data'\n**********************************************************************\n\n",
+                                "test_lemmatize_sentence_4": "LookupError: \n**********************************************************************\n  Resource \u001b[93mpunkt_tab\u001b[0m not found.\n  Please use the NLTK Downloader to obtain the resource:\n\n  \u001b[31m>>> import nltk\n  >>> nltk.download('punkt_tab')\n  \u001b[0m\n  For more information see: https://www.nltk.org/data.html\n\n  Attempted to load \u001b[93mtokenizers/punkt_tab/english/\u001b[0m\n\n  Searched in:\n    - '/home/ztwater/nltk_data'\n    - '/home/ztwater/anaconda3/envs/vllm/nltk_data'\n    - '/home/ztwater/anaconda3/envs/vllm/share/nltk_data'\n    - '/home/ztwater/anaconda3/envs/vllm/lib/nltk_data'\n    - '/usr/share/nltk_data'\n    - '/usr/local/share/nltk_data'\n    - '/usr/lib/nltk_data'\n    - '/usr/local/lib/nltk_data'\n**********************************************************************\n\n",
+                                "test_lemmatize_sentence_5": "LookupError: \n**********************************************************************\n  Resource \u001b[93mpunkt_tab\u001b[0m not found.\n  Please use the NLTK Downloader to obtain the resource:\n\n  \u001b[31m>>> import nltk\n  >>> nltk.download('punkt_tab')\n  \u001b[0m\n  For more information see: https://www.nltk.org/data.html\n\n  Attempted to load \u001b[93mtokenizers/punkt_tab/english/\u001b[0m\n\n  Searched in:\n    - '/home/ztwater/nltk_data'\n    - '/home/ztwater/anaconda3/envs/vllm/nltk_data'\n    - '/home/ztwater/anaconda3/envs/vllm/share/nltk_data'\n    - '/home/ztwater/anaconda3/envs/vllm/lib/nltk_data'\n    - '/usr/share/nltk_data'\n    - '/usr/local/share/nltk_data'\n    - '/usr/lib/nltk_data'\n    - '/usr/local/lib/nltk_data'\n**********************************************************************\n\n"
+                            }
+                        },
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ],
+            "string": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {
+                            "LookupError": {
+                                "test_lammatize_sentence_3": "LookupError: \n**********************************************************************\n  Resource \u001b[93mpunkt_tab\u001b[0m not found.\n  Please use the NLTK Downloader to obtain the resource:\n\n  \u001b[31m>>> import nltk\n  >>> nltk.download('punkt_tab')\n  \u001b[0m\n  For more information see: https://www.nltk.org/data.html\n\n  Attempted to load \u001b[93mtokenizers/punkt_tab/english/\u001b[0m\n\n  Searched in:\n    - '/home/ztwater/nltk_data'\n    - '/home/ztwater/anaconda3/envs/vllm/nltk_data'\n    - '/home/ztwater/anaconda3/envs/vllm/share/nltk_data'\n    - '/home/ztwater/anaconda3/envs/vllm/lib/nltk_data'\n    - '/usr/share/nltk_data'\n    - '/usr/local/share/nltk_data'\n    - '/usr/lib/nltk_data'\n    - '/usr/local/lib/nltk_data'\n**********************************************************************\n\n",
+                                "test_lemmatize_sentence_1": "LookupError: \n**********************************************************************\n  Resource \u001b[93mpunkt_tab\u001b[0m not found.\n  Please use the NLTK Downloader to obtain the resource:\n\n  \u001b[31m>>> import nltk\n  >>> nltk.download('punkt_tab')\n  \u001b[0m\n  For more information see: https://www.nltk.org/data.html\n\n  Attempted to load \u001b[93mtokenizers/punkt_tab/english/\u001b[0m\n\n  Searched in:\n    - '/home/ztwater/nltk_data'\n    - '/home/ztwater/anaconda3/envs/vllm/nltk_data'\n    - '/home/ztwater/anaconda3/envs/vllm/share/nltk_data'\n    - '/home/ztwater/anaconda3/envs/vllm/lib/nltk_data'\n    - '/usr/share/nltk_data'\n    - '/usr/local/share/nltk_data'\n    - '/usr/lib/nltk_data'\n    - '/usr/local/lib/nltk_data'\n**********************************************************************\n\n",
+                                "test_lemmatize_sentence_2": "LookupError: \n**********************************************************************\n  Resource \u001b[93mpunkt_tab\u001b[0m not found.\n  Please use the NLTK Downloader to obtain the resource:\n\n  \u001b[31m>>> import nltk\n  >>> nltk.download('punkt_tab')\n  \u001b[0m\n  For more information see: https://www.nltk.org/data.html\n\n  Attempted to load \u001b[93mtokenizers/punkt_tab/english/\u001b[0m\n\n  Searched in:\n    - '/home/ztwater/nltk_data'\n    - '/home/ztwater/anaconda3/envs/vllm/nltk_data'\n    - '/home/ztwater/anaconda3/envs/vllm/share/nltk_data'\n    - '/home/ztwater/anaconda3/envs/vllm/lib/nltk_data'\n    - '/usr/share/nltk_data'\n    - '/usr/local/share/nltk_data'\n    - '/usr/lib/nltk_data'\n    - '/usr/local/lib/nltk_data'\n**********************************************************************\n\n",
+                                "test_lemmatize_sentence_4": "LookupError: \n**********************************************************************\n  Resource \u001b[93mpunkt_tab\u001b[0m not found.\n  Please use the NLTK Downloader to obtain the resource:\n\n  \u001b[31m>>> import nltk\n  >>> nltk.download('punkt_tab')\n  \u001b[0m\n  For more information see: https://www.nltk.org/data.html\n\n  Attempted to load \u001b[93mtokenizers/punkt_tab/english/\u001b[0m\n\n  Searched in:\n    - '/home/ztwater/nltk_data'\n    - '/home/ztwater/anaconda3/envs/vllm/nltk_data'\n    - '/home/ztwater/anaconda3/envs/vllm/share/nltk_data'\n    - '/home/ztwater/anaconda3/envs/vllm/lib/nltk_data'\n    - '/usr/share/nltk_data'\n    - '/usr/local/share/nltk_data'\n    - '/usr/lib/nltk_data'\n    - '/usr/local/lib/nltk_data'\n**********************************************************************\n\n",
+                                "test_lemmatize_sentence_5": "LookupError: \n**********************************************************************\n  Resource \u001b[93mpunkt_tab\u001b[0m not found.\n  Please use the NLTK Downloader to obtain the resource:\n\n  \u001b[31m>>> import nltk\n  >>> nltk.download('punkt_tab')\n  \u001b[0m\n  For more information see: https://www.nltk.org/data.html\n\n  Attempted to load \u001b[93mtokenizers/punkt_tab/english/\u001b[0m\n\n  Searched in:\n    - '/home/ztwater/nltk_data'\n    - '/home/ztwater/anaconda3/envs/vllm/nltk_data'\n    - '/home/ztwater/anaconda3/envs/vllm/share/nltk_data'\n    - '/home/ztwater/anaconda3/envs/vllm/lib/nltk_data'\n    - '/usr/share/nltk_data'\n    - '/usr/local/share/nltk_data'\n    - '/usr/lib/nltk_data'\n    - '/usr/local/lib/nltk_data'\n**********************************************************************\n\n"
+                            }
+                        },
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_54": {
+        "create_board": {
+            "call": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {
+                            "ValueError": {
+                                "test_create_board_1": "ValueError: Not enough icons to fill the board\n",
+                                "test_create_board_3": "ValueError: Not enough icons to fill the board\n",
+                                "test_create_board_5": "ValueError: Not enough icons to fill the board\n"
+                            },
+                            "IndexError": {
+                                "test_create_board_4": "IndexError: list index out of range\n"
+                            }
+                        },
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ],
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ],
+            "library": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {
+                            "ValueError": {
+                                "test_create_board_1": "ValueError: Not enough icons to fill the board\n",
+                                "test_create_board_3": "ValueError: Not enough icons to fill the board\n",
+                                "test_create_board_5": "ValueError: Not enough icons to fill the board\n"
+                            },
+                            "IndexError": {
+                                "test_create_board_4": "IndexError: list index out of range\n"
+                            }
+                        },
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "remove_icons": {
+            "string": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "is_game_over": {
+            "string": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_55": {
+        "palindromic_length": {
+            "return": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_palindromic_length": "AssertionError: 5 != 2\n",
+                                "test_palindromic_length_2": "AssertionError: 5 != 2\n",
+                                "test_palindromic_length_3": "AssertionError: 1 != 0\n",
+                                "test_palindromic_length_4": "AssertionError: 1 != 0\n",
+                                "test_palindromic_length_5": "AssertionError: 9 != 4\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "palindromic_string": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_palindromic_string": "AssertionError: 'babax' != 'ababa'\n- babax\n?     -\n+ ababa\n? +\n\n",
+                                "test_palindromic_string_2": "AssertionError: 'babaa' != 'ababa'\n- babaa\n?     -\n+ ababa\n? +\n\n",
+                                "test_palindromic_string_3": "AssertionError: 'babaa' != 'ababa'\n- babaa\n?     -\n+ ababa\n? +\n\n",
+                                "test_palindromic_string_4": "AssertionError: 'babax' != 'ababa'\n- babax\n?     -\n+ ababa\n? +\n\n",
+                                "test_palindromic_string_5": "AssertionError: 'baa' != 'aba'\n- baa\n?   -\n+ aba\n? +\n\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ],
+            "string": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_56": {
+        "precision": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 6
+                    }
+                }
+            ]
+        },
+        "recall": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 6
+                    }
+                }
+            ]
+        },
+        "f1_score": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 6
+                    }
+                }
+            ]
+        },
+        "accuracy": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 6
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_57": {
+        "mrr": {
+            "conditional": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 8
+                    }
+                }
+            ]
+        },
+        "map": {
+            "number": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_map_1": "AssertionError: 0.16666666666666666 != 0.41666666666666663\n",
+                                "test_map_2": "AssertionError: 0.0 != 0.0625\n",
+                                "test_map_3": "AssertionError: 0.14583333333333331 != 0.3333333333333333\n",
+                                "test_map_4": "AssertionError: 0.29166666666666663 != 0.40625\n",
+                                "test_map_5": "AssertionError: 0.20833333333333331 != 0.3645833333333333\n"
+                            }
+                        },
+                        "total_run": 8
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_58": {
+        "generate_playerMap": {
+            "call": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "check_won": {
+            "string": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_59": {
+        "add_movie": {
+            "library": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ],
+            "operation": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ],
+            "string": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {
+                            "ValueError": {
+                                "test_add_movie_1": "ValueError: time data '17:05' does not match format '%Y-%m-%d'\n",
+                                "test_add_movie_2": "ValueError: time data '17:05' does not match format '%Y-%m-%d'\n",
+                                "test_add_movie_3": "ValueError: time data '17:05' does not match format '%Y-%m-%d'\n",
+                                "test_add_movie_4": "ValueError: time data '17:05' does not match format '%Y-%m-%d'\n",
+                                "test_add_movie_5": "ValueError: time data '17:05' does not match format '%Y-%m-%d'\n"
+                            }
+                        },
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "available_movies": {
+            "library": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_60": {
+        "create_table": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 0
+                    }
+                }
+            ]
+        },
+        "insert_ticket": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "search_tickets_by_customer": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "delete_ticket": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_61": {
+        "add_song": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_add_song2": "AssertionError: Lists differ: ['song2', 'song1'] != ['song1', 'song2']\n\nFirst differing element 0:\n'song2'\n'song1'\n\n- ['song2', 'song1']\n+ ['song1', 'song2']\n",
+                                "test_add_song3": "AssertionError: Lists differ: ['song3', 'song2', 'song1'] != ['song1', 'song2', 'song3']\n\nFirst differing element 0:\n'song3'\n'song1'\n\n- ['song3', 'song2', 'song1']\n?       ^                 ^\n\n+ ['song1', 'song2', 'song3']\n?       ^                 ^\n\n",
+                                "test_add_song4": "AssertionError: Lists differ: ['song4', 'song3', 'song2', 'song1'] != ['song1', 'song2', 'song3', 'song4']\n\nFirst differing element 0:\n'song4'\n'song1'\n\n- ['song4', 'song3', 'song2', 'song1']\n+ ['song1', 'song2', 'song3', 'song4']\n",
+                                "test_add_song5": "AssertionError: Lists differ: ['song5', 'song4', 'song3', 'song2', 'song1'] != ['song1', 'song2', 'song3', 'song4', 'song5']\n\nFirst differing element 0:\n'song5'\n'song1'\n\n- ['song5', 'song4', 'song3', 'song2', 'song1']\n+ ['song1', 'song2', 'song3', 'song4', 'song5']\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "play": {
+            "call": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_play_2": "AssertionError: False != None\n",
+                                "test_play_3": "AssertionError: 'song1' != False\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ],
+            "conditional": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_play_2": "AssertionError: 'song2' != None\n",
+                                "test_play_3": "AssertionError: 'song1' != False\n",
+                                "test_play_4": "AssertionError: 'song3' != 'song1'\n- song3\n?     ^\n+ song1\n?     ^\n\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ],
+            "number": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_play_2": "AssertionError: False != None\n",
+                                "test_play_3": "AssertionError: 'song1' != False\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ],
+            "return": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_play_2": "AssertionError: 'song2' != None\n",
+                                "test_play_4": "AssertionError: 'song3' != 'song1'\n- song3\n?     ^\n+ song1\n?     ^\n\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "stop": {
+            "return": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "switch_song": {
+            "return": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "previous_song": {
+            "return": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_62": {
+        "remove_stop_words": {
+            "identifier": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_remove_stop_words": "AssertionError: Lists differ: ['This is test', 'This is apple', 'This is dog'] != [['This', 'is', 'test'], ['This', 'is', 'apple'], ['This', 'is', 'dog']]\n\nFirst differing element 0:\n'This is test'\n['This', 'is', 'test']\n\n- ['This is test', 'This is apple', 'This is dog']\n+ [['This', 'is', 'test'], ['This', 'is', 'apple'], ['This', 'is', 'dog']]\n",
+                                "test_remove_stop_words_2": "AssertionError: Lists differ: ['', '', ''] != [[], [], []]\n\nFirst differing element 0:\n''\n[]\n\n- ['', '', '']\n+ [[], [], []]\n",
+                                "test_remove_stop_words_4": "AssertionError: Lists differ: ['This is a test', 'This is an apple', 'This is the dog'] != [['This', 'is', 'a', 'test'], ['This', 'is[43 chars]og']]\n\nFirst differing element 0:\n'This is a test'\n['This', 'is', 'a', 'test']\n\n- ['This is a test', 'This is an apple', 'This is the dog']\n+ [['This', 'is', 'a', 'test'],\n+  ['This', 'is', 'an', 'apple'],\n+  ['This', 'is', 'the', 'dog']]\n",
+                                "test_remove_stop_words_5": "AssertionError: Lists differ: ['test', 'apple', 'dog'] != [['is', 'test'], ['is', 'apple'], ['is', 'dog']]\n\nFirst differing element 0:\n'test'\n['is', 'test']\n\n- ['test', 'apple', 'dog']\n+ [['is', 'test'], ['is', 'apple'], ['is', 'dog']]\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "process": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_63": {
+        "process": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 6
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_65": {
+        "format_string": {
+            "return": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_format_string_1": "AssertionError: 'ONE HUNDRED AND TWENTY THREE THOUSAND FOUR HUNDRED AND FIFTY SIX' != 'ONE HUNDRED AND TWENTY THREE THOUSAND FOUR HUNDRED AND FIFTY SIX ONLY'\n- ONE HUNDRED AND TWENTY THREE THOUSAND FOUR HUNDRED AND FIFTY SIX\n+ ONE HUNDRED AND TWENTY THREE THOUSAND FOUR HUNDRED AND FIFTY SIX ONLY\n?                                                                 +++++\n\n",
+                                "test_format_string_2": "AssertionError: 'ONE THOUSAND' != 'ONE THOUSAND ONLY'\n- ONE THOUSAND\n+ ONE THOUSAND ONLY\n?             +++++\n\n",
+                                "test_format_string_3": "AssertionError: 'ONE MILLION' != 'ONE MILLION ONLY'\n- ONE MILLION\n+ ONE MILLION ONLY\n?            +++++\n\n",
+                                "test_format_string_4": "AssertionError: 'ONE AND CENTS TWENTY THREE' != 'ONE AND CENTS TWENTY THREE ONLY'\n- ONE AND CENTS TWENTY THREE\n+ ONE AND CENTS TWENTY THREE ONLY\n?                           +++++\n\n",
+                                "test_format_string_5": "AssertionError: 'ZERO' != 'ZERO ONLY'\n- ZERO\n+ ZERO ONLY\n\n",
+                                "test_format_string_6": "AssertionError: 'TEN' != 'TEN ONLY'\n- TEN\n+ TEN ONLY\n\n"
+                            }
+                        },
+                        "total_run": 6
+                    }
+                }
+            ],
+            "string": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_format_string_1": "AssertionError: 'ONE [13 chars]WENTY THREE THOUSAND FOUR HUNDRED AND FIFTY SIX AND CENTS ONLY' != 'ONE [13 chars]WENTY THREE THOUSAND FOUR HUNDRED AND FIFTY SIX ONLY'\n- ONE HUNDRED AND TWENTY THREE THOUSAND FOUR HUNDRED AND FIFTY SIX AND CENTS ONLY\n?                                                                 ----------\n+ ONE HUNDRED AND TWENTY THREE THOUSAND FOUR HUNDRED AND FIFTY SIX ONLY\n\n",
+                                "test_format_string_2": "AssertionError: 'ONE THOUSAND AND CENTS ONLY' != 'ONE THOUSAND ONLY'\n- ONE THOUSAND AND CENTS ONLY\n?              ----------\n+ ONE THOUSAND ONLY\n\n",
+                                "test_format_string_3": "AssertionError: 'ONE MILLION AND CENTS ONLY' != 'ONE MILLION ONLY'\n- ONE MILLION AND CENTS ONLY\n?             ----------\n+ ONE MILLION ONLY\n\n",
+                                "test_format_string_5": "AssertionError: 'ZERO' != 'ZERO ONLY'\n- ZERO\n+ ZERO ONLY\n\n",
+                                "test_format_string_6": "AssertionError: 'TEN AND CENTS ONLY' != 'TEN ONLY'\n- TEN AND CENTS ONLY\n+ TEN ONLY\n\n"
+                            }
+                        },
+                        "total_run": 6
+                    }
+                }
+            ]
+        },
+        "trans_two": {
+            "number": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_trans_two_1": "AssertionError: 'TEN THREE' != 'TWENTY THREE'\n- TEN THREE\n+ TWENTY THREE\n?  +  ++\n\n",
+                                "test_trans_two_6": "AssertionError: 'SEVENTY' != 'EIGHTY'\n- SEVENTY\n+ EIGHTY\n\n"
+                            }
+                        },
+                        "total_run": 6
+                    }
+                }
+            ],
+            "return": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_trans_two_1": "AssertionError: 'TWENTY TWO' != 'TWENTY THREE'\n- TWENTY TWO\n?         ^^\n+ TWENTY THREE\n?         ^^^^\n\n",
+                                "test_trans_two_3": "AssertionError: 'FOUR' != 'FIVE'\n- FOUR\n+ FIVE\n\n",
+                                "test_trans_two_4": "AssertionError: 'NINE' != ''\n- NINE\n+ \n\n",
+                                "test_trans_two_5": "AssertionError: '' != 'ONE'\n+ ONE\n"
+                            }
+                        },
+                        "total_run": 6
+                    }
+                }
+            ]
+        },
+        "trans_three": {
+            "return": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_trans_three_1": "AssertionError: 'ONE HUNDRED TWENTY THREE' != 'ONE HUNDRED AND TWENTY THREE'\n- ONE HUNDRED TWENTY THREE\n+ ONE HUNDRED AND TWENTY THREE\n?             ++++\n\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ],
+            "string": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_trans_three_1": "AssertionError: 'ONE HUNDRED TWENTY THREE' != 'ONE HUNDRED AND TWENTY THREE'\n- ONE HUNDRED TWENTY THREE\n+ ONE HUNDRED AND TWENTY THREE\n?             ++++\n\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "parse_more": {
+            "return": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 4
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_67": {
+        "calculate_total": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_68": {
+        "get_page_info": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "search": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_69": {
+        "merge_pdfs": {
+            "library": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {
+                            "NameError": {
+                                "test_merge_pdfs": "NameError: name 'TestPDFHandler' is not defined\n"
+                            }
+                        },
+                        "failures": {},
+                        "total_run": 1
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_71": {
+        "init_game": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 7
+                    }
+                }
+            ]
+        },
+        "check_win": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 2
+                    }
+                }
+            ]
+        },
+        "move": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 7
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_72": {
+        "split_sentences": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_split_sentences_1": "AssertionError: Lists differ: ['Aaa', 'Bbbb', 'Ccc'] != ['Aaa', 'Bbbb', 'Ccc!']\n\nFirst differing element 2:\n'Ccc'\n'Ccc!'\n\n- ['Aaa', 'Bbbb', 'Ccc']\n+ ['Aaa', 'Bbbb', 'Ccc!']\n?                     +\n\n",
+                                "test_split_sentences_2": "AssertionError: Lists differ: ['Aaa', 'Bbbb', 'Ccc'] != ['Aaa.Bbbb', 'Ccc!']\n\nFirst differing element 0:\n'Aaa'\n'Aaa.Bbbb'\n\nFirst list contains 1 additional elements.\nFirst extra element 2:\n'Ccc'\n\n- ['Aaa', 'Bbbb', 'Ccc']\n?      ^^^^\n\n+ ['Aaa.Bbbb', 'Ccc!']\n?      ^           +\n\n",
+                                "test_split_sentences_3": "AssertionError: Lists differ: ['Aaa', 'bbbb', 'Ccc'] != ['Aaa. bbbb', 'Ccc!']\n\nFirst differing element 0:\n'Aaa'\n'Aaa. bbbb'\n\nFirst list contains 1 additional elements.\nFirst extra element 2:\n'Ccc'\n\n- ['Aaa', 'bbbb', 'Ccc']\n?      ^^^^\n\n+ ['Aaa. bbbb', 'Ccc!']\n?      ^^           +\n\n",
+                                "test_split_sentences_4": "AssertionError: Lists differ: ['Aaa', 'bbbb, Ccc'] != ['Aaa. bbbb, Ccc!']\n\nFirst differing element 0:\n'Aaa'\n'Aaa. bbbb, Ccc!'\n\nFirst list contains 1 additional elements.\nFirst extra element 1:\n'bbbb, Ccc'\n\n- ['Aaa', 'bbbb, Ccc']\n?      ^^^^\n\n+ ['Aaa. bbbb, Ccc!']\n?      ^^         +\n\n",
+                                "test_split_sentences_5": "AssertionError: Lists differ: ['Aaa, Bbbb', 'Ccc'] != ['Aaa, Bbbb', 'Ccc!']\n\nFirst differing element 1:\n'Ccc'\n'Ccc!'\n\n- ['Aaa, Bbbb', 'Ccc']\n+ ['Aaa, Bbbb', 'Ccc!']\n?                   +\n\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ],
+            "identifier": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "validate_phone_number": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_validate_phone_number_1": "AssertionError: False != True\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "extract_email": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_73": {
+        "attack": {
+            "call": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {
+                            "AttributeError": {
+                                "test_attack": "AttributeError: 'RPGCharacter' object has no attribute 'attr_3'\n",
+                                "test_attack_2": "AttributeError: 'RPGCharacter' object has no attribute 'attr_3'\n",
+                                "test_attack_3": "AttributeError: 'RPGCharacter' object has no attribute 'attr_3'\n",
+                                "test_attack_4": "AttributeError: 'RPGCharacter' object has no attribute 'attr_3'\n",
+                                "test_attack_5": "AttributeError: 'RPGCharacter' object has no attribute 'attr_3'\n"
+                            }
+                        },
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "is_alive": {
+            "return": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_74": {
+        "add_white_list": {
+            "return": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "del_white_list": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "recv": {
+            "conditional": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_recv_3": "AssertionError: False != -1\n",
+                                "test_recv_4": "AssertionError: False != -1\n",
+                                "test_recv_5": "AssertionError: False != -1\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ],
+            "number": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_recv_3": "AssertionError: False != -1\n",
+                                "test_recv_4": "AssertionError: False != -1\n",
+                                "test_recv_5": "AssertionError: False != -1\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ],
+            "operator": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_recv_3": "AssertionError: False != -1\n",
+                                "test_recv_4": "AssertionError: False != -1\n",
+                                "test_recv_5": "AssertionError: False != -1\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ],
+            "return": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_recv_3": "AssertionError: False != -1\n",
+                                "test_recv_4": "AssertionError: False != -1\n",
+                                "test_recv_5": "AssertionError: False != -1\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "send": {
+            "string": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "show": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_75": {
+        "view_items": {
+            "return": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_76": {
+        "add_user": {
+            "return": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_77": {
+        "reset": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ],
+            "operator": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "eat_food": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_79": {
+        "select": {
+            "string": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 6
+                    }
+                }
+            ]
+        },
+        "insert": {
+            "string": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_insert": "AssertionError: \"INSERT INTO table1 (field1, field2) VALUES ('value1', 'value2') LIMIT 1\" != \"INSERT INTO table1 (field1, field2) VALUES ('value1', 'value2');\"\n- INSERT INTO table1 (field1, field2) VALUES ('value1', 'value2') LIMIT 1\n?                                                                ^^^^^^^^\n+ INSERT INTO table1 (field1, field2) VALUES ('value1', 'value2');\n?                                                                ^\n\n",
+                                "test_insert_2": "AssertionError: \"INSE[23 chars] field2, field3) VALUES ('value1', 'value2', 'value3') LIMIT 1\" != \"INSE[23 chars] field2, field3) VALUES ('value1', 'value2', 'value3');\"\n- INSERT INTO table1 (field1, field2, field3) VALUES ('value1', 'value2', 'value3') LIMIT 1\n?                                                                                  ^^^^^^^^\n+ INSERT INTO table1 (field1, field2, field3) VALUES ('value1', 'value2', 'value3');\n?                                                                                  ^\n\n",
+                                "test_insert_3": "AssertionError: \"INSE[41 chars]ield4) VALUES ('value1', 'value2', 'value3', 'value4') LIMIT 1\" != \"INSE[41 chars]ield4) VALUES ('value1', 'value2', 'value3', 'value4');\"\n- INSERT INTO table1 (field1, field2, field3, field4) VALUES ('value1', 'value2', 'value3', 'value4') LIMIT 1\n?                                                                                                    ^^^^^^^^\n+ INSERT INTO table1 (field1, field2, field3, field4) VALUES ('value1', 'value2', 'value3', 'value4');\n?                                                                                                    ^\n\n",
+                                "test_insert_4": "AssertionError: \"INSE[59 chars]UES ('value1', 'value2', 'value3', 'value4', 'value5') LIMIT 1\" != \"INSE[59 chars]UES ('value1', 'value2', 'value3', 'value4', 'value5');\"\n- INSERT INTO table1 (field1, field2, field3, field4, field5) VALUES ('value1', 'value2', 'value3', 'value4', 'value5') LIMIT 1\n?                                                                                                                      ^^^^^^^^\n+ INSERT INTO table1 (field1, field2, field3, field4, field5) VALUES ('value1', 'value2', 'value3', 'value4', 'value5');\n?                                                                                                                      ^\n\n",
+                                "test_insert_5": "AssertionError: \"INSE[77 chars]e1', 'value2', 'value3', 'value4', 'value5', 'value6') LIMIT 1\" != \"INSE[77 chars]e1', 'value2', 'value3', 'value4', 'value5', 'value6');\"\n- INSERT INTO table1 (field1, field2, field3, field4, field5, field6) VALUES ('value1', 'value2', 'value3', 'value4', 'value5', 'value6') LIMIT 1\n?                                                                                                                                        ^^^^^^^^\n+ INSERT INTO table1 (field1, field2, field3, field4, field5, field6) VALUES ('value1', 'value2', 'value3', 'value4', 'value5', 'value6');\n?                                                                                                                                        ^\n\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "update": {
+            "string": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_update": "AssertionError: \"UPDA[26 chars]w_value1', field2 = 'new_value2' WHERE field3 = value1 LIMIT 1\" != \"UPDA[26 chars]w_value1', field2 = 'new_value2' WHERE field3 = value1;\"\n- UPDATE table1 SET field1 = 'new_value1', field2 = 'new_value2' WHERE field3 = value1 LIMIT 1\n?                                                                                     ^^^^^^^^\n+ UPDATE table1 SET field1 = 'new_value1', field2 = 'new_value2' WHERE field3 = value1;\n?                                                                                     ^\n\n",
+                                "test_update_2": "AssertionError: \"UPDA[49 chars]w_value2', field3 = 'new_value3' WHERE field4 = value1 LIMIT 1\" != \"UPDA[49 chars]w_value2', field3 = 'new_value3' WHERE field4 = value1;\"\n- UPDATE table1 SET field1 = 'new_value1', field2 = 'new_value2', field3 = 'new_value3' WHERE field4 = value1 LIMIT 1\n?                                                                                                            ^^^^^^^^\n+ UPDATE table1 SET field1 = 'new_value1', field2 = 'new_value2', field3 = 'new_value3' WHERE field4 = value1;\n?                                                                                                            ^\n\n",
+                                "test_update_3": "AssertionError: \"UPDA[72 chars]w_value3', field4 = 'new_value4' WHERE field5 = value1 LIMIT 1\" != \"UPDA[72 chars]w_value3', field4 = 'new_value4' WHERE field5 = value1;\"\n- UPDATE table1 SET field1 = 'new_value1', field2 = 'new_value2', field3 = 'new_value3', field4 = 'new_value4' WHERE field5 = value1 LIMIT 1\n?                                                                                                                                   ^^^^^^^^\n+ UPDATE table1 SET field1 = 'new_value1', field2 = 'new_value2', field3 = 'new_value3', field4 = 'new_value4' WHERE field5 = value1;\n?                                                                                                                                   ^\n\n",
+                                "test_update_4": "AssertionError: \"UPDA[95 chars]w_value4', field5 = 'new_value5' WHERE field6 = value1 LIMIT 1\" != \"UPDA[95 chars]w_value4', field5 = 'new_value5' WHERE field6 = value1;\"\nDiff is 643 characters long. Set self.maxDiff to None to see it.\n",
+                                "test_update_5": "AssertionError: \"UPDA[118 chars]w_value5', field6 = 'new_value6' WHERE field7 = value1 LIMIT 1\" != \"UPDA[118 chars]w_value5', field6 = 'new_value6' WHERE field7 = value1;\"\nDiff is 735 characters long. Set self.maxDiff to None to see it.\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "delete": {
+            "string": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "select_by_age_range": {
+            "identifier": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_80": {
+        "select": {
+            "conditional": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 7
+                    }
+                }
+            ]
+        },
+        "update": {
+            "string": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 6
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_82": {
+        "add_stock": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "buy_stock": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "sell_stock": {
+            "conditional": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {
+                            "TypeError": {
+                                "test_sell_stock": "TypeError: StockPortfolioTracker.sell_stock() missing 1 required positional argument: 'quantity'\n",
+                                "test_sell_stock_2": "TypeError: StockPortfolioTracker.sell_stock() missing 1 required positional argument: 'quantity'\n",
+                                "test_sell_stock_3": "TypeError: StockPortfolioTracker.sell_stock() missing 1 required positional argument: 'quantity'\n",
+                                "test_sell_stock_4": "TypeError: StockPortfolioTracker.sell_stock() missing 1 required positional argument: 'quantity'\n",
+                                "test_sell_stock_5": "TypeError: StockPortfolioTracker.sell_stock() missing 1 required positional argument: 'quantity'\n"
+                            }
+                        },
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ],
+            "parameters": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {
+                            "TypeError": {
+                                "test_sell_stock": "TypeError: StockPortfolioTracker.sell_stock() missing 1 required positional argument: 'quantity'\n",
+                                "test_sell_stock_2": "TypeError: StockPortfolioTracker.sell_stock() missing 1 required positional argument: 'quantity'\n",
+                                "test_sell_stock_3": "TypeError: StockPortfolioTracker.sell_stock() missing 1 required positional argument: 'quantity'\n",
+                                "test_sell_stock_4": "TypeError: StockPortfolioTracker.sell_stock() missing 1 required positional argument: 'quantity'\n",
+                                "test_sell_stock_5": "TypeError: StockPortfolioTracker.sell_stock() missing 1 required positional argument: 'quantity'\n"
+                            }
+                        },
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ],
+            "return": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {
+                            "TypeError": {
+                                "test_sell_stock": "TypeError: StockPortfolioTracker.sell_stock() missing 1 required positional argument: 'quantity'\n",
+                                "test_sell_stock_2": "TypeError: StockPortfolioTracker.sell_stock() missing 1 required positional argument: 'quantity'\n",
+                                "test_sell_stock_3": "TypeError: StockPortfolioTracker.sell_stock() missing 1 required positional argument: 'quantity'\n",
+                                "test_sell_stock_4": "TypeError: StockPortfolioTracker.sell_stock() missing 1 required positional argument: 'quantity'\n",
+                                "test_sell_stock_5": "TypeError: StockPortfolioTracker.sell_stock() missing 1 required positional argument: 'quantity'\n"
+                            }
+                        },
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "calculate_portfolio_value": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_calculate_portfolio_value": "AssertionError: 1500.0 != 11500.0\n",
+                                "test_calculate_portfolio_value_2": "AssertionError: 3000.0 != 13000.0\n",
+                                "test_calculate_portfolio_value_3": "AssertionError: 0 != 10000.0\n",
+                                "test_calculate_portfolio_value_4": "AssertionError: 0.0 != 10000.0\n",
+                                "test_calculate_portfolio_value_5": "AssertionError: 0.0 != 10000.0\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "get_portfolio_summary": {
+            "call": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_83": {
+        "create_student_table": {
+            "call": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 0
+                    }
+                }
+            ],
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 0
+                    }
+                }
+            ]
+        },
+        "insert_student": {
+            "call": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ],
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ],
+            "library": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "search_student_by_name": {
+            "call": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ],
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ],
+            "library": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "delete_student_by_name": {
+            "call": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ],
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ],
+            "library": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_84": {
+        "process_file": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_process_file_1": "AssertionError: expected call not found.\nExpected: mock('HelloWorld')\nActual: mock('\"HelloWorld\"')\n",
+                                "test_process_file_2": "AssertionError: expected call not found.\nExpected: mock('HelloabcWorld')\nActual: mock('\"HelloabcWorld\"')\n",
+                                "test_process_file_3": "AssertionError: expected call not found.\nExpected: mock('')\nActual: mock('\"\"')\n",
+                                "test_process_file_4": "AssertionError: expected call not found.\nExpected: mock('HelloWorld')\nActual: mock('\"HelloWorld\"')\n",
+                                "test_process_file_5": "AssertionError: expected call not found.\nExpected: mock('HelloaWorld')\nActual: mock('\"HelloaWorld\"')\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_85": {
+        "get_mode": {
+            "return": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "auto_check_conflict": {
+            "return": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_auto_check_conflict_1": "AssertionError: False is not true\n",
+                                "test_auto_check_conflict_2": "AssertionError: True is not false\n",
+                                "test_auto_check_conflict_3": "AssertionError: False is not true\n",
+                                "test_auto_check_conflict_4": "AssertionError: True is not false\n",
+                                "test_auto_check_conflict_5": "AssertionError: True is not false\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_86": {
+        "check_winner": {
+            "string": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_87": {
+        "get_minutes": {
+            "identifier": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_88": {
+        "cos": {
+            "identifier": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ],
+            "number": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "taylor": {
+            "number": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_taylor_2": "AssertionError: 0.13397459621556132 != 0.8660254037844386 within 7 places (0.7320508075688773 difference)\n",
+                                "test_taylor_3": "AssertionError: 0.9999999999999999 != 0.0 within 7 places (0.9999999999999999 difference)\n",
+                                "test_taylor_4": "AssertionError: 0.0 != 1.0 within 7 places (1.0 difference)\n",
+                                "test_taylor_5": "AssertionError: 0.2928932188134524 != 0.7071067811865475 within 7 places (0.41421356237309503 difference)\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ],
+            "operation": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "sin": {
+            "operator": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_sin_1": "AssertionError: 0.5156783555 != 0.5\n",
+                                "test_sin_2": "AssertionError: 0.9851205867 != 0.8660254038 within 7 places (0.11909518289999999 difference)\n",
+                                "test_sin_4": "AssertionError: 1.3682994166 != 1.0\n",
+                                "test_sin_5": "AssertionError: 0.7588944216 != 0.7071067812 within 7 places (0.051787640399999946 difference)\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "tan": {
+            "return": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_89": {
+        "_generate_cards": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "answer": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {
+                            "AttributeError": {
+                                "test_answer_1": "AttributeError: 'TwentyFourPointGame' object has no attribute 'answer'\n",
+                                "test_answer_2": "AttributeError: 'TwentyFourPointGame' object has no attribute 'answer'\n",
+                                "test_answer_3": "AttributeError: 'TwentyFourPointGame' object has no attribute 'answer'\n",
+                                "test_answer_4": "AttributeError: 'TwentyFourPointGame' object has no attribute 'answer'\n",
+                                "test_answer_5": "AttributeError: 'TwentyFourPointGame' object has no attribute 'answer'\n",
+                                "test_answer_6": "AttributeError: 'TwentyFourPointGame' object has no attribute 'answer'\n",
+                                "test_answer_7": "AttributeError: 'TwentyFourPointGame' object has no attribute 'answer'\n"
+                            }
+                        },
+                        "failures": {},
+                        "total_run": 7
+                    }
+                }
+            ],
+            "return": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {
+                            "TypeError": {
+                                "test_answer_1": "TypeError: object of type 'bool' has no len()\n"
+                            }
+                        },
+                        "failures": {},
+                        "total_run": 7
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_90": {
+        "get_host": {
+            "other_const": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 8
+                    }
+                }
+            ]
+        },
+        "get_path": {
+            "other_const": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_get_path_6": "AssertionError: '' is not None\n"
+                            }
+                        },
+                        "total_run": 6
+                    }
+                }
+            ]
+        },
+        "get_query_params": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 6
+                    }
+                }
+            ],
+            "other_const": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_get_query_params_3": "AssertionError: {} != None\n"
+                            }
+                        },
+                        "total_run": 6
+                    }
+                }
+            ]
+        },
+        "get_fragment": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ],
+            "return": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_get_fragment_2": "AssertionError: '' != None\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_91": {
+        "parse": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_parse_1": "AssertionError: Lists differ: ['', 'bar', 'foo', ''] != ['foo', 'bar']\n\nFirst differing element 0:\n''\n'foo'\n\nFirst list contains 2 additional elements.\nFirst extra element 2:\n'foo'\n\n- ['', 'bar', 'foo', '']\n+ ['foo', 'bar']\n",
+                                "test_parse_2": "AssertionError: Lists differ: ['bbb', 'aaa'] != ['aaa', 'bbb']\n\nFirst differing element 0:\n'bbb'\n'aaa'\n\n- ['bbb', 'aaa']\n+ ['aaa', 'bbb']\n",
+                                "test_parse_3": "AssertionError: Lists differ: ['', '456', '123', ''] != ['123', '456']\n\nFirst differing element 0:\n''\n'123'\n\nFirst list contains 2 additional elements.\nFirst extra element 2:\n'123'\n\n- ['', '456', '123', '']\n+ ['123', '456']\n",
+                                "test_parse_4": "AssertionError: Lists differ: ['789', '456', '123', ''] != ['123', '456', '789']\n\nFirst differing element 0:\n'789'\n'123'\n\nFirst list contains 1 additional elements.\nFirst extra element 3:\n''\n\n- ['789', '456', '123', '']\n+ ['123', '456', '789']\n",
+                                "test_parse_5": "AssertionError: Lists differ: ['bar', 'foo', ''] != ['foo', 'bar']\n\nFirst differing element 0:\n'bar'\n'foo'\n\nFirst list contains 1 additional elements.\nFirst extra element 2:\n''\n\n- ['bar', 'foo', '']\n+ ['foo', 'bar']\n",
+                                "test_parse_7": "AssertionError: Lists differ: ['', '', ''] != []\n\nFirst list contains 3 additional elements.\nFirst extra element 0:\n''\n\n- ['', '', '']\n+ []\n"
+                            }
+                        },
+                        "total_run": 7
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_92": {
+        "insert_user": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "search_user_by_username": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_search_user_by_username_1": "AssertionError: ('user1', 'pass1') != 'user1'\n",
+                                "test_search_user_by_username_2": "AssertionError: ('user2', 'pass2') != 'user2'\n",
+                                "test_search_user_by_username_3": "AssertionError: ('user3', 'pass3') != 'user3'\n",
+                                "test_search_user_by_username_4": "AssertionError: ('user4', 'pass4') != 'user4'\n",
+                                "test_search_user_by_username_5": "AssertionError: ('user5', 'pass5') != 'user5'\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "delete_user_by_username": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "validate_user_login": {
+            "number": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_93": {
+        "n_similarity": {
+            "conditional": [
+                {
+                    "iter_0": {
+                        "compilation": "cannot import name 'triu' from 'scipy.linalg.special_matrices' (/home/ztwater/anaconda3/envs/vllm/lib/python3.10/site-packages/scipy/linalg/special_matrices.py)",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 0
+                    }
+                }
+            ]
+        },
+        "compute_idf_weight_dict": {
+            "identifier": [
+                {
+                    "iter_0": {
+                        "compilation": "cannot import name 'triu' from 'scipy.linalg.special_matrices' (/home/ztwater/anaconda3/envs/vllm/lib/python3.10/site-packages/scipy/linalg/special_matrices.py)",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 0
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_94": {
+        "restock_item": {
+            "return": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "display_items": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_display_items": "AssertionError: ['Coke - $1.25 [10]'] != 'Coke - $1.25 [10]'\n",
+                                "test_display_items_3": "AssertionError: ['Coke - $1.25 [10]', 'Pizza - $1.25 [10]'] != 'Coke - $1.25 [10]\\nPizza - $1.25 [10]'\n",
+                                "test_display_items_4": "AssertionError: ['Coke - $1.25 [0]'] != 'Coke - $1.25 [0]'\n",
+                                "test_display_items_5": "AssertionError: ['Coke - $1.25 [0]', 'Pizza - $1.25 [10]'] != 'Coke - $1.25 [0]\\nPizza - $1.25 [10]'\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ],
+            "return": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_display_items": "AssertionError: ['Coke - $1.25 [10]'] != 'Coke - $1.25 [10]'\n",
+                                "test_display_items_3": "AssertionError: ['Coke - $1.25 [10]', 'Pizza - $1.25 [10]'] != 'Coke - $1.25 [10]\\nPizza - $1.25 [10]'\n",
+                                "test_display_items_4": "AssertionError: ['Coke - $1.25 [0]'] != 'Coke - $1.25 [0]'\n",
+                                "test_display_items_5": "AssertionError: ['Coke - $1.25 [0]', 'Pizza - $1.25 [10]'] != 'Coke - $1.25 [0]\\nPizza - $1.25 [10]'\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ],
+            "string": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_display_items": "AssertionError: ['Coke: $1.25 (10 available)'] != 'Coke - $1.25 [10]'\n",
+                                "test_display_items_3": "AssertionError: ['Coke: $1.25 (10 available)', 'Pizza: $1.25 (10 available)'] != 'Coke - $1.25 [10]\\nPizza - $1.25 [10]'\n",
+                                "test_display_items_4": "AssertionError: ['Coke: $1.25 (0 available)'] != 'Coke - $1.25 [0]'\n",
+                                "test_display_items_5": "AssertionError: ['Coke: $1.25 (0 available)', 'Pizza: $1.25 (10 available)'] != 'Coke - $1.25 [0]\\nPizza - $1.25 [10]'\n"
+                            }
+                        },
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_95": {
+        "add_product": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 6
+                    }
+                }
+            ]
+        },
+        "update_product_quantity": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "get_product_quantity": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "create_order": {
+            "conditional": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ],
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        },
+        "track_order": {
+            "return": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 5
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_96": {
+        "query": {
+            "parameters": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_query": "AssertionError: Tuples differ: (80.6, 'sunny') != (27, 'sunny')\n\nFirst differing element 0:\n80.6\n27\n\n- (80.6, 'sunny')\n?  ^^^^\n\n+ (27, 'sunny')\n?  ^^\n\n"
+                            }
+                        },
+                        "total_run": 6
+                    }
+                }
+            ],
+            "return": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 6
+                    }
+                }
+            ],
+            "string": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_query": "AssertionError: Tuples differ: (-2.7777777777777777, 'sunny') != (27, 'sunny')\n\nFirst differing element 0:\n-2.7777777777777777\n27\n\n- (-2.7777777777777777, 'sunny')\n+ (27, 'sunny')\n"
+                            }
+                        },
+                        "total_run": 6
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_97": {
+        "text2int": {
+            "string": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {
+                            "AssertionError": {
+                                "test_text2int": "AssertionError: 'thirty-two ' != '32'\n- thirty-two \n+ 32\n\n",
+                                "test_text2int2": "AssertionError: 'one-hundred-and-twenty-three ' != '123'\n- one-hundred-and-twenty-three \n+ 123\n\n",
+                                "test_text2int3": "AssertionError: 'two-thousand-and-nineteen ' != '2019'\n- two-thousand-and-nineteen \n+ 2019\n\n",
+                                "test_text2int4": "AssertionError: 'one-hundred-and-one ' != '101'\n- one-hundred-and-one \n+ 101\n\n",
+                                "test_text2int5": "AssertionError: 'one-million-and-eleven ' != '1000011'\n- one-million-and-eleven \n+ 1000011\n\n",
+                                "test_text2int6": "AssertionError: 'one-million-one-hundred-sixty-nin ' != '1000169'\n- one-million-one-hundred-sixty-nin \n+ 1000169\n\n"
+                            }
+                        },
+                        "total_run": 6
+                    }
+                }
+            ]
+        },
+        "is_valid_input": {
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 6
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_98": {
+        "read_xml": {
+            "call": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 6
+                    }
+                }
+            ],
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 6
+                    }
+                }
+            ]
+        }
+    },
+    "ClassEval_99": {
+        "read_zip_file": {
+            "call": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 6
+                    }
+                }
+            ],
+            "context": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 6
+                    }
+                }
+            ]
+        },
+        "extract_all": {
+            "library": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 6
+                    }
+                }
+            ]
+        },
+        "create_zip_file": {
+            "library": [
+                {
+                    "iter_0": {
+                        "compilation": "success",
+                        "errors": {},
+                        "failures": {},
+                        "total_run": 6
+                    }
+                }
+            ]
+        }
+    }
+}

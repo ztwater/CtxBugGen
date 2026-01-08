@@ -1,0 +1,254 @@
+{
+    "code1": "    def fleiss_kappa(testData, N, k, n):\n        dataMat = np.mat(testData, dtype=float)\n        oneMat = np.ones((k, 1))\n        sum = 0.0\n        P0 = 0.0\n        for i in range(N):\n            temp = 0.0\n            for j in range(k):\n                sum += dataMat[i, j]\n                temp += 1.0 * dataMat[i, j] ** 2\n            temp -= n\n            temp /= (n - 1) * n\n            P0 += temp\n        P0 = 1.0 * P0 / N\n        ysum = np.sum(dataMat, axis=0)\n        for i in range(k):\n            ysum[0, i] = (1.0 * ysum[0, i] / (N * n)) ** 2\n        Pe = ysum * oneMat * 1.0\n        ans = (P0 - Pe) / (1 - Pe)\n        return ans[0, 0]",
+    "code2": "    def fleiss_kappa(testData, N, k, n):\n        dataMat = np.mat(testData)\n        oneMat = np.ones((k, 1))\n        sum = 0.0\n        P0 = 0.0\n        for i in range(N):\n            temp = 0.0\n            for j in range(k):\n                sum += dataMat[i, j]\n                temp += 1.0 * dataMat[i, j] ** 2\n            temp -= n\n            temp /= (n - 1) * n\n            P0 += temp\n        P0 = 1.0 * P0 / N\n        ysum = np.sum(dataMat, axis=0)\n        for i in range(k):\n            ysum[0, i] = (1.0 * ysum[0, i] / (N * n)) ** 2\n        Pe = ysum * oneMat * 1.0\n        ans = (P0 - Pe) / (1 - Pe)\n        return ans[0, 0]",
+    "code3": "    def fleiss_kappa(testData, N, k, n):\n        dataMat = np.mat(testData, float)\n        oneMat = np.ones((k, 1))\n        sum = 0.0\n        P0 = 0.0\n        for i in range(N):\n            temp = 0.0\n            for j in range(k):\n                sum += dataMat[i, j]\n                temp += 1.0 * dataMat[i, j] ** 2\n            temp -= n\n            temp /= (n - 1) * n\n            P0 += temp\n        P0 = 1.0 * P0 / N\n        ysum = np.sum(dataMat, axis=0)\n        for i in range(k):\n            ysum[0, i] = (ysum[0, i] / sum) ** 2\n        Pe = ysum * oneMat * 1.0\n        ans = (P0 - Pe) / (1 - Pe)\n        return ans[0, 0]",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 76,
+                "end": 87
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 76,
+                "end": 81
+            }
+        },
+        {
+            "name": "MOV-expression/binary_operator",
+            "code1": {
+                "start": 519,
+                "end": 545
+            },
+            "code2": {
+                "start": 506,
+                "end": 532
+            },
+            "code3": {
+                "start": 512,
+                "end": 535
+            },
+            "description": "Target: (ysum[0, i] / sum) ** 2"
+        },
+        {
+            "name": "INS-token/**",
+            "code1": {
+                "start": 536,
+                "end": 537
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 531,
+                "end": 533
+            },
+            "description": "Target: (ysum[0, i] / sum) ** 2"
+        },
+        {
+            "name": "INS-token/integer",
+            "code1": {
+                "start": 536,
+                "end": 537
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 534,
+                "end": 535
+            },
+            "description": "Target: (ysum[0, i] / sum) ** 2"
+        },
+        {
+            "name": "MOV-expression/binary_operator",
+            "code1": {
+                "start": 519,
+                "end": 535
+            },
+            "code2": {
+                "start": 506,
+                "end": 522
+            },
+            "code3": {
+                "start": 513,
+                "end": 529
+            },
+            "description": "Target: (ysum[0, i] / sum) ** 2"
+        },
+        {
+            "name": "INS-token//",
+            "code1": {
+                "start": 519,
+                "end": 522
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 524,
+                "end": 525
+            },
+            "description": "Target: (ysum[0, i] / sum) ** 2"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 519,
+                "end": 522
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 526,
+                "end": 529
+            },
+            "description": "Target: (ysum[0, i] / sum) ** 2"
+        },
+        {
+            "name": "DEL-expression/keyword_argument",
+            "code1": {
+                "start": 76,
+                "end": 87
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token//",
+            "code1": {
+                "start": 536,
+                "end": 537
+            },
+            "code2": {
+                "start": 523,
+                "end": 524
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/float",
+            "code1": {
+                "start": 519,
+                "end": 522
+            },
+            "code2": {
+                "start": 506,
+                "end": 509
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/*",
+            "code1": {
+                "start": 523,
+                "end": 524
+            },
+            "code2": {
+                "start": 510,
+                "end": 511
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 539,
+                "end": 544
+            },
+            "code2": {
+                "start": 526,
+                "end": 531
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/parenthesized_expression",
+            "code1": {
+                "start": 518,
+                "end": 546
+            },
+            "code2": {
+                "start": 505,
+                "end": 533
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/**",
+            "code1": {
+                "start": 547,
+                "end": 549
+            },
+            "code2": {
+                "start": 534,
+                "end": 536
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 550,
+                "end": 551
+            },
+            "code2": {
+                "start": 537,
+                "end": 538
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 518,
+                "end": 551
+            },
+            "code2": {
+                "start": 505,
+                "end": 538
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

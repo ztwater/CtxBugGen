@@ -1,0 +1,104 @@
+{
+    "code1": "    def condition_judge(self):\n        BMI = 0\n        if self.sex == \"male\":\n            BMI_range = self.BMI_std[1][\"male\"]\n        else:\n            BMI_range = self.BMI_std[0][\"female\"]\n        if BMI > BMI_range[1]:\n            return 1\n        elif BMI < BMI_range[0]:\n            return -1\n        else:\n            return 0",
+    "code2": "",
+    "code3": "    def condition_judge(self):\n        BMI = self.get_BMI()\n        if self.sex == \"male\":\n            BMI_range = self.BMI_std[0][\"male\"]\n        else:\n            BMI_range = self.BMI_std[1][\"female\"]\n        if BMI > BMI_range[1]:\n            return 1\n        elif BMI < BMI_range[0]:\n            return -1\n        else:\n            return 0",
+    "ranges": [
+        {
+            "name": "MOV-block/block",
+            "code1": {
+                "start": 152,
+                "end": 189
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 103,
+                "end": 138
+            },
+            "description": "Target: self.BMI_std"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 45,
+                "end": 46
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 45,
+                "end": 59
+            },
+            "description": "Target: self.get_BMI()"
+        },
+        {
+            "name": "MOV-block/block",
+            "code1": {
+                "start": 90,
+                "end": 125
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 165,
+                "end": 202
+            },
+            "description": "Target: self.BMI_std"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 180,
+                "end": 188
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 131,
+                "end": 137
+            }
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 118,
+                "end": 124
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 193,
+                "end": 201
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 45,
+                "end": 46
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Judge the condition of the user based on the BMI standard.\n:return: 1 if the user is too fat, -1 if the user is too thin, 0 if the user is normal, int.",
+        "attribute [71,79] (self.sex)"
+    ]
+}

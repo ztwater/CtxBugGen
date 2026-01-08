@@ -1,0 +1,193 @@
+{
+    "code1": "    def answer(self, expression):\n        if expression == 'pass':\n            return self.get_my_cards()\n        statistic = {}\n        for c in expression:\n            if c.isdigit() and int(c) in self.nums:\n                statistic[c] = statistic.get(c, 0) + 1\n        nums_used = statistic.copy()\n        for num in self.nums:\n            if str(num) in nums_used and nums_used[str(num)] > 0:\n                nums_used[str(num)] -= 1\n            else:\n                return False\n        if all(count == 0 for count in nums_used.values()) == True:\n            return self.evaluate_expression(expression) == 24\n        else:\n            return False",
+    "code2": "    def answer(self, expression):\n        if expression == 'pass':\n            return self.get_my_cards()\n        statistic = {}\n        for c in expression:\n            if c.isdigit() and int(c) in self.nums:\n                statistic[c] = statistic.get(c, 0) + 1\n        nums_used = statistic.copy()\n        for num in self.nums:\n            if str(num) in nums_used and nums_used[str(num)] > 0:\n                nums_used[str(num)] -= 1\n            else:\n                return False\n        if all(count == 0 for count in nums_used.values()) == True:\n            return self.evaluate_expression(expression) == 24\n        else:\n            return False",
+    "code3": "    def answer(self, expression):\n        if expression == 'pass':\n            return self.get_my_cards()\n        statistic = {}\n        for c in expression:\n            if c.isdigit() and int(c) in self.nums:\n                statistic[c] = statistic.get(c, 0) + 1\n        nums_used = statistic.copy()\n        for num in self.nums:\n            if nums_used.get(str(num), -100) != -100 and nums_used[str(num)] > 0:\n                nums_used[str(num)] -= 1\n            else:\n                return False\n        if all(count == 0 for count in nums_used.values()) == True:\n            return self.evaluate_expression(expression)\n        else:\n            return False",
+    "ranges": [
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 573,
+                "end": 609
+            },
+            "code2": {
+                "start": 573,
+                "end": 609
+            },
+            "code3": {
+                "start": 589,
+                "end": 625
+            }
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 347,
+                "end": 355
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 347,
+                "end": 376
+            },
+            "description": "Target: nums_used.get(str(num), -100)"
+        },
+        {
+            "name": "INS-token/comparison_operator_literal",
+            "code1": {
+                "start": 359,
+                "end": 368
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 377,
+                "end": 379
+            }
+        },
+        {
+            "name": "INS-expression/unary_operator",
+            "code1": {
+                "start": 359,
+                "end": 368
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 380,
+                "end": 384
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 347,
+                "end": 360
+            },
+            "description": "Target: nums_used.get(str(num), -100)"
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 360,
+                "end": 376
+            },
+            "description": "Target: nums_used.get(str(num), -100)"
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 347,
+                "end": 355
+            },
+            "code2": {
+                "start": 347,
+                "end": 355
+            },
+            "code3": {
+                "start": 361,
+                "end": 369
+            },
+            "description": "Target: nums_used.get(str(num), -100)"
+        },
+        {
+            "name": "INS-expression/unary_operator",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 371,
+                "end": 375
+            },
+            "description": "Target: nums_used.get(str(num), -100)"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 359,
+                "end": 368
+            },
+            "code2": {
+                "start": 359,
+                "end": 368
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/comparison_operator_literal",
+            "code1": {
+                "start": 610,
+                "end": 612
+            },
+            "code2": {
+                "start": 610,
+                "end": 612
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 613,
+                "end": 615
+            },
+            "code2": {
+                "start": 613,
+                "end": 615
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/comparison_operator",
+            "code1": {
+                "start": 573,
+                "end": 615
+            },
+            "code2": {
+                "start": 573,
+                "end": 615
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

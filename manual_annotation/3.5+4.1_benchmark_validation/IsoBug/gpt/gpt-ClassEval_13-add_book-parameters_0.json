@@ -1,0 +1,41 @@
+{
+    "code1": "    def add_book(self, title, quantity=\"1\"):\n        if title in self.inventory:\n            self.inventory[title] += quantity\n        else:\n            self.inventory[title] = quantity",
+    "code2": "",
+    "code3": "    def add_book(self, title, quantity=1):\n        if title in self.inventory:\n            self.inventory[title] += quantity\n        else:\n            self.inventory[title] = quantity",
+    "ranges": [
+        {
+            "name": "INS-token/integer",
+            "code1": {
+                "start": 39,
+                "end": 42
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 39,
+                "end": 40
+            },
+            "description": "Target: (self, title, quantity=1)"
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 39,
+                "end": 42
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Add one or several books to inventory which is sorted by book title.\n:param title: str, the book title\n:param quantity: int, default value is 1."
+    ]
+}

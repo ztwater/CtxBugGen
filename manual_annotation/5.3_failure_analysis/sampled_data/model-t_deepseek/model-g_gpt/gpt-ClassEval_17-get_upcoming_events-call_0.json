@@ -1,0 +1,84 @@
+{
+    "code1": "    def get_upcoming_events(date, n):\n        now = date\n        upcoming_events = []\n        for event in self.events:\n            if event['start_time'] >= now:\n                upcoming_events.append(event)\n            if len(upcoming_events) == n:\n                break\n        return upcoming_events",
+    "code2": "    def get_upcoming_events(self, date, n):\n        now = date\n        upcoming_events = []\n        for event in self.events:\n            if event['start_time'] >= now:\n                upcoming_events.append(event)\n            if len(upcoming_events) == n:\n                break\n        return upcoming_events",
+    "code3": "    def get_upcoming_events(self, num_events):\n        now = datetime.now()\n        upcoming_events = []\n        for event in self.events:\n            if event['start_time'] >= now:\n                upcoming_events.append(event)\n            if len(upcoming_events) == num_events:\n                break\n        return upcoming_events",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 28,
+                "end": 32
+            },
+            "code2": {
+                "start": 28,
+                "end": 32
+            },
+            "code3": {
+                "start": 28,
+                "end": 32
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 34,
+                "end": 35
+            },
+            "code2": {
+                "start": 34,
+                "end": 38
+            },
+            "code3": {
+                "start": 34,
+                "end": 44
+            }
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 52,
+                "end": 56
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 61,
+                "end": 75
+            },
+            "description": "Target: datetime.now()"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 248,
+                "end": 249
+            },
+            "code2": {
+                "start": 254,
+                "end": 255
+            },
+            "code3": {
+                "start": 267,
+                "end": 277
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 52,
+                "end": 56
+            },
+            "code2": {
+                "start": 58,
+                "end": 62
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

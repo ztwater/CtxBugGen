@@ -1,0 +1,29 @@
+{
+    "code1": "    def clear_expr(self):\n        self.expr = ''.join(c for c in self.expr if (c in self.right_brackets or c in self.right_brackets))",
+    "code2": "",
+    "code3": "    def clear_expr(self):\n        self.expr = ''.join(c for c in self.expr if (c in self.left_brackets or c in self.right_brackets))",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 89,
+                "end": 103
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 89,
+                "end": 102
+            },
+            "description": "Target: self.left_brackets"
+        }
+    ],
+    "remains": [
+        "Clears the expression of all characters that are not brackets.",
+        "attribute [34,43] (self.expr)",
+        "attribute [65,74] (self.expr)",
+        "attribute [111,130] (self.right_brackets)"
+    ]
+}

@@ -1,0 +1,105 @@
+{
+    "code1": "    def level_up():\n        if self.level < 100:\n            self.level += 1\n            self.experience = 0\n            self.health += 20\n            self.attack += 5\n            self.defense += 5\n        return self.level, self.health, self.attack, self.defense",
+    "code2": "",
+    "code3": "    def level_up(self):\n        if self.level < 100:\n            self.level += 1\n            self.exp = 0\n            self.hp += 20\n            self.attack_power += 5\n            self.defense += 5\n        return self.level, self.hp, self.attack_power, self.defense",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 16,
+                "end": 18
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 17,
+                "end": 21
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 230,
+                "end": 236
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 229,
+                "end": 231
+            },
+            "description": "Target: self.hp"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 243,
+                "end": 249
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 238,
+                "end": 250
+            },
+            "description": "Target: self.attack_power"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 94,
+                "end": 104
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 98,
+                "end": 101
+            },
+            "description": "Target: self.exp"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 126,
+                "end": 132
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 123,
+                "end": 125
+            },
+            "description": "Target: self.hp"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 156,
+                "end": 162
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 149,
+                "end": 161
+            },
+            "description": "Target: self.attack_power"
+        }
+    ],
+    "remains": [
+        "Level up the character and return to zero experience points, increase hp by 20 points, attack power and defense points by 5 points.\nmax level is 100\n:return: tuple[int, int, int, int], the new level, health points, attack power, and defense points after leveling up."
+    ]
+}

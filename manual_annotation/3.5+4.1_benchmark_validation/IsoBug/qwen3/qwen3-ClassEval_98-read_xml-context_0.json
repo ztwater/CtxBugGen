@@ -1,0 +1,58 @@
+{
+    "code1": "    def read_xml(self):\n        try:\n            tree = ET.parse(self.root)\n            self.file_name = tree.getroot()\n            return self.file_name\n        except:\n            return None",
+    "code2": "",
+    "code3": "    def read_xml(self):\n        try:\n            tree = ET.parse(self.file_name)\n            self.root = tree.getroot()\n            return self.root\n        except:\n            return None",
+    "ranges": [
+        {
+            "name": "MOV-expression/attribute",
+            "code1": {
+                "start": 65,
+                "end": 74
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 93,
+                "end": 102
+            },
+            "description": "Target: self.root"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 144,
+                "end": 153
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 144,
+                "end": 148
+            },
+            "description": "Target: self.root"
+        },
+        {
+            "name": "MOV-expression/attribute",
+            "code1": {
+                "start": 88,
+                "end": 102
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 65,
+                "end": 79
+            },
+            "description": "Target: self.file_name"
+        }
+    ],
+    "remains": [
+        "Reads the XML file and returns the root element.\n:return: Element, the root element of the XML file."
+    ]
+}

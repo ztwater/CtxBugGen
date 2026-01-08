@@ -1,0 +1,84 @@
+{
+    "code1": "    def add_event(event):\n        if not isinstance(event, dict):\n            raise ValueError(\"The event must be a dictionary.\")\n        if \"name\" not in event or \"date\" not in event:\n            raise KeyError(\"The event dictionary must contain 'name' and 'date' keys.\")\n        calendar.append(event)",
+    "code2": "    def add_event(self, event):\n        if not isinstance(event, dict):\n            raise ValueError(\"The event must be a dictionary.\")\n        if \"name\" not in event or \"date\" not in event:\n            raise KeyError(\"The event dictionary must contain 'name' and 'date' keys.\")\n        self.events.append(event)",
+    "code3": "    def add_event(self, event):\n        self.events.append(event)",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 17,
+                "end": 24
+            },
+            "code2": {
+                "start": 18,
+                "end": 22
+            },
+            "code3": {
+                "start": 18,
+                "end": 22
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 281,
+                "end": 289
+            },
+            "code2": {
+                "start": 287,
+                "end": 298
+            },
+            "code3": {
+                "start": 40,
+                "end": 51
+            },
+            "description": "Target: self.events.append(event)"
+        },
+        {
+            "name": "DEL-block/if_statement",
+            "code1": {
+                "start": 34,
+                "end": 129
+            },
+            "code2": {
+                "start": 40,
+                "end": 135
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/if_statement",
+            "code1": {
+                "start": 138,
+                "end": 272
+            },
+            "code2": {
+                "start": 144,
+                "end": 278
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 281,
+                "end": 289
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

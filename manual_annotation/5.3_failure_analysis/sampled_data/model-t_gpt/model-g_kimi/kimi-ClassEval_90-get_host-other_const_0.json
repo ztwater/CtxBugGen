@@ -1,0 +1,39 @@
+{
+    "code1": "    def get_host(self):\n        scheme_end = self.url.find(\"://\")\n        if scheme_end != -1:\n            url_without_scheme = self.url[scheme_end + 3:]\n            host_end = url_without_scheme.find(\"/\")\n            if host_end != -1:\n                return url_without_scheme[:host_end]\n            return url_without_scheme\n        return self.url",
+    "code2": "    def get_host(self):\n        scheme_end = self.url.find(\"://\")\n        if scheme_end != -1:\n            url_without_scheme = self.url[scheme_end + 3:]\n            host_end = url_without_scheme.find(\"/\")\n            if host_end != -1:\n                return url_without_scheme[:host_end]\n            return url_without_scheme\n        return self.url",
+    "code3": "    def get_host(self):\n        scheme_end = self.url.find(\"://\")\n        if scheme_end != -1:\n            url_without_scheme = self.url[scheme_end + 3:]\n            host_end = url_without_scheme.find(\"/\")\n            if host_end != -1:\n                return url_without_scheme[:host_end]\n            return url_without_scheme\n        return None",
+    "ranges": [
+        {
+            "name": "INS-token/none",
+            "code1": {
+                "start": 343,
+                "end": 351
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 343,
+                "end": 347
+            },
+            "description": "Target: None"
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 343,
+                "end": 351
+            },
+            "code2": {
+                "start": 343,
+                "end": 351
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

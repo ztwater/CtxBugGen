@@ -1,0 +1,87 @@
+{
+    "code1": "    def remove_icons(pos1, pos2):\n        x1, y1 = pos1\n        x2, y2 = pos2\n        board[x1][y1] = ' '\n        board[x2][y2] = ' '",
+    "code2": "",
+    "code3": "    def remove_icons(self, pos1, pos2):\n        x1, y1 = pos1\n        x2, y2 = pos2\n        self.board[x1][y1] = ' '\n        self.board[x2][y2] = ' '",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 20,
+                "end": 32
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 21,
+                "end": 25
+            }
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 92,
+                "end": 116
+            },
+            "description": "Target: self.board"
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 125,
+                "end": 149
+            },
+            "description": "Target: self.board"
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 86,
+                "end": 105
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 114,
+                "end": 133
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "remove the connected icons on the game board\n:param pos1: position tuple(x, y) of the first icon to be removed\n:param pos2: position tuple(x, y) of the second icon to be removed\n:return: None"
+    ]
+}

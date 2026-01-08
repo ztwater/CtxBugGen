@@ -1,0 +1,118 @@
+{
+    "code1": "    def check_out(room_type, room_number):\n        if room_type in available_rooms:\n            available_rooms[room_type] += room_number\n        else:\n            available_rooms[room_type] = room_number",
+    "code2": "",
+    "code3": "    def check_out(self, room_type, room_number):\n        if room_type in self.available_rooms:\n            self.available_rooms[room_type] += room_number\n        else:\n            self.available_rooms[room_type] = room_number",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 17,
+                "end": 41
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 18,
+                "end": 22
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 67,
+                "end": 82
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 73,
+                "end": 93
+            },
+            "description": "Target: self.available_rooms"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 96,
+                "end": 111
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 107,
+                "end": 127
+            },
+            "description": "Target: self.available_rooms"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 164,
+                "end": 179
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 180,
+                "end": 200
+            },
+            "description": "Target: self.available_rooms"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 67,
+                "end": 82
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 96,
+                "end": 111
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 164,
+                "end": 179
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Check out rooms, add number for specific type in available_rooms.\nIf room_type is new, add new type in available_rooms.\n:param room_type: str, check out room type\n:param room_number: int, check out room number"
+    ]
+}

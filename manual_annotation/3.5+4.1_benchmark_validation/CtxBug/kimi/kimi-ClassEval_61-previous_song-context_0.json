@@ -1,0 +1,41 @@
+{
+    "code1": "    def previous_song():\n        if self.playlist:\n            current_index = self.playlist.index(self.current_song)\n            if current_index > 0:\n                self.current_song = self.playlist[current_index - 1]\n                return True\n            else:\n                return False\n        else:\n            return False",
+    "code2": "",
+    "code3": "    def previous_song(self):\n        if self.current_song:\n            current_index = self.playlist.index(self.current_song)\n            if current_index > 0:\n                self.current_song = self.playlist[current_index - 1]\n                return True\n            else:\n                return False\n        else:\n            return False",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 21,
+                "end": 23
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 22,
+                "end": 26
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 41,
+                "end": 49
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 45,
+                "end": 57
+            },
+            "description": "Target: self.current_song"
+        }
+    ],
+    "remains": [
+        "Switches to the previous song in the playlist.\n:return: True if the previous song was switched to, False if there was no previous song."
+    ]
+}

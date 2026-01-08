@@ -1,0 +1,44 @@
+{
+    "code1": "    def compare(self, cur, peek):\n        if cur == '*':\n            cur = '/'\n        if peek == '*':\n            peek = '/'\n        return self.operat_priority[ord(peek) - 40] >= self.operat_priority[ord(cur) - 40]",
+    "code2": "",
+    "code3": "    def compare(self, cur, peek):\n        if cur == '%':\n            cur = '/'\n        if peek == '%':\n            peek = '/'\n        return self.operat_priority[ord(peek) - 40] >= self.operat_priority[ord(cur) - 40]",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 52,
+                "end": 55
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 52,
+                "end": 55
+            },
+            "description": "Target: '%'"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 98,
+                "end": 101
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 98,
+                "end": 101
+            },
+            "description": "Target: '%'"
+        }
+    ],
+    "remains": [
+        "Compare the precedence of two operators\n:param cur: string, the current operator\n:param peek: string, the operator at the top of the operator stack\n:return: bool, True if the current operator has higher or equal precedence, False otherwise",
+        "string: [STRING] [75,78] ('/')",
+        "string: [STRING] [122,125] ('/')"
+    ]
+}

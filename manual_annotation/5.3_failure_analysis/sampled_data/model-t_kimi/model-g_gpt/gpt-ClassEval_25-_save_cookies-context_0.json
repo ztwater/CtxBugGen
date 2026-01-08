@@ -1,0 +1,100 @@
+{
+    "code1": "    def _save_cookies(cookies, cookies_file):\n        try:\n            with open(cookies_file, 'w') as file:\n                json.dump(cookies, file)\n            return True\n        except:\n            return False",
+    "code2": "    def _save_cookies(self, cookies):\n        try:\n            with open(self.cookies_file, 'w') as file:\n                json.dump(cookies, file)\n            return True\n        except:\n            return False",
+    "code3": "    def _save_cookies(self):\n        try:\n            with open(self.cookies_file, 'w') as file:\n                json.dump(self.cookies, file)\n            return True\n        except:\n            return False",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 22,
+                "end": 29
+            },
+            "code2": {
+                "start": 22,
+                "end": 26
+            },
+            "code3": {
+                "start": 22,
+                "end": 26
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 135,
+                "end": 142
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 123,
+                "end": 135
+            },
+            "description": "Target: self.cookies"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 81,
+                "end": 93
+            },
+            "code2": {
+                "start": 73,
+                "end": 90
+            },
+            "code3": {
+                "start": 64,
+                "end": 81
+            },
+            "description": "Target: self.cookies_file"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 31,
+                "end": 43
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 81,
+                "end": 93
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 135,
+                "end": 142
+            },
+            "code2": {
+                "start": 132,
+                "end": 139
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

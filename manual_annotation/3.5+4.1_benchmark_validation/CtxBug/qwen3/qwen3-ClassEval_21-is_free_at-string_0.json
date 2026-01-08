@@ -1,0 +1,72 @@
+{
+    "code1": "    def is_free_at(self, check_time):\n        check_time = datetime.strptime(check_time, '%H:%M')\n        for course in self.courses:\n            if datetime.strptime(course[0], '%H:%M') <= check_time <= datetime.strptime(course[1], '%H:%M'):\n                return False\n        return True",
+    "code2": "",
+    "code3": "    def is_free_at(self, check_time):\n        check_time = datetime.strptime(check_time, '%H:%M')\n        for course in self.courses:\n            if datetime.strptime(course['start_time'], '%H:%M') <= check_time <= datetime.strptime(course['end_time'],\n                                                                                                   '%H:%M'):\n                return False\n        return True",
+    "ranges": [
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 174,
+                "end": 175
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 174,
+                "end": 186
+            },
+            "description": "Target: 'start_time'"
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 229,
+                "end": 230
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 240,
+                "end": 250
+            },
+            "description": "Target: 'end_time'"
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 174,
+                "end": 175
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 229,
+                "end": 230
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "change the time format as '%H:%M' and check the time is free or not in the classroom.\n:param check_time: str, the time need to be checked\n:return: True if the check_time does not conflict with every course time, or False otherwise."
+    ]
+}

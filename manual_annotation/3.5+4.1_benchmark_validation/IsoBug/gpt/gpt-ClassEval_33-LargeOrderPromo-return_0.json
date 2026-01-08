@@ -1,0 +1,263 @@
+{
+    "code1": "    def LargeOrderPromo(order):\n        return len(order.cart) * 0.07",
+    "code2": "",
+    "code3": "    def LargeOrderPromo(order):\n        return order.total() * 0.07 if len({item['product'] for item in order.cart}) >= 10 else 0",
+    "ranges": [
+        {
+            "name": "INS-expression/conditional_expression",
+            "code1": {
+                "start": 47,
+                "end": 69
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 47,
+                "end": 129
+            },
+            "description": "Target: return order.total() * 0.07 if len({item['product'] for item in order.cart}) >= 10 else 0"
+        },
+        {
+            "name": "INS-expression/binary_operator",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 47,
+                "end": 67
+            },
+            "description": "Target: return order.total() * 0.07 if len({item['product'] for item in order.cart}) >= 10 else 0"
+        },
+        {
+            "name": "INS-expression/comparison_operator",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 71,
+                "end": 122
+            },
+            "description": "Target: return order.total() * 0.07 if len({item['product'] for item in order.cart}) >= 10 else 0"
+        },
+        {
+            "name": "INS-token/else",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 123,
+                "end": 127
+            },
+            "description": "Target: return order.total() * 0.07 if len({item['product'] for item in order.cart}) >= 10 else 0"
+        },
+        {
+            "name": "INS-token/integer",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 128,
+                "end": 129
+            },
+            "description": "Target: return order.total() * 0.07 if len({item['product'] for item in order.cart}) >= 10 else 0"
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 47,
+                "end": 62
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 71,
+                "end": 116
+            },
+            "description": "Target: return order.total() * 0.07 if len({item['product'] for item in order.cart}) >= 10 else 0"
+        },
+        {
+            "name": "INS-token/comparison_operator_literal",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 117,
+                "end": 119
+            },
+            "description": "Target: return order.total() * 0.07 if len({item['product'] for item in order.cart}) >= 10 else 0"
+        },
+        {
+            "name": "INS-token/integer",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 120,
+                "end": 122
+            },
+            "description": "Target: return order.total() * 0.07 if len({item['product'] for item in order.cart}) >= 10 else 0"
+        },
+        {
+            "name": "INS-expression/set_comprehension",
+            "code1": {
+                "start": 51,
+                "end": 61
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 75,
+                "end": 115
+            },
+            "description": "Target: return order.total() * 0.07 if len({item['product'] for item in order.cart}) >= 10 else 0"
+        },
+        {
+            "name": "INS-expression/subscript",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 76,
+                "end": 91
+            },
+            "description": "Target: return order.total() * 0.07 if len({item['product'] for item in order.cart}) >= 10 else 0"
+        },
+        {
+            "name": "INS-block/for_in_clause",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 92,
+                "end": 114
+            },
+            "description": "Target: return order.total() * 0.07 if len({item['product'] for item in order.cart}) >= 10 else 0"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 96,
+                "end": 100
+            },
+            "description": "Target: return order.total() * 0.07 if len({item['product'] for item in order.cart}) >= 10 else 0"
+        },
+        {
+            "name": "MOV-expression/attribute",
+            "code1": {
+                "start": 51,
+                "end": 61
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 104,
+                "end": 114
+            },
+            "description": "Target: return order.total() * 0.07 if len({item['product'] for item in order.cart}) >= 10 else 0"
+        },
+        {
+            "name": "DEL-token/*",
+            "code1": {
+                "start": 63,
+                "end": 64
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/float",
+            "code1": {
+                "start": 65,
+                "end": 69
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 47,
+                "end": 69
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Calculate the discount based on the number of different products in the order.If the quantity of different products in the order reaches 10 or more, the entire order will enjoy a 7% discount.\n:param order: object, the order to apply the discount to\n:return: float, discount amount"
+    ]
+}

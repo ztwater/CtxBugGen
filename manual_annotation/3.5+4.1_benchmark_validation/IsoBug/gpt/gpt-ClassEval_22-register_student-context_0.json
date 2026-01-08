@@ -1,0 +1,151 @@
+{
+    "code1": "    def register_student(self, student):\n        if student in self.students_registration_classes:\n            return 0\n        else:\n            self.students = student\n            return 1",
+    "code2": "",
+    "code3": "    def register_student(self, student):\n        if student in self.students:\n            return 0\n        else:\n            self.students.append(student)\n            return 1",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 68,
+                "end": 97
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 68,
+                "end": 76
+            },
+            "description": "Target: self.students"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 146,
+                "end": 169
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 125,
+                "end": 154
+            },
+            "description": "Target: self.students.append(student)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 125,
+                "end": 145
+            },
+            "description": "Target: self.students.append(student)"
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 145,
+                "end": 154
+            },
+            "description": "Target: self.students.append(student)"
+        },
+        {
+            "name": "MOV-expression/attribute",
+            "code1": {
+                "start": 146,
+                "end": 159
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 125,
+                "end": 138
+            },
+            "description": "Target: self.students.append(student)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 139,
+                "end": 145
+            },
+            "description": "Target: self.students.append(student)"
+        },
+        {
+            "name": "DEL-token/assignment_operator_literal",
+            "code1": {
+                "start": 160,
+                "end": 161
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 162,
+                "end": 169
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/assignment",
+            "code1": {
+                "start": 146,
+                "end": 169
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "register a student to the system, add the student to the students list, if the student is already registered, return 0, else return 1"
+    ]
+}

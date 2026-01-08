@@ -1,0 +1,41 @@
+{
+    "code1": "    def insert(self, data):\n        fields = \", \".join(data.keys())\n        values = \", \".join([f\"'{value}'\" for value in data.values()])\n        sql = f\"INSERT INTO {self.table_name} ({fields}) VALUES ({values})\"\n        return len(sql)",
+    "code2": "",
+    "code3": "    def insert(self, data):\n        fields = \", \".join(data.keys())\n        values = \", \".join([f\"'{value}'\" for value in data.values()])\n        sql = f\"INSERT INTO {self.table_name} ({fields}) VALUES ({values})\"\n        return sql + \";\"",
+    "ranges": [
+        {
+            "name": "INS-expression/binary_operator",
+            "code1": {
+                "start": 229,
+                "end": 237
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 229,
+                "end": 238
+            },
+            "description": "Target: return sql + \";\""
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 229,
+                "end": 237
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Generates an INSERT SQL statement based on the given data.\n:param data: dict. The data to be inserted, in dictionary form where keys are field names and values are field values.\n:return: str. The generated SQL statement."
+    ]
+}

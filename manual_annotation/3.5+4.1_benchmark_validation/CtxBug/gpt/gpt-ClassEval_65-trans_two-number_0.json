@@ -1,0 +1,73 @@
+{
+    "code1": "    def trans_two(self, s):\n        s = s.zfill(2)\n        if s[0] == \"0\":\n            return self.NUMBER[int(s[-1])]\n        elif s[0] == \"1\":\n            return self.NUMBER_TEEN[int(s) - 10]\n        elif s[-1] == \"0\":\n            return self.NUMBER_TEN[int(s[0]) - 2]\n        else:\n            return self.NUMBER_TEN[int(s[0]) - 2] + \" \" + self.NUMBER[int(s[-1])]",
+    "code2": "",
+    "code3": "    def trans_two(self, s):\n        s = s.zfill(2)\n        if s[0] == \"0\":\n            return self.NUMBER[int(s[-1])]\n        elif s[0] == \"1\":\n            return self.NUMBER_TEEN[int(s) - 10]\n        elif s[1] == \"0\":\n            return self.NUMBER_TEN[int(s[0]) - 1]\n        else:\n            return self.NUMBER_TEN[int(s[0]) - 1] + \" \" + self.NUMBER[int(s[-1])]",
+    "ranges": [
+        {
+            "name": "INS-token/integer",
+            "code1": {
+                "start": 208,
+                "end": 210
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 208,
+                "end": 209
+            },
+            "description": "Target: 1"
+        },
+        {
+            "name": "UPD-token/integer",
+            "code1": {
+                "start": 267,
+                "end": 268
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 266,
+                "end": 267
+            },
+            "description": "Target: 1"
+        },
+        {
+            "name": "UPD-token/integer",
+            "code1": {
+                "start": 331,
+                "end": 332
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 330,
+                "end": 331
+            },
+            "description": "Target: 1"
+        },
+        {
+            "name": "DEL-expression/unary_operator",
+            "code1": {
+                "start": 208,
+                "end": 210
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Converts a two-digit number into words format\n:param s: str, the two-digit number\n:return: str, the number in words format"
+    ]
+}

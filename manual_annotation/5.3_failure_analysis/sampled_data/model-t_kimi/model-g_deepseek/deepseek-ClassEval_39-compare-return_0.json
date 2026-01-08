@@ -1,0 +1,54 @@
+{
+    "code1": "    def compare(self, cur, peek):\n        if cur == '%':\n            cur = '/'\n        if peek == '%':\n            peek = '/'\n        precedence = {'+': 1, '-': 1, '*': 2, '/': 2, '^': 3}\n        if precedence.get(cur, 0) > precedence.get(peek, 0):\n            return 1\n        elif precedence.get(cur, 0) == precedence.get(peek, 0):\n            return 0\n        else:\n            return -1",
+    "code2": "    def compare(self, cur, peek):\n        if cur == '%':\n            cur = '/'\n        if peek == '%':\n            peek = '/'\n        precedence = {'+': 1, '-': 1, '*': 2, '/': 2, '^': 3}\n        return precedence.get(cur, 0) >= precedence.get(peek, 0)",
+    "code3": "    def compare(self, cur, peek):\n        if cur == '%':\n            cur = '/'\n        if peek == '%':\n            peek = '/'\n        return self.operat_priority[ord(peek) - 40] >= self.operat_priority[ord(cur) - 40]",
+    "ranges": [
+        {
+            "name": "INS-statement/return_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 196,
+                "end": 252
+            },
+            "code3": {
+                "start": 134,
+                "end": 216
+            },
+            "description": "Target: return self.operat_priority[ord(peek) - 40] >= self.operat_priority[ord(cur) - 40]"
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 134,
+                "end": 187
+            },
+            "code2": {
+                "start": 134,
+                "end": 187
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/if_statement",
+            "code1": {
+                "start": 196,
+                "end": 390
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,26 @@
+{
+    "code1": "    def get_supported_currencies(self):\n        return list(self.rates.values())",
+    "code2": "",
+    "code3": "    def get_supported_currencies(self):\n        return list(self.rates.keys())",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 71,
+                "end": 77
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 71,
+                "end": 75
+            },
+            "description": "Target: self.rates.keys()"
+        }
+    ],
+    "remains": [
+        "Returns a list of supported currency types\n:return:list, All supported currency types"
+    ]
+}

@@ -1,0 +1,85 @@
+{
+    "code1": "    def _convert_type(self, arg, value):\n        try:\n            return self.types[value](arg)\n        except (KeyError, ValueError):\n            return arg",
+    "code2": "    def _convert_type(self, value):\n        try:\n            return self.types[value](value)\n        except (KeyError, TypeError, ValueError):\n            return value",
+    "code3": "    def _convert_type(self, arg, value):\n        try:\n            return self.types[arg](value)\n        except (ValueError, KeyError):\n            return value",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 112,
+                "end": 120
+            },
+            "code2": {
+                "start": 119,
+                "end": 128
+            },
+            "code3": {
+                "start": 112,
+                "end": 122
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 122,
+                "end": 132
+            },
+            "code2": {
+                "start": 109,
+                "end": 117
+            },
+            "code3": {
+                "start": 124,
+                "end": 132
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 154,
+                "end": 157
+            },
+            "code2": {
+                "start": 162,
+                "end": 167
+            },
+            "code3": {
+                "start": 154,
+                "end": 159
+            },
+            "description": "Target: value"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 84,
+                "end": 89
+            },
+            "code2": {
+                "start": 79,
+                "end": 84
+            },
+            "code3": {
+                "start": 84,
+                "end": 87
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 91,
+                "end": 94
+            },
+            "code2": {
+                "start": 86,
+                "end": 91
+            },
+            "code3": {
+                "start": 89,
+                "end": 94
+            },
+            "description": "Target: value"
+        }
+    ],
+    "remains": []
+}

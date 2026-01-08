@@ -1,0 +1,101 @@
+{
+    "code1": "    def filter(self, request):\n        request_uri = request['path']\n        method = request['method']\n        if self.is_start_with(request_uri):\n            return True\n        try:\n            token = self.get_jwt_user(request)\n            user = token['user']\n            if user is not None:\n                self.set_current_user_info_and_log(user)\n                return True\n        except:\n            return False",
+    "code2": "    def filter(self, request):\n        request_uri = request['path']\n        method = request['method']\n        if self.is_start_with(request_uri):\n            return True\n        try:\n            token = self.get_jwt_user(request)\n            user = token['user']\n            if user is not None:\n                self.set_current_user_info_and_log(user)\n                return True\n        except:\n            return False\n        return False",
+    "code3": "    def filter(self, request):\n        request_uri = request['path']\n        method = request['method']\n        if self.is_start_with(request_uri):\n            return True\n        try:\n            token = self.get_jwt_user(request)\n            user = token['user']\n            if user['level'] > 2:\n                self.set_current_user_info_and_log(user)\n                return True\n        except:\n            return False",
+    "ranges": [
+        {
+            "name": "INS-expression/subscript",
+            "code1": {
+                "start": 280,
+                "end": 284
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 280,
+                "end": 293
+            },
+            "description": "Target: user['level'] > 2"
+        },
+        {
+            "name": "INS-token/comparison_operator_literal",
+            "code1": {
+                "start": 280,
+                "end": 284
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 294,
+                "end": 295
+            },
+            "description": "Target: user['level'] > 2"
+        },
+        {
+            "name": "INS-token/integer",
+            "code1": {
+                "start": 280,
+                "end": 284
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 296,
+                "end": 297
+            },
+            "description": "Target: user['level'] > 2"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 280,
+                "end": 284
+            },
+            "code2": {
+                "start": 280,
+                "end": 284
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/is not",
+            "code1": {
+                "start": 285,
+                "end": 291
+            },
+            "code2": {
+                "start": 285,
+                "end": 291
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/none",
+            "code1": {
+                "start": 292,
+                "end": 296
+            },
+            "code2": {
+                "start": 292,
+                "end": 296
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

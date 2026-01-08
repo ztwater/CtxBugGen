@@ -1,0 +1,190 @@
+{
+    "code1": "    def fleiss_kappa(testData, N, k, n):\n        dataMat = np.array(testData)\n        oneMat = np.ones((k, 1))\n        sum = 0.0\n        P0 = 0.0\n        for i in range(N):\n            temp = 0.0\n            for j in range(k):\n                sum += dataMat[i, j]\n                temp += 1.0 * dataMat[i, j] ** 2\n            temp -= n\n            temp /= (n - 1) * n\n            P0 += temp\n        P0 = 1.0 * P0 / N\n        ysum = np.sum(dataMat, axis=0, keepdims=True)\n        for i in range(k):\n            ysum[0, i] = (ysum[0, i] / sum) ** 2\n        Pe = np.sum(ysum * oneMat)\n        ans = (P0 - Pe) / (1 - Pe)\n        return ans",
+    "code2": "    def fleiss_kappa(testData, N, k, n):\n        dataMat = np.array(testData)\n        oneMat = np.ones((k, 1))\n        sum = 0.0\n        P0 = 0.0\n        for i in range(N):\n            temp = 0.0\n            for j in range(k):\n                sum += dataMat[i, j]\n                temp += 1.0 * dataMat[i, j] ** 2\n            temp -= n\n            temp /= (n - 1) * n\n            P0 += temp\n        P0 = 1.0 * P0 / N\n        ysum = np.sum(dataMat, axis=0, keepdims=True)\n        for i in range(k):\n            ysum[0, i] = (ysum[0, i] / sum) ** 2\n        Pe = np.sum(ysum * oneMat)\n        ans = (P0 - Pe) / (1 - Pe)\n        return ans",
+    "code3": "    def fleiss_kappa(testData, N, k, n):\n        dataMat = np.mat(testData, float)\n        oneMat = np.ones((k, 1))\n        sum = 0.0\n        P0 = 0.0\n        for i in range(N):\n            temp = 0.0\n            for j in range(k):\n                sum += dataMat[i, j]\n                temp += 1.0 * dataMat[i, j] ** 2\n            temp -= n\n            temp /= (n - 1) * n\n            P0 += temp\n        P0 = 1.0 * P0 / N\n        ysum = np.sum(dataMat, axis=0)\n        for i in range(k):\n            ysum[0, i] = (ysum[0, i] / sum) ** 2\n        Pe = ysum * oneMat * 1.0\n        ans = (P0 - Pe) / (1 - Pe)\n        return ans[0, 0]",
+    "ranges": [
+        {
+            "name": "INS-expression/subscript",
+            "code1": {
+                "start": 631,
+                "end": 634
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 619,
+                "end": 628
+            }
+        },
+        {
+            "name": "INS-expression/binary_operator",
+            "code1": {
+                "start": 559,
+                "end": 580
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 549,
+                "end": 568
+            }
+        },
+        {
+            "name": "MOV-expression/binary_operator",
+            "code1": {
+                "start": 566,
+                "end": 579
+            },
+            "code2": {
+                "start": 566,
+                "end": 579
+            },
+            "code3": {
+                "start": 549,
+                "end": 562
+            }
+        },
+        {
+            "name": "INS-token/*",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 563,
+                "end": 564
+            }
+        },
+        {
+            "name": "INS-token/float",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 565,
+                "end": 568
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 62,
+                "end": 67
+            },
+            "code2": {
+                "start": 62,
+                "end": 67
+            },
+            "code3": {
+                "start": 62,
+                "end": 65
+            },
+            "description": "Target: np.mat(testData, float)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 67,
+                "end": 77
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 76,
+                "end": 81
+            },
+            "description": "Target: np.mat(testData, float)"
+        },
+        {
+            "name": "DEL-expression/keyword_argument",
+            "code1": {
+                "start": 455,
+                "end": 468
+            },
+            "code2": {
+                "start": 455,
+                "end": 468
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 559,
+                "end": 565
+            },
+            "code2": {
+                "start": 559,
+                "end": 565
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/argument_list",
+            "code1": {
+                "start": 565,
+                "end": 580
+            },
+            "code2": {
+                "start": 565,
+                "end": 580
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 559,
+                "end": 580
+            },
+            "code2": {
+                "start": 559,
+                "end": 580
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 631,
+                "end": 634
+            },
+            "code2": {
+                "start": 631,
+                "end": 634
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

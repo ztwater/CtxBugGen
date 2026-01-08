@@ -1,0 +1,42 @@
+{
+    "code1": "    def add_user(self, username):\n        if username in self.users:\n            return True\n        else:\n            self.users[username] = False\n            return False",
+    "code2": "",
+    "code3": "    def add_user(self, username):\n        if username in self.users:\n            return False\n        else:\n            self.users[username] = False\n            return True",
+    "ranges": [
+        {
+            "name": "MOV-statement/return_statement",
+            "code1": {
+                "start": 160,
+                "end": 172
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 81,
+                "end": 93
+            },
+            "description": "Target: return False"
+        },
+        {
+            "name": "MOV-statement/return_statement",
+            "code1": {
+                "start": 81,
+                "end": 92
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 161,
+                "end": 172
+            },
+            "description": "Target: return True"
+        }
+    ],
+    "remains": [
+        "Add a user to the sign-in system if the user wasn't in the self.users.\nAnd the initial state is False.\n:param username: str, the username to be added.\n:return: bool, True if the user is added successfully, False if the user already exists."
+    ]
+}

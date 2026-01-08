@@ -1,0 +1,103 @@
+{
+    "code1": "    def transform(expression):\n        expression = re.sub(r\"\\s+\", \"\", expression)\n        expression = re.sub(r\"=$\", \"\", expression)\n        arr = list(expression)\n        for i, c in enumerate(arr):\n            if c == '-':\n                if i == 0:\n                    arr[i] = '~'\n                else:\n                    prev_c = arr[i - 1]\n                    if prev_c in {'+', '-', '*', '/', '(', 'E', 'e'}:\n                        arr[i] = '~'\n        if arr[0] == '~' and (len(arr) > 1 and arr[1] == '('):\n            arr[0] = '-'\n            return ''.join(arr)\n        else:\n            return ''.join(arr)",
+    "code2": "    def transform(expression):\n        expression = re.sub(r\"\\s+\", \"\", expression)\n        expression = re.sub(r\"=$\", \"\", expression)\n        arr = list(expression)\n        for i, c in enumerate(arr):\n            if c == '-':\n                if i == 0:\n                    arr[i] = '~'\n                else:\n                    prev_c = arr[i - 1]\n                    if prev_c in {'+', '-', '*', '/', '(', 'E', 'e'}:\n                        arr[i] = '~'\n        if arr[0] == '~' and (len(arr) > 1 and arr[1] == '('):\n            arr[0] = '-'\n            return ''.join(arr)\n        else:\n            return ''.join(arr)",
+    "code3": "    def transform(expression):\n        expression = re.sub(r\"\\s+\", \"\", expression)\n        expression = re.sub(r\"=$\", \"\", expression)\n        arr = list(expression)\n        for i, c in enumerate(arr):\n            if c == '-':\n                if i == 0:\n                    arr[i] = '~'\n                else:\n                    prev_c = arr[i - 1]\n                    if prev_c in {'+', '-', '*', '/', '(', 'E', 'e'}:\n                        arr[i] = '~'\n        if arr[0] == '~' and (len(arr) > 1 and arr[1] == '('):\n            arr[0] = '-'\n            return \"0\" + \"\".join(arr)\n        else:\n            return \"\".join(arr)",
+    "ranges": [
+        {
+            "name": "INS-expression/binary_operator",
+            "code1": {
+                "start": 562,
+                "end": 574
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 562,
+                "end": 580
+            },
+            "description": "Target: return \"0\" + \"\".join(arr)"
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 562,
+                "end": 565
+            },
+            "description": "Target: return \"0\" + \"\".join(arr)"
+        },
+        {
+            "name": "INS-token/+",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 566,
+                "end": 567
+            },
+            "description": "Target: return \"0\" + \"\".join(arr)"
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 562,
+                "end": 574
+            },
+            "code2": {
+                "start": 562,
+                "end": 574
+            },
+            "code3": {
+                "start": 568,
+                "end": 580
+            },
+            "description": "Target: return \"0\" + \"\".join(arr)"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 562,
+                "end": 564
+            },
+            "code2": {
+                "start": 562,
+                "end": 564
+            },
+            "code3": {
+                "start": 568,
+                "end": 570
+            },
+            "description": "Target: return \"0\" + \"\".join(arr)"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 608,
+                "end": 610
+            },
+            "code2": {
+                "start": 608,
+                "end": 610
+            },
+            "code3": {
+                "start": 614,
+                "end": 616
+            }
+        }
+    ],
+    "remains": []
+}

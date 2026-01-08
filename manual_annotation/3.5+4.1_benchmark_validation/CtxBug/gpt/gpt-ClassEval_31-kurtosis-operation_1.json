@@ -1,0 +1,71 @@
+{
+    "code1": "    def kurtosis(data):\n        n = len(data)\n        mean = sum(data) / n\n        std_dev = math.sqrt(sum((x - mean) ** 2 for x in data) / n)\n        if std_dev == 0:\n            return math.nan\n        centered_data = [(x - mean) / std_dev for x in data]\n        fourth_moment = sum(x ** 4 for x in centered_data) / n\n        kurtosis_value = (fourth_moment / std_dev ** 4) - 3\n        return kurtosis_value",
+    "code2": "",
+    "code3": "    def kurtosis(data):\n        n = len(data)\n        mean = sum(data) / n\n        std_dev = math.sqrt(sum((x - mean) ** 2 for x in data) / n)\n        if std_dev == 0:\n            return math.nan\n        centered_data = [(x - mean) for x in data]\n        fourth_moment = sum(x ** 4 for x in centered_data) / n\n        kurtosis_value = (fourth_moment / std_dev ** 4) - 3\n        return kurtosis_value",
+    "ranges": [
+        {
+            "name": "MOV-expression/parenthesized_expression",
+            "code1": {
+                "start": 221,
+                "end": 231
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 221,
+                "end": 231
+            },
+            "description": "Target: [(x - mean) for x in data]"
+        },
+        {
+            "name": "DEL-token//",
+            "code1": {
+                "start": 232,
+                "end": 233
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 234,
+                "end": 241
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 221,
+                "end": 241
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Calculate the kurtosis of a set of data.\n:param data: The input data list, list.\n:return: The kurtosis, float."
+    ]
+}

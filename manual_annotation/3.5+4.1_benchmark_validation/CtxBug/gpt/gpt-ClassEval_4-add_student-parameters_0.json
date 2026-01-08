@@ -1,0 +1,41 @@
+{
+    "code1": "    def add_student(self, student_id, name, grade, major):\n        self.students[student_id] = {'name': name, 'grade': grade, 'major': major, 'courses': {}}",
+    "code2": "",
+    "code3": "    def add_student(self, name, grade, major):\n        self.students[name] = {'name': name, 'grade': grade, 'major': major, 'courses': {}}",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 81,
+                "end": 91
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 69,
+                "end": 73
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 26,
+                "end": 36
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Add a new student into self.students dict\n:param name: str, student name\n:param grade: int, student grade\n:param major: str, student major",
+        "parameters [19,45] ((self, name, grade, major))"
+    ]
+}

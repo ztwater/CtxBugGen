@@ -1,0 +1,101 @@
+{
+    "code1": "    def get_job_applicants(job):\n        applicants = []\n        for resume in job['applicants']:\n            if matches_requirements(resume, job['requirements']):\n                applicants.append(resume)\n        return applicants",
+    "code2": "    def get_job_applicants(self, job):\n        applicants = []\n        for resume in job['applicants']:\n            if matches_requirements(resume, job['requirements']):\n                applicants.append(resume)\n        return applicants",
+    "code3": "    def get_job_applicants(self, job):\n        applicants = []\n        for resume in self.resumes:\n            if self.matches_requirements(resume, job[\"requirements\"]):\n                applicants.append(resume)\n        return applicants",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 26,
+                "end": 31
+            },
+            "code2": {
+                "start": 27,
+                "end": 31
+            },
+            "code3": {
+                "start": 27,
+                "end": 31
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 85,
+                "end": 97
+            },
+            "description": "Target: self.resumes"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 113,
+                "end": 133
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 114,
+                "end": 139
+            },
+            "description": "Target: self.matches_requirements(resume, job[\"requirements\"])"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 146,
+                "end": 160
+            },
+            "code2": {
+                "start": 152,
+                "end": 166
+            },
+            "code3": {
+                "start": 152,
+                "end": 166
+            },
+            "description": "Target: self.matches_requirements(resume, job[\"requirements\"])"
+        },
+        {
+            "name": "DEL-expression/subscript",
+            "code1": {
+                "start": 79,
+                "end": 96
+            },
+            "code2": {
+                "start": 85,
+                "end": 102
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 113,
+                "end": 133
+            },
+            "code2": {
+                "start": 119,
+                "end": 139
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

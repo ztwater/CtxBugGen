@@ -1,0 +1,39 @@
+{
+    "code1": "    def correlation_matrix(data):\n        matrix = []\n        for i in range(len(data[0])):\n            row = []\n            for j in range(len(data[0])):\n                column1 = [row[i] for row in data]\n                column2 = [row[j] for row in data]\n                correlation = sum((column1[i] - sum(column1)/len(column1)) * (column2[i] - sum(column2)/len(column2)) for i in range(len(column1))) / (sum((column1[i] - sum(column1)/len(column1))**2 for i in range(len(column1))) * sum((column2[i] - sum(column2)/len(column2))**2 for i in range(len(column2))))**0.5\n                row.append(correlation)\n            matrix.append(row)\n        return matrix",
+    "code2": "    def correlation_matrix(data):\n        matrix = []\n        for i in range(len(data[0])):\n            row = []\n            for j in range(len(data[0])):\n                column1 = [row[i] for row in data]\n                column2 = [row[j] for row in data]\n                correlation = sum((column1[i] - sum(column1)/len(column1)) * (column2[i] - sum(column2)/len(column2)) for i in range(len(column1))) / (sum((column1[i] - sum(column1)/len(column1))**2 for i in range(len(column1))) * sum((column2[i] - sum(column2)/len(column2))**2 for i in range(len(column2))))**0.5\n                row.append(correlation)\n            matrix.append(row)\n        return matrix",
+    "code3": "    def correlation_matrix(data):\n        matrix = []\n        for i in range(len(data[0])):\n            row = []\n            for j in range(len(data[0])):\n                column1 = [row[i] for row in data]\n                column2 = [row[j] for row in data]\n                correlation = Statistics3.correlation(column1, column2)\n                row.append(correlation)\n            matrix.append(row)\n        return matrix",
+    "ranges": [
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 287,
+                "end": 571
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 287,
+                "end": 328
+            },
+            "description": "Target: Statistics3.correlation(column1, column2)"
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 287,
+                "end": 571
+            },
+            "code2": {
+                "start": 287,
+                "end": 571
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,295 @@
+{
+    "code1": "    def merge_pdfs(self, output_filepath):\n        from reportlab.pdfgen import canvas\n        from reportlab.lib.pagesizes import letter\n        from PyPDF4 import PdfFileReader, PdfFileWriter\n        pdf_writer = PdfFileWriter()\n        page_number = 1\n        for reader in self.readers:\n            pdf_reader = PdfFileReader(reader)\n            for page_num in range(len(pdf_reader.pages)):\n                page = pdf_reader.getPage(page_num)\n                packet = io.BytesIO()\n                can = canvas.Canvas(packet, pagesize=letter)\n                can.drawString(500, 10, f\"Page {page_number}\")\n                can.save()\n                packet.seek(0)\n                overlay_pdf = PdfFileReader(packet)\n                page.mergePage(overlay_pdf.getPage(0))\n                pdf_writer.addPage(page)\n                page_number += 1\n        with open(output_filepath, 'wb') as out:\n            pdf_writer.write(out)\n        return f\"Merged PDFs saved at {output_filepath}\"",
+    "code2": "    def merge_pdfs(self, output_filepath):\n        import io\n        from reportlab.pdfgen import canvas\n        from reportlab.lib.pagesizes import letter\n        from PyPDF2 import PdfFileWriter, PdfFileReader\n        merged_pdf = PdfFileWriter()\n        page_number = 1\n        for pdf_reader in self.readers:\n            for page_index in range(len(pdf_reader.pages)):\n                page = pdf_reader.getPage(page_index)\n                page_overlay = io.BytesIO()\n                overlay_canvas = canvas.Canvas(page_overlay, pagesize=letter)\n                overlay_canvas.drawString(500, 10, f\"Page {page_number}\")\n                overlay_canvas.save()\n                page_overlay.seek(0)\n                overlay_pdf = PdfFileReader(page_overlay)\n                page.mergePage(overlay_pdf.getPage(0))\n                merged_pdf.addPage(page)\n                page_number += 1\n        with open(output_filepath, 'wb') as output_file:\n            merged_pdf.write(output_file)\n        return f\"Merged PDFs saved at {output_filepath}\"",
+    "code3": "    def merge_pdfs(self, output_filepath):\n        pdf_writer = PyPDF2.PdfWriter()\n        for reader in self.readers:\n            for page_num in range(len(reader.pages)):\n                page = reader.pages[page_num]\n                pdf_writer.add_page(page)\n        with open(output_filepath, 'wb') as out:\n            pdf_writer.write(out)\n        return f\"Merged PDFs saved at {output_filepath}\"",
+    "ranges": [
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 51,
+                "end": 82
+            },
+            "description": "Target: PyPDF2.PdfWriter()"
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 189,
+                "end": 218
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 802,
+                "end": 809
+            },
+            "code2": {
+                "start": 838,
+                "end": 845
+            },
+            "code3": {
+                "start": 246,
+                "end": 254
+            },
+            "description": "Target: pdf_writer.add_page(page)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 376,
+                "end": 386
+            },
+            "code2": {
+                "start": 353,
+                "end": 363
+            },
+            "code3": {
+                "start": 157,
+                "end": 163
+            }
+        },
+        {
+            "name": "DEL-statement/import_from_statement",
+            "code1": {
+                "start": 51,
+                "end": 86
+            },
+            "code2": {
+                "start": 69,
+                "end": 104
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/import_from_statement",
+            "code1": {
+                "start": 95,
+                "end": 137
+            },
+            "code2": {
+                "start": 113,
+                "end": 155
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/import_from_statement",
+            "code1": {
+                "start": 146,
+                "end": 193
+            },
+            "code2": {
+                "start": 164,
+                "end": 211
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 202,
+                "end": 230
+            },
+            "code2": {
+                "start": 220,
+                "end": 248
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 239,
+                "end": 254
+            },
+            "code2": {
+                "start": 257,
+                "end": 272
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 303,
+                "end": 337
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 412,
+                "end": 447
+            },
+            "code2": {
+                "start": 389,
+                "end": 426
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 464,
+                "end": 485
+            },
+            "code2": {
+                "start": 443,
+                "end": 470
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 502,
+                "end": 546
+            },
+            "code2": {
+                "start": 487,
+                "end": 548
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 563,
+                "end": 609
+            },
+            "code2": {
+                "start": 565,
+                "end": 622
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 626,
+                "end": 636
+            },
+            "code2": {
+                "start": 639,
+                "end": 660
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 653,
+                "end": 667
+            },
+            "code2": {
+                "start": 677,
+                "end": 697
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 684,
+                "end": 719
+            },
+            "code2": {
+                "start": 714,
+                "end": 755
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 736,
+                "end": 774
+            },
+            "code2": {
+                "start": 772,
+                "end": 810
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 832,
+                "end": 848
+            },
+            "code2": {
+                "start": 868,
+                "end": 884
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

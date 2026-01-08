@@ -1,0 +1,204 @@
+{
+    "code1": "    def sell_stock(stock, quantity):\n        if stock['quantity'] < quantity:\n            return False\n        stock['quantity'] -= quantity\n        self.cash_balance += stock['price'] * quantity\n        return True",
+    "code2": "    def sell_stock(self, stock, quantity):\n        for pf in self.portfolio:\n            if pf['name'] == stock['name']:\n                if pf['quantity'] < quantity:\n                    return False\n                pf['quantity'] -= quantity\n                self.cash_balance += stock['price'] * quantity\n                if pf['quantity'] == 0:\n                    self.portfolio.remove(pf)\n                return True\n        return False",
+    "code3": "    def sell_stock(self, stock):\n        if self.remove_stock(stock) == False:\n            return False\n        self.cash_balance += stock['price'] * stock['quantity']\n        return True",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 19,
+                "end": 24
+            },
+            "code2": {
+                "start": 19,
+                "end": 23
+            },
+            "code3": {
+                "start": 19,
+                "end": 23
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 26,
+                "end": 34
+            },
+            "code2": {
+                "start": 25,
+                "end": 30
+            },
+            "code3": {
+                "start": 25,
+                "end": 30
+            }
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 48,
+                "end": 65
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 44,
+                "end": 68
+            },
+            "description": "Target: self.remove_stock(stock)"
+        },
+        {
+            "name": "UPD-token/comparison_operator_literal",
+            "code1": {
+                "start": 66,
+                "end": 67
+            },
+            "code2": {
+                "start": 155,
+                "end": 156
+            },
+            "code3": {
+                "start": 69,
+                "end": 71
+            }
+        },
+        {
+            "name": "INS-token/false",
+            "code1": {
+                "start": 48,
+                "end": 65
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 72,
+                "end": 77
+            }
+        },
+        {
+            "name": "MOV-expression/subscript",
+            "code1": {
+                "start": 111,
+                "end": 128
+            },
+            "code2": {
+                "start": 216,
+                "end": 230
+            },
+            "code3": {
+                "start": 150,
+                "end": 167
+            }
+        },
+        {
+            "name": "DEL-expression/subscript",
+            "code1": {
+                "start": 48,
+                "end": 65
+            },
+            "code2": {
+                "start": 140,
+                "end": 154
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 68,
+                "end": 76
+            },
+            "code2": {
+                "start": 157,
+                "end": 165
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/assignment_operator_literal",
+            "code1": {
+                "start": 129,
+                "end": 131
+            },
+            "code2": {
+                "start": 231,
+                "end": 233
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 132,
+                "end": 140
+            },
+            "code2": {
+                "start": 234,
+                "end": 242
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/assignment",
+            "code1": {
+                "start": 111,
+                "end": 140
+            },
+            "code2": {
+                "start": 216,
+                "end": 242
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 111,
+                "end": 140
+            },
+            "code2": {
+                "start": 216,
+                "end": 242
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 187,
+                "end": 195
+            },
+            "code2": {
+                "start": 297,
+                "end": 305
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

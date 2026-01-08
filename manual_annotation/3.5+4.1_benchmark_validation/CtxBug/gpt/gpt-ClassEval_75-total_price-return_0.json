@@ -1,0 +1,104 @@
+{
+    "code1": "    def total_price(self) -> float:\n        return sum(item['quantity'] * item['price'] for item in self)",
+    "code2": "",
+    "code3": "    def total_price(self) -> float:\n        return sum([item['quantity'] * item['price'] for item in self.items.values()])",
+    "ranges": [
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 54,
+                "end": 105
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 54,
+                "end": 122
+            },
+            "description": "Target: return sum([item['quantity'] * item['price'] for item in self.items.values()])"
+        },
+        {
+            "name": "INS-expression/list_comprehension",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 55,
+                "end": 121
+            },
+            "description": "Target: return sum([item['quantity'] * item['price'] for item in self.items.values()])"
+        },
+        {
+            "name": "MOV-expression/binary_operator",
+            "code1": {
+                "start": 55,
+                "end": 87
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 56,
+                "end": 88
+            },
+            "description": "Target: return sum([item['quantity'] * item['price'] for item in self.items.values()])"
+        },
+        {
+            "name": "INS-block/for_in_clause",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 89,
+                "end": 120
+            },
+            "description": "Target: return sum([item['quantity'] * item['price'] for item in self.items.values()])"
+        },
+        {
+            "name": "DEL-block/for_in_clause",
+            "code1": {
+                "start": 88,
+                "end": 104
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/generator_expression",
+            "code1": {
+                "start": 54,
+                "end": 105
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Calculate the total price of all items in the shopping list, which is the quantity of each item multiplied by the price\n:return:float, the total price of all items in the shopping list"
+    ]
+}

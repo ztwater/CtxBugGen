@@ -1,0 +1,320 @@
+{
+    "code1": "    def format_line_html_text(self, html_text):\n        if html_text is None or len(html_text) == 0:\n            return ''\n        soup = html_text.replace('<code>', '-CODE-').replace('</code>', '-CODE-')\n        code_tag = soup.split('-CODE-')\n        for tag in code_tag:\n            tag.string = self.CODE_MARK\n        ul_ol_group = soup.split('-CODE-')\n        for ul_ol_item in ul_ol_group:\n            li_group = ul_ol_item.split('\\n')\n            for li_item in li_group:\n                li_item_text = li_item.get_text().strip()\n                if len(li_item_text) == 0:\n                    continue\n                if li_item_text[-1] in ['.', '!', '?', ':']:\n                    li_item.string = '[{0}]{1}'.format('-', li_item_text)\n                    continue\n                li_item.string = '[{0}]{1}.'.format('-', li_item_text)\n        p_group = soup.split('-CODE-')\n        for p_item in p_group:\n            p_item_text = p_item.get_text().strip()\n            if p_item_text:\n                if p_item_text[-1] in ['.', '!', '?', ':']:\n                    p_item.string = p_item_text\n                    continue\n                next_sibling = p_item_text.split()\n                if next_sibling and self.CODE_MARK in next_sibling:\n                    p_item.string = p_item_text + ':'\n                    continue\n                p_item.string = p_item_text + '.'\n        clean_text = soup\n        return self.__format_line_feed(clean_text)",
+    "code2": "    def format_line_html_text(self, html_text):\n        if html_text is None or len(html_text) == 0:\n            return ''\n        soup = html_text.replace('<code>', self.CODE_MARK).replace('</code>', self.CODE_MARK)\n        code_tag = soup.split(self.CODE_MARK)\n        for tag in code_tag:\n            tag.string = self.CODE_MARK\n        ul_ol_group = soup.split(self.CODE_MARK)\n        for ul_ol_item in ul_ol_group:\n            li_group = ul_ol_item.split('\\n')\n            for li_item in li_group:\n                li_item_text = li_item.get_text().strip()\n                if len(li_item_text) == 0:\n                    continue\n                if li_item_text[-1] in ['.', '!', '?', ':']:\n                    li_item.string = '[{0}]{1}'.format('-', li_item_text)\n                    continue\n                li_item.string = '[{0}]{1}.'.format('-', li_item_text)\n        p_group = soup.split(self.CODE_MARK)\n        for p_item in p_group:\n            p_item_text = p_item.get_text().strip()\n            if p_item_text:\n                if p_item_text[-1] in ['.', '!', '?', ':']:\n                    p_item.string = p_item_text\n                    continue\n                next_sibling = p_item_text.split()\n                if next_sibling and self.CODE_MARK in next_sibling:\n                    p_item.string = p_item_text + ':'\n                    continue\n                p_item.string = p_item_text + '.'\n        clean_text = soup\n        return self.__format_line_feed(clean_text)",
+    "code3": "    def format_line_html_text(self, html_text):\n        if html_text is None or len(html_text) == 0:\n            return ''\n        soup = BeautifulSoup(html_text, 'lxml')\n        code_tag = soup.find_all(name=['pre', 'blockquote'])\n        for tag in code_tag:\n            tag.string = self.CODE_MARK\n        ul_ol_group = soup.find_all(name=['ul', 'ol'])\n        for ul_ol_item in ul_ol_group:\n            li_group = ul_ol_item.find_all('li')\n            for li_item in li_group:\n                li_item_text = li_item.get_text().strip()\n                if len(li_item_text) == 0:\n                    continue\n                if li_item_text[-1] in string.punctuation:\n                    li_item.string = '[{0}]{1}'.format('-', li_item_text)\n                    continue\n                li_item.string = '[{0}]{1}.'.format('-', li_item_text)\n        p_group = soup.find_all(name=['p'])\n        for p_item in p_group:\n            p_item_text = p_item.get_text().strip()\n            if p_item_text:\n                if p_item_text[-1] in string.punctuation:\n                    p_item.string = p_item_text\n                    continue\n                next_sibling = p_item.find_next_sibling()\n                if next_sibling and self.CODE_MARK in next_sibling.get_text():\n                    p_item.string = p_item_text + ':'\n                    continue\n                p_item.string = p_item_text + '.'\n        clean_text = gensim.utils.decode_htmlentities(soup.get_text())\n        return self.__format_line_feed(clean_text)",
+    "ranges": [
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 131,
+                "end": 170
+            },
+            "description": "Target: BeautifulSoup(html_text, 'lxml')"
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 179,
+                "end": 231
+            },
+            "description": "Target: soup.find_all(name=['pre', 'blockquote'])"
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 309,
+                "end": 355
+            },
+            "description": "Target: soup.find_all(name=['ul', 'ol'])"
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 852,
+                "end": 887
+            },
+            "description": "Target: soup.find_all(name=['p'])"
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1412,
+                "end": 1474
+            },
+            "description": "Target: soup.get_text()"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 430,
+                "end": 435
+            },
+            "code2": {
+                "start": 454,
+                "end": 459
+            },
+            "code3": {
+                "start": 429,
+                "end": 437
+            },
+            "description": "Target: ul_ol_item.find_all('li')"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 436,
+                "end": 440
+            },
+            "code2": {
+                "start": 460,
+                "end": 464
+            },
+            "code3": {
+                "start": 438,
+                "end": 442
+            },
+            "description": "Target: ul_ol_item.find_all('li')"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 648,
+                "end": 668
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 650,
+                "end": 668
+            },
+            "description": "Target: string.punctuation"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 1032,
+                "end": 1052
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1037,
+                "end": 1055
+            },
+            "description": "Target: string.punctuation"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 1236,
+                "end": 1248
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1246,
+                "end": 1269
+            },
+            "description": "Target: next_sibling.get_text()"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 1162,
+                "end": 1173
+            },
+            "code2": {
+                "start": 1192,
+                "end": 1203
+            },
+            "code3": {
+                "start": 1165,
+                "end": 1171
+            },
+            "description": "Target: p_item.find_next_sibling()"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 1174,
+                "end": 1179
+            },
+            "code2": {
+                "start": 1204,
+                "end": 1209
+            },
+            "code3": {
+                "start": 1172,
+                "end": 1189
+            },
+            "description": "Target: p_item.find_next_sibling()"
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 131,
+                "end": 204
+            },
+            "code2": {
+                "start": 131,
+                "end": 216
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 213,
+                "end": 244
+            },
+            "code2": {
+                "start": 225,
+                "end": 262
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 322,
+                "end": 356
+            },
+            "code2": {
+                "start": 340,
+                "end": 380
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/list",
+            "code1": {
+                "start": 648,
+                "end": 668
+            },
+            "code2": {
+                "start": 672,
+                "end": 692
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 852,
+                "end": 882
+            },
+            "code2": {
+                "start": 876,
+                "end": 912
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/list",
+            "code1": {
+                "start": 1032,
+                "end": 1052
+            },
+            "code2": {
+                "start": 1062,
+                "end": 1082
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 1236,
+                "end": 1248
+            },
+            "code2": {
+                "start": 1266,
+                "end": 1278
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 1391,
+                "end": 1408
+            },
+            "code2": {
+                "start": 1421,
+                "end": 1438
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

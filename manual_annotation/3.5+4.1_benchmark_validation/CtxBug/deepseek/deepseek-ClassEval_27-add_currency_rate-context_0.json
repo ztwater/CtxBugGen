@@ -1,0 +1,87 @@
+{
+    "code1": "    def add_currency_rate(currency, rate):\n        if currency in supported_currency_rates:\n            return False\n        supported_currency_rates[currency] = rate",
+    "code2": "",
+    "code3": "    def add_currency_rate(self, currency, rate):\n        if currency in self.rates:\n            return False\n        self.rates[currency] = rate",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 25,
+                "end": 41
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 26,
+                "end": 30
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 66,
+                "end": 90
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 72,
+                "end": 82
+            },
+            "description": "Target: self.rates"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 125,
+                "end": 149
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 117,
+                "end": 127
+            },
+            "description": "Target: self.rates"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 66,
+                "end": 90
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 125,
+                "end": 149
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Add a new supported currency type, return False if the currency type is already in the support list\n:param currency:string, currency type to be added\n:param rate:float, exchange rate for this type of currency\n:return:If successful, returns None; if unsuccessful, returns False"
+    ]
+}

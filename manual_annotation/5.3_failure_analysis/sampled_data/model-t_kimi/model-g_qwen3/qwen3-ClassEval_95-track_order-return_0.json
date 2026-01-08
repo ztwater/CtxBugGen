@@ -1,0 +1,87 @@
+{
+    "code1": "    def track_order(self, order_id):\n        if order_id in self.orders:\n            return self.orders[order_id]\n        else:\n            return \"Order not found\"",
+    "code2": "    def track_order(self, order_id):\n        if order_id in self.orders:\n            return self.orders[order_id]\n        else:\n            return False",
+    "code3": "    def track_order(self, order_id):\n        if order_id in self.orders:\n            return self.orders[order_id]['status']\n        else:\n            return False",
+    "ranges": [
+        {
+            "name": "INS-expression/subscript",
+            "code1": {
+                "start": 92,
+                "end": 113
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 92,
+                "end": 123
+            },
+            "description": "Target: return self.orders[order_id]['status']"
+        },
+        {
+            "name": "MOV-expression/subscript",
+            "code1": {
+                "start": 92,
+                "end": 113
+            },
+            "code2": {
+                "start": 92,
+                "end": 113
+            },
+            "code3": {
+                "start": 92,
+                "end": 113
+            },
+            "description": "Target: return self.orders[order_id]['status']"
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 114,
+                "end": 122
+            },
+            "description": "Target: return self.orders[order_id]['status']"
+        },
+        {
+            "name": "INS-token/false",
+            "code1": {
+                "start": 147,
+                "end": 164
+            },
+            "code2": {
+                "start": 147,
+                "end": 152
+            },
+            "code3": {
+                "start": 157,
+                "end": 162
+            },
+            "description": "Target: return False"
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 147,
+                "end": 164
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

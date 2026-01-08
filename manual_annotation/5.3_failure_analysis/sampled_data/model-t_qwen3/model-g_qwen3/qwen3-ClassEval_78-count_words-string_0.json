@@ -1,0 +1,24 @@
+{
+    "code1": "    def count_words(self, sentence):\n        sentence = re.sub(r'[^\\w\\s]', '', sentence)\n        words = sentence.split()\n        return len(words)",
+    "code2": "    def count_words(self, sentence):\n        sentence = re.sub(r'[^\\w\\s]', '', sentence)\n        words = sentence.split()\n        return len(words)",
+    "code3": "    def count_words(self, sentence):\n        sentence = re.sub(r'[^a-zA-Z\\s]', '', sentence)\n        words = sentence.split()\n        return len(words)",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 63,
+                "end": 73
+            },
+            "code2": {
+                "start": 63,
+                "end": 73
+            },
+            "code3": {
+                "start": 63,
+                "end": 77
+            },
+            "description": "Target: r'[^a-zA-Z\\s]'"
+        }
+    ],
+    "remains": []
+}

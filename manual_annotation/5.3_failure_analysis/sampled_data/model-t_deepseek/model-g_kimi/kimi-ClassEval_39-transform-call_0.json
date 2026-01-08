@@ -1,0 +1,88 @@
+{
+    "code1": "    def transform(expression):\n        expression = expression.strip()\n        expression = re.sub(r\"=$\", \"\", expression)\n        arr = list(expression)\n        for i, c in enumerate(arr):\n            if c == '-':\n                if i == 0:\n                    arr[i] = '~'\n                else:\n                    prev_c = arr[i - 1]\n                    if prev_c in {'+', '-', '*', '/', '(', 'E', 'e'}:\n                        arr[i] = '~'\n        if arr[0] == '~' and (len(arr) > 1 and arr[1] == '('):\n            arr[0] = '-'\n            return \"0\" + \"\".join(arr)\n        else:\n            return \"\".join(arr)",
+    "code2": "    def transform(expression):\n        expression = expression.strip()\n        expression = re.sub(r\"=$\", \"\", expression)\n        arr = list(expression)\n        for i, c in enumerate(arr):\n            if c == '-':\n                if i == 0:\n                    arr[i] = '~'\n                else:\n                    prev_c = arr[i - 1]\n                    if prev_c in {'+', '-', '*', '/', '(', 'E', 'e'}:\n                        arr[i] = '~'\n        if arr[0] == '~' and (len(arr) > 1 and arr[1] == '('):\n            arr[0] = '-'\n            return \"0\" + \"\".join(arr)\n        else:\n            return \"\".join(arr)",
+    "code3": "    def transform(expression):\n        expression = re.sub(r\"\\s+\", \"\", expression)\n        expression = re.sub(r\"=$\", \"\", expression)\n        arr = list(expression)\n        for i, c in enumerate(arr):\n            if c == '-':\n                if i == 0:\n                    arr[i] = '~'\n                else:\n                    prev_c = arr[i - 1]\n                    if prev_c in {'+', '-', '*', '/', '(', 'E', 'e'}:\n                        arr[i] = '~'\n        if arr[0] == '~' and (len(arr) > 1 and arr[1] == '('):\n            arr[0] = '-'\n            return \"0\" + \"\".join(arr)\n        else:\n            return \"\".join(arr)",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 52,
+                "end": 62
+            },
+            "code2": {
+                "start": 52,
+                "end": 62
+            },
+            "code3": {
+                "start": 52,
+                "end": 54
+            },
+            "description": "Target: re.sub(r\"\\s+\", \"\", expression)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 63,
+                "end": 68
+            },
+            "code2": {
+                "start": 63,
+                "end": 68
+            },
+            "code3": {
+                "start": 55,
+                "end": 58
+            },
+            "description": "Target: re.sub(r\"\\s+\", \"\", expression)"
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 68,
+                "end": 70
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 59,
+                "end": 65
+            },
+            "description": "Target: re.sub(r\"\\s+\", \"\", expression)"
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 68,
+                "end": 70
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 67,
+                "end": 69
+            },
+            "description": "Target: re.sub(r\"\\s+\", \"\", expression)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 68,
+                "end": 70
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 71,
+                "end": 81
+            },
+            "description": "Target: re.sub(r\"\\s+\", \"\", expression)"
+        }
+    ],
+    "remains": []
+}

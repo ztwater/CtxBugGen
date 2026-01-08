@@ -1,0 +1,56 @@
+{
+    "code1": "    def send_to(self, recv, content, size):\n        if not recv.is_full_with_one_more_email(size):\n            timestamp = datetime.now().strftime(\"%Y-%m-%d %H:%M:%S\")\n            email = {\n                \"sender\": self.addr,\n                \"receiver\": recv.addr,\n                \"content\": content,\n                \"size\": size,\n                \"timestamp\": timestamp,\n                \"status\": \"sent\"\n            }\n            recv.inbox.append(email)\n            return True\n        else:\n            self.clear_inbox(size)\n            return False",
+    "code2": "    def send_to(self, recv, content, size):\n        if not recv.is_full_with_one_more_email(size):\n            timestamp = datetime.now().strftime(\"%Y-%m-%d %H:%M:%S\")\n            email = {\n                \"sender\": self.addr,\n                \"receiver\": recv.attr_0,\n                \"content\": content,\n                \"size\": size,\n                \"timestamp\": timestamp,\n                \"status\": \"sent\"\n            }\n            recv.attr_2.append(email)\n            return True\n        else:\n            self.clear_inbox(size)\n            return False",
+    "code3": "    def send_to(self, recv, content, size):\n        if not recv.is_full_with_one_more_email(size):\n            timestamp = datetime.now().strftime(\"%Y-%m-%d %H:%M:%S\")\n            email = {\n                \"sender\": self.addr,\n                \"receiver\": recv.addr,\n                \"content\": content,\n                \"size\": size,\n                \"time\": timestamp,\n                \"state\": \"unread\"\n            }\n            recv.inbox.append(email)\n            return True\n        else:\n            self.clear_inbox(size)\n            return False",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 348,
+                "end": 359
+            },
+            "code2": {
+                "start": 350,
+                "end": 361
+            },
+            "code3": {
+                "start": 348,
+                "end": 354
+            },
+            "description": "Target: \"time\""
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 388,
+                "end": 396
+            },
+            "code2": {
+                "start": 390,
+                "end": 398
+            },
+            "code3": {
+                "start": 383,
+                "end": 390
+            },
+            "description": "Target: \"state\""
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 398,
+                "end": 404
+            },
+            "code2": {
+                "start": 400,
+                "end": 406
+            },
+            "code3": {
+                "start": 392,
+                "end": 400
+            },
+            "description": "Target: \"unread\""
+        }
+    ],
+    "remains": []
+}

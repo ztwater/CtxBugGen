@@ -1,0 +1,29 @@
+{
+    "code1": "    def format_string(self, x):\n        lstr, rstr = (x.split('.') + [''])[:2]\n        lstrrev = lstr[::-1]\n        a = [''] * 5\n        if len(lstrrev) % 3 == 1:\n            lstrrev += \"00\"\n        elif len(lstrrev) % 3 == 2:\n            lstrrev += \"0\"\n        lm = \"\"\n        for i in range(len(lstrrev) // 3):\n            a[i] = lstrrev[3 * i:3 * i + 3][::-1]\n            if a[i] != \"000\":\n                lm = self.trans_three(a[i]) + \" \" + self.parse_more(i) + \" \" + lm\n            else:\n                lm += self.trans_three(a[i])\n        xs = f\"AND CENTS {self.trans_two(rstr)} \" if rstr else \"ZERO CENTS\"\n        if not lm.strip():\n            return \"ZERO ONLY\"\n        else:\n            return f\"{lm.strip()} {xs}ONLY\"",
+    "code2": "",
+    "code3": "    def format_string(self, x):\n        lstr, rstr = (x.split('.') + [''])[:2]\n        lstrrev = lstr[::-1]\n        a = [''] * 5\n        if len(lstrrev) % 3 == 1:\n            lstrrev += \"00\"\n        elif len(lstrrev) % 3 == 2:\n            lstrrev += \"0\"\n        lm = \"\"\n        for i in range(len(lstrrev) // 3):\n            a[i] = lstrrev[3 * i:3 * i + 3][::-1]\n            if a[i] != \"000\":\n                lm = self.trans_three(a[i]) + \" \" + self.parse_more(i) + \" \" + lm\n            else:\n                lm += self.trans_three(a[i])\n        xs = f\"AND CENTS {self.trans_two(rstr)} \" if rstr else \"\"\n        if not lm.strip():\n            return \"ZERO ONLY\"\n        else:\n            return f\"{lm.strip()} {xs}ONLY\"",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 601,
+                "end": 613
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 601,
+                "end": 603
+            },
+            "description": "Target: \"\""
+        }
+    ],
+    "remains": [
+        "Converts a string representation of a number into words format\n:param x: str, the string representation of a number\n:return: str, the number in words format",
+        "string: [STRING] [551,587] (f\"AND CENTS {self.trans_two(rstr)} \")",
+        "string: [STRING] [650,661] (\"ZERO ONLY\")",
+        "string: [STRING] [695,719] (f\"{lm.strip()} {xs}ONLY\")"
+    ]
+}

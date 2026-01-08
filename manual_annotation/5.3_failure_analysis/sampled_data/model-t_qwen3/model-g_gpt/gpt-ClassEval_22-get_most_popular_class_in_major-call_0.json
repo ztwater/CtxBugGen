@@ -1,0 +1,39 @@
+{
+    "code1": "    def get_most_popular_class_in_major(self, major):\n        class_list = []\n        for student in self.students:\n            if student[\"major\"] == major:\n                class_list += self.students_registration_classes[student[\"name\"]]\n        most_popular_class = max(class_list, key=lambda x: x[\"enrollment\"])[\"name\"]\n        return most_popular_class",
+    "code2": "    def get_most_popular_class_in_major(self, major):\n        class_list = []\n        for student in self.students:\n            if student[\"major\"] == major:\n                class_list += self.students_registration_classes[student[\"name\"]]\n        most_popular_class = max(class_list, key=lambda x: x[\"enrollment\"])[\"name\"]\n        return most_popular_class",
+    "code3": "    def get_most_popular_class_in_major(self, major):\n        class_list = []\n        for student in self.students:\n            if student[\"major\"] == major:\n                class_list += self.students_registration_classes[student[\"name\"]]\n        most_popular_class = max(set(class_list), key=class_list.count)\n        return most_popular_class",
+    "ranges": [
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 269,
+                "end": 323
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 269,
+                "end": 311
+            },
+            "description": "Target: max(set(class_list), key=class_list.count)"
+        },
+        {
+            "name": "DEL-expression/subscript",
+            "code1": {
+                "start": 269,
+                "end": 323
+            },
+            "code2": {
+                "start": 269,
+                "end": 323
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

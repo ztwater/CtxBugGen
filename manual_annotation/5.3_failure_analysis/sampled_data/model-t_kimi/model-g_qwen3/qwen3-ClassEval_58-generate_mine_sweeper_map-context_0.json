@@ -1,0 +1,689 @@
+{
+    "code1": "    def generate_mine_sweeper_map(n, k):\n        arr = [[0 for row in range(n)] for column in range(n)]\n        for num in range(k):\n            x = random.randint(0, n-1)\n            y = random.randint(0, n-1)\n            arr[y][x] = 'X'\n            if (x >=0 and x <= n-2) and (y >= 0 and y <= n-1):\n                if arr[y][x+1] != 'X':\n                    arr[y][x+1] += 1\n            if (x >=1 and x <= n-1) and (y >= 0 and y <= n-1):\n                if arr[y][x-1] != 'X':\n                    arr[y][x-1] += 1\n            if (x >= 1 and x <= n-1) and (y >= 1 and y <= n-1):\n                if arr[y-1][x-1] != 'X':\n                    arr[y-1][x-1] += 1\n            if (x >= 0 and x <= n-2) and (y >= 1 and y <= n-1):\n                if arr[y-1][x+1] != 'X':\n                    arr[y-1][x+1] += 1 \n            if (x >= 0 and x <= n-1) and (y >= 1 and y <= n-1):\n                if arr[y-1][x] != 'X':\n                    arr[y-1][x] += 1\n            if (x >=0 and x <= n-2) and (y >= 0 and y <= n-2):\n                if arr[y+1][x+1] != 'X':\n                    arr[y+1][x+1] += 1\n            if (x >= 1 and x <= n-1) and (y >= 0 and y <= n-2):\n                if arr[y+1][x-1] != 'X':\n                    arr[y+1][x-1] += 1\n            if (x >= 0 and x <= n-1) and (y >= 0 and y <= n-2):\n                if arr[y+1][x] != 'X':\n                    arr[y+1][x] += 1\n        return arr",
+    "code2": "    def generate_mine_sweeper_map(self):\n        arr = [[0 for row in range(self.n)] for column in range(self.n)]\n        for num in range(self.k):\n            x = random.randint(0, self.n-1)\n            y = random.randint(0, self.n-1)\n            arr[y][x] = 'X'\n            if (x >=0 and x <= self.n-2) and (y >= 0 and y <= self.n-1):\n                if arr[y][x+1] != 'X':\n                    arr[y][x+1] += 1\n            if (x >=1 and x <= self.n-1) and (y >= 0 and y <= self.n-1):\n                if arr[y][x-1] != 'X':\n                    arr[y][x-1] += 1\n            if (x >= 1 and x <= self.n-1) and (y >= 1 and y <= self.n-1):\n                if arr[y-1][x-1] != 'X':\n                    arr[y-1][x-1] += 1\n            if (x >= 0 and x <= self.n-2) and (y >= 1 and y <= self.n-1):\n                if arr[y-1][x+1] != 'X':\n                    arr[y-1][x+1] += 1 \n            if (x >= 0 and x <= self.n-1) and (y >= 1 and y <= self.n-1):\n                if arr[y-1][x] != 'X':\n                    arr[y-1][x] += 1\n            if (x >=0 and x <= self.n-2) and (y >= 0 and y <= self.n-2):\n                if arr[y+1][x+1] != 'X':\n                    arr[y+1][x+1] += 1\n            if (x >= 1 and x <= self.n-1) and (y >= 0 and y <= self.n-2):\n                if arr[y+1][x-1] != 'X':\n                    arr[y+1][x-1] += 1\n            if (x >= 0 and x <= self.n-1) and (y >= 0 and y <= self.n-2):\n                if arr[y+1][x] != 'X':\n                    arr[y+1][x] += 1\n        return arr",
+    "code3": "    def generate_mine_sweeper_map(self):\n        arr = [[0 for row in range(self.n)] for column in range(self.n)]\n        for num in range(self.k):\n            x = random.randint(0, self.n-1)\n            y = random.randint(0, self.n-1)\n            arr[y][x] = 'X'\n            if (x >=0 and x <= self.n-2) and (y >= 0 and y <= self.n-1):\n                if arr[y][x+1] != 'X':\n                    arr[y][x+1] += 1\n            if (x >=1 and x <= self.n-1) and (y >= 0 and y <= self.n-1):\n                if arr[y][x-1] != 'X':\n                    arr[y][x-1] += 1\n            if (x >= 1 and x <= self.n-1) and (y >= 1 and y <= self.n-1):\n                if arr[y-1][x-1] != 'X':\n                    arr[y-1][x-1] += 1\n            if (x >= 0 and x <= self.n-2) and (y >= 1 and y <= self.n-1):\n                if arr[y-1][x+1] != 'X':\n                    arr[y-1][x+1] += 1 \n            if (x >= 0 and x <= self.n-1) and (y >= 1 and y <= self.n-1):\n                if arr[y-1][x] != 'X':\n                    arr[y-1][x] += 1\n            if (x >=0 and x <= self.n-2) and (y >= 0 and y <= self.n-2):\n                if arr[y+1][x+1] != 'X':\n                    arr[y+1][x+1] += 1\n            if (x >= 1 and x <= self.n-1) and (y >= 0 and y <= self.n-2):\n                if arr[y+1][x-1] != 'X':\n                    arr[y+1][x-1] += 1\n            if (x >= 0 and x <= self.n-1) and (y >= 0 and y <= self.n-2):\n                if arr[y+1][x] != 'X':\n                    arr[y+1][x] += 1\n        return arr",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 34,
+                "end": 35
+            },
+            "code2": {
+                "start": 34,
+                "end": 38
+            },
+            "code3": {
+                "start": 34,
+                "end": 38
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 129,
+                "end": 130
+            },
+            "code2": {
+                "start": 139,
+                "end": 145
+            },
+            "code3": {
+                "start": 139,
+                "end": 145
+            },
+            "description": "Target: self.k"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 100,
+                "end": 101
+            },
+            "code2": {
+                "start": 105,
+                "end": 111
+            },
+            "code3": {
+                "start": 105,
+                "end": 111
+            },
+            "description": "Target: self.n"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 76,
+                "end": 77
+            },
+            "code2": {
+                "start": 76,
+                "end": 82
+            },
+            "code3": {
+                "start": 76,
+                "end": 82
+            },
+            "description": "Target: self.n"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 167,
+                "end": 168
+            },
+            "code2": {
+                "start": 182,
+                "end": 188
+            },
+            "code3": {
+                "start": 182,
+                "end": 188
+            },
+            "description": "Target: self.n"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 206,
+                "end": 207
+            },
+            "code2": {
+                "start": 226,
+                "end": 232
+            },
+            "code3": {
+                "start": 226,
+                "end": 232
+            },
+            "description": "Target: self.n"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 270,
+                "end": 271
+            },
+            "code2": {
+                "start": 295,
+                "end": 301
+            },
+            "code3": {
+                "start": 295,
+                "end": 301
+            },
+            "description": "Target: self.n"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 296,
+                "end": 297
+            },
+            "code2": {
+                "start": 326,
+                "end": 332
+            },
+            "code3": {
+                "start": 326,
+                "end": 332
+            },
+            "description": "Target: self.n"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 409,
+                "end": 410
+            },
+            "code2": {
+                "start": 444,
+                "end": 450
+            },
+            "code3": {
+                "start": 444,
+                "end": 450
+            },
+            "description": "Target: self.n"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 435,
+                "end": 436
+            },
+            "code2": {
+                "start": 475,
+                "end": 481
+            },
+            "code3": {
+                "start": 475,
+                "end": 481
+            },
+            "description": "Target: self.n"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 549,
+                "end": 550
+            },
+            "code2": {
+                "start": 594,
+                "end": 600
+            },
+            "code3": {
+                "start": 594,
+                "end": 600
+            },
+            "description": "Target: self.n"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 575,
+                "end": 576
+            },
+            "code2": {
+                "start": 625,
+                "end": 631
+            },
+            "code3": {
+                "start": 625,
+                "end": 631
+            },
+            "description": "Target: self.n"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 693,
+                "end": 694
+            },
+            "code2": {
+                "start": 748,
+                "end": 754
+            },
+            "code3": {
+                "start": 748,
+                "end": 754
+            },
+            "description": "Target: self.n"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 719,
+                "end": 720
+            },
+            "code2": {
+                "start": 779,
+                "end": 785
+            },
+            "code3": {
+                "start": 779,
+                "end": 785
+            },
+            "description": "Target: self.n"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 838,
+                "end": 839
+            },
+            "code2": {
+                "start": 903,
+                "end": 909
+            },
+            "code3": {
+                "start": 903,
+                "end": 909
+            },
+            "description": "Target: self.n"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 864,
+                "end": 865
+            },
+            "code2": {
+                "start": 934,
+                "end": 940
+            },
+            "code3": {
+                "start": 934,
+                "end": 940
+            },
+            "description": "Target: self.n"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 977,
+                "end": 978
+            },
+            "code2": {
+                "start": 1052,
+                "end": 1058
+            },
+            "code3": {
+                "start": 1052,
+                "end": 1058
+            },
+            "description": "Target: self.n"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 1003,
+                "end": 1004
+            },
+            "code2": {
+                "start": 1083,
+                "end": 1089
+            },
+            "code3": {
+                "start": 1083,
+                "end": 1089
+            },
+            "description": "Target: self.n"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 1121,
+                "end": 1122
+            },
+            "code2": {
+                "start": 1206,
+                "end": 1212
+            },
+            "code3": {
+                "start": 1206,
+                "end": 1212
+            },
+            "description": "Target: self.n"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 1147,
+                "end": 1148
+            },
+            "code2": {
+                "start": 1237,
+                "end": 1243
+            },
+            "code3": {
+                "start": 1237,
+                "end": 1243
+            },
+            "description": "Target: self.n"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 1265,
+                "end": 1266
+            },
+            "code2": {
+                "start": 1360,
+                "end": 1366
+            },
+            "code3": {
+                "start": 1360,
+                "end": 1366
+            },
+            "description": "Target: self.n"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 1291,
+                "end": 1292
+            },
+            "code2": {
+                "start": 1391,
+                "end": 1397
+            },
+            "code3": {
+                "start": 1391,
+                "end": 1397
+            },
+            "description": "Target: self.n"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 37,
+                "end": 38
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 76,
+                "end": 77
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 100,
+                "end": 101
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 129,
+                "end": 130
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 167,
+                "end": 168
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 206,
+                "end": 207
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 270,
+                "end": 271
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 296,
+                "end": 297
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 409,
+                "end": 410
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 435,
+                "end": 436
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 549,
+                "end": 550
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 575,
+                "end": 576
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 693,
+                "end": 694
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 719,
+                "end": 720
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 838,
+                "end": 839
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 864,
+                "end": 865
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 977,
+                "end": 978
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 1003,
+                "end": 1004
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 1121,
+                "end": 1122
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 1147,
+                "end": 1148
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 1265,
+                "end": 1266
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 1291,
+                "end": 1292
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

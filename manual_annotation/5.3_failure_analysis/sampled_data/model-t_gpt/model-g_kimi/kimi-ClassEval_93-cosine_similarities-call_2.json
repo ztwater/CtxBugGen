@@ -1,0 +1,39 @@
+{
+    "code1": "    def cosine_similarities(vector_1, vectors_all):\n        norm = np.linalg.norm(vector_1)\n        all_norms = np.linalg.norm(vectors_all, axis=1)\n        dot_products = np.dot(vectors_all, vector_1)\n        similarities = dot_products / (norm * all_norms)\n        return similarities",
+    "code2": "    def cosine_similarities(vector_1, vectors_all):\n        norm = np.linalg.norm(vector_1)\n        all_norms = np.linalg.norm(vectors_all, axis=1)\n        dot_products = np.dot(vectors_all, vector_1)\n        similarities = dot_products / (norm * all_norms)\n        return similarities",
+    "code3": "    def cosine_similarities(vector_1, vectors_all):\n        norm = np.linalg.norm(vector_1)\n        all_norms = np.linalg.norm(vectors_all, axis=1)\n        dot_products = dot(vectors_all, vector_1)\n        similarities = dot_products / (norm * all_norms)\n        return similarities",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 171,
+                "end": 177
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 171,
+                "end": 174
+            },
+            "description": "Target: dot(vectors_all, vector_1)"
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 171,
+                "end": 177
+            },
+            "code2": {
+                "start": 171,
+                "end": 177
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

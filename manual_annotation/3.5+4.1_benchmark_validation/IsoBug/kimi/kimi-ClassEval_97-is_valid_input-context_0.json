@@ -1,0 +1,103 @@
+{
+    "code1": "    def is_valid_input(self, textnum):\n        textnum = textnum.replace('-', ' ')\n        for word in textnum.split():\n            if word in []:\n                continue\n            else:\n                for ending, replacement in []:\n                    if word.endswith(ending):\n                        word = \"%s%s\" % (word[:-len(ending)], replacement)\n                if word not in []:\n                    return False\n        return True",
+    "code2": "",
+    "code3": "    def is_valid_input(self, textnum):\n        textnum = textnum.replace('-', ' ')\n        for word in textnum.split():\n            if word in self.ordinal_words:\n                continue\n            else:\n                for ending, replacement in self.ordinal_endings:\n                    if word.endswith(ending):\n                        word = \"%s%s\" % (word[:-len(ending)], replacement)\n                if word not in self.numwords:\n                    return False\n        return True",
+    "ranges": [
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 143,
+                "end": 145
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 143,
+                "end": 161
+            },
+            "description": "Target: self.ordinal_words"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 249,
+                "end": 269
+            },
+            "description": "Target: self.ordinal_endings"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 389,
+                "end": 391
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 423,
+                "end": 436
+            },
+            "description": "Target: self.numwords"
+        },
+        {
+            "name": "DEL-expression/list",
+            "code1": {
+                "start": 143,
+                "end": 145
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/list",
+            "code1": {
+                "start": 233,
+                "end": 235
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/list",
+            "code1": {
+                "start": 389,
+                "end": 391
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Check if the input text contains only valid words that can be converted into numbers.\n:param textnum: The input text containing words representing numbers.\n:return: True if input is valid, False otherwise."
+    ]
+}

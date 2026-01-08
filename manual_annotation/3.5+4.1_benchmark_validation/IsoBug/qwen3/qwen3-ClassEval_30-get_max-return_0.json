@@ -1,0 +1,26 @@
+{
+    "code1": "    def get_max(self):\n        return np.min(self.data)",
+    "code2": "",
+    "code3": "    def get_max(self):\n        return np.max(self.data)",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 41,
+                "end": 44
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 41,
+                "end": 44
+            },
+            "description": "Target: return np.max(self.data)"
+        }
+    ],
+    "remains": [
+        "Calculate the maximum value in the data\n:return:float"
+    ]
+}

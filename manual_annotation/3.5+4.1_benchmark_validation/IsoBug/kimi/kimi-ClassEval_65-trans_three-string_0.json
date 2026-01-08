@@ -1,0 +1,42 @@
+{
+    "code1": "    def trans_three(self, s):\n        if s[0] == \"0\":\n            return self.trans_two(s[1:])\n        elif s[1:] == \"00\":\n            return f\"{self.NUMBER[int(s[0]) + 1]} HUNDRED\"\n        else:\n            return f\"{self.NUMBER[int(s[0])]} HUNDRED {self.trans_two(s[1:])}\"",
+    "code2": "",
+    "code3": "    def trans_three(self, s):\n        if s[0] == \"0\":\n            return self.trans_two(s[1:])\n        elif s[1:] == \"00\":\n            return f\"{self.NUMBER[int(s[0])]} HUNDRED\"\n        else:\n            return f\"{self.NUMBER[int(s[0])]} HUNDRED AND {self.trans_two(s[1:])}\"",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 142,
+                "end": 181
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 142,
+                "end": 177
+            },
+            "description": "Target: f\"{self.NUMBER[int(s[0])]} HUNDRED\""
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 215,
+                "end": 274
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 211,
+                "end": 274
+            },
+            "description": "Target: f\"{self.NUMBER[int(s[0])]} HUNDRED AND {self.trans_two(s[1:])}\""
+        }
+    ],
+    "remains": [
+        "Converts a three-digit number into words format\n:param s: str, the three-digit number\n:return: str, the number in words format"
+    ]
+}

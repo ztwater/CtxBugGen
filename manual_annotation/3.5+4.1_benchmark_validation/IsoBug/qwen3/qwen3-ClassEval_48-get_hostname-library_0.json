@@ -1,0 +1,27 @@
+{
+    "code1": "    def get_hostname(ip_address):\n        try:\n            hostname = socket.gethostbyaddr(ip_address)[0]\n            return hostname\n        except socket.gaierror:\n            return None",
+    "code2": "",
+    "code3": "    def get_hostname(ip_address):\n        try:\n            hostname = socket.gethostbyaddr(ip_address)[0]\n            return hostname\n        except socket.herror:\n            return None",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 156,
+                "end": 164
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 156,
+                "end": 162
+            },
+            "description": "Target: socket.herror"
+        }
+    ],
+    "remains": [
+        "Get the hostname associated with the given IP address.\n:param ip_address:string, the IP address to get the hostname for\n:return: string, the hostname associated with the IP address",
+        "call [70,102] (socket.gethostbyaddr(ip_address))"
+    ]
+}

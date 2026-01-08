@@ -1,0 +1,54 @@
+{
+    "code1": "    def palindromic_length(center, diff, string):\n        if (center - diff == -1 or center + diff == len(string)\n                or string[center - diff] != string[center + diff]):\n            return 0\n        return 1 + palindromic_length(center, diff + 1, string)",
+    "code2": "    def palindromic_length(self, center, diff):\n        if (center - diff == -1 or center + diff == len(self.input_string)\n                or self.input_string[center - diff] != self.input_string[center + diff]):\n            return 0\n        return 1 + self.palindromic_length(center, diff + 1)",
+    "code3": "    def palindromic_length(self, center, diff, string):\n        if (center - diff == -1 or center + diff == len(string)\n                or string[center - diff] != string[center + diff]):\n            return 0\n        return 1 + self.palindromic_length(center, diff + 1, string)",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 26,
+                "end": 48
+            },
+            "code2": {
+                "start": 27,
+                "end": 31
+            },
+            "code3": {
+                "start": 27,
+                "end": 31
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 222,
+                "end": 240
+            },
+            "code2": {
+                "start": 253,
+                "end": 276
+            },
+            "code3": {
+                "start": 228,
+                "end": 251
+            },
+            "description": "Target: self.palindromic_length(center, diff + 1, string)"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 222,
+                "end": 240
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

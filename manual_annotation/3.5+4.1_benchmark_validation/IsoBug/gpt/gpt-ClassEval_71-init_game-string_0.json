@@ -1,0 +1,103 @@
+{
+    "code1": "    def init_game(self):\n        for row in range(len(self.map)):\n            for col in range(len(self.map[row])):\n                if self.map[row][col] == 0:\n                    self.player_row = row\n                    self.player_col = col\n                elif self.map[row][col] == 1:\n                    self.targets.append((row, col))\n                    self.target_count += 1\n                elif self.map[row][col] == 2:\n                    self.boxes.append((row, col))",
+    "code2": "",
+    "code3": "    def init_game(self):\n        for row in range(len(self.map)):\n            for col in range(len(self.map[row])):\n                if self.map[row][col] == \"O\":\n                    self.player_row = row\n                    self.player_col = col\n                elif self.map[row][col] == \"G\":\n                    self.targets.append((row, col))\n                    self.target_count += 1\n                elif self.map[row][col] == \"X\":\n                    self.boxes.append((row, col))",
+    "ranges": [
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 157,
+                "end": 158
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 157,
+                "end": 160
+            },
+            "description": "Target: \"O\""
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 287,
+                "end": 288
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 289,
+                "end": 292
+            },
+            "description": "Target: \"G\""
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 428,
+                "end": 429
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 432,
+                "end": 435
+            },
+            "description": "Target: \"X\""
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 157,
+                "end": 158
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 287,
+                "end": 288
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 428,
+                "end": 429
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Initialize the game by setting the positions of the player, targets, and boxes based on the map."
+    ]
+}

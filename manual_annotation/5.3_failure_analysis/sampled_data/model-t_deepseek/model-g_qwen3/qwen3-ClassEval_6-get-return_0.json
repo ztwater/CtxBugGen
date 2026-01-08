@@ -1,0 +1,39 @@
+{
+    "code1": "    def get(self, index):\n        size, remainder = self.setNum()\n        start = index * size + min(index, remainder)\n        end = start + size\n        if index + 1 <= remainder:\n            end += 1\n        return start, end",
+    "code2": "    def get(self, index):\n        size, remainder = self.setNum()\n        start = index * size + min(index, remainder)\n        end = start + size\n        if index + 1 <= remainder:\n            end += 1\n        return start, end",
+    "code3": "    def get(self, index):\n        size, remainder = self.setNum()\n        start = index * size + min(index, remainder)\n        end = start + size\n        if index + 1 <= remainder:\n            end += 1\n        return self.lst[start:end]",
+    "ranges": [
+        {
+            "name": "INS-expression/subscript",
+            "code1": {
+                "start": 217,
+                "end": 227
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 217,
+                "end": 236
+            },
+            "description": "Target: return self.lst[start:end]"
+        },
+        {
+            "name": "DEL-expression/expression_list",
+            "code1": {
+                "start": 217,
+                "end": 227
+            },
+            "code2": {
+                "start": 217,
+                "end": 227
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

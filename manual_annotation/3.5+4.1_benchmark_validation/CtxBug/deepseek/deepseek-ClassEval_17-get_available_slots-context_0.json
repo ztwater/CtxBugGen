@@ -1,0 +1,56 @@
+{
+    "code1": "    def get_available_slots(date):\n        available_slots = []\n        start_time = datetime(date.year, date.month, date.day, 0, 0)\n        end_time = datetime(date.year, date.month, date.day, 23, 59)\n        while start_time < end_time:\n            slot_end_time = start_time + timedelta(minutes=60)\n            if not Appointment.objects.filter(start_time__lt=slot_end_time, end_time__gt=start_time).exists():\n                available_slots.append((start_time, slot_end_time))\n            start_time += timedelta(minutes=60)\n        return available_slots",
+    "code2": "",
+    "code3": "    def get_available_slots(self, date):\n        available_slots = []\n        start_time = datetime(date.year, date.month, date.day, 0, 0)\n        end_time = datetime(date.year, date.month, date.day, 23, 59)\n        while start_time < end_time:\n            slot_end_time = start_time + timedelta(minutes=60)\n            if self.is_available(start_time, slot_end_time):\n                available_slots.append((start_time, slot_end_time))\n            start_time += timedelta(minutes=60)\n        return available_slots",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 27,
+                "end": 33
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 28,
+                "end": 32
+            }
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 323,
+                "end": 367
+            },
+            "description": "Target: self.is_available(start_time, slot_end_time)"
+        },
+        {
+            "name": "DEL-expression/not_operator",
+            "code1": {
+                "start": 317,
+                "end": 411
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Get all available time slots on a given date.\n:param date: The date to get available time slots for,datetime.\n:return: A list of available time slots on the given date,list."
+    ]
+}

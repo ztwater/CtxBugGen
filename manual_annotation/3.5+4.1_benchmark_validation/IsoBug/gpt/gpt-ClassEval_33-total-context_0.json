@@ -1,0 +1,28 @@
+{
+    "code1": "    def total(self):\n        self.__total = sum(item['quantity'] * item['price'] for item in self.customer)\n        return self.__total",
+    "code2": "",
+    "code3": "    def total(self):\n        self.__total = sum(item['quantity'] * item['price'] for item in self.cart)\n        return self.__total",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 98,
+                "end": 106
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 98,
+                "end": 102
+            },
+            "description": "Target: self.cart"
+        }
+    ],
+    "remains": [
+        "Calculate the total cost of items in the cart.\n:return: float, total cost of items",
+        "attribute [29,41] (self.__total)",
+        "attribute [119,131] (self.__total)"
+    ]
+}

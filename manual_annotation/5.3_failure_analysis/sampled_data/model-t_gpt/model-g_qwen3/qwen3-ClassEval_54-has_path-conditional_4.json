@@ -1,0 +1,39 @@
+{
+    "code1": "    def has_path(self, pos1, pos2):\n        visited = set()\n        stack = [pos1]\n        while stack:\n            current_pos = stack.pop()\n            if current_pos == pos2:\n                return True\n            if current_pos in visited:\n                continue\n            visited.add(current_pos)\n            x, y = current_pos\n            for dx, dy in [(0, 1), (0, -1), (1, 0), (-1, 0)]:\n                new_x, new_y = x + dx, y + dy\n                if 0 <= new_x < self.BOARD_SIZE[0] and 0 <= new_y < self.BOARD_SIZE[1]:\n                    if (new_x, new_y) not in visited and self.board[new_x][new_y] == 0:\n                        stack.append((new_x, new_y))\n        return False",
+    "code2": "    def has_path(self, pos1, pos2):\n        visited = set()\n        stack = [pos1]\n        while stack:\n            current_pos = stack.pop()\n            if current_pos == pos2:\n                return True\n            if current_pos in visited:\n                continue\n            visited.add(current_pos)\n            x, y = current_pos\n            for dx, dy in [(0, 1), (0, -1), (1, 0), (-1, 0)]:\n                new_x, new_y = x + dx, y + dy\n                if 0 <= new_x < self.BOARD_SIZE[0] and 0 <= new_y < self.BOARD_SIZE[1]:\n                    if (new_x, new_y) not in visited and self.board[new_x][new_y] == ' ':\n                        stack.append((new_x, new_y))\n        return False",
+    "code3": "    def has_path(self, pos1, pos2):\n        visited = set()\n        stack = [pos1]\n        while stack:\n            current_pos = stack.pop()\n            if current_pos == pos2:\n                return True\n            if current_pos in visited:\n                continue\n            visited.add(current_pos)\n            x, y = current_pos\n            for dx, dy in [(0, 1), (0, -1), (1, 0), (-1, 0)]:\n                new_x, new_y = x + dx, y + dy\n                if 0 <= new_x < self.BOARD_SIZE[0] and 0 <= new_y < self.BOARD_SIZE[1]:\n                    if (new_x, new_y) not in visited and self.board[new_x][new_y] == self.board[x][y]:\n                        stack.append((new_x, new_y))\n        return False",
+    "ranges": [
+        {
+            "name": "INS-expression/subscript",
+            "code1": {
+                "start": 619,
+                "end": 620
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 619,
+                "end": 635
+            },
+            "description": "Target: (new_x, new_y) not in visited and self.board[new_x][new_y] == self.board[x][y]"
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 619,
+                "end": 620
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

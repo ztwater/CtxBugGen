@@ -1,0 +1,42 @@
+{
+    "code1": "    def process(self, string_list):\n        stop_word_list = ['a']\n        words_list = self.remove_stop_words(string_list, stop_word_list)\n        return words_list",
+    "code2": "",
+    "code3": "    def process(self, string_list):\n        stop_word_list = self.construct_stop_word_list()\n        words_list = self.remove_stop_words(string_list, stop_word_list)\n        return words_list",
+    "ranges": [
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 61,
+                "end": 66
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 61,
+                "end": 92
+            },
+            "description": "Target: self.construct_stop_word_list()"
+        },
+        {
+            "name": "DEL-expression/list",
+            "code1": {
+                "start": 61,
+                "end": 66
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Construct a stop word list including 'a', 'an', 'the', and remove all the stop words from the list of strings.\n:param string_list: a list of strings\n:return: a list of words without stop words",
+        "call [114,165] (self.remove_stop_words(string_list, stop_word_list))"
+    ]
+}

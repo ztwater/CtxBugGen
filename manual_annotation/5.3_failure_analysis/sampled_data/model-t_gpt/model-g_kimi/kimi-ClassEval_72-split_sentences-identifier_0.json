@@ -1,0 +1,40 @@
+{
+    "code1": "    def split_sentences(self, text):\n        pattern = self.generate_split_sentences_pattern()\n        return self.split(text, pattern)",
+    "code2": "    def split_sentences(self, text):\n        pattern = self.generate_split_sentences_pattern()\n        ans = self.split(pattern, text)\n        return [re.sub(r'[^\\w\\s]', '', sentence) if i < len(ans) - 1 else sentence for i, sentence in enumerate(ans)]",
+    "code3": "    def split_sentences(self, text):\n        pattern = self.generate_split_sentences_pattern()\n        return self.split(pattern, text)",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 121,
+                "end": 125
+            },
+            "code2": {
+                "start": 120,
+                "end": 127
+            },
+            "code3": {
+                "start": 121,
+                "end": 128
+            },
+            "description": "Target: pattern"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 127,
+                "end": 134
+            },
+            "code2": {
+                "start": 129,
+                "end": 133
+            },
+            "code3": {
+                "start": 130,
+                "end": 134
+            },
+            "description": "Target: text"
+        }
+    ],
+    "remains": []
+}

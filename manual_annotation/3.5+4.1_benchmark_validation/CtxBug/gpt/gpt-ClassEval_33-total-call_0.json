@@ -1,0 +1,88 @@
+{
+    "code1": "    def total(self):\n        self.__total = sum(item.price * item.quantity for item in self.items)\n        return self.__total",
+    "code2": "",
+    "code3": "    def total(self):\n        self.__total = sum(item['quantity'] * item['price'] for item in self.cart)\n        return self.__total",
+    "ranges": [
+        {
+            "name": "INS-expression/subscript",
+            "code1": {
+                "start": 48,
+                "end": 58
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 48,
+                "end": 64
+            },
+            "description": "Target: sum(item['quantity'] * item['price'] for item in self.cart)"
+        },
+        {
+            "name": "INS-expression/subscript",
+            "code1": {
+                "start": 48,
+                "end": 58
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 67,
+                "end": 80
+            },
+            "description": "Target: sum(item['quantity'] * item['price'] for item in self.cart)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 92,
+                "end": 97
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 98,
+                "end": 102
+            },
+            "description": "Target: sum(item['quantity'] * item['price'] for item in self.cart)"
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 48,
+                "end": 58
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 61,
+                "end": 74
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Calculate the total cost of items in the cart.\n:return: float, total cost of items"
+    ]
+}

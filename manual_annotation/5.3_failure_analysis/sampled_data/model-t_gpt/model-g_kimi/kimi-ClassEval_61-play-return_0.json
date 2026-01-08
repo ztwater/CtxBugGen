@@ -1,0 +1,162 @@
+{
+    "code1": "    def play(self):\n        if self.playlist and self.current_song:\n            self.current_song.play()\n        elif len(self.playlist): \n            self.current_song = self.playlist[0]\n            self.current_song.play()",
+    "code2": "    def play(self):\n        if self.current_song:\n            self.current_song.play()\n            return self.current_song\n        elif len(self.playlist):\n            self.current_song = self.playlist[0]\n            self.current_song.play()\n            return self.current_song\n        return False",
+    "code3": "    def play(self):\n        if self.playlist and self.current_song:\n            return self.playlist[0]\n        elif len(self.playlist): \n            return False",
+    "ranges": [
+        {
+            "name": "MOV-block/block",
+            "code1": {
+                "start": 151,
+                "end": 224
+            },
+            "code2": {
+                "start": 62,
+                "end": 123
+            },
+            "code3": {
+                "start": 80,
+                "end": 103
+            },
+            "description": "Target: return self.playlist[0]"
+        },
+        {
+            "name": "INS-statement/return_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 62,
+                "end": 123
+            },
+            "code3": {
+                "start": 80,
+                "end": 103
+            },
+            "description": "Target: return self.playlist[0]"
+        },
+        {
+            "name": "INS-block/block",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 288,
+                "end": 300
+            },
+            "code3": {
+                "start": 150,
+                "end": 162
+            },
+            "description": "Target: return False"
+        },
+        {
+            "name": "MOV-expression/subscript",
+            "code1": {
+                "start": 171,
+                "end": 187
+            },
+            "code2": {
+                "start": 189,
+                "end": 205
+            },
+            "code3": {
+                "start": 87,
+                "end": 103
+            },
+            "description": "Target: return self.playlist[0]"
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 151,
+                "end": 168
+            },
+            "code2": {
+                "start": 169,
+                "end": 186
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/assignment_operator_literal",
+            "code1": {
+                "start": 169,
+                "end": 170
+            },
+            "code2": {
+                "start": 187,
+                "end": 188
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/assignment",
+            "code1": {
+                "start": 151,
+                "end": 187
+            },
+            "code2": {
+                "start": 169,
+                "end": 205
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 151,
+                "end": 187
+            },
+            "code2": {
+                "start": 169,
+                "end": 205
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 200,
+                "end": 224
+            },
+            "code2": {
+                "start": 218,
+                "end": 242
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/block",
+            "code1": {
+                "start": 80,
+                "end": 104
+            },
+            "code2": {
+                "start": 62,
+                "end": 86
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

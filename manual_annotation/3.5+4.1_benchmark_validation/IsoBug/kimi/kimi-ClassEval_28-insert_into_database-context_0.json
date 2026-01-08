@@ -1,0 +1,41 @@
+{
+    "code1": "    def insert_into_database(self, table_name, data):\n        conn = sqlite3.connect(None)\n        cursor = conn.cursor()\n        for item in data:\n            insert_query = f\"INSERT INTO {table_name} (name, age) VALUES (?, ?)\"\n            cursor.execute(insert_query, (item['name'], item['age']))\n        conn.commit()\n        conn.close()",
+    "code2": "",
+    "code3": "    def insert_into_database(self, table_name, data):\n        conn = sqlite3.connect(self.database_name)\n        cursor = conn.cursor()\n        for item in data:\n            insert_query = f\"INSERT INTO {table_name} (name, age) VALUES (?, ?)\"\n            cursor.execute(insert_query, (item['name'], item['age']))\n        conn.commit()\n        conn.close()",
+    "ranges": [
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 85,
+                "end": 89
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 85,
+                "end": 103
+            },
+            "description": "Target: self.database_name"
+        },
+        {
+            "name": "DEL-token/none",
+            "code1": {
+                "start": 85,
+                "end": 89
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Insert data into the specified table in the database.\n:param table_name: str, the name of the table to insert data into.\n:param data: list, a list of dictionaries where each dictionary represents a row of data."
+    ]
+}

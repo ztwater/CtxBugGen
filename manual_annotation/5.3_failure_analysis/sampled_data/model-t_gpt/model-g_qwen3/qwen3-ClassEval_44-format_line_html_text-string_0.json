@@ -1,0 +1,198 @@
+{
+    "code1": "    def format_line_html_text(self, html_text):\n        if html_text is None or len(html_text) == 0:\n            return ''\n        soup = BeautifulSoup(html_text, 'html.parser')\n        code_tag = soup.find_all(name=['code', 'pre'])\n        for tag in code_tag:\n            tag.string = self.CODE_MARK\n        ul_ol_group = soup.find_all(name=['p', 'div'])\n        for ul_ol_item in ul_ol_group:\n            li_group = ul_ol_item.find_all('span')\n            for li_item in li_group:\n                li_item_text = li_item.get_text().strip()\n                if len(li_item_text) == 0:\n                    continue\n                if li_item_text[-1] in string.punctuation:\n                    li_item.string = '[{0}]{1}'.format(self.CODE_MARK, li_item_text)\n                    continue\n                li_item.string = '[{0}]{1}.'.format(self.CODE_MARK, li_item_text)\n        p_group = soup.find_all(name=['li'])\n        for p_item in p_group:\n            p_item_text = p_item.get_text().strip()\n            if p_item_text:\n                if p_item_text[-1] in string.punctuation:\n                    p_item.string = p_item_text\n                    continue\n                next_sibling = p_item.find_next_sibling()\n                if next_sibling and self.CODE_MARK in next_sibling.get_text():\n                    p_item.string = p_item_text + ' '\n                    continue\n                p_item.string = p_item_text + '.'\n        clean_text = gensim.utils.decode_htmlentities(soup.get_text())\n        return self.__format_line_feed(clean_text)",
+    "code2": "    def format_line_html_text(self, html_text):\n        if html_text is None or len(html_text) == 0:\n            return ''\n        soup = BeautifulSoup(html_text, 'html.parser')\n        code_tag = soup.find_all(['code', 'pre'])\n        for name in code_tag:\n            name.replace_with(self.CODE_MARK)\n        tag = gensim.utils.decode_htmlentities(soup.get_text())\n        return self.__format_line_feed(tag)",
+    "code3": "    def format_line_html_text(self, html_text):\n        if html_text is None or len(html_text) == 0:\n            return ''\n        soup = BeautifulSoup(html_text, 'lxml')\n        code_tag = soup.find_all(name=['pre', 'blockquote'])\n        for tag in code_tag:\n            tag.string = self.CODE_MARK\n        ul_ol_group = soup.find_all(name=['ul', 'ol'])\n        for ul_ol_item in ul_ol_group:\n            li_group = ul_ol_item.find_all('li')\n            for li_item in li_group:\n                li_item_text = li_item.get_text().strip()\n                if len(li_item_text) == 0:\n                    continue\n                if li_item_text[-1] in string.punctuation:\n                    li_item.string = '[{0}]{1}'.format('-', li_item_text)\n                    continue\n                li_item.string = '[{0}]{1}.'.format('-', li_item_text)\n        p_group = soup.find_all(name=['p'])\n        for p_item in p_group:\n            p_item_text = p_item.get_text().strip()\n            if p_item_text:\n                if p_item_text[-1] in string.punctuation:\n                    p_item.string = p_item_text\n                    continue\n                next_sibling = p_item.find_next_sibling()\n                if next_sibling and self.CODE_MARK in next_sibling.get_text():\n                    p_item.string = p_item_text + ':'\n                    continue\n                p_item.string = p_item_text + '.'\n        clean_text = gensim.utils.decode_htmlentities(soup.get_text())\n        return self.__format_line_feed(clean_text)",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 163,
+                "end": 176
+            },
+            "code2": {
+                "start": 163,
+                "end": 176
+            },
+            "code3": {
+                "start": 163,
+                "end": 169
+            },
+            "description": "Target: 'lxml'"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 217,
+                "end": 223
+            },
+            "code2": {
+                "start": 212,
+                "end": 218
+            },
+            "code3": {
+                "start": 210,
+                "end": 215
+            },
+            "description": "Target: 'pre'"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 225,
+                "end": 230
+            },
+            "code2": {
+                "start": 220,
+                "end": 225
+            },
+            "code3": {
+                "start": 217,
+                "end": 229
+            },
+            "description": "Target: 'blockquote'"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 344,
+                "end": 347
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 343,
+                "end": 347
+            },
+            "description": "Target: 'ul'"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 349,
+                "end": 354
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 349,
+                "end": 353
+            },
+            "description": "Target: 'ol'"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 439,
+                "end": 445
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 438,
+                "end": 442
+            },
+            "description": "Target: 'li'"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 907,
+                "end": 911
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 882,
+                "end": 885
+            },
+            "description": "Target: 'p'"
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 839,
+                "end": 853
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 825,
+                "end": 828
+            },
+            "description": "Target: '-'"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 1347,
+                "end": 1350
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1321,
+                "end": 1324
+            },
+            "description": "Target: ':'"
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 728,
+                "end": 742
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 725,
+                "end": 728
+            },
+            "description": "Target: '-'"
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 728,
+                "end": 742
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 839,
+                "end": 853
+            },
+            "code2": {
+                "start": 288,
+                "end": 302
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

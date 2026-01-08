@@ -1,0 +1,274 @@
+{
+    "code1": "    def rail_fence_cipher(plaintext, rails, direction):\n        matrix = [['\\n' for _ in range(len(plaintext))] for _ in range(rails)]\n        direction_flag = -1\n        row, col = 0, 0\n        for char in plaintext:\n            if row == 0 or row == rails-1:\n                direction_flag = -direction_flag\n            matrix[row][col] = char\n            col += 1\n            row += direction_flag\n        ciphertext = ''\n        for i in range(rails):\n            for j in range(len(plaintext)):\n                if matrix[i][j] != '\\n':\n                    ciphertext += matrix[i][j]\n        return ciphertext",
+    "code2": "    def rail_fence_cipher(self, plaintext):\n        rails = int(self.key)\n        matrix = [['\\n' for _ in range(len(plaintext))] for _ in range(rails)]\n        direction_flag = -1\n        row, col = 0, 0\n        for char in plaintext:\n            if row == 0 or row == rails-1:\n                direction_flag = -direction_flag\n            matrix[row][col] = char\n            col += 1\n            row += direction_flag\n        ciphertext = ''\n        for i in range(rails):\n            for j in range(len(plaintext)):\n                if matrix[i][j] != '\\n':\n                    ciphertext += matrix[i][j]\n        return ciphertext",
+    "code3": "    def rail_fence_cipher(self, plain_text, rails):\n        fence = [['\\n' for _ in range(len(plain_text))] for _ in range(rails)]\n        direction = -1\n        row, col = 0, 0\n        for char in plain_text:\n            if row == 0 or row == rails-1:\n                direction = -direction\n            fence[row][col] = char\n            col += 1\n            row += direction\n        encrypted_text = ''\n        for i in range(rails):\n            for j in range(len(plain_text)):\n                if fence[i][j] != '\\n':\n                    encrypted_text += fence[i][j]\n        return encrypted_text",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 26,
+                "end": 35
+            },
+            "code2": {
+                "start": 26,
+                "end": 30
+            },
+            "code3": {
+                "start": 26,
+                "end": 30
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 37,
+                "end": 42
+            },
+            "code2": {
+                "start": 32,
+                "end": 41
+            },
+            "code3": {
+                "start": 32,
+                "end": 42
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 44,
+                "end": 53
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 44,
+                "end": 49
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 207,
+                "end": 216
+            },
+            "code2": {
+                "start": 225,
+                "end": 234
+            },
+            "code3": {
+                "start": 198,
+                "end": 208
+            },
+            "description": "Target: plain_text"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 603,
+                "end": 613
+            },
+            "code2": {
+                "start": 621,
+                "end": 631
+            },
+            "code3": {
+                "start": 586,
+                "end": 600
+            },
+            "description": "Target: encrypted_text"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 64,
+                "end": 70
+            },
+            "code2": {
+                "start": 82,
+                "end": 88
+            },
+            "code3": {
+                "start": 60,
+                "end": 65
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 143,
+                "end": 157
+            },
+            "code2": {
+                "start": 161,
+                "end": 175
+            },
+            "code3": {
+                "start": 139,
+                "end": 148
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 409,
+                "end": 419
+            },
+            "code2": {
+                "start": 427,
+                "end": 437
+            },
+            "code3": {
+                "start": 385,
+                "end": 399
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 386,
+                "end": 400
+            },
+            "code2": {
+                "start": 404,
+                "end": 418
+            },
+            "code3": {
+                "start": 367,
+                "end": 376
+            },
+            "description": "Target: direction"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 277,
+                "end": 291
+            },
+            "code2": {
+                "start": 295,
+                "end": 309
+            },
+            "code3": {
+                "start": 269,
+                "end": 278
+            },
+            "description": "Target: direction"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 322,
+                "end": 328
+            },
+            "code2": {
+                "start": 340,
+                "end": 346
+            },
+            "code3": {
+                "start": 304,
+                "end": 309
+            },
+            "description": "Target: fence"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 295,
+                "end": 309
+            },
+            "code2": {
+                "start": 313,
+                "end": 327
+            },
+            "code3": {
+                "start": 282,
+                "end": 291
+            },
+            "description": "Target: direction"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 487,
+                "end": 496
+            },
+            "code2": {
+                "start": 505,
+                "end": 514
+            },
+            "code3": {
+                "start": 467,
+                "end": 477
+            },
+            "description": "Target: plain_text"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 519,
+                "end": 525
+            },
+            "code2": {
+                "start": 537,
+                "end": 543
+            },
+            "code3": {
+                "start": 500,
+                "end": 505
+            },
+            "description": "Target: fence"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 561,
+                "end": 571
+            },
+            "code2": {
+                "start": 579,
+                "end": 589
+            },
+            "code3": {
+                "start": 541,
+                "end": 555
+            },
+            "description": "Target: encrypted_text"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 99,
+                "end": 108
+            },
+            "code2": {
+                "start": 117,
+                "end": 126
+            },
+            "code3": {
+                "start": 94,
+                "end": 104
+            },
+            "description": "Target: plain_text"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 575,
+                "end": 581
+            },
+            "code2": {
+                "start": 593,
+                "end": 599
+            },
+            "code3": {
+                "start": 559,
+                "end": 564
+            },
+            "description": "Target: fence"
+        }
+    ],
+    "remains": []
+}

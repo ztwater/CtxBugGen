@@ -1,0 +1,87 @@
+{
+    "code1": "    def get_messages(username):\n        if username not in chat_data:\n            return []\n        return chat_data[username]",
+    "code2": "",
+    "code3": "    def get_messages(self, username):\n        if username not in self.users:\n            return []\n        return self.users[username]",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 20,
+                "end": 30
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 21,
+                "end": 25
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 59,
+                "end": 68
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 65,
+                "end": 75
+            },
+            "description": "Target: self.users"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 107,
+                "end": 116
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 114,
+                "end": 124
+            },
+            "description": "Target: self.users"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 59,
+                "end": 68
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 107,
+                "end": 116
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Get all the messages of a user from the Chat.\n:param username: The user's name, str.\n:return: A list of messages, each message is a dictionary with keys 'sender', 'receiver', 'message', 'timestamp'."
+    ]
+}

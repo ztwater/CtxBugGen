@@ -1,0 +1,88 @@
+{
+    "code1": "    def send(self, info):\n        if not isinstance(info, dict) or \"addr\" not in info or \"content\" not in info:\n            return \"info structure is not correct\"\n        self.send_struct = info[\"addr\"]",
+    "code2": "    def send(self, info):\n        if not isinstance(info, dict) or \"addr\" not in info or \"content\" not in info:\n            return \"info structure is not correct\"\n        self.send_struct = info[\"addr\"]",
+    "code3": "    def send(self, info):\n        if not isinstance(info, dict) or \"addr\" not in info or \"content\" not in info:\n            return \"info structure is not correct\"\n        self.send_struct = {\"addr\": info[\"addr\"], \"content\": info[\"content\"]}",
+    "ranges": [
+        {
+            "name": "INS-expression/dictionary",
+            "code1": {
+                "start": 190,
+                "end": 202
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 190,
+                "end": 240
+            },
+            "description": "Target: {\"addr\": info[\"addr\"], \"content\": info[\"content\"]}"
+        },
+        {
+            "name": "INS-expression/pair",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 191,
+                "end": 211
+            },
+            "description": "Target: {\"addr\": info[\"addr\"], \"content\": info[\"content\"]}"
+        },
+        {
+            "name": "INS-expression/pair",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 213,
+                "end": 239
+            },
+            "description": "Target: {\"addr\": info[\"addr\"], \"content\": info[\"content\"]}"
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 191,
+                "end": 197
+            },
+            "description": "Target: {\"addr\": info[\"addr\"], \"content\": info[\"content\"]}"
+        },
+        {
+            "name": "MOV-expression/subscript",
+            "code1": {
+                "start": 190,
+                "end": 202
+            },
+            "code2": {
+                "start": 190,
+                "end": 202
+            },
+            "code3": {
+                "start": 199,
+                "end": 211
+            },
+            "description": "Target: {\"addr\": info[\"addr\"], \"content\": info[\"content\"]}"
+        }
+    ],
+    "remains": []
+}

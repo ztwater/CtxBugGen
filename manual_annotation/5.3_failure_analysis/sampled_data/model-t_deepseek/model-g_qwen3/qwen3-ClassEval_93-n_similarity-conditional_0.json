@@ -1,0 +1,210 @@
+{
+    "code1": "    def n_similarity(vector_list_1, vector_list_2):\n        if len(vector_list_1) == 0 or len(vector_list_2) == 0:\n            raise ZeroDivisionError('At least one of the passed list is empty.')\n        return dot(matutils.unitvec(array(vector_list_1).mean(axis=0)),\n                   matutils.unitvec(array(vector_list_2).mean(axis=0)))",
+    "code2": "    def n_similarity(vector_list_1, vector_list_2):\n        if len(vector_list_1) == 0 or len(vector_list_2) == 0:\n            raise ZeroDivisionError('At least one of the passed list is empty.')\n        return dot(matutils.unitvec(array(vector_list_1).mean(axis=0)),\n                   matutils.unitvec(array(vector_list_2).mean(axis=0)))",
+    "code3": "    def n_similarity(vector_list_1, vector_list_2):\n        if not (len(vector_list_1) and len(vector_list_2)):\n            raise ZeroDivisionError('At least one of the passed list is empty.')\n        return dot(matutils.unitvec(array(vector_list_1).mean(axis=0)),\n                   matutils.unitvec(array(vector_list_2).mean(axis=0)))",
+    "ranges": [
+        {
+            "name": "INS-expression/not_operator",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 63,
+                "end": 110
+            },
+            "description": "Target: not (len(vector_list_1) and len(vector_list_2))"
+        },
+        {
+            "name": "INS-token/not",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 63,
+                "end": 66
+            },
+            "description": "Target: not (len(vector_list_1) and len(vector_list_2))"
+        },
+        {
+            "name": "INS-expression/parenthesized_expression",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 67,
+                "end": 110
+            },
+            "description": "Target: not (len(vector_list_1) and len(vector_list_2))"
+        },
+        {
+            "name": "MOV-expression/boolean_operator",
+            "code1": {
+                "start": 63,
+                "end": 113
+            },
+            "code2": {
+                "start": 63,
+                "end": 113
+            },
+            "code3": {
+                "start": 68,
+                "end": 109
+            },
+            "description": "Target: not (len(vector_list_1) and len(vector_list_2))"
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 63,
+                "end": 81
+            },
+            "code2": {
+                "start": 63,
+                "end": 81
+            },
+            "code3": {
+                "start": 68,
+                "end": 86
+            },
+            "description": "Target: not (len(vector_list_1) and len(vector_list_2))"
+        },
+        {
+            "name": "UPD-token/logical_operator_literal",
+            "code1": {
+                "start": 87,
+                "end": 89
+            },
+            "code2": {
+                "start": 87,
+                "end": 89
+            },
+            "code3": {
+                "start": 87,
+                "end": 90
+            },
+            "description": "Target: not (len(vector_list_1) and len(vector_list_2))"
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 90,
+                "end": 108
+            },
+            "code2": {
+                "start": 90,
+                "end": 108
+            },
+            "code3": {
+                "start": 91,
+                "end": 109
+            },
+            "description": "Target: not (len(vector_list_1) and len(vector_list_2))"
+        },
+        {
+            "name": "DEL-token/comparison_operator_literal",
+            "code1": {
+                "start": 82,
+                "end": 84
+            },
+            "code2": {
+                "start": 82,
+                "end": 84
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 85,
+                "end": 86
+            },
+            "code2": {
+                "start": 85,
+                "end": 86
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/comparison_operator",
+            "code1": {
+                "start": 63,
+                "end": 86
+            },
+            "code2": {
+                "start": 63,
+                "end": 86
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/comparison_operator_literal",
+            "code1": {
+                "start": 109,
+                "end": 111
+            },
+            "code2": {
+                "start": 109,
+                "end": 111
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 112,
+                "end": 113
+            },
+            "code2": {
+                "start": 112,
+                "end": 113
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/comparison_operator",
+            "code1": {
+                "start": 90,
+                "end": 113
+            },
+            "code2": {
+                "start": 90,
+                "end": 113
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

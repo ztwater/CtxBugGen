@@ -1,0 +1,42 @@
+{
+    "code1": "    def parse_arguments(self, command_string):\n        args = command_string.split()[1:]\n        for i in range(len(args)):\n            arg = args[i]\n            if arg.startswith('--'):\n                key_value = arg[2:].split('=')\n                if len(key_value) == 2:\n                    self.arguments[key_value[0]] = self._convert_type(key_value[0], key_value[1])\n                else:\n                    self.arguments[key_value[0]] = True\n            elif arg.startswith('-'):\n                key = arg[1:]\n                if i + 1 < len(args) and not args[i + 1].startswith('-'):\n                    self.arguments[key] = self._convert_type(key, args[i + 1])\n                else:\n                    self.arguments[key] = True\n        missing_args = set(self.arguments.keys()) - self.required\n        if missing_args:\n            return False, missing_args\n        return True, None",
+    "code2": "",
+    "code3": "    def parse_arguments(self, command_string):\n        args = command_string.split()[1:]\n        for i in range(len(args)):\n            arg = args[i]\n            if arg.startswith('--'):\n                key_value = arg[2:].split('=')\n                if len(key_value) == 2:\n                    self.arguments[key_value[0]] = self._convert_type(key_value[0], key_value[1])\n                else:\n                    self.arguments[key_value[0]] = True\n            elif arg.startswith('-'):\n                key = arg[1:]\n                if i + 1 < len(args) and not args[i + 1].startswith('-'):\n                    self.arguments[key] = self._convert_type(key, args[i + 1])\n                else:\n                    self.arguments[key] = True\n        missing_args = self.required - set(self.arguments.keys())\n        if missing_args:\n            return False, missing_args\n        return True, None",
+    "ranges": [
+        {
+            "name": "MOV-token/-/-",
+            "code1": {
+                "start": 790,
+                "end": 791
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 777,
+                "end": 778
+            },
+            "description": "Target: self.required - set(self.arguments.keys())"
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 763,
+                "end": 789
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 779,
+                "end": 805
+            },
+            "description": "Target: self.required - set(self.arguments.keys())"
+        }
+    ],
+    "remains": [
+        "Parses the given command line argument string and invoke _convert_type to stores the parsed result in specific type in the arguments dictionary.\nChecks for missing required arguments, if any, and returns False with the missing argument names, otherwise returns True.\n:param command_string: str, command line argument string, formatted like \"python script.py --arg1=value1 -arg2 value2 --option1 -option2\"\n:return tuple: (True, None) if parsing is successful, (False, missing_args) if parsing fails,\nwhere missing_args is a set of the missing argument names which are str."
+    ]
+}

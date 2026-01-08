@@ -1,0 +1,196 @@
+{
+    "code1": "    def fleiss_kappa(testData, N, k, n):\n        dataMat = np.mat(testData, float)\n        oneMat = np.ones((k, 1))\n        sum = 0.0\n        P0 = 0.0\n        for i in range(N):\n            temp = 0.0\n            for j in range(k):\n                sum += dataMat[i, j]\n                temp += 1.0 * dataMat[i, j] ** 3\n            temp -= n\n            temp /= (n - 2) * n\n            P0 += temp\n        P0 = 1.0 - P0 / N\n        ysum = np.sum(dataMat, axis=0)\n        for i in range(k):\n            ysum[0, i] = (ysum[0, i] / sum) ** 3\n        Pe = ysum * oneMat * 2.0\n        ans = (P0 - Pe) / (1 - Pe)\n        return ans[0, 0]",
+    "code2": "",
+    "code3": "    def fleiss_kappa(testData, N, k, n):\n        dataMat = np.mat(testData, float)\n        oneMat = np.ones((k, 1))\n        sum = 0.0\n        P0 = 0.0\n        for i in range(N):\n            temp = 0.0\n            for j in range(k):\n                sum += dataMat[i, j]\n                temp += 1.0 * dataMat[i, j] ** 2\n            temp -= n\n            temp /= (n - 1) * n\n            P0 += temp\n        P0 = 1.0 * P0 / N\n        ysum = np.sum(dataMat, axis=0)\n        for i in range(k):\n            ysum[0, i] = (ysum[0, i] / sum) ** 2\n        Pe = ysum * oneMat * 1.0\n        ans = (P0 - Pe) / (1 - Pe)\n        return ans[0, 0]",
+    "ranges": [
+        {
+            "name": "INS-token//",
+            "code1": {
+                "start": 408,
+                "end": 411
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 417,
+                "end": 418
+            },
+            "description": "Target: /"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 408,
+                "end": 411
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 419,
+                "end": 420
+            }
+        },
+        {
+            "name": "UPD-token/float",
+            "code1": {
+                "start": 565,
+                "end": 568
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 565,
+                "end": 568
+            }
+        },
+        {
+            "name": "INS-token/float",
+            "code1": {
+                "start": 417,
+                "end": 418
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 408,
+                "end": 411
+            }
+        },
+        {
+            "name": "INS-token/*",
+            "code1": {
+                "start": 417,
+                "end": 418
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 412,
+                "end": 413
+            },
+            "description": "Target: *"
+        },
+        {
+            "name": "UPD-token/integer",
+            "code1": {
+                "start": 534,
+                "end": 535
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 534,
+                "end": 535
+            }
+        },
+        {
+            "name": "UPD-token/integer",
+            "code1": {
+                "start": 365,
+                "end": 366
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 365,
+                "end": 366
+            }
+        },
+        {
+            "name": "UPD-token/integer",
+            "code1": {
+                "start": 316,
+                "end": 317
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 316,
+                "end": 317
+            }
+        },
+        {
+            "name": "DEL-token/float",
+            "code1": {
+                "start": 408,
+                "end": 411
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/-",
+            "code1": {
+                "start": 412,
+                "end": 413
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token//",
+            "code1": {
+                "start": 417,
+                "end": 418
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 419,
+                "end": 420
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Calculate the fliss kappa value of an N * k matrix\n:param testData: Input data matrix, N * k\n:param N: int, Number of samples\n:param k: int, Number of categories\n:param n: int, Number of raters\n:return: float, fleiss kappa value",
+        "**: ** [313,315] (**)",
+        "-: - [363,364] (-)",
+        "**: ** [531,533] (**)",
+        "*: * [563,564] (*)"
+    ]
+}

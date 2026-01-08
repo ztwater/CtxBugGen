@@ -1,0 +1,114 @@
+{
+    "code1": "    def get_upcoming_events(num_events, date, events):\n        now = date\n        upcoming_events = []\n        for event in sorted(events, key=lambda x: x['start_time']):\n            if event['start_time'] >= now:\n                upcoming_events.append(event)\n            if len(upcoming_events) == num_events:\n                break\n        return upcoming_events",
+    "code2": "    def get_upcoming_events(self, date, n):\n        now = date\n        upcoming_events = []\n        for event in sorted(self.events, key=lambda x: x['start_time']):\n            if event['start_time'] >= now:\n                upcoming_events.append(event)\n            if len(upcoming_events) == n:\n                break\n        return upcoming_events",
+    "code3": "    def get_upcoming_events(self, num_events):\n        now = datetime.now()\n        upcoming_events = []\n        for event in self.events:\n            if event['start_time'] >= now:\n                upcoming_events.append(event)\n            if len(upcoming_events) == num_events:\n                break\n        return upcoming_events",
+    "ranges": [
+        {
+            "name": "MOV-token/identifier",
+            "code1": {
+                "start": 28,
+                "end": 38
+            },
+            "code2": {
+                "start": 34,
+                "end": 38
+            },
+            "code3": {
+                "start": 34,
+                "end": 44
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 40,
+                "end": 44
+            },
+            "code2": {
+                "start": 28,
+                "end": 32
+            },
+            "code3": {
+                "start": 28,
+                "end": 32
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 120,
+                "end": 131
+            },
+            "code3": {
+                "start": 126,
+                "end": 137
+            },
+            "description": "Target: self.events"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 69,
+                "end": 73
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 61,
+                "end": 75
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 46,
+                "end": 52
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 69,
+                "end": 73
+            },
+            "code2": {
+                "start": 58,
+                "end": 62
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 124,
+                "end": 169
+            },
+            "code2": {
+                "start": 113,
+                "end": 163
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

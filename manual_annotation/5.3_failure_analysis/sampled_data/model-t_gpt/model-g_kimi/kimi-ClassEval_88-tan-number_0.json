@@ -1,0 +1,24 @@
+{
+    "code1": "    def tan(self, x):\n        if self.cos(x) != 0:\n            result = self.sin(x) / self.cos(x)\n            return round(result, 2)\n        else:\n            return False",
+    "code2": "    def tan(self, x):\n        if self.cos(x) != 0:\n            result = self.sin(x) / self.cos(x)\n            return round(result, 2)\n        else:\n            return False",
+    "code3": "    def tan(self, x):\n        if self.cos(x) != 0:\n            result = self.sin(x) / self.cos(x)\n            return round(result, 10)\n        else:\n            return False",
+    "ranges": [
+        {
+            "name": "UPD-token/integer",
+            "code1": {
+                "start": 131,
+                "end": 132
+            },
+            "code2": {
+                "start": 131,
+                "end": 132
+            },
+            "code3": {
+                "start": 131,
+                "end": 133
+            },
+            "description": "Target: 10"
+        }
+    ],
+    "remains": []
+}

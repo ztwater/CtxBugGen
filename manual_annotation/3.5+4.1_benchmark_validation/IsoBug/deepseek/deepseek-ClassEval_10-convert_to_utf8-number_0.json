@@ -1,0 +1,58 @@
+{
+    "code1": "    def convert_to_utf8(self):\n        byte_array = bytearray()\n        for i in range(0, len(self.binary_string), 7):\n            byte = self.binary_string[i:i+7]\n            decimal = int(byte, 1)\n            byte_array.append(decimal)\n        return byte_array.decode('utf-8')",
+    "code2": "",
+    "code3": "    def convert_to_utf8(self):\n        byte_array = bytearray()\n        for i in range(0, len(self.binary_string), 8):\n            byte = self.binary_string[i:i+8]\n            decimal = int(byte, 2)\n            byte_array.append(decimal)\n        return byte_array.decode('utf-8')",
+    "ranges": [
+        {
+            "name": "UPD-token/integer",
+            "code1": {
+                "start": 115,
+                "end": 116
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 115,
+                "end": 116
+            },
+            "description": "Target: 8"
+        },
+        {
+            "name": "UPD-token/integer",
+            "code1": {
+                "start": 196,
+                "end": 197
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 196,
+                "end": 197
+            },
+            "description": "Target: 2"
+        },
+        {
+            "name": "UPD-token/integer",
+            "code1": {
+                "start": 161,
+                "end": 162
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 161,
+                "end": 162
+            },
+            "description": "Target: 8"
+        }
+    ],
+    "remains": [
+        "Convert the binary string to utf-8 string."
+    ]
+}

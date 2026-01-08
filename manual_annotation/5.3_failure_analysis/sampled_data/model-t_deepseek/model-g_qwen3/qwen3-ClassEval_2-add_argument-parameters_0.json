@@ -1,0 +1,39 @@
+{
+    "code1": "    def add_argument(self, arg, arg_type, required=False):\n        if required:\n            self.required.add(arg)\n        self.types[arg] = arg_type",
+    "code2": "    def add_argument(self, arg, arg_type='str', required=False):\n        if required:\n            self.required.add(arg)\n        self.types[arg] = arg_type",
+    "code3": "    def add_argument(self, arg, required=False, arg_type=str):\n        if required:\n            self.required.add(arg)\n        self.types[arg] = arg_type",
+    "ranges": [
+        {
+            "name": "INS-expression/default_parameter",
+            "code1": {
+                "start": 32,
+                "end": 40
+            },
+            "code2": {
+                "start": 32,
+                "end": 46
+            },
+            "code3": {
+                "start": 48,
+                "end": 60
+            },
+            "description": "Target: (self, arg, required=False, arg_type=str)"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 32,
+                "end": 40
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,41 @@
+{
+    "code1": "    def caesar_decipher(self, ciphertext, shift):\n        plaintext = \"\"\n        for char in ciphertext[::-1]:\n            if char.isalpha():\n                if char.isupper():\n                    ascii_offset = 65\n                else:\n                    ascii_offset = 97\n                shifted_char = chr((ord(char) - ascii_offset - shift) % 26 + ascii_offset)\n                plaintext += shifted_char\n            else:\n                plaintext += char\n        return plaintext",
+    "code2": "",
+    "code3": "    def caesar_decipher(self, ciphertext, shift):\n        plaintext = \"\"\n        for char in ciphertext:\n            if char.isalpha():\n                if char.isupper():\n                    ascii_offset = 65\n                else:\n                    ascii_offset = 97\n                shifted_char = chr((ord(char) - ascii_offset - shift) % 26 + ascii_offset)\n                plaintext += shifted_char\n            else:\n                plaintext += char\n        return plaintext",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 93,
+                "end": 103
+            },
+            "description": "Target: ciphertext"
+        },
+        {
+            "name": "DEL-expression/subscript",
+            "code1": {
+                "start": 93,
+                "end": 109
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Deciphers the given ciphertext using the Caesar cipher\n:param ciphertext: The ciphertext to decipher,str.\n:param shift: The shift to use for decryption,int.\n:return: The deciphered plaintext,str."
+    ]
+}

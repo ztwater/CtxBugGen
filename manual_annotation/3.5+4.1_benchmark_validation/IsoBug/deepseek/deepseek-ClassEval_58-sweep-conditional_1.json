@@ -1,0 +1,41 @@
+{
+    "code1": "    def sweep(self, x, y):\n        if (self.minesweeper_map[x][y] == 'X'):\n            return False\n        else:\n            self.player_map[x][y] = self.minesweeper_map[x][y]\n            self.score += 1\n            if self.check_won(self.player_map) == False:\n                return True\n            return self.player_map",
+    "code2": "",
+    "code3": "    def sweep(self, x, y):\n        if (self.minesweeper_map[x][y] == 'X'):\n            return False\n        else:\n            self.player_map[x][y] = self.minesweeper_map[x][y]\n            self.score += 1\n            if self.check_won(self.player_map) == True:\n                return True\n            return self.player_map",
+    "ranges": [
+        {
+            "name": "INS-token/true",
+            "code1": {
+                "start": 255,
+                "end": 260
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 255,
+                "end": 259
+            },
+            "description": "Target: self.check_won(self.player_map) == True"
+        },
+        {
+            "name": "DEL-token/false",
+            "code1": {
+                "start": 255,
+                "end": 260
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Sweeps the given position.\n:param x: The x coordinate of the position, int.\n:param y: The y coordinate of the position, int.\n:return: True if the player has won the game, False otherwise,if the game still continues, return the player map, list."
+    ]
+}

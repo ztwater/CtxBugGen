@@ -1,0 +1,116 @@
+{
+    "code1": "    def insert(self, data):\n        fields = \", \".join(data.keys())\n        values = \", \".join([\"'{}'\".format(value) if isinstance(value, str) else str(value) for value in data.values()])\n        sql = \"INSERT INTO {} ({}) VALUES (\".format(self, fields)\n        return sql + values + \")\"",
+    "code2": "    def insert(self, data):\n        fields = \", \".join(data.keys())\n        values = \", \".join([\"'{}'\".format(value) if isinstance(value, str) else str(value) for value in data.values()])\n        sql = \"INSERT INTO {} ({}) VALUES (\".format(self.table_name, fields)\n        return sql + values + \")\"",
+    "code3": "    def insert(self, data):\n        fields = \", \".join(data.keys())\n        values = \", \".join([f\"'{value}'\" for value in data.values()])\n        sql = f\"INSERT INTO {self.table_name} ({fields}) VALUES ({values})\"\n        return sql + \";\"",
+    "ranges": [
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 202,
+                "end": 253
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 152,
+                "end": 213
+            },
+            "description": "Target: f\"INSERT INTO {self.table_name} ({fields}) VALUES ({values})\""
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 269,
+                "end": 281
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 229,
+                "end": 232
+            }
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 284,
+                "end": 287
+            },
+            "code2": {
+                "start": 295,
+                "end": 298
+            },
+            "code3": {
+                "start": 235,
+                "end": 238
+            },
+            "description": "Target: \";\""
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 96,
+                "end": 158
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 96,
+                "end": 108
+            },
+            "description": "Target: f\"'{value}'\""
+        },
+        {
+            "name": "DEL-expression/conditional_expression",
+            "code1": {
+                "start": 96,
+                "end": 158
+            },
+            "code2": {
+                "start": 96,
+                "end": 158
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 202,
+                "end": 253
+            },
+            "code2": {
+                "start": 202,
+                "end": 264
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 269,
+                "end": 281
+            },
+            "code2": {
+                "start": 280,
+                "end": 292
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

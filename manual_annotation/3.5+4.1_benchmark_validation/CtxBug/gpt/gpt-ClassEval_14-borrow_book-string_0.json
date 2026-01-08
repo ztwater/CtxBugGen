@@ -1,0 +1,26 @@
+{
+    "code1": "    def borrow_book(self, book_id):\n        self.cursor.execute(\"UPDATE books SET status = 'borrowed' WHERE id = ?\", (book_id,))\n        self.connection.commit()",
+    "code2": "",
+    "code3": "    def borrow_book(self, book_id):\n        self.cursor.execute('''\n            UPDATE books SET available = 0 WHERE id = ?\n        ''', (book_id,))\n        self.connection.commit()",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 64,
+                "end": 115
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 64,
+                "end": 135
+            },
+            "description": "Target: '''\n            UPDATE books SET available = 0 WHERE id = ?\n        '''"
+        }
+    ],
+    "remains": [
+        "Marks a book as borrowed in the database based on the given book ID.\n:param book_id: int"
+    ]
+}

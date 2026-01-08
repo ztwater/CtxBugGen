@@ -1,0 +1,41 @@
+{
+    "code1": "    def set_mode(self, mode):\n        if mode in ['heat', 'cool']:\n            self.mode = mode\n        else:\n            return \"Invalid mode. Please select either 'heat' or 'cool'.\"",
+    "code2": "",
+    "code3": "    def set_mode(self, mode):\n        if mode in ['heat', 'cool']:\n            self.mode = mode\n        else:\n            return False",
+    "ranges": [
+        {
+            "name": "INS-token/false",
+            "code1": {
+                "start": 129,
+                "end": 183
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 129,
+                "end": 134
+            },
+            "description": "Target: False"
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 129,
+                "end": 183
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Get the current work mode\n:param mode: str, working mode. only ['heat', 'cool']"
+    ]
+}

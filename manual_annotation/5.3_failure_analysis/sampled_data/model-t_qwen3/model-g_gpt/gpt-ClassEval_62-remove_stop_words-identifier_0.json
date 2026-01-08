@@ -1,0 +1,115 @@
+{
+    "code1": "    def remove_stop_words(self, string_list, stop_word_list):\n        answer = []\n        for string in string_list:\n            string_split = string.split()\n            for word in stop_word_list:\n                if word in string_split:\n                    string_split.remove(word)\n            answer.append(\" \".join(string_split))\n        return answer",
+    "code2": "    def remove_stop_words(self, string_list, stop_word_list):\n        answer = []\n        for string in string_list:\n            string_split = string.split()\n            var_6 = []\n            for word in string_split:\n                if word.lower() not in [word.lower() for word in stop_word_list]:\n                    var_6.append(word)\n            answer.append(\" \".join(var_6))\n        return answer",
+    "code3": "    def remove_stop_words(self, string_list, stop_word_list):\n        answer = []\n        for string in string_list:\n            string_split = string.split()\n            for word in string_split:\n                if word in stop_word_list:\n                    string_split.remove(word)\n            answer.append(string_split)\n        return answer",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 183,
+                "end": 197
+            },
+            "code2": {
+                "start": 206,
+                "end": 218
+            },
+            "code3": {
+                "start": 183,
+                "end": 195
+            },
+            "description": "Target: string_split"
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 312,
+                "end": 334
+            },
+            "code2": {
+                "start": 353,
+                "end": 383
+            },
+            "code3": {
+                "start": 298,
+                "end": 325
+            }
+        },
+        {
+            "name": "MOV-expression/attribute",
+            "code1": {
+                "start": 298,
+                "end": 311
+            },
+            "code2": {
+                "start": 353,
+                "end": 366
+            },
+            "code3": {
+                "start": 298,
+                "end": 311
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 226,
+                "end": 238
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 224,
+                "end": 238
+            },
+            "description": "Target: stop_word_list"
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 312,
+                "end": 320
+            },
+            "code2": {
+                "start": 367,
+                "end": 375
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/argument_list",
+            "code1": {
+                "start": 311,
+                "end": 335
+            },
+            "code2": {
+                "start": 366,
+                "end": 383
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 298,
+                "end": 335
+            },
+            "code2": {
+                "start": 353,
+                "end": 383
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,42 @@
+{
+    "code1": "    def compare(self, cur, peek):\n        if cur == '%':\n            cur = '/'\n        if peek == '%':\n            peek = '/'\n        return self.operat_priority[ord(peek) - 42] >= self.operat_priority[ord(cur) - 42]",
+    "code2": "",
+    "code3": "    def compare(self, cur, peek):\n        if cur == '%':\n            cur = '/'\n        if peek == '%':\n            peek = '/'\n        return self.operat_priority[ord(peek) - 40] >= self.operat_priority[ord(cur) - 40]",
+    "ranges": [
+        {
+            "name": "UPD-token/integer",
+            "code1": {
+                "start": 174,
+                "end": 176
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 174,
+                "end": 176
+            },
+            "description": "Target: 40"
+        },
+        {
+            "name": "UPD-token/integer",
+            "code1": {
+                "start": 213,
+                "end": 215
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 213,
+                "end": 215
+            },
+            "description": "Target: 40"
+        }
+    ],
+    "remains": [
+        "Compare the precedence of two operators\n:param cur: string, the current operator\n:param peek: string, the operator at the top of the operator stack\n:return: bool, True if the current operator has higher or equal precedence, False otherwise"
+    ]
+}

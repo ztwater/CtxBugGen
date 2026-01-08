@@ -1,0 +1,84 @@
+{
+    "code1": "    def _convert_type(arg, value):\n        try:\n            return arg.types[value]\n        except (KeyError, TypeError):\n            return value",
+    "code2": "    def _convert_type(self, value):\n        try:\n            return self.types[value]\n        except KeyError:\n            return value",
+    "code3": "    def _convert_type(self, arg, value):\n        try:\n            return self.types[arg](value)\n        except (ValueError, KeyError):\n            return value",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 21,
+                "end": 33
+            },
+            "code2": {
+                "start": 22,
+                "end": 26
+            },
+            "code3": {
+                "start": 22,
+                "end": 26
+            }
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 67,
+                "end": 83
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 73,
+                "end": 95
+            },
+            "description": "Target: self.types[arg](value)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 100,
+                "end": 108
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 112,
+                "end": 122
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 110,
+                "end": 119
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 124,
+                "end": 132
+            }
+        },
+        {
+            "name": "DEL-expression/subscript",
+            "code1": {
+                "start": 67,
+                "end": 83
+            },
+            "code2": {
+                "start": 68,
+                "end": 85
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,39 @@
+{
+    "code1": "    def generate_split_sentences_pattern(self):\n        pattern = r'(?<=\\w{})[\\s.,;!?]+(?=\\w{})'.format(len(self)//2, len(self)//2)\n        return pattern",
+    "code2": "    def generate_split_sentences_pattern(self, self):\n        pattern = r'(?<=\\w{})[\\s.,;!?]+(?=\\w{})'.format(len(self)//2, len(self)//2)\n        return pattern",
+    "code3": "    def generate_split_sentences_pattern(self):\n        pattern = r'[.!?][\\s]{1,2}(?=[A-Z])'\n        return pattern",
+    "ranges": [
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 66,
+                "end": 131
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 66,
+                "end": 92
+            },
+            "description": "Target: r'[.!?][\\s]{1,2}(?=[A-Z])'"
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 66,
+                "end": 131
+            },
+            "code2": {
+                "start": 72,
+                "end": 137
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

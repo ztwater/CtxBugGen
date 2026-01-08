@@ -1,0 +1,87 @@
+{
+    "code1": "    def remove_event(event):\n        if event in events:\n            events.remove(event)",
+    "code2": "",
+    "code3": "    def remove_event(self, event):\n        if event in self.events:\n            self.events.remove(event)",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 20,
+                "end": 27
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 21,
+                "end": 25
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 49,
+                "end": 55
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 55,
+                "end": 66
+            },
+            "description": "Target: self.events"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 69,
+                "end": 75
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 80,
+                "end": 91
+            },
+            "description": "Target: self.events.remove(event)"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 49,
+                "end": 55
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 69,
+                "end": 75
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Remove an event from the calendar.\n:param event: The event to be removed from the calendar,dict."
+    ]
+}

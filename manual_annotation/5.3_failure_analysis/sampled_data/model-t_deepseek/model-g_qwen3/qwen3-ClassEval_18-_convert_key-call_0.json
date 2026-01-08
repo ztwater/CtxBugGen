@@ -1,0 +1,39 @@
+{
+    "code1": "    def _convert_key(self, key):\n        if self:\n            return self._to_camel_case(key)\n        return key",
+    "code2": "    def _convert_key(self, key):\n        if self:\n            return self._to_camel_case(key)\n        return key",
+    "code3": "    def _convert_key(self, key):\n        if isinstance(key, str):\n            return self._to_camel_case(key)\n        return key",
+    "ranges": [
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 44,
+                "end": 64
+            },
+            "description": "Target: isinstance(key, str)"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 44,
+                "end": 48
+            },
+            "code2": {
+                "start": 44,
+                "end": 48
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

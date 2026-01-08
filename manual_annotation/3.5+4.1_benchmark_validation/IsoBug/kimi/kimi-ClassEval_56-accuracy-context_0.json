@@ -1,0 +1,32 @@
+{
+    "code1": "    def accuracy(self, predicted_labels, true_labels):\n        self.update(predicted_labels, true_labels)\n        total = self.true_positives + self.true_negatives + self.false_positives + self.false_negatives\n        if total == 0:\n            return 0.0\n        return (self.true_positives + self.false_positives) / total",
+    "code2": "",
+    "code3": "    def accuracy(self, predicted_labels, true_labels):\n        self.update(predicted_labels, true_labels)\n        total = self.true_positives + self.true_negatives + self.false_positives + self.false_negatives\n        if total == 0:\n            return 0.0\n        return (self.true_positives + self.true_negatives) / total",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 299,
+                "end": 314
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 299,
+                "end": 313
+            },
+            "description": "Target: self.true_negatives"
+        }
+    ],
+    "remains": [
+        "Calculate accuracy\n:param predicted_labels: list, predicted results\n:param true_labels: list, true labels\n:return: float",
+        "call [63,105] (self.update(predicted_labels, true_labels))",
+        "attribute [122,141] (self.true_positives)",
+        "attribute [144,163] (self.true_negatives)",
+        "attribute [166,186] (self.false_positives)",
+        "attribute [189,209] (self.false_negatives)",
+        "attribute [272,291] (self.true_positives)"
+    ]
+}

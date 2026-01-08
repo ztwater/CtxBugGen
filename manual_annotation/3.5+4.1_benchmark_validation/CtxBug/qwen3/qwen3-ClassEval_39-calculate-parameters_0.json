@@ -1,0 +1,26 @@
+{
+    "code1": "    def calculate(self):\n        self.prepare(self.transform(expression))\n        result_stack = deque()\n        self.postfix_stack.reverse()\n        while self.postfix_stack:\n            current_op = self.postfix_stack.pop()\n            if not self.is_operator(current_op):\n                current_op = current_op.replace(\"~\", \"-\")\n                result_stack.append(current_op)\n            else:\n                second_value = result_stack.pop()\n                first_value = result_stack.pop()\n                first_value = first_value.replace(\"~\", \"-\")\n                second_value = second_value.replace(\"~\", \"-\")\n                temp_result = self._calculate(first_value, second_value, current_op)\n                result_stack.append(str(temp_result))\n        return float(eval(\"*\".join(result_stack)))",
+    "code2": "",
+    "code3": "    def calculate(self, expression):\n        self.prepare(self.transform(expression))\n        result_stack = deque()\n        self.postfix_stack.reverse()\n        while self.postfix_stack:\n            current_op = self.postfix_stack.pop()\n            if not self.is_operator(current_op):\n                current_op = current_op.replace(\"~\", \"-\")\n                result_stack.append(current_op)\n            else:\n                second_value = result_stack.pop()\n                first_value = result_stack.pop()\n                first_value = first_value.replace(\"~\", \"-\")\n                second_value = second_value.replace(\"~\", \"-\")\n                temp_result = self._calculate(first_value, second_value, current_op)\n                result_stack.append(str(temp_result))\n        return float(eval(\"*\".join(result_stack)))",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 17,
+                "end": 23
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 24,
+                "end": 34
+            },
+            "description": "Target: (self, expression)"
+        }
+    ],
+    "remains": [
+        "Calculate the result of the given postfix expression\n:param expression: string, the postfix expression to be calculated\n:return: float, the calculated result"
+    ]
+}

@@ -1,0 +1,270 @@
+{
+    "code1": "    def tan(x):\n        if x != 0:\n            result = math.sin(math.radians(x)) / math.cos(math.radians(x))\n            return round(result, 10)\n        else:\n            return 0",
+    "code2": "    def tan(self, x):\n        if x != 0:\n            result = self.sin(x) / self.cos(x)\n            return round(result, 10)\n        else:\n            return 0",
+    "code3": "    def tan(self, x):\n        if self.cos(x) != 0:\n            result = self.sin(x) / self.cos(x)\n            return round(result, 10)\n        else:\n            return False",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 11,
+                "end": 14
+            },
+            "code2": {
+                "start": 12,
+                "end": 16
+            },
+            "code3": {
+                "start": 12,
+                "end": 16
+            }
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 27,
+                "end": 28
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 33,
+                "end": 44
+            },
+            "description": "Target: self.cos(x)"
+        },
+        {
+            "name": "INS-token/false",
+            "code1": {
+                "start": 180,
+                "end": 181
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 168,
+                "end": 173
+            }
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 65,
+                "end": 80
+            },
+            "code2": {
+                "start": 62,
+                "end": 73
+            },
+            "code3": {
+                "start": 72,
+                "end": 83
+            },
+            "description": "Target: self.sin(x)"
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 93,
+                "end": 108
+            },
+            "code2": {
+                "start": 76,
+                "end": 87
+            },
+            "code3": {
+                "start": 86,
+                "end": 97
+            },
+            "description": "Target: self.cos(x)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 65,
+                "end": 69
+            },
+            "code2": {
+                "start": 62,
+                "end": 66
+            },
+            "code3": {
+                "start": 72,
+                "end": 76
+            },
+            "description": "Target: self.sin(x)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 70,
+                "end": 77
+            },
+            "code2": {
+                "start": 67,
+                "end": 70
+            },
+            "code3": {
+                "start": 77,
+                "end": 80
+            },
+            "description": "Target: self.sin(x)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 93,
+                "end": 97
+            },
+            "code2": {
+                "start": 76,
+                "end": 80
+            },
+            "code3": {
+                "start": 86,
+                "end": 90
+            },
+            "description": "Target: self.cos(x)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 98,
+                "end": 105
+            },
+            "code2": {
+                "start": 81,
+                "end": 84
+            },
+            "code3": {
+                "start": 91,
+                "end": 94
+            },
+            "description": "Target: self.cos(x)"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 27,
+                "end": 28
+            },
+            "code2": {
+                "start": 33,
+                "end": 34
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 56,
+                "end": 64
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/argument_list",
+            "code1": {
+                "start": 64,
+                "end": 81
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 56,
+                "end": 81
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 84,
+                "end": 92
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/argument_list",
+            "code1": {
+                "start": 92,
+                "end": 109
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 84,
+                "end": 109
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 180,
+                "end": 181
+            },
+            "code2": {
+                "start": 158,
+                "end": 159
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,102 @@
+{
+    "code1": "    def get_query_params():\n        query_start = self.url.find(\"?\")\n        fragment_start = len(self.url)\n        if query_start != -1:\n            query_string = self.url[query_start + 1:fragment_start]\n            params = {}\n            if len(query_string) > 0:\n                param_pairs = query_string.split(\"&\")\n                for pair in param_pairs:\n                    key_value = pair.split(\"=\")\n                    if len(key_value) == 2:\n                        key, value = key_value\n                        params[key] = value\n            return params\n        return None",
+    "code2": "    def get_query_params(self):\n        query_start = self.url.find(\"?\")\n        fragment_start = len(self.url)\n        if query_start != -1:\n            query_string = self.url[query_start + 1:fragment_start]\n            params = {}\n            if len(query_string) > 0:\n                param_pairs = query_string.split(\"&\")\n                for pair in param_pairs:\n                    key_value = pair.split(\"=\")\n                    if len(key_value) == 2:\n                        key, value = key_value\n                        params[key] = value\n            return params\n        return None",
+    "code3": "    def get_query_params(self):\n        query_start = self.url.find(\"?\")\n        fragment_start = self.url.find(\"#\")\n        if query_start != -1:\n            query_string = self.url[query_start + 1:fragment_start]\n            params = {}\n            if len(query_string) > 0:\n                param_pairs = query_string.split(\"&\")\n                for pair in param_pairs:\n                    key_value = pair.split(\"=\")\n                    if len(key_value) == 2:\n                        key, value = key_value\n                        params[key] = value\n            return params\n        return None",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 24,
+                "end": 26
+            },
+            "code2": {
+                "start": 25,
+                "end": 29
+            },
+            "code3": {
+                "start": 25,
+                "end": 29
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 94,
+                "end": 97
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 98,
+                "end": 111
+            },
+            "description": "Target: self.url.find(\"#\")"
+        },
+        {
+            "name": "MOV-expression/attribute",
+            "code1": {
+                "start": 98,
+                "end": 106
+            },
+            "code2": {
+                "start": 102,
+                "end": 110
+            },
+            "code3": {
+                "start": 98,
+                "end": 106
+            },
+            "description": "Target: self.url.find(\"#\")"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 107,
+                "end": 111
+            },
+            "description": "Target: self.url.find(\"#\")"
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 98,
+                "end": 106
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 112,
+                "end": 115
+            },
+            "description": "Target: self.url.find(\"#\")"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 94,
+                "end": 97
+            },
+            "code2": {
+                "start": 98,
+                "end": 101
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

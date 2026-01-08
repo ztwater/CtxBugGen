@@ -1,0 +1,183 @@
+{
+    "code1": "    def palindromic_string(self):\n        max_length = 0\n        new_input_string = \"\"\n        output_string = \"\"\n        for i in self.input_string[:len(self.input_string) - 1]:\n            output_string += i + \"|\"\n        output_string += self.input_string[-1]\n        for i in range(len(output_string)):\n            length = self.palindromic_length(output_string, i, 1)\n            if length > max_length:\n                max_length = length\n                start = i\n        for i in output_string[start - max_length:start + max_length + 1]:\n            if i != \"|\":\n                new_input_string += i\n        return new_input_string",
+    "code2": "    def palindromic_string(self):\n        longest_length = 0\n        longest_palindrome = \"\"\n        modified_string = \"\"\n        for char in self.input_string[:len(self.input_string) - 1]:\n            modified_string += char + \"|\"\n        modified_string += self.input_string[-1]\n        for center in range(len(modified_string)):\n            current_length = self.palindromic_length(modified_string, center, 1)\n            if current_length > longest_length:\n                longest_length = current_length\n                longest_center = center\n        for char in modified_string[longest_center - longest_length:longest_center + longest_length + 1]:\n            if char != \"|\":\n                longest_palindrome += char\n        return longest_palindrome",
+    "code3": "    def palindromic_string(self):\n        max_length = 0\n        new_input_string = \"\"\n        output_string = \"\"\n        for i in self.input_string[:len(self.input_string) - 1]:\n            new_input_string += i + \"|\"\n        new_input_string += self.input_string[-1]\n        for i in range(len(new_input_string)):\n            length =self.palindromic_length(i, 1, new_input_string)\n            if max_length < length:\n                max_length = length\n                start = i\n        for i in new_input_string[start - max_length:start + max_length + 1]:\n            if i != \"|\":\n                output_string += i\n        return output_string",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 624,
+                "end": 640
+            },
+            "code2": {
+                "start": 741,
+                "end": 759
+            },
+            "code3": {
+                "start": 635,
+                "end": 648
+            },
+            "description": "Target: output_string"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 224,
+                "end": 237
+            },
+            "code2": {
+                "start": 240,
+                "end": 255
+            },
+            "code3": {
+                "start": 227,
+                "end": 243
+            },
+            "description": "Target: new_input_string"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 488,
+                "end": 501
+            },
+            "code2": {
+                "start": 569,
+                "end": 584
+            },
+            "code3": {
+                "start": 499,
+                "end": 515
+            },
+            "description": "Target: new_input_string"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 191,
+                "end": 204
+            },
+            "code2": {
+                "start": 202,
+                "end": 217
+            },
+            "code3": {
+                "start": 191,
+                "end": 207
+            },
+            "description": "Target: new_input_string"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 388,
+                "end": 394
+            },
+            "code2": {
+                "start": 428,
+                "end": 442
+            },
+            "code3": {
+                "start": 399,
+                "end": 409
+            },
+            "description": "Target: max_length"
+        },
+        {
+            "name": "UPD-token/comparison_operator_literal",
+            "code1": {
+                "start": 395,
+                "end": 396
+            },
+            "code2": {
+                "start": 443,
+                "end": 444
+            },
+            "code3": {
+                "start": 410,
+                "end": 411
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 397,
+                "end": 407
+            },
+            "code2": {
+                "start": 445,
+                "end": 459
+            },
+            "code3": {
+                "start": 412,
+                "end": 418
+            },
+            "description": "Target: length"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 290,
+                "end": 303
+            },
+            "code2": {
+                "start": 313,
+                "end": 328
+            },
+            "code3": {
+                "start": 296,
+                "end": 312
+            },
+            "description": "Target: new_input_string"
+        },
+        {
+            "name": "MOV-token/identifier",
+            "code1": {
+                "start": 352,
+                "end": 365
+            },
+            "code2": {
+                "start": 402,
+                "end": 408
+            },
+            "code3": {
+                "start": 366,
+                "end": 382
+            },
+            "description": "Target: new_input_string"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 352,
+                "end": 365
+            },
+            "code2": {
+                "start": 402,
+                "end": 408
+            },
+            "code3": {
+                "start": 366,
+                "end": 382
+            },
+            "description": "Target: new_input_string"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 587,
+                "end": 603
+            },
+            "code2": {
+                "start": 699,
+                "end": 717
+            },
+            "code3": {
+                "start": 601,
+                "end": 614
+            },
+            "description": "Target: output_string"
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,74 @@
+{
+    "code1": "    def mismatch_in_text(self, currentPos):\n        for i in range(self.patLen, -1, -1):\n            if self.pattern[i] != self.text[currentPos + i]:\n                return currentPos + i\n        return -1",
+    "code2": "",
+    "code3": "    def mismatch_in_text(self, currentPos):\n        for i in range(self.patLen - 1, -1, -1):\n            if self.pattern[i] != self.text[currentPos + i]:\n                return currentPos + i\n        return -1",
+    "ranges": [
+        {
+            "name": "INS-expression/binary_operator",
+            "code1": {
+                "start": 67,
+                "end": 78
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 67,
+                "end": 82
+            },
+            "description": "Target: range(self.patLen - 1, -1, -1)"
+        },
+        {
+            "name": "MOV-expression/attribute",
+            "code1": {
+                "start": 67,
+                "end": 78
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 67,
+                "end": 78
+            },
+            "description": "Target: range(self.patLen - 1, -1, -1)"
+        },
+        {
+            "name": "INS-token/-",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 79,
+                "end": 80
+            },
+            "description": "Target: range(self.patLen - 1, -1, -1)"
+        },
+        {
+            "name": "INS-token/integer",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 81,
+                "end": 82
+            },
+            "description": "Target: range(self.patLen - 1, -1, -1)"
+        }
+    ],
+    "remains": [
+        "Determines the position of the first dismatch between the pattern and the text.\n:param currentPos: The current position in the text, int.\n:return: The position of the first dismatch between the pattern and the text, int,otherwise -1."
+    ]
+}

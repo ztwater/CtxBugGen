@@ -1,0 +1,70 @@
+{
+    "code1": "    def validate_user_login(self, username, password):\n        user = self.search_user_by_username(username)\n        if user and user.password == password:\n            return True\n        return False",
+    "code2": "    def validate_user_login(self, username, password):\n        user = self.search_user_by_username(username)\n        if user and user[2] == password:\n            return True\n        return False",
+    "code3": "    def validate_user_login(self, username, password):\n        user = self.search_user_by_username(username)\n        if user is not None and user[1] == password:\n            return True\n        return False",
+    "ranges": [
+        {
+            "name": "INS-expression/comparison_operator",
+            "code1": {
+                "start": 120,
+                "end": 124
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 120,
+                "end": 136
+            },
+            "description": "Target: user is not None and user[1] == password"
+        },
+        {
+            "name": "INS-expression/comparison_operator",
+            "code1": {
+                "start": 120,
+                "end": 124
+            },
+            "code2": {
+                "start": 129,
+                "end": 148
+            },
+            "code3": {
+                "start": 141,
+                "end": 160
+            },
+            "description": "Target: user is not None and user[1] == password"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 120,
+                "end": 124
+            },
+            "code2": {
+                "start": 120,
+                "end": 124
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/comparison_operator",
+            "code1": {
+                "start": 129,
+                "end": 154
+            },
+            "code2": {
+                "start": 129,
+                "end": 148
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

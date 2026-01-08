@@ -1,0 +1,100 @@
+{
+    "code1": "    def get_upcoming_events(date, n):\n        current_date = datetime.now()\n        upcoming_events = []\n        for event in date.events:\n            if event['start_time'] >= current_date:\n                upcoming_events.append(event)\n            if len(upcoming_events) == n:\n                break\n        return upcoming_events",
+    "code2": "    def get_upcoming_events(self, date, n):\n        current_date = datetime.now()\n        upcoming_events = []\n        for event in self.events:\n            if event['start_time'] >= current_date:\n                upcoming_events.append(event)\n            if len(upcoming_events) == n:\n                break\n        return upcoming_events",
+    "code3": "    def get_upcoming_events(self, num_events):\n        now = datetime.now()\n        upcoming_events = []\n        for event in self.events:\n            if event['start_time'] >= now:\n                upcoming_events.append(event)\n            if len(upcoming_events) == num_events:\n                break\n        return upcoming_events",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 28,
+                "end": 32
+            },
+            "code2": {
+                "start": 28,
+                "end": 32
+            },
+            "code3": {
+                "start": 28,
+                "end": 32
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 34,
+                "end": 35
+            },
+            "code2": {
+                "start": 34,
+                "end": 38
+            },
+            "code3": {
+                "start": 34,
+                "end": 44
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 46,
+                "end": 58
+            },
+            "code2": {
+                "start": 52,
+                "end": 64
+            },
+            "code3": {
+                "start": 55,
+                "end": 58
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 126,
+                "end": 130
+            },
+            "code2": {
+                "start": 132,
+                "end": 136
+            },
+            "code3": {
+                "start": 126,
+                "end": 130
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 177,
+                "end": 189
+            },
+            "code2": {
+                "start": 183,
+                "end": 195
+            },
+            "code3": {
+                "start": 177,
+                "end": 180
+            },
+            "description": "Target: now"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 276,
+                "end": 277
+            },
+            "code2": {
+                "start": 282,
+                "end": 283
+            },
+            "code3": {
+                "start": 267,
+                "end": 277
+            },
+            "description": "Target: num_events"
+        }
+    ],
+    "remains": []
+}

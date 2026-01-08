@@ -1,0 +1,416 @@
+{
+    "code1": "    def process_excel_data(N, save_file_name):\n        import openpyxl\n        workbook = openpyxl.load_workbook(save_file_name)\n        sheet = workbook.active\n        data = [[cell.value for cell in row] for row in sheet.iter_rows(values_only=True)]\n        if data is None or N >= len(data[0]):\n            return 0\n        new_data = []\n        for row in data:\n            new_row = list(row[:])\n            if not str(row[N]).isdigit():\n                new_row[N] = str(row[N]).upper()\n            else:\n                new_row[N] = row[N]\n            new_data.append(new_row)\n        new_file_name = save_file_name.split('.')[0] + '_process.xlsx'\n        new_workbook = openpyxl.Workbook()\n        new_sheet = new_workbook.active\n        for row in new_data:\n            new_sheet.append(row)\n        new_workbook.save(new_file_name)\n        success = 1\n        return success, new_file_name",
+    "code2": "    def process_excel_data(self, N, save_file_name):\n        data = self.read_excel(save_file_name)\n        if data is None or N >= len(data[0]):\n            return 0, \"\"\n        new_data = []\n        for row in data:\n            new_row = list(row[:])\n            if not str(row[N]).isdigit():\n                new_row[N] = str(row[N]).upper()\n            else:\n                new_row[N] = row[N]\n            new_data.append(new_row)\n        new_file_name = save_file_name.split('.')[0] + '_process.xlsx'\n        success = self.write_excel(new_data, new_file_name)\n        return success, new_file_name",
+    "code3": "    def process_excel_data(self, N, save_file_name):\n        data = self.read_excel(save_file_name)\n        if data is None or N >= len(data[0]):\n            return 0\n        new_data = []\n        for row in data:\n            new_row = list(row[:])\n            if not str(row[N]).isdigit():\n                new_row.append(str(row[N]).upper())\n            else:\n                new_row.append(row[N])\n            new_data.append(new_row)\n        new_file_name = save_file_name.split('.')[0] + '_process.xlsx'\n        success = self.write_excel(new_data, new_file_name)\n        return success, new_file_name",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 26,
+                "end": 45
+            },
+            "code2": {
+                "start": 27,
+                "end": 31
+            },
+            "code3": {
+                "start": 27,
+                "end": 31
+            }
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 514,
+                "end": 565
+            },
+            "code3": {
+                "start": 516,
+                "end": 567
+            },
+            "description": "Target: self.write_excel(new_data, new_file_name)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 79,
+                "end": 87
+            },
+            "code2": {
+                "start": 61,
+                "end": 65
+            },
+            "code3": {
+                "start": 61,
+                "end": 65
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 90,
+                "end": 98
+            },
+            "code2": {
+                "start": 68,
+                "end": 72
+            },
+            "code3": {
+                "start": 68,
+                "end": 72
+            },
+            "description": "Target: self.read_excel(save_file_name)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 99,
+                "end": 112
+            },
+            "code2": {
+                "start": 73,
+                "end": 83
+            },
+            "code3": {
+                "start": 73,
+                "end": 83
+            },
+            "description": "Target: self.read_excel(save_file_name)"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 459,
+                "end": 491
+            },
+            "code2": {
+                "start": 311,
+                "end": 343
+            },
+            "code3": {
+                "start": 307,
+                "end": 342
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 307,
+                "end": 321
+            }
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 321,
+                "end": 342
+            }
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 526,
+                "end": 545
+            },
+            "code2": {
+                "start": 378,
+                "end": 397
+            },
+            "code3": {
+                "start": 377,
+                "end": 399
+            }
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 472,
+                "end": 491
+            },
+            "code2": {
+                "start": 324,
+                "end": 343
+            },
+            "code3": {
+                "start": 322,
+                "end": 341
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 377,
+                "end": 391
+            }
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 391,
+                "end": 399
+            }
+        },
+        {
+            "name": "MOV-expression/subscript",
+            "code1": {
+                "start": 539,
+                "end": 545
+            },
+            "code2": {
+                "start": 391,
+                "end": 397
+            },
+            "code3": {
+                "start": 392,
+                "end": 398
+            }
+        },
+        {
+            "name": "DEL-statement/import_statement",
+            "code1": {
+                "start": 55,
+                "end": 70
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 137,
+                "end": 160
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 169,
+                "end": 251
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/subscript",
+            "code1": {
+                "start": 459,
+                "end": 469
+            },
+            "code2": {
+                "start": 311,
+                "end": 321
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/assignment_operator_literal",
+            "code1": {
+                "start": 470,
+                "end": 471
+            },
+            "code2": {
+                "start": 322,
+                "end": 323
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/assignment",
+            "code1": {
+                "start": 459,
+                "end": 491
+            },
+            "code2": {
+                "start": 311,
+                "end": 343
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/subscript",
+            "code1": {
+                "start": 526,
+                "end": 536
+            },
+            "code2": {
+                "start": 378,
+                "end": 388
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/assignment_operator_literal",
+            "code1": {
+                "start": 537,
+                "end": 538
+            },
+            "code2": {
+                "start": 389,
+                "end": 390
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/assignment",
+            "code1": {
+                "start": 526,
+                "end": 545
+            },
+            "code2": {
+                "start": 378,
+                "end": 397
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 662,
+                "end": 696
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 705,
+                "end": 736
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/for_statement",
+            "code1": {
+                "start": 745,
+                "end": 799
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 808,
+                "end": 840
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 849,
+                "end": 860
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,161 @@
+{
+    "code1": "    def is_valid_input(self, input_text):\n        input_text = input_text.replace('-', ' ')\n        for word in input_text.split():\n            if word in self.valid_words:\n                continue\n            else:\n                for suffix, replacement in self.suffix_replacements:\n                    if word.endswith(suffix):\n                        word = \"%s%s\" % (word[:-len(suffix)], replacement)\n                if word not in self.valid_numbers:\n                    return False\n        return True",
+    "code2": "",
+    "code3": "    def is_valid_input(self, textnum):\n        textnum = textnum.replace('-', ' ')\n        for word in textnum.split():\n            if word in self.ordinal_words:\n                continue\n            else:\n                for ending, replacement in self.ordinal_endings:\n                    if word.endswith(ending):\n                        word = \"%s%s\" % (word[:-len(ending)], replacement)\n                if word not in self.numwords:\n                    return False\n        return True",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 29,
+                "end": 39
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 29,
+                "end": 36
+            },
+            "description": "Target: (self, textnum)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 50,
+                "end": 60
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 47,
+                "end": 54
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 112,
+                "end": 122
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 103,
+                "end": 110
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 63,
+                "end": 73
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 57,
+                "end": 64
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 160,
+                "end": 171
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 148,
+                "end": 161
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 236,
+                "end": 242
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 226,
+                "end": 232
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 264,
+                "end": 283
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 254,
+                "end": 269
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 442,
+                "end": 455
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 428,
+                "end": 436
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 322,
+                "end": 328
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 308,
+                "end": 314
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 383,
+                "end": 389
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 369,
+                "end": 375
+            }
+        }
+    ],
+    "remains": [
+        "Check if the input text contains only valid words that can be converted into numbers.\n:param textnum: The input text containing words representing numbers.\n:return: True if input is valid, False otherwise."
+    ]
+}

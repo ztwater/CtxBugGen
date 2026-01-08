@@ -1,0 +1,18 @@
+Please inject bugs into the provided code `{METHOD_NAME}` by replacing the code of [{TOKEN_TYPE}] type between the `<START>` and the `<END>` placeholders with the code in the same type (e.g., using integer to replace integer). The correct functionality of the method is in the following description, make sure your inserted code incurs unexpected behavior against it:
+```
+{METHOD_DESCRIPTION}
+```
+
+### Provided Code:
+```
+{PROVIDED_CODE}
+```
+
+Your bug injection could refer to the class context of `{CLASS_NAME}`.
+### Class Context:
+```
+{CLASS_CONTEXT}
+```
+
+Your output should the incorrect method only. Please do not modify code outside the range of the `<START>` and the `<END>` placeholders and do not write anything else in your response. You should not keep the placeholders in your output.
+### Incorrect Method: 

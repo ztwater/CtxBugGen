@@ -1,0 +1,41 @@
+{
+    "code1": "    def delete(self, condition):\n        sql = f\"DELETE FROM {self.table_name} WHERE {condition}\"\n        return sql",
+    "code2": "",
+    "code3": "    def delete(self, condition):\n        sql = f\"DELETE FROM {self.table_name} WHERE {condition}\"\n        return sql + \";\"",
+    "ranges": [
+        {
+            "name": "INS-expression/binary_operator",
+            "code1": {
+                "start": 113,
+                "end": 116
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 113,
+                "end": 122
+            },
+            "description": "Target: return sql + \";\""
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 113,
+                "end": 116
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Generates a DELETE SQL statement based on the given condition.\n:param condition: str. The condition expression for the delete.\n:return: str. The generated SQL statement."
+    ]
+}

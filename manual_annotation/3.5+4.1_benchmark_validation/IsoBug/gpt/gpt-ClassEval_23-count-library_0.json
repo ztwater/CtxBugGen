@@ -1,0 +1,133 @@
+{
+    "code1": "    def count(n: int, m: int) -> int:\n        if m == 0 or n == m:\n            return 1\n        return n // (n - m * m)",
+    "code2": "",
+    "code3": "    def count(n: int, m: int) -> int:\n        if m == 0 or n == m:\n            return 1\n        return math.factorial(n) // (math.factorial(n - m) * math.factorial(m))",
+    "ranges": [
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 103,
+                "end": 104
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 103,
+                "end": 120
+            },
+            "description": "Target: math.factorial(n)"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 109,
+                "end": 110
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 125,
+                "end": 146
+            },
+            "description": "Target: math.factorial(n - m)"
+        },
+        {
+            "name": "INS-token/*",
+            "code1": {
+                "start": 109,
+                "end": 110
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 147,
+                "end": 148
+            }
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 109,
+                "end": 110
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 149,
+                "end": 166
+            },
+            "description": "Target: math.factorial(m)"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 103,
+                "end": 104
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 109,
+                "end": 110
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/-",
+            "code1": {
+                "start": 111,
+                "end": 112
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 113,
+                "end": 118
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Calculate the number of combinations for a specific count.\n:param n: The total number of elements,int.\n:param m: The number of elements in each combination,int.\n:return: The number of combinations,int."
+    ]
+}

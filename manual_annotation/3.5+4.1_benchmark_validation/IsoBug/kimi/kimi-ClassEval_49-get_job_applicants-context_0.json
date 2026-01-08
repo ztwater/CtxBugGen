@@ -1,0 +1,57 @@
+{
+    "code1": "    def get_job_applicants(self, job):\n        applicants = []\n        for resume in self.job_listings:\n            if True:\n                applicants.append(resume)\n        return applicants",
+    "code2": "",
+    "code3": "    def get_job_applicants(self, job):\n        applicants = []\n        for resume in self.resumes:\n            if self.matches_requirements(resume, job[\"requirements\"]):\n                applicants.append(resume)\n        return applicants",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 90,
+                "end": 102
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 90,
+                "end": 97
+            },
+            "description": "Target: self.resumes"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 114,
+                "end": 168
+            },
+            "description": "Target: self.matches_requirements(resume, job[\"requirements\"])"
+        },
+        {
+            "name": "DEL-token/true",
+            "code1": {
+                "start": 119,
+                "end": 123
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "This function is used to obtain candidate information,and return the candidate information that meets the requirements by calling the matches_requirements function.\n:param job: The position information,dict.\n:return: The candidate information that meets the requirements,list."
+    ]
+}

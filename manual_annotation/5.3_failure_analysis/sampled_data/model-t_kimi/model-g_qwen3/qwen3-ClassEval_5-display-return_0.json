@@ -1,0 +1,100 @@
+{
+    "code1": "    def display(self, key, value):\n        print(\"Normal Guitar Playing -- Chord: %s, Play Tune: %s\" % (key, value))",
+    "code2": "    def display(self, key, value):\n        print(\"Normal Guitar Playing -- Chord: %s, Play Tune: %s\" % (key, value))",
+    "code3": "    def display(self, key, value):\n        return \"Normal Guitar Playing -- Chord: %s, Play Tune: %s\" % (key, value)",
+    "ranges": [
+        {
+            "name": "INS-statement/return_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 43,
+                "end": 116
+            },
+            "code3": {
+                "start": 43,
+                "end": 116
+            },
+            "description": "Target: return \"Normal Guitar Playing -- Chord: %s, Play Tune: %s\" % (key, value)"
+        },
+        {
+            "name": "MOV-expression/binary_operator",
+            "code1": {
+                "start": 49,
+                "end": 115
+            },
+            "code2": {
+                "start": 49,
+                "end": 115
+            },
+            "code3": {
+                "start": 50,
+                "end": 116
+            },
+            "description": "Target: return \"Normal Guitar Playing -- Chord: %s, Play Tune: %s\" % (key, value)"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 43,
+                "end": 48
+            },
+            "code2": {
+                "start": 43,
+                "end": 48
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/argument_list",
+            "code1": {
+                "start": 48,
+                "end": 116
+            },
+            "code2": {
+                "start": 48,
+                "end": 116
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 43,
+                "end": 116
+            },
+            "code2": {
+                "start": 43,
+                "end": 116
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 43,
+                "end": 116
+            },
+            "code2": {
+                "start": 43,
+                "end": 116
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

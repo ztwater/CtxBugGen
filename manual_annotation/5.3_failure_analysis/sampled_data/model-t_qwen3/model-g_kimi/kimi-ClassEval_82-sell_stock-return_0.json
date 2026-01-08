@@ -1,0 +1,40 @@
+{
+    "code1": "    def sell_stock(self, stock):\n        if self.remove_stock(stock) == False:\n            return\n        self.cash_balance += stock['price'] * stock['quantity']\n        return",
+    "code2": "    def sell_stock(self, stock, quantity):\n        sell_stock_dict = stock.copy()\n        sell_stock_dict['quantity'] = quantity\n        for stock in self.portfolio:\n            if stock['name'] == sell_stock_dict['name']:\n                if stock['quantity'] < quantity:\n                    return False\n                break\n        else:\n            return False\n        if self.remove_stock(sell_stock_dict):\n            self.cash_balance += sell_stock_dict['price'] * quantity\n            return True\n        return False",
+    "code3": "    def sell_stock(self, stock):\n        if self.remove_stock(stock) == False:\n            return False\n        self.cash_balance += stock['price'] * stock['quantity']\n        return True",
+    "ranges": [
+        {
+            "name": "INS-token/true",
+            "code1": {
+                "start": 170,
+                "end": 176
+            },
+            "code2": {
+                "start": 501,
+                "end": 505
+            },
+            "code3": {
+                "start": 183,
+                "end": 187
+            },
+            "description": "Target: return True"
+        },
+        {
+            "name": "INS-token/false",
+            "code1": {
+                "start": 91,
+                "end": 97
+            },
+            "code2": {
+                "start": 299,
+                "end": 304
+            },
+            "code3": {
+                "start": 98,
+                "end": 103
+            },
+            "description": "Target: return False"
+        }
+    ],
+    "remains": []
+}

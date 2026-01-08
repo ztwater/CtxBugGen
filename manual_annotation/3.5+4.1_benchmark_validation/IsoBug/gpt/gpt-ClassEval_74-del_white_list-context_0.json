@@ -1,0 +1,58 @@
+{
+    "code1": "    def del_white_list(self, addr):\n        if addr not in self.send_struct:\n            return False\n        else:\n            self.white_list.append(addr)\n            return self.receive_struct",
+    "code2": "",
+    "code3": "    def del_white_list(self, addr):\n        if addr not in self.white_list:\n            return False\n        else:\n            self.white_list.remove(addr)\n            return self.white_list",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 64,
+                "end": 75
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 64,
+                "end": 74
+            },
+            "description": "Target: self.white_list"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 181,
+                "end": 195
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 180,
+                "end": 190
+            },
+            "description": "Target: self.white_list"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 144,
+                "end": 150
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 143,
+                "end": 149
+            },
+            "description": "Target: self.white_list.remove(addr)"
+        }
+    ],
+    "remains": [
+        "Remove an address from the whitelist and do nothing if it does not exist\n:param addr: int, address to be deleted\n:return: new whitelist, return False if the address does not exist"
+    ]
+}

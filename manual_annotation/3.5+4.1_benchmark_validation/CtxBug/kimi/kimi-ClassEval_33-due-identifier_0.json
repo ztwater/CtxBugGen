@@ -1,0 +1,41 @@
+{
+    "code1": "    def due(self):\n        if self.promotion is None:\n            discount = 0\n        else:\n            discount = self.promotion(self.promotion)\n        return self.__total - discount",
+    "code2": "",
+    "code3": "    def due(self):\n        if self.promotion is None:\n            discount = 0\n        else:\n            discount = self.promotion(self)\n        return self.__total - discount",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 131,
+                "end": 145
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 131,
+                "end": 135
+            },
+            "description": "Target: self"
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 131,
+                "end": 145
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Calculate the final amount to be paid after applying the discount.\n:return: float, final amount to be paid"
+    ]
+}

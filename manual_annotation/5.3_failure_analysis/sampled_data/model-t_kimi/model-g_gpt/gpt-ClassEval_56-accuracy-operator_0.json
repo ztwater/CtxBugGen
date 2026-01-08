@@ -1,0 +1,70 @@
+{
+    "code1": "    def accuracy(self, predicted_labels, true_labels):\n        self.update(predicted_labels, true_labels)\n        total = len(predicted_labels) if len(predicted_labels) == len(true_labels) else 0\n        if total == 0:\n            return 0.0\n        return (sum(1 for p, t in zip(predicted_labels, true_labels) if p == t)) / total",
+    "code2": "    def accuracy(self, predicted_labels, true_labels):\n        self.update(predicted_labels, true_labels)\n        total = len(predicted_labels) if len(predicted_labels) == len(true_labels) else 0\n        if total == 0:\n            return 0.0\n        return (sum(1 for p, t in zip(predicted_labels, true_labels) if p == t)) / total",
+    "code3": "    def accuracy(self, predicted_labels, true_labels):\n        self.update(predicted_labels, true_labels)\n        total = self.true_positives + self.true_negatives + self.false_positives + self.false_negatives\n        if total == 0:\n            return 0.0\n        return (self.true_positives + self.true_negatives) / total",
+    "ranges": [
+        {
+            "name": "INS-expression/binary_operator",
+            "code1": {
+                "start": 122,
+                "end": 195
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 122,
+                "end": 209
+            },
+            "description": "Target: +"
+        },
+        {
+            "name": "INS-expression/binary_operator",
+            "code1": {
+                "start": 258,
+                "end": 321
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 272,
+                "end": 313
+            },
+            "description": "Target: +"
+        },
+        {
+            "name": "DEL-expression/conditional_expression",
+            "code1": {
+                "start": 122,
+                "end": 195
+            },
+            "code2": {
+                "start": 122,
+                "end": 195
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 258,
+                "end": 321
+            },
+            "code2": {
+                "start": 258,
+                "end": 321
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

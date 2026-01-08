@@ -1,0 +1,24 @@
+{
+    "code1": "    def split_sentences(self, sentences_string):\n        sentences = re.split(r'(?<=[.?])\\s+(?=[A-Z])', sentences_string)\n        return sentences",
+    "code2": "    def split_sentences(self, sentences_string):\n        sentences = re.split(r'(?<!\\bMr)(?<=[.?])\\s+(?=[A-Z])', sentences_string)\n        return sentences",
+    "code3": "    def split_sentences(self, sentences_string):\n        sentences = re.split(r'(?<!\\w\\.\\w.)(?<![A-Z][a-z]\\.)(?<=\\.|\\?)\\s', sentences_string)\n        return sentences",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 78,
+                "end": 102
+            },
+            "code2": {
+                "start": 78,
+                "end": 111
+            },
+            "code3": {
+                "start": 78,
+                "end": 122
+            },
+            "description": "Target: r'(?<!\\w\\.\\w.)(?<![A-Z][a-z]\\.)(?<=\\.|\\?)\\s'"
+        }
+    ],
+    "remains": []
+}

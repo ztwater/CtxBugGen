@@ -1,0 +1,71 @@
+{
+    "code1": "    def load_cookies(self):\n        try:\n            with open(self.cookies_file, 'r') as file:\n                cookies_data = json.load(file)\n                return cookies_data\n        except Exception as FileNotFoundError:\n            return None",
+    "code2": "",
+    "code3": "    def load_cookies(self):\n        try:\n            with open(self.cookies_file, 'r') as file:\n                cookies_data = json.load(file)\n                return cookies_data\n        except FileNotFoundError:\n            return {}",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 194,
+                "end": 211
+            }
+        },
+        {
+            "name": "INS-expression/dictionary",
+            "code1": {
+                "start": 245,
+                "end": 249
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 232,
+                "end": 234
+            },
+            "description": "Target: return {}"
+        },
+        {
+            "name": "DEL-expression/as_pattern",
+            "code1": {
+                "start": 194,
+                "end": 224
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/none",
+            "code1": {
+                "start": 245,
+                "end": 249
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Loads the cookies from the cookies_file to the cookies data.\n:return: The cookies data, dict."
+    ]
+}

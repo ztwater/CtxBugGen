@@ -1,0 +1,24 @@
+{
+    "code1": "    def FidelityPromo(order):\n        return order.total() * 0.05 if order.customer['fidelity_points'] >= 1000 else 0",
+    "code2": "    def FidelityPromo(order):\n        return order.attr_3 * 0.05 if order.attr_0['fidelity_points'] >= 1000 else 0",
+    "code3": "    def FidelityPromo(order):\n        return order.total() * 0.05 if order.customer['fidelity'] >= 1000 else 0",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 84,
+                "end": 101
+            },
+            "code2": {
+                "start": 81,
+                "end": 98
+            },
+            "code3": {
+                "start": 84,
+                "end": 94
+            },
+            "description": "Target: 'fidelity'"
+        }
+    ],
+    "remains": []
+}

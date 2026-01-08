@@ -1,0 +1,26 @@
+{
+    "code1": "    def get_mode(self):\n        return self.current_temperature",
+    "code2": "",
+    "code3": "    def get_mode(self):\n        return self.mode",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 44,
+                "end": 63
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 44,
+                "end": 48
+            },
+            "description": "Target: return self.mode"
+        }
+    ],
+    "remains": [
+        "Get the current work mode\n:return mode: str, working mode. only ['heat', 'cool']"
+    ]
+}

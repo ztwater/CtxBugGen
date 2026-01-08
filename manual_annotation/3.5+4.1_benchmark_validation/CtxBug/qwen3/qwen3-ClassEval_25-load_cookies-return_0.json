@@ -1,0 +1,117 @@
+{
+    "code1": "    def load_cookies(self):\n        try:\n            with open(self.cookies_file, 'r') as file:\n                cookies_data = json.load(file)\n                self.var_tmp_5 = cookies_data\n                return True\n        except Exception as FileNotFoundError:\n            return False",
+    "code2": "",
+    "code3": "    def load_cookies(self):\n        try:\n            with open(self.cookies_file, 'r') as file:\n                cookies_data = json.load(file)\n                return cookies_data\n        except FileNotFoundError:\n            return {}",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 194,
+                "end": 211
+            }
+        },
+        {
+            "name": "INS-expression/dictionary",
+            "code1": {
+                "start": 283,
+                "end": 288
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 232,
+                "end": 234
+            },
+            "description": "Target: return {}"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 212,
+                "end": 216
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 166,
+                "end": 178
+            },
+            "description": "Target: return cookies_data"
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 159,
+                "end": 188
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/true",
+            "code1": {
+                "start": 212,
+                "end": 216
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/as_pattern",
+            "code1": {
+                "start": 232,
+                "end": 262
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/false",
+            "code1": {
+                "start": 283,
+                "end": 288
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Loads the cookies from the cookies_file to the cookies data.\n:return: The cookies data, dict."
+    ]
+}

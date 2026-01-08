@@ -1,0 +1,302 @@
+{
+    "code1": "    def calculate(expression):\n        result_stack = []\n        postfix_stack = expression.split()\n        while postfix_stack:\n            current_op = postfix_stack.pop(0)\n            if current_op not in '+-*/':\n                current_op = current_op.replace(\"~\", \"-\")\n                result_stack.append(current_op)\n            else:\n                second_value = result_stack.pop()\n                first_value = result_stack.pop()\n                first_value = first_value.replace(\"~\", \"-\")\n                second_value = second_value.replace(\"~\", \"-\")\n                temp_result = eval(f\"{first_value}{current_op}{second_value}\")\n                result_stack.append(str(temp_result))\n        return float(eval(\"*\".join(result_stack)))",
+    "code2": "    def calculate(self, expression):\n        result_stack = []\n        postfix_stack = expression.split()\n        while postfix_stack:\n            current_op = postfix_stack.pop(0)\n            if current_op not in '+-*/%':\n                current_op = current_op.replace(\"~\", \"-\")\n                result_stack.append(current_op)\n            else:\n                second_value = result_stack.pop()\n                first_value = result_stack.pop()\n                first_value = first_value.replace(\"~\", \"-\")\n                second_value = second_value.replace(\"~\", \"-\")\n                temp_result = self._calculate(first_value, second_value, current_op)\n                result_stack.append(str(temp_result))\n        return float(result_stack[0])",
+    "code3": "    def calculate(self, expression):\n        self.prepare(self.transform(expression))\n        result_stack = deque()\n        self.postfix_stack.reverse()\n        while self.postfix_stack:\n            current_op = self.postfix_stack.pop()\n            if not self.is_operator(current_op):\n                current_op = current_op.replace(\"~\", \"-\")\n                result_stack.append(current_op)\n            else:\n                second_value = result_stack.pop()\n                first_value = result_stack.pop()\n                first_value = first_value.replace(\"~\", \"-\")\n                second_value = second_value.replace(\"~\", \"-\")\n                temp_result = self._calculate(first_value, second_value, current_op)\n                result_stack.append(str(temp_result))\n        return float(eval(\"*\".join(result_stack)))",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 17,
+                "end": 29
+            },
+            "code2": {
+                "start": 18,
+                "end": 22
+            },
+            "code3": {
+                "start": 18,
+                "end": 22
+            }
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 45,
+                "end": 85
+            },
+            "description": "Target: self.transform(expression)"
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 94,
+                "end": 116
+            }
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 125,
+                "end": 153
+            },
+            "description": "Target: self.postfix_stack.reverse()"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 168,
+                "end": 186
+            },
+            "description": "Target: self.postfix_stack"
+        },
+        {
+            "name": "INS-expression/not_operator",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 253,
+                "end": 285
+            },
+            "description": "Target: self.is_operator(current_op)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 154,
+                "end": 167
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 213,
+                "end": 231
+            },
+            "description": "Target: self.postfix_stack.pop()"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 591,
+                "end": 595
+            },
+            "code2": {
+                "start": 598,
+                "end": 613
+            },
+            "code3": {
+                "start": 662,
+                "end": 677
+            },
+            "description": "Target: self._calculate(first_value, second_value, current_op)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 596,
+                "end": 638
+            },
+            "code2": {
+                "start": 614,
+                "end": 625
+            },
+            "code3": {
+                "start": 678,
+                "end": 689
+            },
+            "description": "Target: self._calculate(first_value, second_value, current_op)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 596,
+                "end": 638
+            },
+            "code2": {
+                "start": 627,
+                "end": 639
+            },
+            "code3": {
+                "start": 691,
+                "end": 703
+            },
+            "description": "Target: self._calculate(first_value, second_value, current_op)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 596,
+                "end": 638
+            },
+            "code2": {
+                "start": 641,
+                "end": 651
+            },
+            "code3": {
+                "start": 705,
+                "end": 715
+            },
+            "description": "Target: self._calculate(first_value, second_value, current_op)"
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 39,
+                "end": 56
+            },
+            "code2": {
+                "start": 45,
+                "end": 62
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 65,
+                "end": 99
+            },
+            "code2": {
+                "start": 71,
+                "end": 105
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 114,
+                "end": 127
+            },
+            "code2": {
+                "start": 120,
+                "end": 133
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 154,
+                "end": 167
+            },
+            "code2": {
+                "start": 160,
+                "end": 173
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 172,
+                "end": 173
+            },
+            "code2": {
+                "start": 178,
+                "end": 179
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/comparison_operator",
+            "code1": {
+                "start": 190,
+                "end": 214
+            },
+            "code2": {
+                "start": 196,
+                "end": 221
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 591,
+                "end": 595
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 596,
+                "end": 638
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

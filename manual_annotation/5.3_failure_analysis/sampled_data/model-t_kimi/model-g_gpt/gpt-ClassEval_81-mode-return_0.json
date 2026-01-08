@@ -1,0 +1,39 @@
+{
+    "code1": "    def mode(data):\n        counts = {}\n        for value in data:\n            counts[value] = counts.get(value, 0) + 1\n        max_count = max(counts.values())\n        mode_values = [value for value, count in counts.items() if count == max_count]\n        return mode_values[0] if len(mode_values) == 1 else mode_values",
+    "code2": "    def mode(data):\n        counts = {}\n        for value in data:\n            counts[value] = counts.get(value, 0) + 1\n        max_count = max(counts.values())\n        mode_values = [value for value, count in counts.items() if count == max_count]\n        return mode_values[0] if len(mode_values) == 1 else mode_values",
+    "code3": "    def mode(data):\n        counts = {}\n        for value in data:\n            counts[value] = counts.get(value, 0) + 1\n        max_count = max(counts.values())\n        mode_values = [value for value, count in counts.items() if count == max_count]\n        return mode_values",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 263,
+                "end": 319
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 263,
+                "end": 274
+            },
+            "description": "Target: return mode_values"
+        },
+        {
+            "name": "DEL-expression/conditional_expression",
+            "code1": {
+                "start": 263,
+                "end": 319
+            },
+            "code2": {
+                "start": 263,
+                "end": 319
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,88 @@
+{
+    "code1": "    def correlation_coefficient(data1, data2):\n        n = len(data1)\n        mean1 = sum(data1) / n\n        mean2 = sum(data2) / n\n        numerator = sum((data1[i] - mean1) * (data2[i] - mean2) for i in range(n))\n        denominator = math.sqrt(sum((data1[i] - mean1) ** 2 for i in range(n))) * math.sqrt(sum((data2[i] - mean2) ** 2 for i in range(n)))\n        return numerator / denominator",
+    "code2": "    def correlation_coefficient(data1, data2):\n        n = len(data1)\n        mean1 = sum(data1) / n\n        mean2 = sum(data2) / n\n        numerator = sum((data1[i] - mean1) * (data2[i] - mean2) for i in range(n))\n        denominator = math.sqrt(sum((data1[i] - mean1) ** 2 for i in range(n))) * math.sqrt(sum((data2[i] - mean2) ** 2 for i in range(n)))\n        return numerator / denominator",
+    "code3": "    def correlation_coefficient(data1, data2):\n        n = len(data1)\n        mean1 = sum(data1) / n\n        mean2 = sum(data2) / n\n        numerator = sum((data1[i] - mean1) * (data2[i] - mean2) for i in range(n))\n        denominator = math.sqrt(sum((data1[i] - mean1) ** 2 for i in range(n))) * math.sqrt(sum((data2[i] - mean2) ** 2 for i in range(n)))\n        return numerator / denominator if denominator != 0 else 0",
+    "ranges": [
+        {
+            "name": "INS-expression/conditional_expression",
+            "code1": {
+                "start": 370,
+                "end": 393
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 370,
+                "end": 420
+            },
+            "description": "Target: return numerator / denominator if denominator != 0 else 0"
+        },
+        {
+            "name": "MOV-expression/binary_operator",
+            "code1": {
+                "start": 370,
+                "end": 393
+            },
+            "code2": {
+                "start": 370,
+                "end": 393
+            },
+            "code3": {
+                "start": 370,
+                "end": 393
+            },
+            "description": "Target: return numerator / denominator if denominator != 0 else 0"
+        },
+        {
+            "name": "INS-expression/comparison_operator",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 397,
+                "end": 413
+            },
+            "description": "Target: return numerator / denominator if denominator != 0 else 0"
+        },
+        {
+            "name": "INS-token/else",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 414,
+                "end": 418
+            },
+            "description": "Target: return numerator / denominator if denominator != 0 else 0"
+        },
+        {
+            "name": "INS-token/integer",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 419,
+                "end": 420
+            },
+            "description": "Target: return numerator / denominator if denominator != 0 else 0"
+        }
+    ],
+    "remains": []
+}

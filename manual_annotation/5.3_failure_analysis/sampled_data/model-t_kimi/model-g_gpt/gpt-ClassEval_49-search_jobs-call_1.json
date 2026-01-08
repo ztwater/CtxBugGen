@@ -1,0 +1,24 @@
+{
+    "code1": "    def search_jobs(self, criteria):\n        matching_jobs = []\n        for job_listing in self.job_listings:\n            if criteria.lower() in job_listing[\"title\"].lower() or criteria.lower() in [r.lower() for r in job_listing[\"requirements\"]]:\n                matching_jobs.append(job_listing)\n        return matching_jobs",
+    "code2": "    def search_jobs(self, criteria):\n        matching_jobs = []\n        for job_listing in self.job_listings:\n            for req in criteria:\n                if req.lower() in job_listing[\"requirements\"]:\n                    matching_jobs.append(job_listing)\n                    break\n        return matching_jobs",
+    "code3": "    def search_jobs(self, criteria):\n        matching_jobs = []\n        for job_listing in self.job_listings:\n            if criteria.lower() in job_listing[\"job_title\"].lower() or criteria.lower() in [r.lower() for r in job_listing[\"requirements\"]]:\n                matching_jobs.append(job_listing)\n        return matching_jobs",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 157,
+                "end": 164
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 157,
+                "end": 168
+            },
+            "description": "Target: job_listing[\"job_title\"].lower()"
+        }
+    ],
+    "remains": []
+}

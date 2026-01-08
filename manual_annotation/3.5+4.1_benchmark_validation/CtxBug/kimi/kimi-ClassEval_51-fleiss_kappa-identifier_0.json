@@ -1,0 +1,462 @@
+{
+    "code1": "    def fleiss_kappa(testData, N, k, n):\n        dataMat = np.mat(testData, dtype=float)\n        oneMat = np.ones((k, 1))\n        sum = 0.0\n        P0 = 0.0\n        for i in range(N):\n            temp = 0.0\n            for j in range(k):\n                temp += dataMat[i, j]\n                P0 += 1.0 * dataMat[i, j] ** 2\n            P0 -= temp\n            sum += (P0) / ((n - 1) * temp)\n            P0 = 0.0\n        sum = 1.0 * sum / N\n        ysum = np.sum(dataMat, axis=0)\n        for var_tmp_16 in range(k):\n            ysum[0, var_tmp_16] = (ysum[0, var_tmp_16] / (N * n)) ** 2\n        Pe = np.sum(ysum) * n * 1.0\n        ans = (sum - Pe) / (1 - Pe)\n        return ans[0, 0]",
+    "code2": "",
+    "code3": "    def fleiss_kappa(testData, N, k, n):\n        dataMat = np.mat(testData, float)\n        oneMat = np.ones((k, 1))\n        sum = 0.0\n        P0 = 0.0\n        for i in range(N):\n            temp = 0.0\n            for j in range(k):\n                sum += dataMat[i, j]\n                temp += 1.0 * dataMat[i, j] ** 2\n            temp -= n\n            temp /= (n - 1) * n\n            P0 += temp\n        P0 = 1.0 * P0 / N\n        ysum = np.sum(dataMat, axis=0)\n        for i in range(k):\n            ysum[0, i] = (ysum[0, i] / sum) ** 2\n        Pe = ysum * oneMat * 1.0\n        ans = (P0 - Pe) / (1 - Pe)\n        return ans[0, 0]",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 489,
+                "end": 499
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 472,
+                "end": 473
+            },
+            "description": "Target: i"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 418,
+                "end": 421
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 403,
+                "end": 405
+            },
+            "description": "Target: P0"
+        },
+        {
+            "name": "MOV-token/*/*",
+            "code1": {
+                "start": 610,
+                "end": 611
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 554,
+                "end": 555
+            }
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 76,
+                "end": 87
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 76,
+                "end": 81
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 335,
+                "end": 337
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 330,
+                "end": 334
+            },
+            "description": "Target: temp"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 341,
+                "end": 345
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 338,
+                "end": 339
+            },
+            "description": "Target: n"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 358,
+                "end": 361
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 352,
+                "end": 356
+            },
+            "description": "Target: temp"
+        },
+        {
+            "name": "UPD-token/assignment_operator_literal",
+            "code1": {
+                "start": 362,
+                "end": 364
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 357,
+                "end": 359
+            }
+        },
+        {
+            "name": "MOV-expression/binary_operator",
+            "code1": {
+                "start": 373,
+                "end": 387
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 360,
+                "end": 371
+            },
+            "description": "Target: n"
+        },
+        {
+            "name": "UPD-token/assignment_operator_literal",
+            "code1": {
+                "start": 404,
+                "end": 405
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 387,
+                "end": 389
+            }
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 406,
+                "end": 409
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 390,
+                "end": 394
+            },
+            "description": "Target: temp"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 430,
+                "end": 433
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 414,
+                "end": 416
+            },
+            "description": "Target: P0"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 612,
+                "end": 613
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 549,
+                "end": 553
+            },
+            "description": "Target: ysum"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 597,
+                "end": 609
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 556,
+                "end": 562
+            },
+            "description": "Target: oneMat"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 383,
+                "end": 387
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 370,
+                "end": 371
+            },
+            "description": "Target: n"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 533,
+                "end": 543
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 507,
+                "end": 508
+            },
+            "description": "Target: i"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 635,
+                "end": 638
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 584,
+                "end": 586
+            },
+            "description": "Target: P0"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 254,
+                "end": 258
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 248,
+                "end": 251
+            },
+            "description": "Target: sum"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 292,
+                "end": 294
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 285,
+                "end": 289
+            },
+            "description": "Target: temp"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 570,
+                "end": 577
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 526,
+                "end": 529
+            },
+            "description": "Target: sum"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 556,
+                "end": 566
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 521,
+                "end": 522
+            },
+            "description": "Target: i"
+        },
+        {
+            "name": "DEL-expression/keyword_argument",
+            "code1": {
+                "start": 76,
+                "end": 87
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/parenthesized_expression",
+            "code1": {
+                "start": 365,
+                "end": 369
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token//",
+            "code1": {
+                "start": 370,
+                "end": 371
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/parenthesized_expression",
+            "code1": {
+                "start": 372,
+                "end": 388
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 365,
+                "end": 388
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/float",
+            "code1": {
+                "start": 406,
+                "end": 409
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/parenthesized_expression",
+            "code1": {
+                "start": 570,
+                "end": 577
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 597,
+                "end": 609
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Calculate the fliss kappa value of an N * k matrix\n:param testData: Input data matrix, N * k\n:param N: int, Number of samples\n:param k: int, Number of categories\n:param n: int, Number of raters\n:return: float, fleiss kappa value"
+    ]
+}

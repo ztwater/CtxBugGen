@@ -1,0 +1,71 @@
+{
+    "code1": "    def get_correlation(self):\n        return np.corrcoef(self.data, rowvar=False)[0, 0]",
+    "code2": "",
+    "code3": "    def get_correlation(self):\n        return np.corrcoef(self.data, rowvar=False)",
+    "ranges": [
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 46,
+                "end": 82
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 46,
+                "end": 82
+            },
+            "description": "Target: return np.corrcoef(self.data, rowvar=False)"
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 83,
+                "end": 84
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 86,
+                "end": 87
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/subscript",
+            "code1": {
+                "start": 46,
+                "end": 88
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Calculate correlation\n:return:float"
+    ]
+}

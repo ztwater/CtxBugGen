@@ -1,0 +1,39 @@
+{
+    "code1": "    def add_item(self, item, price, quantity=1):\n        if item in self.items:\n            self.items[item] = {'price': price, 'quantity': self.items[item]['quantity'] + quantity}\n        else:\n            self.items[item] = {'price': price, 'quantity': quantity}",
+    "code2": "    def add_item(self, item, price, quantity=1):\n        if item in self.items:\n            self.items[item] = {'price': price, 'quantity': self.items[item]['quantity'] + quantity}\n        else:\n            self.items[item] = {'price': price, 'quantity': quantity}",
+    "code3": "    def add_item(self, item, price, quantity=1):\n        if item in self.items:\n            self.items[item] = {'price': price, 'quantity': quantity}\n        else:\n            self.items[item] = {'price': price, 'quantity': quantity}",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 128,
+                "end": 138
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 140,
+                "end": 148
+            },
+            "description": "Target: {'price': price, 'quantity': quantity}"
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 140,
+                "end": 179
+            },
+            "code2": {
+                "start": 140,
+                "end": 179
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

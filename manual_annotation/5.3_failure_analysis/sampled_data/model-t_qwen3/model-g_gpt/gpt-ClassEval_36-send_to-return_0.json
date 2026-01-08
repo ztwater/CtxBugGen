@@ -1,0 +1,70 @@
+{
+    "code1": "    def send_to(self, recv, content, size):\n        if not recv.is_full_with_one_more_email(size):\n            timestamp = datetime.now().strftime(\"%Y-%m-%d %H:%M:%S\")\n            email = {\n                \"sender\": self.addr,\n                \"receiver\": recv.addr,\n                \"content\": content,\n                \"size\": size,\n                \"time\": timestamp,\n                \"state\": \"unread\"\n            }\n            recv.inbox.append(email)\n            return \"Email sent successfully.\"\n        else:\n            self.clear_inbox(size)\n            return \"Inbox full. Cleared inbox to make space.\"",
+    "code2": "    def send_to(self, recv, content, size):\n        if not recv.is_full_with_one_more_email(size):\n            timestamp = datetime.now().strftime(\"%Y-%m-%d %H:%M:%S\")\n            email = {\n                \"sender\": self.addr,\n                \"receiver\": recv.attr_0,\n                \"content\": content,\n                \"size\": size,\n                \"time\": timestamp,\n                \"state\": \"unread\"\n            }\n            recv.attr_2.append(email)\n            return True\n        else:\n            recv.clear_inbox(size)\n            return False",
+    "code3": "    def send_to(self, recv, content, size):\n        if not recv.is_full_with_one_more_email(size):\n            timestamp = datetime.now().strftime(\"%Y-%m-%d %H:%M:%S\")\n            email = {\n                \"sender\": self.addr,\n                \"receiver\": recv.addr,\n                \"content\": content,\n                \"size\": size,\n                \"time\": timestamp,\n                \"state\": \"unread\"\n            }\n            recv.inbox.append(email)\n            return True\n        else:\n            self.clear_inbox(size)\n            return False",
+    "ranges": [
+        {
+            "name": "INS-token/true",
+            "code1": {
+                "start": 471,
+                "end": 497
+            },
+            "code2": {
+                "start": 474,
+                "end": 478
+            },
+            "code3": {
+                "start": 471,
+                "end": 475
+            },
+            "description": "Target: return True"
+        },
+        {
+            "name": "INS-token/false",
+            "code1": {
+                "start": 566,
+                "end": 608
+            },
+            "code2": {
+                "start": 547,
+                "end": 552
+            },
+            "code3": {
+                "start": 544,
+                "end": 549
+            },
+            "description": "Target: return False"
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 471,
+                "end": 497
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 566,
+                "end": 608
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

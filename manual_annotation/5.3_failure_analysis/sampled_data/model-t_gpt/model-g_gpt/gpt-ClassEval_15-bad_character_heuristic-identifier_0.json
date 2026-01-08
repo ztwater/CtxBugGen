@@ -1,0 +1,205 @@
+{
+    "code1": "    def bad_character_heuristic(text, pattern):\n        positions = []\n        for i in range(len(text) - len(pattern) + 1):\n            mismatch_index = self.mismatch_in_text(text[i:i+len(pattern)], pattern)\n            if mismatch_index == -1:\n                positions.append(i)\n            else:\n                shift = self.match_in_pattern(pattern[mismatch_index])\n                i += (mismatch_index - shift)\n        return positions",
+    "code2": "    def bad_character_heuristic(self):\n        positions = []\n        i = 0\n        while i <= self.textLen - self.patLen:\n            mismatch_index = self.mismatch_in_text(i)\n            if mismatch_index == -1:\n                positions.append(i)\n                i += 1\n            else:\n                shift = self.match_in_pattern(self.text[mismatch_index])\n                i += max(1, mismatch_index - shift)\n        return positions",
+    "code3": "    def bad_character_heuristic(self):\n        positions = []\n        for i in range(self.textLen - self.patLen + 1):\n            mismatch_index = self.mismatch_in_text(i)\n            if mismatch_index == -1:\n                positions.append(i)\n            else:\n                match_index = self.match_in_pattern(self.text[mismatch_index])\n                i = (mismatch_index - match_index)\n        return positions",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 32,
+                "end": 36
+            },
+            "code2": {
+                "start": 32,
+                "end": 36
+            },
+            "code3": {
+                "start": 32,
+                "end": 36
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 94,
+                "end": 103
+            },
+            "code2": {
+                "start": 95,
+                "end": 107
+            },
+            "code3": {
+                "start": 85,
+                "end": 97
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 94,
+                "end": 103
+            },
+            "code2": {
+                "start": 110,
+                "end": 121
+            },
+            "code3": {
+                "start": 100,
+                "end": 111
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 200,
+                "end": 207
+            },
+            "code2": {
+                "start": 174,
+                "end": 175
+            },
+            "code3": {
+                "start": 169,
+                "end": 170
+            },
+            "description": "Target: i"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 316,
+                "end": 321
+            },
+            "code2": {
+                "start": 307,
+                "end": 312
+            },
+            "code3": {
+                "start": 279,
+                "end": 290
+            }
+        },
+        {
+            "name": "UPD-token/assignment_operator_literal",
+            "code1": {
+                "start": 389,
+                "end": 391
+            },
+            "code2": {
+                "start": 382,
+                "end": 384
+            },
+            "code3": {
+                "start": 360,
+                "end": 361
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 410,
+                "end": 415
+            },
+            "code2": {
+                "start": 409,
+                "end": 414
+            },
+            "code3": {
+                "start": 380,
+                "end": 391
+            },
+            "description": "Target: match_index"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 346,
+                "end": 353
+            },
+            "code2": {
+                "start": 337,
+                "end": 346
+            },
+            "code3": {
+                "start": 315,
+                "end": 324
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 38,
+                "end": 45
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 94,
+                "end": 103
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 106,
+                "end": 118
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/subscript",
+            "code1": {
+                "start": 176,
+                "end": 198
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 346,
+                "end": 353
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

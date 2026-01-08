@@ -1,0 +1,70 @@
+{
+    "code1": "    def send_message(self, sender, receiver, message):\n        if sender not in self.users or receiver not in self.users:\n            return False\n        timestamp = int(time.time())\n        message_info = {\n            'sender': sender,\n            'receiver': receiver,\n            'message': message,\n            'timestamp': timestamp\n        }\n        self.users[sender].append(message_info)\n        self.users[receiver].append(message_info)\n        return True",
+    "code2": "    def send_message(self, sender, receiver, message):\n        if sender not in self.users or receiver not in self.users:\n            return False\n        timestamp = int(datetime.now().timestamp())\n        message_info = {\n            'sender': sender,\n            'receiver': receiver,\n            'message': message,\n            'timestamp': timestamp\n        }\n        self.users[sender].append(message_info)\n        self.users[receiver].append(message_info)\n        return True",
+    "code3": "    def send_message(self, sender, receiver, message):\n        if sender not in self.users or receiver not in self.users:\n            return False\n        timestamp = datetime.now().strftime(\"%Y-%m-%d %H:%M:%S\")\n        message_info = {\n            'sender': sender,\n            'receiver': receiver,\n            'message': message,\n            'timestamp': timestamp\n        }\n        self.users[sender].append(message_info)\n        self.users[receiver].append(message_info)\n        return True",
+    "ranges": [
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 167,
+                "end": 170
+            },
+            "code2": {
+                "start": 171,
+                "end": 195
+            },
+            "code3": {
+                "start": 167,
+                "end": 190
+            },
+            "description": "Target: datetime.now().strftime(\"%Y-%m-%d %H:%M:%S\")"
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 171,
+                "end": 182
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 191,
+                "end": 210
+            },
+            "description": "Target: datetime.now().strftime(\"%Y-%m-%d %H:%M:%S\")"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 167,
+                "end": 170
+            },
+            "code2": {
+                "start": 167,
+                "end": 170
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 171,
+                "end": 182
+            },
+            "code2": {
+                "start": 171,
+                "end": 197
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

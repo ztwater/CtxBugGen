@@ -1,0 +1,41 @@
+{
+    "code1": "    def view_balance(self):\n        return self",
+    "code2": "",
+    "code3": "    def view_balance(self):\n        return self.balance",
+    "ranges": [
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 43,
+                "end": 47
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 43,
+                "end": 55
+            },
+            "description": "Target: return self.balance"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 43,
+                "end": 47
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Return the account balance."
+    ]
+}

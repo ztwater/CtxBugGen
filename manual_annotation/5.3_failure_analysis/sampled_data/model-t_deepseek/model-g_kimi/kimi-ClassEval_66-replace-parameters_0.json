@@ -1,0 +1,99 @@
+{
+    "code1": "    def replace(string):",
+    "code2": "    def replace(string):\n        pass",
+    "code3": "        def replace(self, string):\n        out = []\n        pos = 0\n        length = len(string)\n        while pos < length - 2:\n            if string[pos] == '&' and string[pos + 1] == '#':\n                start = pos + 2\n                is_hex = False\n                first_char = string[start]\n                if first_char == 'x' or first_char == 'X':\n                    start += 1\n                    is_hex = True\n                if start == length:\n                    return ''.join(out)\n                end = start\n                while end < length and self.is_hex_char(string[end]):\n                    end += 1\n                if end < length and string[end] == ';':\n                    try:\n                        entity_value = int(string[start:end], 16 if is_hex else 10)\n                    except:\n                        return ''.join(out)\n                    out.append(chr(entity_value))\n                    pos = end + 1\n                    continue\n            out.append(string[pos])\n            pos += 1\n        return ''.join(out)",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 15,
+                "end": 23
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 20,
+                "end": 24
+            },
+            "description": "Target: (self, string)"
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 43,
+                "end": 51
+            }
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 60,
+                "end": 67
+            }
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 76,
+                "end": 96
+            }
+        },
+        {
+            "name": "INS-block/while_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 105,
+                "end": 1030
+            }
+        },
+        {
+            "name": "INS-statement/return_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 1039,
+                "end": 1058
+            }
+        }
+    ],
+    "remains": []
+}

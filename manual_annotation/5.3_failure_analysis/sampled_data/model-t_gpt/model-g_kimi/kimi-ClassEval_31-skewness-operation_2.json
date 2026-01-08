@@ -1,0 +1,307 @@
+{
+    "code1": "    def skewness(data):\n        n = len(data)\n        mean = sum(data) / n\n        variance = sum((x - mean) ** 2 for x in data) / n\n        std_deviation = math.sqrt(variance)\n        skewness = sum((x - mean) ** 3 for x in data) / (n * std_deviation ** 3)\n        return skewness",
+    "code2": "    def skewness(data):\n        n = len(data)\n        mean = sum(data) / n\n        variance = sum((x - mean) ** 2 for x in data) / n\n        std_deviation = math.sqrt(variance)\n        skewness = sum((x - mean) ** 3 for x in data) / (n * std_deviation ** 3)\n        return skewness",
+    "code3": "    def skewness(data):\n        n = len(data)\n        mean = sum(data) / n\n        variance = sum((x - mean) ** 2 for x in data) / n\n        std_deviation = math.sqrt(variance)\n        skewness = sum((x - mean) ** 3 for x in data) * n / ((n - 1) * (n - 2) * std_deviation ** 3) if std_deviation != 0 else 0\n        return skewness",
+    "ranges": [
+        {
+            "name": "INS-expression/conditional_expression",
+            "code1": {
+                "start": 196,
+                "end": 257
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 196,
+                "end": 306
+            },
+            "description": "Target: sum((x - mean) ** 3 for x in data) * n / ((n - 1) * (n - 2) * std_deviation ** 3) if std_deviation != 0 else 0"
+        },
+        {
+            "name": "INS-expression/binary_operator",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 196,
+                "end": 277
+            },
+            "description": "Target: sum((x - mean) ** 3 for x in data) * n / ((n - 1) * (n - 2) * std_deviation ** 3) if std_deviation != 0 else 0"
+        },
+        {
+            "name": "INS-expression/comparison_operator",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 281,
+                "end": 299
+            },
+            "description": "Target: sum((x - mean) ** 3 for x in data) * n / ((n - 1) * (n - 2) * std_deviation ** 3) if std_deviation != 0 else 0"
+        },
+        {
+            "name": "INS-token/else",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 300,
+                "end": 304
+            },
+            "description": "Target: sum((x - mean) ** 3 for x in data) * n / ((n - 1) * (n - 2) * std_deviation ** 3) if std_deviation != 0 else 0"
+        },
+        {
+            "name": "INS-token/integer",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 305,
+                "end": 306
+            },
+            "description": "Target: sum((x - mean) ** 3 for x in data) * n / ((n - 1) * (n - 2) * std_deviation ** 3) if std_deviation != 0 else 0"
+        },
+        {
+            "name": "MOV-expression/binary_operator",
+            "code1": {
+                "start": 196,
+                "end": 257
+            },
+            "code2": {
+                "start": 196,
+                "end": 257
+            },
+            "code3": {
+                "start": 196,
+                "end": 234
+            },
+            "description": "Target: sum((x - mean) ** 3 for x in data) * n / ((n - 1) * (n - 2) * std_deviation ** 3) if std_deviation != 0 else 0"
+        },
+        {
+            "name": "INS-token//",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 235,
+                "end": 236
+            },
+            "description": "Target: sum((x - mean) ** 3 for x in data) * n / ((n - 1) * (n - 2) * std_deviation ** 3) if std_deviation != 0 else 0"
+        },
+        {
+            "name": "INS-expression/parenthesized_expression",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 237,
+                "end": 277
+            },
+            "description": "Target: sum((x - mean) ** 3 for x in data) * n / ((n - 1) * (n - 2) * std_deviation ** 3) if std_deviation != 0 else 0"
+        },
+        {
+            "name": "INS-token/*",
+            "code1": {
+                "start": 231,
+                "end": 232
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 231,
+                "end": 232
+            },
+            "description": "Target: sum((x - mean) ** 3 for x in data) * n / ((n - 1) * (n - 2) * std_deviation ** 3) if std_deviation != 0 else 0"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 231,
+                "end": 232
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 233,
+                "end": 234
+            },
+            "description": "Target: sum((x - mean) ** 3 for x in data) * n / ((n - 1) * (n - 2) * std_deviation ** 3) if std_deviation != 0 else 0"
+        },
+        {
+            "name": "INS-expression/binary_operator",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 238,
+                "end": 276
+            },
+            "description": "Target: sum((x - mean) ** 3 for x in data) * n / ((n - 1) * (n - 2) * std_deviation ** 3) if std_deviation != 0 else 0"
+        },
+        {
+            "name": "INS-expression/binary_operator",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 238,
+                "end": 255
+            },
+            "description": "Target: sum((x - mean) ** 3 for x in data) * n / ((n - 1) * (n - 2) * std_deviation ** 3) if std_deviation != 0 else 0"
+        },
+        {
+            "name": "INS-token/*",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 256,
+                "end": 257
+            },
+            "description": "Target: sum((x - mean) ** 3 for x in data) * n / ((n - 1) * (n - 2) * std_deviation ** 3) if std_deviation != 0 else 0"
+        },
+        {
+            "name": "MOV-expression/binary_operator",
+            "code1": {
+                "start": 238,
+                "end": 256
+            },
+            "code2": {
+                "start": 238,
+                "end": 256
+            },
+            "code3": {
+                "start": 258,
+                "end": 276
+            },
+            "description": "Target: sum((x - mean) ** 3 for x in data) * n / ((n - 1) * (n - 2) * std_deviation ** 3) if std_deviation != 0 else 0"
+        },
+        {
+            "name": "DEL-token//",
+            "code1": {
+                "start": 231,
+                "end": 232
+            },
+            "code2": {
+                "start": 231,
+                "end": 232
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 234,
+                "end": 235
+            },
+            "code2": {
+                "start": 234,
+                "end": 235
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/*",
+            "code1": {
+                "start": 236,
+                "end": 237
+            },
+            "code2": {
+                "start": 236,
+                "end": 237
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 234,
+                "end": 256
+            },
+            "code2": {
+                "start": 234,
+                "end": 256
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/parenthesized_expression",
+            "code1": {
+                "start": 233,
+                "end": 257
+            },
+            "code2": {
+                "start": 233,
+                "end": 257
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

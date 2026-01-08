@@ -1,0 +1,41 @@
+{
+    "code1": "    def get_hostname(ip_address):\n        try:\n            hostname = socket.gethostbyaddr(ip_address)[0]\n            return hostname\n        except socket.herror:\n            return ip_address",
+    "code2": "",
+    "code3": "    def get_hostname(ip_address):\n        try:\n            hostname = socket.gethostbyaddr(ip_address)[0]\n            return hostname\n        except socket.herror:\n            return None",
+    "ranges": [
+        {
+            "name": "INS-token/none",
+            "code1": {
+                "start": 183,
+                "end": 193
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 183,
+                "end": 187
+            },
+            "description": "Target: None"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 183,
+                "end": 193
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Get the hostname associated with the given IP address.\n:param ip_address:string, the IP address to get the hostname for\n:return: string, the hostname associated with the IP address"
+    ]
+}

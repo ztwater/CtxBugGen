@@ -1,0 +1,136 @@
+{
+    "code1": "    def compute_idf_weight_dict(total_num, number_dict):\n        index_2_key_map = {}\n        index = 0\n        count_list = []\n        for key, count in number_dict.items():\n            index_2_key_map[key] = count\n            count_list.append(count)\n            index = index + 1\n        a = np.array(count_list)\n        a = np.log((total_num + 1) / (a + 1))\n        result = {}\n        for var_tmp_10, w in enumerate(count_list):\n            var_tmp_11 = a[var_tmp_10]\n            result[key] = var_tmp_11\n        return result",
+    "code2": "    def compute_idf_weight_dict(total_num, number_dict):\n        index_2_key_map = {}\n        index = 0\n        count_list = []\n        for key, count in number_dict.items():\n            index_2_key_map[key] = count\n            count_list.append(count)\n            index = index + 1\n        a = np.array(count_list)\n        a = np.log((total_num + 1) / (a + 1))\n        result = {}\n        var_tmp_10 = 0\n        for key, w in index_2_key_map.items():\n            var_tmp_11 = a[var_tmp_10]\n            result[key] = var_tmp_11\n            var_tmp_10 = var_tmp_10 + 1\n        return result",
+    "code3": "    def compute_idf_weight_dict(total_num, number_dict):\n        index_2_key_map = {}\n        index = 0\n        count_list = []\n        for key, count in number_dict.items():\n            index_2_key_map[index] = key\n            count_list.append(count)\n            index = index + 1\n        a = np.array(count_list)\n        a = np.log((total_num + 1) / (a + 1))\n        result = {}\n        for index, w in enumerate(a):\n            key = index_2_key_map[index]\n            result[key] = w\n        return result",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 394,
+                "end": 404
+            },
+            "code2": {
+                "start": 417,
+                "end": 420
+            },
+            "code3": {
+                "start": 394,
+                "end": 399
+            },
+            "description": "Target: index"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 421,
+                "end": 431
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 416,
+                "end": 417
+            },
+            "description": "Target: a"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 210,
+                "end": 215
+            },
+            "code2": {
+                "start": 210,
+                "end": 215
+            },
+            "code3": {
+                "start": 212,
+                "end": 215
+            },
+            "description": "Target: key"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 446,
+                "end": 456
+            },
+            "code2": {
+                "start": 464,
+                "end": 474
+            },
+            "code3": {
+                "start": 432,
+                "end": 435
+            },
+            "description": "Target: key"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 499,
+                "end": 509
+            },
+            "code2": {
+                "start": 517,
+                "end": 527
+            },
+            "code3": {
+                "start": 487,
+                "end": 488
+            },
+            "description": "Target: w"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 203,
+                "end": 206
+            },
+            "code2": {
+                "start": 203,
+                "end": 206
+            },
+            "code3": {
+                "start": 203,
+                "end": 208
+            },
+            "description": "Target: index"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 459,
+                "end": 460
+            },
+            "code2": {
+                "start": 477,
+                "end": 478
+            },
+            "code3": {
+                "start": 438,
+                "end": 453
+            },
+            "description": "Target: index_2_key_map"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 461,
+                "end": 471
+            },
+            "code2": {
+                "start": 479,
+                "end": 489
+            },
+            "code3": {
+                "start": 454,
+                "end": 459
+            },
+            "description": "Target: index"
+        }
+    ],
+    "remains": []
+}

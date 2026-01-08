@@ -1,0 +1,40 @@
+{
+    "code1": "    def add_movie(self, name, price, start_time, end_time, n):\n        movie = {\n            'name': name,\n            'price': price,\n            'start_time': datetime.strptime(start_time, '%Y-%m-%d %H:%M'),\n            'end_time': datetime.strptime(end_time, '%Y-%m-%d %H:%M'),\n            'seats': np.zeros((n, n))\n        }\n        self.movies.append(movie)",
+    "code2": "    def add_movie(self, name, price, start_time, end_time, n):\n        movie = {\n            'name': name,\n            'price': price,\n            'start_time': datetime.strptime(start_time, '%Y-%m-%d %H:%M'),\n            'end_time': datetime.strptime(end_time, '%Y-%m-%d %H:%M'),\n            'seats': np.zeros((n, n))\n        }\n        self.movies.append(movie)",
+    "code3": "    def add_movie(self, name, price, start_time, end_time, n):\n        movie = {\n            'name': name,\n            'price': price,\n            'start_time': datetime.strptime(start_time, '%H:%M'),\n            'end_time': datetime.strptime(end_time, '%H:%M'),\n            'seats': np.zeros((n, n))\n        }\n        self.movies.append(movie)",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 191,
+                "end": 207
+            },
+            "code2": {
+                "start": 191,
+                "end": 207
+            },
+            "code3": {
+                "start": 191,
+                "end": 198
+            },
+            "description": "Target: '%H:%M'"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 262,
+                "end": 278
+            },
+            "code2": {
+                "start": 262,
+                "end": 278
+            },
+            "code3": {
+                "start": 253,
+                "end": 260
+            },
+            "description": "Target: '%H:%M'"
+        }
+    ],
+    "remains": []
+}

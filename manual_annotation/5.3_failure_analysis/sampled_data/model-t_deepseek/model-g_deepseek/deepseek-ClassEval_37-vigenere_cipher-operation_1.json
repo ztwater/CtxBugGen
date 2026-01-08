@@ -1,0 +1,264 @@
+{
+    "code1": "    def vigenere_cipher(self, plain_text):\n        encrypted_text = \"\"\n        key_index = 0\n        for char in plain_text:\n            if char.isalpha():\n                shift = ord(self[key_index % len(self)].lower()) - ord('a')\n                encrypted_char = chr((ord(char.lower()) - ord('a') + shift) % 26 + ord('a'))\n                encrypted_text += encrypted_char\n                key_index += 1\n            else:\n                encrypted_text += char\n        return encrypted_text",
+    "code2": "    def vigenere_cipher(self, plaintext):\n        encrypted_text = \"\"\n        key_index = 0\n        for char in plaintext:\n            if char.isalpha():\n                shift = ord(self.key.lower()[key_index % len(self.key)]) - ord('a')\n                encrypted_char = chr((ord(char.lower()) - ord('a') + shift) % 26 + ord('a'))\n                encrypted_text += encrypted_char\n                key_index += 1\n            else:\n                encrypted_text += char\n        return encrypted_text",
+    "code3": "    def vigenere_cipher(self, plain_text):\n        encrypted_text = \"\"\n        key_index = 0\n        for char in plain_text:\n            if char.isalpha():\n                shift = ord(self.key[key_index % len(self.key)].lower()) - ord('a')\n                encrypted_char = chr((ord(char.lower()) - ord('a') + shift) % 26 + ord('a'))\n                encrypted_text += encrypted_char.upper() if char.isupper() else encrypted_char\n                key_index += 1\n            else:\n                encrypted_text += char\n        return encrypted_text",
+    "ranges": [
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 170,
+                "end": 237
+            },
+            "code3": {
+                "start": 172,
+                "end": 239
+            }
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 347,
+                "end": 379
+            },
+            "code3": {
+                "start": 349,
+                "end": 427
+            },
+            "description": "Target: encrypted_char.upper() if char.isupper() else encrypted_char"
+        },
+        {
+            "name": "INS-expression/assignment",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 170,
+                "end": 237
+            },
+            "code3": {
+                "start": 172,
+                "end": 239
+            }
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 170,
+                "end": 175
+            },
+            "code3": {
+                "start": 172,
+                "end": 177
+            }
+        },
+        {
+            "name": "INS-token/assignment_operator_literal",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 176,
+                "end": 177
+            },
+            "code3": {
+                "start": 178,
+                "end": 179
+            }
+        },
+        {
+            "name": "INS-expression/binary_operator",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 178,
+                "end": 237
+            },
+            "code3": {
+                "start": 180,
+                "end": 239
+            }
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 178,
+                "end": 226
+            },
+            "code3": {
+                "start": 180,
+                "end": 228
+            }
+        },
+        {
+            "name": "INS-token/-",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 227,
+                "end": 228
+            },
+            "code3": {
+                "start": 229,
+                "end": 230
+            }
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 223,
+                "end": 231
+            },
+            "code2": {
+                "start": 229,
+                "end": 237
+            },
+            "code3": {
+                "start": 231,
+                "end": 239
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 172,
+                "end": 177
+            },
+            "code2": {
+                "start": 170,
+                "end": 175
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/assignment_operator_literal",
+            "code1": {
+                "start": 178,
+                "end": 179
+            },
+            "code2": {
+                "start": 176,
+                "end": 177
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 180,
+                "end": 220
+            },
+            "code2": {
+                "start": 178,
+                "end": 226
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/-",
+            "code1": {
+                "start": 221,
+                "end": 222
+            },
+            "code2": {
+                "start": 227,
+                "end": 228
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 180,
+                "end": 231
+            },
+            "code2": {
+                "start": 178,
+                "end": 237
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/assignment",
+            "code1": {
+                "start": 172,
+                "end": 231
+            },
+            "code2": {
+                "start": 170,
+                "end": 237
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 172,
+                "end": 231
+            },
+            "code2": {
+                "start": 170,
+                "end": 237
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 341,
+                "end": 373
+            },
+            "code2": {
+                "start": 347,
+                "end": 379
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

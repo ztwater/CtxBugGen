@@ -1,0 +1,99 @@
+{
+    "code1": "    def write_text(self, content, font_size, alignment):\n        try:\n            doc = self.var_tmp_10\n            paragraph = doc.add_paragraph()\n            run = paragraph.add_run(content)\n            font = run.font\n            font.size = Pt(font_size)\n            alignment_value = self._get_alignment_value(alignment)\n            paragraph.alignment = alignment_value\n            doc.save(self.file_path)\n            return True\n        except:\n            return False",
+    "code2": "    def write_text(self, content, font_size=12, alignment='left'):\n        try:\n            doc = Document(self.file_path)\n            paragraph = doc.add_paragraph()\n            run = paragraph.add_run(content)\n            font = run.font\n            font.size = Pt(font_size)\n            alignment_value = self._get_alignment_value(alignment)\n            paragraph.alignment = alignment_value\n            doc.save(self.file_path)\n            return True\n        except:\n            return False",
+    "code3": "    def write_text(self, content, font_size=12, alignment='left'):\n        try:\n            doc = Document()\n            paragraph = doc.add_paragraph()\n            run = paragraph.add_run(content)\n            font = run.font\n            font.size = Pt(font_size)\n            alignment_value = self._get_alignment_value(alignment)\n            paragraph.alignment = alignment_value\n            doc.save(self.file_path)\n            return True\n        except:\n            return False",
+    "ranges": [
+        {
+            "name": "INS-expression/default_parameter",
+            "code1": {
+                "start": 34,
+                "end": 43
+            },
+            "code2": {
+                "start": 34,
+                "end": 46
+            },
+            "code3": {
+                "start": 34,
+                "end": 46
+            }
+        },
+        {
+            "name": "INS-expression/default_parameter",
+            "code1": {
+                "start": 34,
+                "end": 43
+            },
+            "code2": {
+                "start": 48,
+                "end": 64
+            },
+            "code3": {
+                "start": 48,
+                "end": 64
+            }
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 88,
+                "end": 103
+            },
+            "code2": {
+                "start": 98,
+                "end": 122
+            },
+            "code3": {
+                "start": 98,
+                "end": 108
+            },
+            "description": "Target: Document()"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 34,
+                "end": 43
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 45,
+                "end": 54
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 88,
+                "end": 103
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,71 @@
+{
+    "code1": "    def gain_exp(self, exp):\n        amount = exp\n        while amount != 0:\n            if self.exp + amount >= self.level * 100:\n                amount -= (self.level * 100 - self.exp)\n                self.self.level_up()\n            else:\n                self.exp += amount\n                amount = 0",
+    "code2": "",
+    "code3": "    def gain_exp(self, amount):\n        while amount != 0:\n            if self.exp + amount >= self.level * 100:\n                amount -= (self.level * 100 - self.exp)\n                self.level_up()\n            else:\n                self.exp += amount\n                amount = 0",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 23,
+                "end": 26
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 23,
+                "end": 29
+            },
+            "description": "Target: (self, amount)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 203,
+                "end": 212
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 185,
+                "end": 189
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 37,
+                "end": 49
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 203,
+                "end": 212
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Gain experience points for the character and level_up when the exp has reached the values that is 100 times the current level\nThe experience that overflows should be used to calculate the next leve up untill exhausts\n:param amount: int, the amount of experience points to gain."
+    ]
+}

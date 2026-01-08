@@ -1,0 +1,24 @@
+{
+    "code1": "    def post_job(self, job_title, company, requirements):\n        job = {\"title\": job_title, \"company\": company, \"requirements\": requirements}\n        self.job_listings.append(job)",
+    "code2": "    def post_job(self, job_title, company, requirements):\n        job = {\"title\": job_title, \"company\": company, \"requirements\": requirements}\n        self.job_listings.append(job)",
+    "code3": "    def post_job(self, job_title, company, requirements):\n        job = {\"job_title\": job_title, \"company\": company, \"requirements\": requirements}\n        self.job_listings.append(job)",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 73,
+                "end": 80
+            },
+            "code2": {
+                "start": 73,
+                "end": 80
+            },
+            "code3": {
+                "start": 73,
+                "end": 84
+            },
+            "description": "Target: \"job_title\""
+        }
+    ],
+    "remains": []
+}

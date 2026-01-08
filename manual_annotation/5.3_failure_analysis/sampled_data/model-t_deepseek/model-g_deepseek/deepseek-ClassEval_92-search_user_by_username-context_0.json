@@ -1,0 +1,225 @@
+{
+    "code1": "    def search_user_by_username(username):\n        user = \"SELECT * FROM users WHERE username = ?\", (username,)\n        return user",
+    "code2": "    def search_user_by_username(self, username):\n        self.cursor.execute(\"SELECT * FROM users WHERE username = ?\", (username,))\n        return self.cursor.fetchall()",
+    "code3": "    def search_user_by_username(self, username):\n        self.cursor.execute('''\n            SELECT * FROM users WHERE username = ?\n        ''', (username,))\n        user = self.cursor.fetchone()\n        return user",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 31,
+                "end": 41
+            },
+            "code2": {
+                "start": 32,
+                "end": 36
+            },
+            "code3": {
+                "start": 32,
+                "end": 36
+            }
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 57,
+                "end": 131
+            },
+            "code3": {
+                "start": 57,
+                "end": 157
+            },
+            "description": "Target: self.cursor.execute('''\n            SELECT * FROM users WHERE username = ?\n        ''', (username,))"
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 166,
+                "end": 195
+            },
+            "description": "Target: self.cursor.fetchone()"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 57,
+                "end": 131
+            },
+            "code3": {
+                "start": 57,
+                "end": 157
+            },
+            "description": "Target: self.cursor.execute('''\n            SELECT * FROM users WHERE username = ?\n        ''', (username,))"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 57,
+                "end": 76
+            },
+            "code3": {
+                "start": 57,
+                "end": 76
+            },
+            "description": "Target: self.cursor.execute('''\n            SELECT * FROM users WHERE username = ?\n        ''', (username,))"
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 76,
+                "end": 131
+            },
+            "code3": {
+                "start": 76,
+                "end": 157
+            },
+            "description": "Target: self.cursor.execute('''\n            SELECT * FROM users WHERE username = ?\n        ''', (username,))"
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 77,
+                "end": 117
+            },
+            "code3": {
+                "start": 77,
+                "end": 143
+            },
+            "description": "Target: self.cursor.execute('''\n            SELECT * FROM users WHERE username = ?\n        ''', (username,))"
+        },
+        {
+            "name": "MOV-expression/tuple",
+            "code1": {
+                "start": 100,
+                "end": 111
+            },
+            "code2": {
+                "start": 119,
+                "end": 130
+            },
+            "code3": {
+                "start": 145,
+                "end": 156
+            },
+            "description": "Target: self.cursor.execute('''\n            SELECT * FROM users WHERE username = ?\n        ''', (username,))"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 51,
+                "end": 55
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/assignment_operator_literal",
+            "code1": {
+                "start": 56,
+                "end": 57
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 58,
+                "end": 98
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/expression_list",
+            "code1": {
+                "start": 58,
+                "end": 111
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/assignment",
+            "code1": {
+                "start": 51,
+                "end": 111
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 51,
+                "end": 111
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

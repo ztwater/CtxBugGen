@@ -1,0 +1,222 @@
+{
+    "code1": "    def process_csv_data(N, save_file_name):\n        title, data = None, None\n        try:\n            with open(save_file_name, 'r') as f:\n                title = f.readline().strip().split(',')\n                data = [line.strip().split(',') for line in f]\n            column_data = [row[N] for row in data]\n            column_data = [row.upper() for row in column_data]\n            new_data = [title, column_data]\n            new_file_name = save_file_name.replace('.csv', '_process.csv')\n            with open(new_file_name, 'w') as f:\n                f.write(','.join(new_data[0]) + '\\n')\n                f.write('\\n'.join(new_data[1]))\n            return 1\n        except:\n            return 0",
+    "code2": "    def process_csv_data(self, N, save_file_name):\n        try:\n            title, data = self.read_csv(save_file_name)\n            column_data = [row[N].upper() for row in data]\n            new_data = [[title[N]], column_data]\n            new_file_name = save_file_name.replace('.csv', '_process.csv')\n            return self.write_csv(new_data, new_file_name)\n        except:\n            return 0",
+    "code3": "    def process_csv_data(self, N, save_file_name):\n        title, data = self.read_csv(save_file_name)\n        column_data = [row[N] for row in data]\n        column_data = [row.upper() for row in column_data]\n        new_data = [title, column_data]\n        return self.write_csv(new_data, save_file_name.split('.')[0] + '_process.csv')",
+    "ranges": [
+        {
+            "name": "MOV-block/block",
+            "code1": {
+                "start": 103,
+                "end": 662
+            },
+            "code2": {
+                "start": 76,
+                "end": 361
+            },
+            "code3": {
+                "start": 59,
+                "end": 335
+            },
+            "description": "Target: self.write_csv(new_data, save_file_name.split('.')[0] + '_process.csv')"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 24,
+                "end": 43
+            },
+            "code2": {
+                "start": 25,
+                "end": 29
+            },
+            "code3": {
+                "start": 25,
+                "end": 29
+            }
+        },
+        {
+            "name": "MOV-statement/expression_statement",
+            "code1": {
+                "start": 53,
+                "end": 77
+            },
+            "code2": {
+                "start": 76,
+                "end": 119
+            },
+            "code3": {
+                "start": 59,
+                "end": 102
+            },
+            "description": "Target: self.read_csv(save_file_name)"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 661,
+                "end": 662
+            },
+            "code2": {
+                "start": 322,
+                "end": 361
+            },
+            "code3": {
+                "start": 264,
+                "end": 335
+            },
+            "description": "Target: self.write_csv(new_data, save_file_name.split('.')[0] + '_process.csv')"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 67,
+                "end": 77
+            },
+            "code2": {
+                "start": 90,
+                "end": 119
+            },
+            "code3": {
+                "start": 73,
+                "end": 102
+            },
+            "description": "Target: self.read_csv(save_file_name)"
+        },
+        {
+            "name": "DEL-expression/expression_list",
+            "code1": {
+                "start": 67,
+                "end": 77
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/with_statement",
+            "code1": {
+                "start": 103,
+                "end": 258
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 429,
+                "end": 491
+            },
+            "code2": {
+                "start": 240,
+                "end": 302
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/with_statement",
+            "code1": {
+                "start": 504,
+                "end": 641
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 661,
+                "end": 662
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/try",
+            "code1": {
+                "start": 86,
+                "end": 89
+            },
+            "code2": {
+                "start": 59,
+                "end": 62
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/except_clause",
+            "code1": {
+                "start": 671,
+                "end": 699
+            },
+            "code2": {
+                "start": 370,
+                "end": 398
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/try_statement",
+            "code1": {
+                "start": 86,
+                "end": 699
+            },
+            "code2": {
+                "start": 59,
+                "end": 398
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/block",
+            "code1": {
+                "start": 53,
+                "end": 699
+            },
+            "code2": {
+                "start": 59,
+                "end": 398
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

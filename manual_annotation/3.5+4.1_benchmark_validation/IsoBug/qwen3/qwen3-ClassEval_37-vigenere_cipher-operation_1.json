@@ -1,0 +1,57 @@
+{
+    "code1": "    def vigenere_cipher(self, plain_text):\n        encrypted_text = \"\"\n        key_index = 0\n        for char in plain_text:\n            if char.isalpha():\n                shift = ord(self.key[key_index % len(self.key)].lower()) - ord('a')\n                encrypted_char = chr((ord(char.lower()) - ord('a') + shift) % 26 + ord('a'))\n                encrypted_text += encrypted_char.lower() if char.isupper() else encrypted_char.upper()\n                key_index += 1\n            else:\n                encrypted_text += char\n        return encrypted_text",
+    "code2": "",
+    "code3": "    def vigenere_cipher(self, plain_text):\n        encrypted_text = \"\"\n        key_index = 0\n        for char in plain_text:\n            if char.isalpha():\n                shift = ord(self.key[key_index % len(self.key)].lower()) - ord('a')\n                encrypted_char = chr((ord(char.lower()) - ord('a') + shift) % 26 + ord('a'))\n                encrypted_text += encrypted_char.upper() if char.isupper() else encrypted_char\n                key_index += 1\n            else:\n                encrypted_text += char\n        return encrypted_text",
+    "ranges": [
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 413,
+                "end": 435
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 367,
+                "end": 389
+            },
+            "description": "Target: encrypted_char.upper() if char.isupper() else encrypted_char"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 367,
+                "end": 389
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 413,
+                "end": 427
+            },
+            "description": "Target: encrypted_char.upper() if char.isupper() else encrypted_char"
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 367,
+                "end": 389
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Encrypts the plaintext using the Vigenere cipher.\n:param plaintext: The plaintext to encrypt, str.\n:return: The ciphertext, str."
+    ]
+}

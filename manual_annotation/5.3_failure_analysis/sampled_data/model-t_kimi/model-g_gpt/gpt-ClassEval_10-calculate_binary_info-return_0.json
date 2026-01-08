@@ -1,0 +1,102 @@
+{
+    "code1": "    def calculate_binary_info(self):\n        zeroes_count = self.binary_string.count('0')\n        ones_count = self.binary_string.count('1')\n        total_length = len(self.binary_string)\n        zeroes_percentage = (zeroes_count / total_length)\n        ones_percentage = (ones_count / total_length)\n        return {\"percentage_0\": zeroes_percentage * 100, \"percentage_1\": ones_percentage * 100, \"total_length\": total_length}",
+    "code2": "    def calculate_binary_info(self):\n        zeroes_count = self.binary_string.count('0')\n        ones_count = self.binary_string.count('1')\n        total_length = len(self.binary_string)\n        zeroes_percentage = (zeroes_count / total_length) if total_length else 0\n        ones_percentage = (ones_count / total_length) if total_length else 0\n        return {\"percentage_0\": zeroes_percentage * 100, \"percentage_1\": ones_percentage * 100, \"total_length\": total_length}",
+    "code3": "    def calculate_binary_info(self):\n        zeroes_count = self.binary_string.count('0')\n        ones_count = self.binary_string.count('1')\n        total_length = len(self.binary_string)\n        zeroes_percentage = (zeroes_count / total_length)\n        ones_percentage = (ones_count / total_length)\n        return {\n            'Zeroes': zeroes_percentage,\n            'Ones': ones_percentage,\n            'Bit length': total_length\n        }",
+    "ranges": [
+        {
+            "name": "INS-expression/pair",
+            "code1": {
+                "start": 316,
+                "end": 355
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 370,
+                "end": 393
+            },
+            "description": "Target: return {\n            'Zeroes': zeroes_percentage,\n            'Ones': ones_percentage,\n            'Bit length': total_length\n        }"
+        },
+        {
+            "name": "INS-expression/pair",
+            "code1": {
+                "start": 316,
+                "end": 355
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 407,
+                "end": 433
+            },
+            "description": "Target: return {\n            'Zeroes': zeroes_percentage,\n            'Ones': ones_percentage,\n            'Bit length': total_length\n        }"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 396,
+                "end": 410
+            },
+            "code2": {
+                "start": 442,
+                "end": 456
+            },
+            "code3": {
+                "start": 329,
+                "end": 337
+            },
+            "description": "Target: return {\n            'Zeroes': zeroes_percentage,\n            'Ones': ones_percentage,\n            'Bit length': total_length\n        }"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 412,
+                "end": 424
+            },
+            "code2": {
+                "start": 458,
+                "end": 470
+            },
+            "code3": {
+                "start": 339,
+                "end": 356
+            },
+            "description": "Target: return {\n            'Zeroes': zeroes_percentage,\n            'Ones': ones_percentage,\n            'Bit length': total_length\n        }"
+        },
+        {
+            "name": "DEL-expression/pair",
+            "code1": {
+                "start": 316,
+                "end": 355
+            },
+            "code2": {
+                "start": 362,
+                "end": 401
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/pair",
+            "code1": {
+                "start": 357,
+                "end": 394
+            },
+            "code2": {
+                "start": 403,
+                "end": 440
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

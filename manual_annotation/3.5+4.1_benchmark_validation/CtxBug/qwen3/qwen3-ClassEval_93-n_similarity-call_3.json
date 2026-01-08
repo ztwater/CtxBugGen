@@ -1,0 +1,41 @@
+{
+    "code1": "    def n_similarity(vector_list_1, vector_list_2):\n        if not (len(vector_list_1) and len(vector_list_2)):\n            raise ZeroDivisionError('At least one of the passed list is empty.')\n        return np.dot(vector_list_1, vector_list_2.T) / (np.linalg.norm(vector_list_1, axis=1, keepdims=True) * np.linalg.norm(vector_list_2, axis=1, keepdims=True)).T",
+    "code2": "",
+    "code3": "    def n_similarity(vector_list_1, vector_list_2):\n        if not (len(vector_list_1) and len(vector_list_2)):\n            raise ZeroDivisionError('At least one of the passed list is empty.')\n        return dot(matutils.unitvec(array(vector_list_1).mean(axis=0)),\n                   matutils.unitvec(array(vector_list_2).mean(axis=0)))",
+    "ranges": [
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 208,
+                "end": 360
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 208,
+                "end": 336
+            },
+            "description": "Target: dot(matutils.unitvec(array(vector_list_1).mean(axis=0)),\n                   matutils.unitvec(array(vector_list_2).mean(axis=0)))"
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 208,
+                "end": 360
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Compute cosine similarity between two sets of vectors.\n:param vector_list_1: list of numpy vector\n:param vector_list_2: list of numpy vector\n:return: numpy.ndarray, Similarities between vector_list_1 and vector_list_2."
+    ]
+}

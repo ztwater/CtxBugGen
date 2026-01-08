@@ -1,0 +1,86 @@
+{
+    "code1": "    def get_top_student():\n        top_student = None\n        top_gpa = 0\n        for name, student in students.items():\n            gpa = student.get_gpa()\n            if gpa is not None and gpa > top_gpa:\n                top_gpa = gpa\n                top_student = name\n        return top_student",
+    "code2": "    def get_top_student(self):\n        top_student = None\n        top_gpa = 0\n        for name, student in self.students.items():\n            gpa = student.get_gpa()\n            if gpa is not None and gpa > top_gpa:\n                top_gpa = gpa\n                top_student = name\n        return top_student",
+    "code3": "    def get_top_student(self):\n        top_student = None\n        top_gpa = 0\n        for name, student in self.students.items():\n            gpa = self.get_gpa(name)\n            if gpa is not None and gpa > top_gpa:\n                top_gpa = gpa\n                top_student = name\n        return top_student",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 23,
+                "end": 25
+            },
+            "code2": {
+                "start": 24,
+                "end": 28
+            },
+            "code3": {
+                "start": 24,
+                "end": 28
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 103,
+                "end": 111
+            },
+            "code2": {
+                "start": 107,
+                "end": 120
+            },
+            "code3": {
+                "start": 107,
+                "end": 120
+            },
+            "description": "Target: self.students.items()"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 139,
+                "end": 146
+            },
+            "code2": {
+                "start": 148,
+                "end": 155
+            },
+            "code3": {
+                "start": 148,
+                "end": 152
+            },
+            "description": "Target: self.get_gpa(name)"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 154,
+                "end": 156
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 161,
+                "end": 165
+            },
+            "description": "Target: self.get_gpa(name)"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 103,
+                "end": 111
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

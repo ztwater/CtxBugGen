@@ -1,0 +1,196 @@
+{
+    "code1": "    def apply_operator(self, operand_stack, operator_stack):\n        operator = operand_stack.pop()\n        if operator == '^':\n            operand2 = self.pop()\n            operand1 = self.pop()\n            result = self.operators[operator](operand1, operand2)\n            self.append(result)\n        else:\n            operand2 = self.pop()\n            operand1 = self.pop()\n            result = self.operators[operator](operand1, operand2)\n            self.append(result)\n        return self, operand_stack",
+    "code2": "    def apply_operator(self, operand_stack, operator_stack):\n        operator = operand_stack.pop()\n        operand2 = operator_stack.pop()\n        operand1 = operator_stack.pop()\n        result = self.operators[operator](operand1, operand2)\n        operator_stack.append(result)\n        return operator_stack, operand_stack",
+    "code3": "    def apply_operator(self, operand_stack, operator_stack):\n        operator = operator_stack.pop()\n        if operator == '^':\n            operand2 = operand_stack.pop()\n            operand1 = operand_stack.pop()\n            result = self.operators[operator](operand1, operand2)\n            operand_stack.append(result)\n        else:\n            operand2 = operand_stack.pop()\n            operand1 = operand_stack.pop()\n            result = self.operators[operator](operand1, operand2)\n            operand_stack.append(result)\n        return operand_stack, operator_stack",
+    "ranges": [
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 108,
+                "end": 139
+            },
+            "code3": {
+                "start": 69,
+                "end": 100
+            },
+            "description": "Target: operator_stack"
+        },
+        {
+            "name": "MOV-statement/expression_statement",
+            "code1": {
+                "start": 69,
+                "end": 99
+            },
+            "code2": {
+                "start": 69,
+                "end": 99
+            },
+            "code3": {
+                "start": 141,
+                "end": 171
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 489,
+                "end": 493
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 544,
+                "end": 557
+            },
+            "description": "Target: operand_stack"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 495,
+                "end": 508
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 559,
+                "end": 573
+            },
+            "description": "Target: operator_stack"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 69,
+                "end": 77
+            },
+            "code2": {
+                "start": 69,
+                "end": 77
+            },
+            "code3": {
+                "start": 141,
+                "end": 149
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 140,
+                "end": 148
+            },
+            "code2": {
+                "start": 148,
+                "end": 156
+            },
+            "code3": {
+                "start": 184,
+                "end": 192
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 274,
+                "end": 278
+            },
+            "code2": {
+                "start": 250,
+                "end": 264
+            },
+            "code3": {
+                "start": 293,
+                "end": 306
+            },
+            "description": "Target: operand_stack"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 151,
+                "end": 155
+            },
+            "code2": {
+                "start": 159,
+                "end": 173
+            },
+            "code3": {
+                "start": 195,
+                "end": 208
+            },
+            "description": "Target: operand_stack"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 454,
+                "end": 458
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 500,
+                "end": 513
+            },
+            "description": "Target: operand_stack"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 331,
+                "end": 335
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 359,
+                "end": 372
+            },
+            "description": "Target: operand_stack"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 365,
+                "end": 369
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 402,
+                "end": 415
+            },
+            "description": "Target: operand_stack"
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 174,
+                "end": 195
+            },
+            "code2": {
+                "start": 148,
+                "end": 179
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

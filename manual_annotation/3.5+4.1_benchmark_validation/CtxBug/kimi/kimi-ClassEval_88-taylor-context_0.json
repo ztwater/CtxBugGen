@@ -1,0 +1,72 @@
+{
+    "code1": "    def taylor(x, n):\n        a = 1\n        pi = 3.141592653589793\n        x = x / 180 * pi\n        count = 1\n        for k in range(1, n):\n            if count % 2 != 0:\n                a -= (x ** (2 * k)) / math.factorial(2 * k)\n            else:\n                a += (x ** (2 * k)) / math.factorial(2 * k)\n            count += 1\n        return a",
+    "code2": "",
+    "code3": "    def taylor(self, x, n):\n        a = 1\n        x = x / 180 * pi\n        count = 1\n        for k in range(1, n):\n            if count % 2 != 0:\n                a -= (x ** (2 * k)) / self.factorial(2 * k)\n            else:\n                a += (x ** (2 * k)) / self.factorial(2 * k)\n            count += 1\n        return a",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 14,
+                "end": 20
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 15,
+                "end": 19
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 209,
+                "end": 213
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 184,
+                "end": 188
+            },
+            "description": "Target: self.factorial(2 * k)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 287,
+                "end": 291
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 262,
+                "end": 266
+            },
+            "description": "Target: self.factorial(2 * k)"
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 44,
+                "end": 66
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Finding the n-order Taylor expansion value of cos (x/180 * pi)\n:param x: int\n:param n: int\n:return: float"
+    ]
+}

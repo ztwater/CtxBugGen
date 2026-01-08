@@ -1,0 +1,119 @@
+{
+    "code1": "    def borrow_book(book_id):\n        database = get_database_connection()\n        database.execute(\"UPDATE books SET status = 'borrowed' WHERE id = ?\", (book_id,))",
+    "code2": "",
+    "code3": "    def borrow_book(self, book_id):\n        self.cursor.execute('''\n            UPDATE books SET available = 0 WHERE id = ?\n        ''', (book_id,))\n        self.connection.commit()",
+    "ranges": [
+        {
+            "name": "MOV-statement/expression_statement",
+            "code1": {
+                "start": 38,
+                "end": 74
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 157,
+                "end": 181
+            },
+            "description": "Target: self.connection.commit()"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 19,
+                "end": 28
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 20,
+                "end": 24
+            }
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 38,
+                "end": 74
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 157,
+                "end": 181
+            },
+            "description": "Target: self.connection.commit()"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 83,
+                "end": 91
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 44,
+                "end": 55
+            },
+            "description": "Target: self.cursor.execute('''\n            UPDATE books SET available = 0 WHERE id = ?\n        ''', (book_id,))"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 100,
+                "end": 151
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 64,
+                "end": 135
+            },
+            "description": "Target: self.cursor.execute('''\n            UPDATE books SET available = 0 WHERE id = ?\n        ''', (book_id,))"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 83,
+                "end": 91
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/assignment",
+            "code1": {
+                "start": 38,
+                "end": 74
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Marks a book as borrowed in the database based on the given book ID.\n:param book_id: int"
+    ]
+}

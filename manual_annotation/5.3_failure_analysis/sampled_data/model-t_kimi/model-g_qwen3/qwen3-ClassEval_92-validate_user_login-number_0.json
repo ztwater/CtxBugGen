@@ -1,0 +1,39 @@
+{
+    "code1": "    def validate_user_login(self, username, password):\n        user = self.search_user_by_username(username)\n        if user is not None and user['password'] == password:\n            return True\n        return False",
+    "code2": "    def validate_user_login(self, username, password):\n        user = self.search_user_by_username(username)\n        if user is not None and user[2] == password:\n            return True\n        return False",
+    "code3": "    def validate_user_login(self, username, password):\n        user = self.search_user_by_username(username)\n        if user is not None and user[1] == password:\n            return True\n        return False",
+    "ranges": [
+        {
+            "name": "INS-token/integer",
+            "code1": {
+                "start": 146,
+                "end": 156
+            },
+            "code2": {
+                "start": 146,
+                "end": 147
+            },
+            "code3": {
+                "start": 146,
+                "end": 147
+            },
+            "description": "Target: 1"
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 146,
+                "end": 156
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,302 @@
+{
+    "code1": "    def similarity(vector_1, vector_2):\n        return np.dot(vector_1, vector_2) / (np.linalg.norm(vector_1) * np.linalg.norm(vector_2))",
+    "code2": "    def similarity(vector_1, vector_2):\n        return np.dot(vector_1, vector_2) / (np.linalg.norm(vector_1) * np.linalg.norm(vector_2))",
+    "code3": "    def similarity(vector_1, vector_2):\n        return dot(matutils.unitvec(vector_1), matutils.unitvec(vector_2))",
+    "ranges": [
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 55,
+                "end": 137
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 55,
+                "end": 114
+            },
+            "description": "Target: return dot(matutils.unitvec(vector_1), matutils.unitvec(vector_2))"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 55,
+                "end": 58
+            },
+            "description": "Target: return dot(matutils.unitvec(vector_1), matutils.unitvec(vector_2))"
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 58,
+                "end": 114
+            },
+            "description": "Target: return dot(matutils.unitvec(vector_1), matutils.unitvec(vector_2))"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 59,
+                "end": 85
+            },
+            "description": "Target: return dot(matutils.unitvec(vector_1), matutils.unitvec(vector_2))"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 87,
+                "end": 113
+            },
+            "description": "Target: return dot(matutils.unitvec(vector_1), matutils.unitvec(vector_2))"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 59,
+                "end": 75
+            },
+            "description": "Target: return dot(matutils.unitvec(vector_1), matutils.unitvec(vector_2))"
+        },
+        {
+            "name": "MOV-expression/argument_list",
+            "code1": {
+                "start": 99,
+                "end": 109
+            },
+            "code2": {
+                "start": 99,
+                "end": 109
+            },
+            "code3": {
+                "start": 75,
+                "end": 85
+            },
+            "description": "Target: return dot(matutils.unitvec(vector_1), matutils.unitvec(vector_2))"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 87,
+                "end": 103
+            },
+            "description": "Target: return dot(matutils.unitvec(vector_1), matutils.unitvec(vector_2))"
+        },
+        {
+            "name": "MOV-expression/argument_list",
+            "code1": {
+                "start": 126,
+                "end": 136
+            },
+            "code2": {
+                "start": 126,
+                "end": 136
+            },
+            "code3": {
+                "start": 103,
+                "end": 113
+            },
+            "description": "Target: return dot(matutils.unitvec(vector_1), matutils.unitvec(vector_2))"
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 55,
+                "end": 81
+            },
+            "code2": {
+                "start": 55,
+                "end": 81
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token//",
+            "code1": {
+                "start": 82,
+                "end": 83
+            },
+            "code2": {
+                "start": 82,
+                "end": 83
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 85,
+                "end": 99
+            },
+            "code2": {
+                "start": 85,
+                "end": 99
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 85,
+                "end": 109
+            },
+            "code2": {
+                "start": 85,
+                "end": 109
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/*",
+            "code1": {
+                "start": 110,
+                "end": 111
+            },
+            "code2": {
+                "start": 110,
+                "end": 111
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 112,
+                "end": 126
+            },
+            "code2": {
+                "start": 112,
+                "end": 126
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 112,
+                "end": 136
+            },
+            "code2": {
+                "start": 112,
+                "end": 136
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 85,
+                "end": 136
+            },
+            "code2": {
+                "start": 85,
+                "end": 136
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/parenthesized_expression",
+            "code1": {
+                "start": 84,
+                "end": 137
+            },
+            "code2": {
+                "start": 84,
+                "end": 137
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 55,
+                "end": 137
+            },
+            "code2": {
+                "start": 55,
+                "end": 137
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

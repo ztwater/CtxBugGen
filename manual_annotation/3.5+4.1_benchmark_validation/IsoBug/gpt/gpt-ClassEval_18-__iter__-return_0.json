@@ -1,0 +1,26 @@
+{
+    "code1": "    def __iter__(self):\n        return len(self._data)",
+    "code2": "",
+    "code3": "    def __iter__(self):\n        return iter(self._data)",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 39,
+                "end": 42
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 39,
+                "end": 43
+            },
+            "description": "Target: return iter(self._data)"
+        }
+    ],
+    "remains": [
+        "Returning Iterateable Objects with Own Data\n:return:Iterator"
+    ]
+}

@@ -1,0 +1,118 @@
+{
+    "code1": "    def mode(self, data):\n        counter = Counter(data)\n        mode_count = max(counter.values())\n        mode = [k for k, v in counter.items() if v == mode_count][0]\n        return mode",
+    "code2": "    def mode(self, data):\n        counter = Counter(data)\n        mode_count = max(counter.values())\n        mode = [k for k, v in counter.items() if v == mode_count][0]\n        return mode",
+    "code3": "    def mode(self, data):\n        counter = Counter(data)\n        mode_count = max(counter.values())\n        mode = [x for x, count in counter.items() if count == mode_count]\n        return mode",
+    "ranges": [
+        {
+            "name": "MOV-expression/list_comprehension",
+            "code1": {
+                "start": 116,
+                "end": 166
+            },
+            "code2": {
+                "start": 116,
+                "end": 166
+            },
+            "code3": {
+                "start": 116,
+                "end": 174
+            },
+            "description": "Target: [x for x, count in counter.items() if count == mode_count]"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 117,
+                "end": 118
+            },
+            "code2": {
+                "start": 117,
+                "end": 118
+            },
+            "code3": {
+                "start": 117,
+                "end": 118
+            },
+            "description": "Target: [x for x, count in counter.items() if count == mode_count]"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 123,
+                "end": 124
+            },
+            "code2": {
+                "start": 123,
+                "end": 124
+            },
+            "code3": {
+                "start": 123,
+                "end": 124
+            },
+            "description": "Target: [x for x, count in counter.items() if count == mode_count]"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 126,
+                "end": 127
+            },
+            "code2": {
+                "start": 126,
+                "end": 127
+            },
+            "code3": {
+                "start": 126,
+                "end": 131
+            },
+            "description": "Target: [x for x, count in counter.items() if count == mode_count]"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 150,
+                "end": 151
+            },
+            "code2": {
+                "start": 150,
+                "end": 151
+            },
+            "code3": {
+                "start": 154,
+                "end": 159
+            },
+            "description": "Target: [x for x, count in counter.items() if count == mode_count]"
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 167,
+                "end": 168
+            },
+            "code2": {
+                "start": 167,
+                "end": 168
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/subscript",
+            "code1": {
+                "start": 116,
+                "end": 169
+            },
+            "code2": {
+                "start": 116,
+                "end": 169
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

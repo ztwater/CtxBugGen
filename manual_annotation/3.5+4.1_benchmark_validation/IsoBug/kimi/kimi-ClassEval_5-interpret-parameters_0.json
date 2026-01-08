@@ -1,0 +1,86 @@
+{
+    "code1": "    def interpret(self, display=True):\n        if len(self.play_text) == 0:\n            return\n        else:\n            play_list = []\n            play_segs = self.play_text.split(\" \")\n            for play_seg in play_segs:\n                pos = 0\n                for ele in play_seg:\n                    if ele.isalpha():\n                        pos += 1\n                        continue\n                    break\n                play_chord = play_seg[0:pos]\n                play_value = play_seg[pos:]\n                play_list.append({'Chore': play_chord, 'Tune': int(play_value) if play_value.isdigit() else 0})\n                if display:\n                    self.display(play_chord, play_value)\n            return play_list",
+    "code2": "",
+    "code3": "    def interpret(self, display=False):\n        if len(self.play_text) == 0:\n            return\n        else:\n            play_list = []\n            play_segs = self.play_text.split(\" \")\n            for play_seg in play_segs:\n                pos = 0\n                for ele in play_seg:\n                    if ele.isalpha():\n                        pos += 1\n                        continue\n                    break\n                play_chord = play_seg[0:pos]\n                play_value = play_seg[pos:]\n                play_list.append({'Chord': play_chord, 'Tune': play_value})\n                if display:\n                    self.display(play_chord, play_value)\n            return play_list",
+    "ranges": [
+        {
+            "name": "INS-token/false",
+            "code1": {
+                "start": 32,
+                "end": 36
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 32,
+                "end": 37
+            },
+            "description": "Target: (self, display=False)"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 539,
+                "end": 546
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 540,
+                "end": 547
+            }
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 560,
+                "end": 566
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 569,
+                "end": 579
+            }
+        },
+        {
+            "name": "DEL-token/true",
+            "code1": {
+                "start": 32,
+                "end": 36
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/conditional_expression",
+            "code1": {
+                "start": 568,
+                "end": 614
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Interpret the music score to be played\n:param display:Bool, representing whether to print the interpreted score\n:return:list of dict, The dict includes two fields, Chore and Tune, which are letters and numbers, respectively"
+    ]
+}

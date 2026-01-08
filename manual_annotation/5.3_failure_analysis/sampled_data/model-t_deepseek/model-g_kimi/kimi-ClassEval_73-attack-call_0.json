@@ -1,0 +1,40 @@
+{
+    "code1": "    def attack(self, other_character):\n        damage = max(self.attack - other_character.defense, 0)\n        other_character.hp -= damage",
+    "code2": "    def attack(self, other_character):\n        damage = max(self.attack_power - other_character.attr_3, 0)\n        other_character.attr_1 -= damage",
+    "code3": "    def attack(self, other_character):\n        damage = max(self.attack_power - other_character.defense, 1)\n        other_character.hp -= damage",
+    "ranges": [
+        {
+            "name": "UPD-token/integer",
+            "code1": {
+                "start": 99,
+                "end": 100
+            },
+            "code2": {
+                "start": 104,
+                "end": 105
+            },
+            "code3": {
+                "start": 105,
+                "end": 106
+            },
+            "description": "Target: max(self.attack_power - other_character.defense, 1)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 65,
+                "end": 71
+            },
+            "code2": {
+                "start": 65,
+                "end": 77
+            },
+            "code3": {
+                "start": 65,
+                "end": 77
+            },
+            "description": "Target: max(self.attack_power - other_character.defense, 1)"
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,26 @@
+{
+    "code1": "    def insert(table, data):\n        keys = ', '.join(data.keys())\n        values = ', '.join(f\"{v}\" for v in data.values())\n        return f\"INSERT INTO {table} ({keys}) VALUES ({values})\"",
+    "code2": "",
+    "code3": "    def insert(table, data):\n        keys = ', '.join(data.keys())\n        values = ', '.join(f\"'{v}'\" for v in data.values())\n        return f\"INSERT INTO {table} ({keys}) VALUES ({values})\"",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 94,
+                "end": 100
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 94,
+                "end": 102
+            },
+            "description": "Target: ', '.join(f\"'{v}'\" for v in data.values())"
+        }
+    ],
+    "remains": [
+        "Generate the INSERT SQL statement from the given parameters.\n:param table: str, the table to be inserted in database.\n:param data: dict, the key and value in SQL insert statement\n:return query: str, the SQL insert statement."
+    ]
+}

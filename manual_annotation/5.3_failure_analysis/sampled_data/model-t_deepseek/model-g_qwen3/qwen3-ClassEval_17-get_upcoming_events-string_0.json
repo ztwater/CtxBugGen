@@ -1,0 +1,24 @@
+{
+    "code1": "    def get_upcoming_events(self, num_events):\n        now = datetime.now()\n        upcoming_events = []\n        for event in self.events:\n            if event['date'] >= now:\n                upcoming_events.append(event)\n            if len(upcoming_events) == num_events:\n                break\n        return upcoming_events",
+    "code2": "    def get_upcoming_events(self, date, n):\n        upcoming_events = []\n        for event in self.events:\n            if event['date'] >= date:\n                upcoming_events.append(event)\n            if len(upcoming_events) == n:\n                break\n        return upcoming_events",
+    "code3": "    def get_upcoming_events(self, num_events):\n        now = datetime.now()\n        upcoming_events = []\n        for event in self.events:\n            if event['start_time'] >= now:\n                upcoming_events.append(event)\n            if len(upcoming_events) == num_events:\n                break\n        return upcoming_events",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 160,
+                "end": 166
+            },
+            "code2": {
+                "start": 128,
+                "end": 134
+            },
+            "code3": {
+                "start": 160,
+                "end": 172
+            },
+            "description": "Target: 'start_time'"
+        }
+    ],
+    "remains": []
+}

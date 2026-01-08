@@ -1,0 +1,85 @@
+{
+    "code1": "    def calculate_portfolio_value():\n        total_value = 0.0\n        for stock in portfolio:\n            total_value += stock['price'] * stock['quantity']\n        return total_value",
+    "code2": "    def calculate_portfolio_value(self):\n        total_value = 0.0\n        for stock in self.portfolio:\n            total_value += stock['price'] * stock['quantity']\n        return total_value",
+    "code3": "    def calculate_portfolio_value(self):\n        total_value = self.cash_balance\n        for stock in self.portfolio:\n            total_value += stock['price'] * stock['quantity']\n        return total_value",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 33,
+                "end": 35
+            },
+            "code2": {
+                "start": 34,
+                "end": 38
+            },
+            "code3": {
+                "start": 34,
+                "end": 38
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 88,
+                "end": 102
+            },
+            "code3": {
+                "start": 102,
+                "end": 116
+            },
+            "description": "Target: self.portfolio"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 59,
+                "end": 62
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 63,
+                "end": 80
+            },
+            "description": "Target: self.cash_balance"
+        },
+        {
+            "name": "DEL-token/float",
+            "code1": {
+                "start": 59,
+                "end": 62
+            },
+            "code2": {
+                "start": 63,
+                "end": 66
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 84,
+                "end": 93
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,54 @@
+{
+    "code1": "    def select(elements: List[str], m: int) -> List[List[str]]:\n        result = []\n        def self._select(index: int, current: List[str], count: int, result: List[List[str]]):\n            if count == m:\n                result.append(current[:])\n                return\n            if index >= len(elements):\n                return\n            current[count] = elements[index]\n            self._select(index + 1, current, count + 1, result)\n            self._select(index + 1, current, count, result)\n        self._select(0, [None] * m, 0, result)\n        return result",
+    "code2": "    def select(self, m: int) -> List[List[str]]:\n        result = []\n        def self._select(index: int, current: List[str], count: int, result: List[List[str]]):\n            if count == m:\n                result.append(current[:])\n                return\n            if index >= len(self.datas):\n                return\n            current[count] = self.datas[index]\n            self._select(index + 1, current, count + 1, result)\n            self._select(index + 1, current, count, result)\n        self._select(0, [None] * m, 0, result)\n        return result",
+    "code3": "    def select(self, m: int) -> List[List[str]]:\n        result = []\n        self._select(0, [None] * m, 0, result)\n        return result",
+    "ranges": [
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 15,
+                "end": 34
+            },
+            "code2": {
+                "start": 15,
+                "end": 19
+            },
+            "code3": {
+                "start": 15,
+                "end": 19
+            },
+            "description": "Target: (self, m: int)"
+        },
+        {
+            "name": "DEL-expression/typed_parameter",
+            "code1": {
+                "start": 15,
+                "end": 34
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/function_definition",
+            "code1": {
+                "start": 92,
+                "end": 501
+            },
+            "code2": {
+                "start": 77,
+                "end": 490
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,39 @@
+{
+    "code1": "    def search_user_by_username(self, username):\n        self.cursor.execute(\"SELECT * FROM users WHERE username = ?\", (username,))\n        user = self.cursor.fetchall()\n        return user",
+    "code2": "    def search_user_by_username(self, username):\n        self.cursor.execute(\"SELECT * FROM users WHERE username = ?\", (username,))\n        user = self.cursor.fetchall()\n        return user",
+    "code3": "    def search_user_by_username(self, username):\n        self.cursor.execute('''\n            SELECT * FROM users WHERE username = ?\n        ''', (username,))\n        user = self.cursor.fetchone()\n        return user",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 77,
+                "end": 117
+            },
+            "code2": {
+                "start": 77,
+                "end": 117
+            },
+            "code3": {
+                "start": 77,
+                "end": 143
+            },
+            "description": "Target: '''\n            SELECT * FROM users WHERE username = ?\n        '''"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 159,
+                "end": 167
+            },
+            "code2": {
+                "start": 159,
+                "end": 167
+            },
+            "code3": {
+                "start": 185,
+                "end": 193
+            }
+        }
+    ],
+    "remains": []
+}

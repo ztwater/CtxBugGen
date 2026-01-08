@@ -1,0 +1,244 @@
+{
+    "code1": "    def delete_from_database(self, table_name, name):\n        conn = self.cursor()\n        cursor = (name,)\n        delete_query = f\"DELETE FROM {table_name} WHERE name = ?\"\n        conn.execute(delete_query, cursor)\n        self.commit()\n        conn.close()",
+    "code2": "",
+    "code3": "    def delete_from_database(self, table_name, name):\n        conn = sqlite3.connect(self.database_name)\n        cursor = conn.cursor()\n        delete_query = f\"DELETE FROM {table_name} WHERE name = ?\"\n        cursor.execute(delete_query, (name,))\n        conn.commit()\n        conn.close()",
+    "ranges": [
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 62,
+                "end": 104
+            },
+            "description": "Target: sqlite3.connect(self.database_name)"
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 210,
+                "end": 247
+            },
+            "description": "Target: cursor.execute(delete_query, (name,))"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 210,
+                "end": 247
+            },
+            "description": "Target: cursor.execute(delete_query, (name,))"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 62,
+                "end": 66
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 113,
+                "end": 119
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 210,
+                "end": 224
+            },
+            "description": "Target: cursor.execute(delete_query, (name,))"
+        },
+        {
+            "name": "INS-expression/argument_list",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 224,
+                "end": 247
+            },
+            "description": "Target: cursor.execute(delete_query, (name,))"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 225,
+                "end": 237
+            },
+            "description": "Target: cursor.execute(delete_query, (name,))"
+        },
+        {
+            "name": "MOV-expression/tuple",
+            "code1": {
+                "start": 100,
+                "end": 107
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 239,
+                "end": 246
+            },
+            "description": "Target: cursor.execute(delete_query, (name,))"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 225,
+                "end": 229
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 256,
+                "end": 260
+            },
+            "description": "Target: conn.commit()"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 69,
+                "end": 73
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 122,
+                "end": 126
+            },
+            "description": "Target: conn.cursor()"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 91,
+                "end": 97
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/assignment_operator_literal",
+            "code1": {
+                "start": 98,
+                "end": 99
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/assignment",
+            "code1": {
+                "start": 91,
+                "end": 107
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 91,
+                "end": 107
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 182,
+                "end": 216
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Delete rows from the specified table in the database with a matching name.\n:param table_name: str, the name of the table to delete rows from.\n:param name: str, the name to match for deletion."
+    ]
+}

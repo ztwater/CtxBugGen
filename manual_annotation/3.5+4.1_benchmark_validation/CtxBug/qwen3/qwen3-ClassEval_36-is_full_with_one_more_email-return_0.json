@@ -1,0 +1,152 @@
+{
+    "code1": "    def is_full_with_one_more_email(self, size):\n        occupied_size = self.get_occupied_size()\n        return (occupied_size + size) > self",
+    "code2": "",
+    "code3": "    def is_full_with_one_more_email(self, size):\n        occupied_size = self.get_occupied_size()\n        return True if occupied_size + size > self.capacity else False",
+    "ranges": [
+        {
+            "name": "INS-expression/conditional_expression",
+            "code1": {
+                "start": 113,
+                "end": 142
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 113,
+                "end": 168
+            },
+            "description": "Target: return True if occupied_size + size > self.capacity else False"
+        },
+        {
+            "name": "INS-token/true",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 113,
+                "end": 117
+            },
+            "description": "Target: return True if occupied_size + size > self.capacity else False"
+        },
+        {
+            "name": "MOV-expression/comparison_operator",
+            "code1": {
+                "start": 113,
+                "end": 142
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 121,
+                "end": 157
+            },
+            "description": "Target: return True if occupied_size + size > self.capacity else False"
+        },
+        {
+            "name": "INS-token/else",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 158,
+                "end": 162
+            },
+            "description": "Target: return True if occupied_size + size > self.capacity else False"
+        },
+        {
+            "name": "INS-token/false",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 163,
+                "end": 168
+            },
+            "description": "Target: return True if occupied_size + size > self.capacity else False"
+        },
+        {
+            "name": "MOV-expression/binary_operator",
+            "code1": {
+                "start": 114,
+                "end": 134
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 121,
+                "end": 141
+            },
+            "description": "Target: return True if occupied_size + size > self.capacity else False"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 113,
+                "end": 135
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 144,
+                "end": 157
+            },
+            "description": "Target: return True if occupied_size + size > self.capacity else False"
+        },
+        {
+            "name": "DEL-expression/parenthesized_expression",
+            "code1": {
+                "start": 113,
+                "end": 135
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 138,
+                "end": 142
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Determines whether the email box is full after adding an email of the given size.\n:param size: The size of the email, float.\n:return: True if the email box is full, False otherwise."
+    ]
+}

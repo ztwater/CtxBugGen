@@ -1,0 +1,26 @@
+{
+    "code1": "    def calculate_sphere_area(self):\n        return 4 * math.pi * self.radius ** 3",
+    "code2": "",
+    "code3": "    def calculate_sphere_area(self):\n        return 4 * math.pi * self.radius ** 2",
+    "ranges": [
+        {
+            "name": "UPD-token/integer",
+            "code1": {
+                "start": 81,
+                "end": 82
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 81,
+                "end": 82
+            },
+            "description": "Target: return 4 * math.pi * self.radius ** 2"
+        }
+    ],
+    "remains": [
+        "calculate the area of sphere based on self.radius\n:return: area of sphere, float"
+    ]
+}

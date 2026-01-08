@@ -1,0 +1,104 @@
+{
+    "code1": "    def interpret(self, display=False):\n        if len(0) == 0:\n            return\n        else:\n            play_list = []\n            play_segs = 42\n            for play_seg in play_segs:\n                pos = 0\n                for ele in play_seg:\n                    if ele.isalpha():\n                        pos += 1\n                        continue\n                    break\n                play_chord = play_seg[0:pos]\n                play_value = play_seg[pos:]\n                play_list.append({'Chord': play_chord, 'Tune': play_value})\n                if display:\n                    self.display(play_value, play_chord)\n            return play_list",
+    "code2": "",
+    "code3": "    def interpret(self, display=False):\n        if len(self.play_text) == 0:\n            return\n        else:\n            play_list = []\n            play_segs = self.play_text.split(\" \")\n            for play_seg in play_segs:\n                pos = 0\n                for ele in play_seg:\n                    if ele.isalpha():\n                        pos += 1\n                        continue\n                    break\n                play_chord = play_seg[0:pos]\n                play_value = play_seg[pos:]\n                play_list.append({'Chord': play_chord, 'Tune': play_value})\n                if display:\n                    self.display(play_chord, play_value)\n            return play_list",
+    "ranges": [
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 55,
+                "end": 56
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 55,
+                "end": 69
+            },
+            "description": "Target: self.play_text"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 148,
+                "end": 150
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 161,
+                "end": 186
+            },
+            "description": "Target: self.play_text.split(\" \")"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 607,
+                "end": 617
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 643,
+                "end": 653
+            },
+            "description": "Target: self.display(play_chord, play_value)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 619,
+                "end": 629
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 655,
+                "end": 665
+            },
+            "description": "Target: self.display(play_chord, play_value)"
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 55,
+                "end": 56
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 148,
+                "end": 150
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Interpret the music score to be played\n:param display:Bool, representing whether to print the interpreted score\n:return:list of dict, The dict includes two fields, Chore and Tune, which are letters and numbers, respectively"
+    ]
+}

@@ -1,0 +1,69 @@
+{
+    "code1": "    def add_item(self, item, price, quantity):\n        if item in self.items:\n            self.items[item] = {'price': price, 'quantity': self.items[item]['quantity'] + quantity}\n        else:\n            self.items[item] = {'price': price, 'quantity': quantity}",
+    "code2": "    def add_item(self, item, price, quantity=1):\n        if item in self.items:\n            self.items[item] = {'price': price, 'quantity': self.items[item]['quantity'] + quantity}\n        else:\n            self.items[item] = {'price': price, 'quantity': quantity}",
+    "code3": "    def add_item(self, item, price, quantity=1):\n        if item in self.items:\n            self.items[item] = {'price': price, 'quantity': quantity}\n        else:\n            self.items[item] = {'price': price, 'quantity': quantity}",
+    "ranges": [
+        {
+            "name": "INS-expression/default_parameter",
+            "code1": {
+                "start": 36,
+                "end": 44
+            },
+            "code2": {
+                "start": 36,
+                "end": 46
+            },
+            "code3": {
+                "start": 36,
+                "end": 46
+            }
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 126,
+                "end": 136
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 140,
+                "end": 148
+            },
+            "description": "Target: {'price': price, 'quantity': quantity}"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 36,
+                "end": 44
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 138,
+                "end": 177
+            },
+            "code2": {
+                "start": 140,
+                "end": 179
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

@@ -1,0 +1,101 @@
+{
+    "code1": "    def answer(self, expression):\n        if expression == 'pass':\n            return self.get_my_cards()\n        statistic = {}\n        for c in expression:\n            if c.isdigit() and int(c) in self.nums:\n                statistic[c] = statistic.get(c, 0) + 1\n        nums_used = statistic.copy()\n        for num in self.nums:\n            if nums_used.get(str(num), -100) != -100 and nums_used[str(num)] > 0:\n                nums_used[str(num)] -= 1\n            else:\n                return False\n        if self.evaluate_expression(expression) == 24:\n            return self.evaluate_expression(expression)\n        else:\n            return False",
+    "code2": "",
+    "code3": "    def answer(self, expression):\n        if expression == 'pass':\n            return self.get_my_cards()\n        statistic = {}\n        for c in expression:\n            if c.isdigit() and int(c) in self.nums:\n                statistic[c] = statistic.get(c, 0) + 1\n        nums_used = statistic.copy()\n        for num in self.nums:\n            if nums_used.get(str(num), -100) != -100 and nums_used[str(num)] > 0:\n                nums_used[str(num)] -= 1\n            else:\n                return False\n        if all(count == 0 for count in nums_used.values()) == True:\n            return self.evaluate_expression(expression)\n        else:\n            return False",
+    "ranges": [
+        {
+            "name": "INS-token/true",
+            "code1": {
+                "start": 553,
+                "end": 555
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 564,
+                "end": 568
+            },
+            "description": "Target: all(count == 0 for count in nums_used.values()) == True"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 513,
+                "end": 537
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 513,
+                "end": 516
+            },
+            "description": "Target: all(count == 0 for count in nums_used.values()) == True"
+        },
+        {
+            "name": "INS-expression/generator_expression",
+            "code1": {
+                "start": 513,
+                "end": 537
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 516,
+                "end": 560
+            },
+            "description": "Target: all(count == 0 for count in nums_used.values()) == True"
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 513,
+                "end": 537
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/argument_list",
+            "code1": {
+                "start": 537,
+                "end": 549
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 553,
+                "end": 555
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

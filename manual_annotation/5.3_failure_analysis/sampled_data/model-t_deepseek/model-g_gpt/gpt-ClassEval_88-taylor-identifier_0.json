@@ -1,0 +1,242 @@
+{
+    "code1": "    def taylor(self, x, n):\n        a = 1\n        self = self / 180 * a\n        pi = self\n        for count in range(1, n + 1):\n            if count % 2 != 0:\n                a -= (self ** (2 * count)) / self.factorial(2 * count)\n            else:\n                a += (self ** (2 * count)) / self.factorial(2 * count)\n            count += 1\n        return a",
+    "code2": "    def taylor(self, x, n):\n        a = 1\n        self = x / 180 * pi\n        pi = self\n        for count in range(1, n + 1):\n            if count % 2 != 0:\n                a -= (self ** (2 * count)) / self.factorial(2 * count)\n            else:\n                a += (self ** (2 * count)) / self.factorial(2 * count)\n        return a",
+    "code3": "    def taylor(self, x, n):\n        a = 1\n        x = x / 180 * pi\n        count = 1\n        for k in range(1, n):\n            if count % 2 != 0:\n                a -= (x ** (2 * k)) / self.factorial(2 * k)\n            else:\n                a += (x ** (2 * k)) / self.factorial(2 * k)\n            count += 1\n        return a",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 102,
+                "end": 107
+            },
+            "code2": {
+                "start": 100,
+                "end": 105
+            },
+            "code3": {
+                "start": 97,
+                "end": 98
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 50,
+                "end": 54
+            },
+            "code2": {
+                "start": 50,
+                "end": 54
+            },
+            "code3": {
+                "start": 50,
+                "end": 51
+            },
+            "description": "Target: x"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 80,
+                "end": 82
+            },
+            "code2": {
+                "start": 78,
+                "end": 80
+            },
+            "code3": {
+                "start": 75,
+                "end": 80
+            }
+        },
+        {
+            "name": "INS-token/integer",
+            "code1": {
+                "start": 85,
+                "end": 89
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 83,
+                "end": 84
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 70,
+                "end": 71
+            },
+            "code2": {
+                "start": 67,
+                "end": 69
+            },
+            "code3": {
+                "start": 64,
+                "end": 66
+            }
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 120,
+                "end": 125
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 111,
+                "end": 112
+            },
+            "description": "Target: n"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 57,
+                "end": 61
+            },
+            "code2": {
+                "start": 57,
+                "end": 58
+            },
+            "code3": {
+                "start": 54,
+                "end": 55
+            },
+            "description": "Target: x"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 181,
+                "end": 185
+            },
+            "code2": {
+                "start": 179,
+                "end": 183
+            },
+            "code3": {
+                "start": 168,
+                "end": 169
+            },
+            "description": "Target: x"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 223,
+                "end": 228
+            },
+            "code2": {
+                "start": 221,
+                "end": 226
+            },
+            "code3": {
+                "start": 203,
+                "end": 204
+            },
+            "description": "Target: k"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 270,
+                "end": 274
+            },
+            "code2": {
+                "start": 268,
+                "end": 272
+            },
+            "code3": {
+                "start": 246,
+                "end": 247
+            },
+            "description": "Target: x"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 194,
+                "end": 199
+            },
+            "code2": {
+                "start": 192,
+                "end": 197
+            },
+            "code3": {
+                "start": 178,
+                "end": 179
+            },
+            "description": "Target: k"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 312,
+                "end": 317
+            },
+            "code2": {
+                "start": 310,
+                "end": 315
+            },
+            "code3": {
+                "start": 281,
+                "end": 282
+            },
+            "description": "Target: k"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 283,
+                "end": 288
+            },
+            "code2": {
+                "start": 281,
+                "end": 286
+            },
+            "code3": {
+                "start": 256,
+                "end": 257
+            },
+            "description": "Target: k"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 85,
+                "end": 89
+            },
+            "code2": {
+                "start": 83,
+                "end": 87
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 120,
+                "end": 125
+            },
+            "code2": {
+                "start": 118,
+                "end": 123
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

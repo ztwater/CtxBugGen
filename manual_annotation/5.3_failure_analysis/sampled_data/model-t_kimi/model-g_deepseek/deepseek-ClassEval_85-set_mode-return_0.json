@@ -1,0 +1,39 @@
+{
+    "code1": "    def set_mode(self, mode):\n        if mode in ['heat', 'cool']:\n            self.mode = mode\n        else:\n            raise ValueError(\"Invalid mode. Only 'heat' or 'cool' are allowed.\")",
+    "code2": "    def set_mode(self, mode):\n        if mode in ['heat', 'cool']:\n            self.mode = mode\n        else:\n            raise ValueError(\"Invalid mode. Only 'heat' or 'cool' are allowed.\")",
+    "code3": "    def set_mode(self, mode):\n        if mode in ['heat', 'cool']:\n            self.mode = mode\n        else:\n            return False",
+    "ranges": [
+        {
+            "name": "INS-statement/return_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 122,
+                "end": 190
+            },
+            "code3": {
+                "start": 122,
+                "end": 134
+            },
+            "description": "Target: return False"
+        },
+        {
+            "name": "DEL-statement/raise_statement",
+            "code1": {
+                "start": 122,
+                "end": 190
+            },
+            "code2": {
+                "start": 122,
+                "end": 190
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

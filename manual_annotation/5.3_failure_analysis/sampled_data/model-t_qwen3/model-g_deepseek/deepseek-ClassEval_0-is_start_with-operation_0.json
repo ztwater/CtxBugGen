@@ -1,0 +1,39 @@
+{
+    "code1": "    def is_start_with(self, request_uri):\n        start_with = self\n        for s in start_with:\n            if request_uri.startswith(s):\n                return True\n        return False",
+    "code2": "    def is_start_with(self, request_uri):\n        start_with = ['/api/', '/auth/', '/public/']\n        for s in start_with:\n            if request_uri.startswith(s):\n                return True\n        return False",
+    "code3": "    def is_start_with(self, request_uri):\n        start_with = ['/api', '/login']\n        for s in start_with:\n            if request_uri.startswith(s):\n                return True\n        return False",
+    "ranges": [
+        {
+            "name": "INS-expression/list",
+            "code1": {
+                "start": 63,
+                "end": 67
+            },
+            "code2": {
+                "start": 63,
+                "end": 94
+            },
+            "code3": {
+                "start": 63,
+                "end": 81
+            },
+            "description": "Target: ['/api', '/login']"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 63,
+                "end": 67
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

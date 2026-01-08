@@ -1,0 +1,229 @@
+{
+    "code1": "    def rail_fence_cipher(self, plain_text, rails):\n        fence = [['\\n' for _ in range(len(rails))] for 0 in range(rails)]\n        direction = -1\n        row, col = 0, 0\n        for char in rails:\n            if row == 0 or row == rails-1:\n                direction = -direction\n            plain_text[row][col] = char\n            col += 1\n            row += direction\n        encrypted_text = ''\n        for i in range(rails):\n            for j in range(len(rails)):\n                if plain_text[i][j] != '\\n':\n                    encrypted_text += plain_text[i][j]\n        return encrypted_text",
+    "code2": "",
+    "code3": "    def rail_fence_cipher(self, plain_text, rails):\n        fence = [['\\n' for _ in range(len(plain_text))] for _ in range(rails)]\n        direction = -1\n        row, col = 0, 0\n        for char in plain_text:\n            if row == 0 or row == rails-1:\n                direction = -direction\n            fence[row][col] = char\n            col += 1\n            row += direction\n        encrypted_text = ''\n        for i in range(rails):\n            for j in range(len(plain_text)):\n                if fence[i][j] != '\\n':\n                    encrypted_text += fence[i][j]\n        return encrypted_text",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 193,
+                "end": 198
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 198,
+                "end": 208
+            },
+            "description": "Target: plain_text"
+        },
+        {
+            "name": "INS-expression/list_comprehension",
+            "code1": {
+                "start": 68,
+                "end": 125
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 68,
+                "end": 130
+            },
+            "description": "Target: _"
+        },
+        {
+            "name": "INS-expression/list_comprehension",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 69,
+                "end": 107
+            },
+            "description": "Target: plain_text"
+        },
+        {
+            "name": "INS-block/for_in_clause",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 108,
+                "end": 129
+            },
+            "description": "Target: _"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 112,
+                "end": 113
+            },
+            "description": "Target: _"
+        },
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 112,
+                "end": 124
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 117,
+                "end": 129
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 294,
+                "end": 304
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 304,
+                "end": 309
+            },
+            "description": "Target: fence"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 462,
+                "end": 467
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 467,
+                "end": 477
+            },
+            "description": "Target: plain_text"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 490,
+                "end": 500
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 500,
+                "end": 505
+            },
+            "description": "Target: fence"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 554,
+                "end": 564
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 559,
+                "end": 564
+            },
+            "description": "Target: fence"
+        },
+        {
+            "name": "DEL-expression/list_comprehension",
+            "code1": {
+                "start": 69,
+                "end": 102
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/ERROR",
+            "code1": {
+                "start": 107,
+                "end": 111
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/ERROR",
+            "code1": {
+                "start": 103,
+                "end": 124
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/list",
+            "code1": {
+                "start": 68,
+                "end": 125
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Encrypts the plaintext using the Rail Fence cipher.\n:param plaintext: The plaintext to encrypt, str.\n:return: The ciphertext, str."
+    ]
+}

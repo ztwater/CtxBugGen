@@ -1,0 +1,39 @@
+{
+    "code1": "    def check_won(self, map):\n        for i in range(self.n):\n            for j in range(self.n):\n                if self.player_map[i][j] != self.MINE:\n                    return False\n        return True",
+    "code2": "    def check_won(self):\n        for i in range(self.n):\n            for j in range(self.n):\n                if self.player_map[i][j] == '-' and self.minesweeper_map[i][j] != 'X':\n                    return False\n        return True",
+    "code3": "    def check_won(self, map):\n        for i in range(self.n):\n            for j in range(self.n):\n                if map[i][j] == '-' and self.minesweeper_map[i][j] != 'X':\n                    return False\n        return True",
+    "ranges": [
+        {
+            "name": "INS-expression/boolean_operator",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 112,
+                "end": 178
+            },
+            "code3": {
+                "start": 117,
+                "end": 171
+            },
+            "description": "Target: map[i][j] == '-' and self.minesweeper_map[i][j] != 'X'"
+        },
+        {
+            "name": "DEL-expression/comparison_operator",
+            "code1": {
+                "start": 117,
+                "end": 151
+            },
+            "code2": {
+                "start": 112,
+                "end": 140
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

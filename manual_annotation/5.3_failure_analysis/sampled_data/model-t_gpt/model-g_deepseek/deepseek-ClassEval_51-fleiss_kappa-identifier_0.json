@@ -1,0 +1,341 @@
+{
+    "code1": "    def fleiss_kappa(testData, N, k, n):\n        dataMat = np.mat(testData, float)\n        oneMat = np.ones((k, 1))\n        sum = 0.0\n        P0 = 0.0\n        for i in range(N):\n            temp = 0.0\n            for j in range(k):\n                temp += dataMat[i, j]\n                P0 += 1.0 * dataMat[i, j] ** 2\n            P0 -= temp\n            P0 /= (temp - 1) * temp\n            sum += P0\n        sum = 1.0 * sum / N\n        ysum = np.sum(dataMat, axis=0)\n        for j in range(k):\n            ysum[0, j] = (ysum[0, j] / (N * n)) ** 2\n        Pe = np.sum(ysum) * N * n * 1.0\n        ans = (sum - Pe) / (1 - Pe)\n        return ans[0, 0]",
+    "code2": "    def fleiss_kappa(testData, N, k, n):\n        dataMat = np.mat(testData)\n        oneMat = np.ones((k, 1))\n        sum = 0.0\n        for i in range(N):\n            temp = 0.0\n            P0 = 0.0\n            for j in range(k):\n                temp += dataMat[i, j]\n                P0 += 1.0 * dataMat[i, j] ** 2\n            P0 -= temp\n            P0 /= (temp - 1) * temp\n            sum += P0\n        sum = 1.0 * sum / N\n        ysum = np.sum(dataMat, axis=0)\n        for j in range(k):\n            ysum[0, j] = (ysum[0, j] / (N * n)) ** 2\n        Pe = np.sum(ysum) * N * n * 1.0\n        ans = (sum - Pe) / (1 - Pe)\n        return ans[0, 0]",
+    "code3": "    def fleiss_kappa(testData, N, k, n):\n        dataMat = np.mat(testData, float)\n        oneMat = np.ones((k, 1))\n        sum = 0.0\n        P0 = 0.0\n        for i in range(N):\n            temp = 0.0\n            for j in range(k):\n                sum += dataMat[i, j]\n                temp += 1.0 * dataMat[i, j] ** 2\n            temp -= n\n            temp /= (n - 1) * n\n            P0 += temp\n        P0 = 1.0 * P0 / N\n        ysum = np.sum(dataMat, axis=0)\n        for i in range(k):\n            ysum[0, i] = (ysum[0, i] / sum) ** 2\n        Pe = ysum * oneMat * 1.0\n        ans = (P0 - Pe) / (1 - Pe)\n        return ans[0, 0]",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 477,
+                "end": 478
+            },
+            "code2": {
+                "start": 474,
+                "end": 475
+            },
+            "code3": {
+                "start": 472,
+                "end": 473
+            },
+            "description": "Target: i"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 406,
+                "end": 409
+            },
+            "code2": {
+                "start": 403,
+                "end": 406
+            },
+            "code3": {
+                "start": 403,
+                "end": 405
+            },
+            "description": "Target: P0"
+        },
+        {
+            "name": "MOV-token/*/*",
+            "code1": {
+                "start": 575,
+                "end": 576
+            },
+            "code2": {
+                "start": 572,
+                "end": 573
+            },
+            "code3": {
+                "start": 554,
+                "end": 555
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 329,
+                "end": 331
+            },
+            "code2": {
+                "start": 326,
+                "end": 328
+            },
+            "code3": {
+                "start": 330,
+                "end": 334
+            },
+            "description": "Target: temp"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 335,
+                "end": 339
+            },
+            "code2": {
+                "start": 332,
+                "end": 336
+            },
+            "code3": {
+                "start": 338,
+                "end": 339
+            },
+            "description": "Target: n"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 352,
+                "end": 354
+            },
+            "code2": {
+                "start": 349,
+                "end": 351
+            },
+            "code3": {
+                "start": 352,
+                "end": 356
+            },
+            "description": "Target: temp"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 388,
+                "end": 391
+            },
+            "code2": {
+                "start": 385,
+                "end": 388
+            },
+            "code3": {
+                "start": 384,
+                "end": 386
+            },
+            "description": "Target: P0"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 395,
+                "end": 397
+            },
+            "code2": {
+                "start": 392,
+                "end": 394
+            },
+            "code3": {
+                "start": 390,
+                "end": 394
+            },
+            "description": "Target: temp"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 418,
+                "end": 421
+            },
+            "code2": {
+                "start": 415,
+                "end": 418
+            },
+            "code3": {
+                "start": 414,
+                "end": 416
+            },
+            "description": "Target: P0"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 577,
+                "end": 578
+            },
+            "code2": {
+                "start": 574,
+                "end": 575
+            },
+            "code3": {
+                "start": 549,
+                "end": 553
+            },
+            "description": "Target: ysum"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 558,
+                "end": 574
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 556,
+                "end": 562
+            },
+            "description": "Target: oneMat"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 371,
+                "end": 375
+            },
+            "code2": {
+                "start": 368,
+                "end": 372
+            },
+            "code3": {
+                "start": 370,
+                "end": 371
+            },
+            "description": "Target: n"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 512,
+                "end": 513
+            },
+            "code2": {
+                "start": 509,
+                "end": 510
+            },
+            "code3": {
+                "start": 507,
+                "end": 508
+            },
+            "description": "Target: i"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 600,
+                "end": 603
+            },
+            "code2": {
+                "start": 597,
+                "end": 600
+            },
+            "code3": {
+                "start": 584,
+                "end": 586
+            },
+            "description": "Target: P0"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 248,
+                "end": 252
+            },
+            "code2": {
+                "start": 245,
+                "end": 249
+            },
+            "code3": {
+                "start": 248,
+                "end": 251
+            },
+            "description": "Target: sum"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 286,
+                "end": 288
+            },
+            "code2": {
+                "start": 283,
+                "end": 285
+            },
+            "code3": {
+                "start": 285,
+                "end": 289
+            },
+            "description": "Target: temp"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 359,
+                "end": 363
+            },
+            "code2": {
+                "start": 356,
+                "end": 360
+            },
+            "code3": {
+                "start": 361,
+                "end": 362
+            },
+            "description": "Target: n"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 531,
+                "end": 538
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 526,
+                "end": 529
+            },
+            "description": "Target: sum"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 526,
+                "end": 527
+            },
+            "code2": {
+                "start": 523,
+                "end": 524
+            },
+            "code3": {
+                "start": 521,
+                "end": 522
+            },
+            "description": "Target: i"
+        },
+        {
+            "name": "DEL-expression/parenthesized_expression",
+            "code1": {
+                "start": 531,
+                "end": 538
+            },
+            "code2": {
+                "start": 528,
+                "end": 535
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 558,
+                "end": 574
+            },
+            "code2": {
+                "start": 555,
+                "end": 571
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

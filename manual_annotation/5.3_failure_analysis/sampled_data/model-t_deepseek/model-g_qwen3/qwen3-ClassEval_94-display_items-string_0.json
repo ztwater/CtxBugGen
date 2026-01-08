@@ -1,0 +1,24 @@
+{
+    "code1": "    def display_items(self):\n        if not self.inventory:\n            return False\n        else:\n            items = []\n            for item_name, item_info in self.inventory.items():\n                items.append(f\"{item_name}: ${item_info['price']} - Quantity: {item_info['quantity']}\")\n            return \"\\n\".join(items)",
+    "code2": "    def display_items(self):\n        if not self.inventory:\n            return False\n        else:\n            items = []\n            for item_name, item_info in self.inventory.items():\n                items.append(f\"{item_name}: ${item_info['price']} - Quantity: {item_info['quantity']}\")\n            return \"\\n\".join(items)",
+    "code3": "    def display_items(self):\n        if not self.inventory:\n            return False\n        else:\n            items = []\n            for item_name, item_info in self.inventory.items():\n                items.append(f\"{item_name} - ${item_info['price']} [{item_info['quantity']}]\")\n            return \"\\n\".join(items)",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 215,
+                "end": 288
+            },
+            "code2": {
+                "start": 215,
+                "end": 288
+            },
+            "code3": {
+                "start": 215,
+                "end": 279
+            },
+            "description": "Target: f\"{item_name} - ${item_info['price']} [{item_info['quantity']}]\""
+        }
+    ],
+    "remains": []
+}

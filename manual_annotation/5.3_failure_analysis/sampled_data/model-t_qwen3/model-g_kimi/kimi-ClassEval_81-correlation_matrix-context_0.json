@@ -1,0 +1,250 @@
+{
+    "code1": "    def correlation_matrix(data):\n        matrix = []\n        for i in range(len(data[0])):\n            row = []\n            for j in range(len(data[0])):\n                column1 = [row[i] for row in data]\n                column2 = [row[j] for row in data]\n                correlation = (sum((x - sum(column1)/len(column1))*(y - sum(column2)/len(column2)) for x, y in zip(column1, column2)) / len(column1)) / ((sum((x - sum(column1)/len(column1))**2 for x in column1) / len(column1))**0.5 * (sum((y - sum(column2)/len(column2))**2 for y in column2) / len(column2))**0.5)\n                row.append(correlation)\n            matrix.append(row)\n        return matrix",
+    "code2": "    def correlation_matrix(data):\n        matrix = []\n        for i in range(len(data[0])):\n            row = []\n            for j in range(len(data[0])):\n                column1 = [row[i] for row in data]\n                column2 = [row[j] for row in data]\n                correlation = (sum((x - sum(column1)/len(column1))*(y - sum(column2)/len(column2)) for x, y in zip(column1, column2)) / len(column1)) / ((sum((x - sum(column1)/len(column1))**2 for x in column1) / len(column1))**0.5 * (sum((y - sum(column2)/len(column2))**2 for y in column2) / len(column2))**0.5)\n                row.append(correlation)\n            matrix.append(row)\n        return matrix",
+    "code3": "    def correlation_matrix(data):\n        matrix = []\n        for i in range(len(data[0])):\n            row = []\n            for j in range(len(data[0])):\n                column1 = [row[i] for row in data]\n                column2 = [row[j] for row in data]\n                correlation = Statistics3.correlation(column1, column2)\n                row.append(correlation)\n            matrix.append(row)\n        return matrix",
+    "ranges": [
+        {
+            "name": "MOV-expression/call",
+            "code1": {
+                "start": 368,
+                "end": 389
+            },
+            "code2": {
+                "start": 368,
+                "end": 389
+            },
+            "code3": {
+                "start": 287,
+                "end": 328
+            },
+            "description": "Target: Statistics3.correlation(column1, column2)"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 368,
+                "end": 371
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 287,
+                "end": 310
+            },
+            "description": "Target: Statistics3.correlation(column1, column2)"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 368,
+                "end": 371
+            },
+            "code2": {
+                "start": 368,
+                "end": 371
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 288,
+                "end": 291
+            },
+            "code2": {
+                "start": 288,
+                "end": 291
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 292,
+                "end": 355
+            },
+            "code2": {
+                "start": 292,
+                "end": 355
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/pattern_list",
+            "code1": {
+                "start": 360,
+                "end": 364
+            },
+            "code2": {
+                "start": 360,
+                "end": 364
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/for_in_clause",
+            "code1": {
+                "start": 356,
+                "end": 389
+            },
+            "code2": {
+                "start": 356,
+                "end": 389
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/generator_expression",
+            "code1": {
+                "start": 291,
+                "end": 390
+            },
+            "code2": {
+                "start": 291,
+                "end": 390
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 288,
+                "end": 390
+            },
+            "code2": {
+                "start": 288,
+                "end": 390
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token//",
+            "code1": {
+                "start": 391,
+                "end": 392
+            },
+            "code2": {
+                "start": 391,
+                "end": 392
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 393,
+                "end": 405
+            },
+            "code2": {
+                "start": 393,
+                "end": 405
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 288,
+                "end": 405
+            },
+            "code2": {
+                "start": 288,
+                "end": 405
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/parenthesized_expression",
+            "code1": {
+                "start": 287,
+                "end": 406
+            },
+            "code2": {
+                "start": 287,
+                "end": 406
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token//",
+            "code1": {
+                "start": 407,
+                "end": 408
+            },
+            "code2": {
+                "start": 407,
+                "end": 408
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/parenthesized_expression",
+            "code1": {
+                "start": 409,
+                "end": 570
+            },
+            "code2": {
+                "start": 409,
+                "end": 570
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/binary_operator",
+            "code1": {
+                "start": 287,
+                "end": 570
+            },
+            "code2": {
+                "start": 287,
+                "end": 570
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

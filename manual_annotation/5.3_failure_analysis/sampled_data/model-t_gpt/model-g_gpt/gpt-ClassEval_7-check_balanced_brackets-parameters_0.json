@@ -1,0 +1,385 @@
+{
+    "code1": "    def check_balanced_brackets(self, expression):\n        self.stack = []\n        for char in expression:\n            if char in \"({[\":\n                self.stack.append(char)\n            else:\n                if not self.stack:\n                    return False\n                top = self.stack.pop()\n                if top == \"(\":\n                    if char != \")\":\n                        return False\n                if top == \"{\":\n                    if char != \"}\":\n                        return False\n                if top == \"[\":\n                    if char != \"]\":\n                        return False\n        if self.stack:\n            return False\n        return True",
+    "code2": "    def check_balanced_brackets(self):\n        stack = []\n        for char in self.expr:\n            if char in self.left_brackets:\n                stack.append(char)\n            else:\n                if not stack:\n                    return False\n                last_open = stack.pop()\n                if last_open == \"(\" and char != \")\":\n                    return False\n                if last_open == \"{\" and char != \"}\":\n                    return False\n                if last_open == \"[\" and char != \"]\":\n                    return False\n        return not stack",
+    "code3": "    def check_balanced_brackets(self):\n        self.clear_expr()\n        for Brkt in self.expr:\n            if Brkt in self.left_brackets:\n                self.stack.append(Brkt)\n            else:\n                Current_Brkt = self.stack.pop()\n                if Current_Brkt == \"(\":\n                    if Brkt != \")\":\n                        return False\n                if Current_Brkt == \"{\":\n                    if Brkt != \"}\":\n                        return False\n                if Current_Brkt == \"[\":\n                    if Brkt != \"]\":\n                        return False\n        if self.stack:\n            return False\n        return True",
+    "ranges": [
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 59,
+                "end": 74
+            },
+            "code2": {
+                "start": 47,
+                "end": 57
+            },
+            "code3": {
+                "start": 47,
+                "end": 64
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 87,
+                "end": 91
+            },
+            "code2": {
+                "start": 70,
+                "end": 74
+            },
+            "code3": {
+                "start": 77,
+                "end": 81
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 78,
+                "end": 87
+            },
+            "code3": {
+                "start": 85,
+                "end": 94
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 122,
+                "end": 126
+            },
+            "code2": {
+                "start": 104,
+                "end": 108
+            },
+            "code3": {
+                "start": 111,
+                "end": 115
+            }
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 130,
+                "end": 135
+            },
+            "code2": {
+                "start": 112,
+                "end": 130
+            },
+            "code3": {
+                "start": 119,
+                "end": 137
+            }
+        },
+        {
+            "name": "MOV-block/if_statement",
+            "code1": {
+                "start": 526,
+                "end": 613
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 261,
+                "end": 357
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 171,
+                "end": 175
+            },
+            "code2": {
+                "start": 161,
+                "end": 165
+            },
+            "code3": {
+                "start": 173,
+                "end": 177
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 279,
+                "end": 282
+            },
+            "code2": {
+                "start": 264,
+                "end": 273
+            },
+            "code3": {
+                "start": 213,
+                "end": 225
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 529,
+                "end": 532
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 264,
+                "end": 276
+            }
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 536,
+                "end": 539
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 280,
+                "end": 283
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 321,
+                "end": 324
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 377,
+                "end": 389
+            }
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 328,
+                "end": 331
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 393,
+                "end": 396
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 425,
+                "end": 428
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 490,
+                "end": 502
+            }
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 432,
+                "end": 435
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 506,
+                "end": 509
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 564,
+                "end": 568
+            },
+            "code2": {
+                "start": 500,
+                "end": 504
+            },
+            "code3": {
+                "start": 308,
+                "end": 312
+            }
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 572,
+                "end": 575
+            },
+            "code2": {
+                "start": 508,
+                "end": 511
+            },
+            "code3": {
+                "start": 316,
+                "end": 319
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 356,
+                "end": 360
+            },
+            "code2": {
+                "start": 328,
+                "end": 332
+            },
+            "code3": {
+                "start": 421,
+                "end": 425
+            }
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 364,
+                "end": 367
+            },
+            "code2": {
+                "start": 336,
+                "end": 339
+            },
+            "code3": {
+                "start": 429,
+                "end": 432
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 460,
+                "end": 464
+            },
+            "code2": {
+                "start": 414,
+                "end": 418
+            },
+            "code3": {
+                "start": 534,
+                "end": 538
+            }
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 468,
+                "end": 471
+            },
+            "code2": {
+                "start": 422,
+                "end": 425
+            },
+            "code3": {
+                "start": 542,
+                "end": 545
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 38,
+                "end": 48
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/assignment",
+            "code1": {
+                "start": 59,
+                "end": 74
+            },
+            "code2": {
+                "start": 47,
+                "end": 57
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 95,
+                "end": 105
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 130,
+                "end": 135
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-block/if_statement",
+            "code1": {
+                "start": 211,
+                "end": 262
+            },
+            "code2": {
+                "start": 201,
+                "end": 247
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "parameters [31,37] ((self))"
+    ]
+}

@@ -1,0 +1,26 @@
+{
+    "code1": "    def calculate_word_frequency(self, words_list):\n        word_frequency = Counter(words_list[0])\n        for words in words_list:\n            word_frequency.update(words)\n        sorted_word_frequency = dict(sorted(word_frequency.items(), key=lambda x: x[1], reverse=True))\n        top_5_word_frequency = dict(list(sorted_word_frequency.items())[:5])\n        return top_5_word_frequency",
+    "code2": "",
+    "code3": "    def calculate_word_frequency(self, words_list):\n        word_frequency = Counter()\n        for words in words_list:\n            word_frequency.update(words)\n        sorted_word_frequency = dict(sorted(word_frequency.items(), key=lambda x: x[1], reverse=True))\n        top_5_word_frequency = dict(list(sorted_word_frequency.items())[:5])\n        return top_5_word_frequency",
+    "ranges": [
+        {
+            "name": "DEL-expression/subscript",
+            "code1": {
+                "start": 85,
+                "end": 98
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Calculate the word frequency of each word in the list of words list, and sort the word frequency dictionary by value in descending order.\n:param words_list: a list of words lists\n:return: top 5 word frequency dictionary, a dictionary of word frequency, key is word, value is frequency",
+        "call [77,86] (Counter())"
+    ]
+}

@@ -1,0 +1,42 @@
+{
+    "code1": "    def cos(self, x):\n        return round(self.taylor(x, 0), 4)",
+    "code2": "",
+    "code3": "    def cos(self, x):\n        return round(self.taylor(x, 50), 10)",
+    "ranges": [
+        {
+            "name": "UPD-token/integer",
+            "code1": {
+                "start": 62,
+                "end": 63
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 63,
+                "end": 65
+            },
+            "description": "Target: 10"
+        },
+        {
+            "name": "UPD-token/integer",
+            "code1": {
+                "start": 58,
+                "end": 59
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 58,
+                "end": 60
+            },
+            "description": "Target: 50"
+        }
+    ],
+    "remains": [
+        "Calculate the cos value of the x-degree angle\n:param x:float\n:return:float"
+    ]
+}

@@ -1,0 +1,40 @@
+{
+    "code1": "    def is_start_with(self, request_uri):\n        start_with = ['http://', 'https://']\n        for s in start_with:\n            if request_uri.startswith(s):\n                return True\n        return False",
+    "code2": "    def is_start_with(self, request_uri):\n        start_with = ['http://', 'https://']\n        for s in start_with:\n            if request_uri.startswith(s):\n                return True\n        return False",
+    "code3": "    def is_start_with(self, request_uri):\n        start_with = ['/api', '/login']\n        for s in start_with:\n            if request_uri.startswith(s):\n                return True\n        return False",
+    "ranges": [
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 64,
+                "end": 73
+            },
+            "code2": {
+                "start": 64,
+                "end": 73
+            },
+            "code3": {
+                "start": 64,
+                "end": 70
+            },
+            "description": "Target: '/api'"
+        },
+        {
+            "name": "UPD-token/string",
+            "code1": {
+                "start": 75,
+                "end": 85
+            },
+            "code2": {
+                "start": 75,
+                "end": 85
+            },
+            "code3": {
+                "start": 72,
+                "end": 80
+            },
+            "description": "Target: '/login'"
+        }
+    ],
+    "remains": []
+}

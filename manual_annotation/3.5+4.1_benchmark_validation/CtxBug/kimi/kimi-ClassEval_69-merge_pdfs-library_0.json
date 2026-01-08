@@ -1,0 +1,104 @@
+{
+    "code1": "    def merge_pdfs(self, output_filepath):\n        pdf_writer = b''\n        for reader in self.readers:\n            for page_num in range(len(reader.pages)):\n                page = reader.pages[page_num]\n                pdf_writer += page\n        with open(output_filepath, 'wb') as out:\n            out.write(pdf_writer)\n        return f\"Merged PDFs saved at {output_filepath}\"",
+    "code2": "",
+    "code3": "    def merge_pdfs(self, output_filepath):\n        pdf_writer = PyPDF2.PdfWriter()\n        for reader in self.readers:\n            for page_num in range(len(reader.pages)):\n                page = reader.pages[page_num]\n                pdf_writer.add_page(page)\n        with open(output_filepath, 'wb') as out:\n            pdf_writer.write(out)\n        return f\"Merged PDFs saved at {output_filepath}\"",
+    "ranges": [
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 64,
+                "end": 67
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 64,
+                "end": 82
+            },
+            "description": "Target: PyPDF2.PdfWriter()"
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 220,
+                "end": 238
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 235,
+                "end": 260
+            },
+            "description": "Target: pdf_writer.add_page(page)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 300,
+                "end": 303
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 322,
+                "end": 332
+            },
+            "description": "Target: pdf_writer.write(out)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 310,
+                "end": 320
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 339,
+                "end": 342
+            },
+            "description": "Target: pdf_writer.write(out)"
+        },
+        {
+            "name": "DEL-token/string",
+            "code1": {
+                "start": 64,
+                "end": 67
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/assignment",
+            "code1": {
+                "start": 220,
+                "end": 238
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Read files in self.readers which stores handles to multiple PDF files.\nMerge them to one pdf and update the page number, then save in disk.\n:param output_filepath: str, ouput file path to save to\n:return: str, \"Merged PDFs saved at {output_filepath}\" if successfully merged"
+    ]
+}

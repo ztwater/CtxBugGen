@@ -1,0 +1,285 @@
+{
+    "code1": "    def get_query_params(url):\n        query_start = url.find(\"?\")\n        fragment_start = len(url)\n        if query_start != -1:\n            query_string = url[query_start + 1:fragment_start]\n            params = {}\n            if len(query_string) > 0:\n                param_pairs = query_string.split(\"&\")\n                for pair in param_pairs:\n                    key_value = pair.split(\"=\")\n                    if len(key_value) == 2:\n                        key, value = key_value\n                        params[key] = value\n            return params\n        return None",
+    "code2": "    def get_query_params(self):\n        query_start = self.url.find(\"?\")\n        fragment_start = len(self.url)\n        if query_start != -1:\n            query_string = self.url[query_start + 1:fragment_start]\n            params = {}\n            if len(query_string) > 0:\n                param_pairs = query_string.split(\"&\")\n                for pair in param_pairs:\n                    key_value = pair.split(\"=\")\n                    if len(key_value) == 2:\n                        key, value = key_value\n                        params[key] = value\n            return params\n        return None",
+    "code3": "    def get_query_params(self):\n        query_start = self.url.find(\"?\")\n        fragment_start = self.url.find(\"#\")\n        if query_start != -1:\n            query_string = self.url[query_start + 1:fragment_start]\n            params = {}\n            if len(query_string) > 0:\n                param_pairs = query_string.split(\"&\")\n                for pair in param_pairs:\n                    key_value = pair.split(\"=\")\n                    if len(key_value) == 2:\n                        key, value = key_value\n                        params[key] = value\n            return params\n        return None",
+    "ranges": [
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 25,
+                "end": 28
+            },
+            "code2": {
+                "start": 25,
+                "end": 29
+            },
+            "code3": {
+                "start": 25,
+                "end": 29
+            }
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 40,
+                "end": 72
+            },
+            "code3": {
+                "start": 40,
+                "end": 72
+            },
+            "description": "Target: self.url.find(\"?\")"
+        },
+        {
+            "name": "INS-statement/expression_statement",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 81,
+                "end": 111
+            },
+            "code3": {
+                "start": 81,
+                "end": 116
+            },
+            "description": "Target: self.url.find(\"#\")"
+        },
+        {
+            "name": "INS-expression/assignment",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 40,
+                "end": 72
+            },
+            "code3": {
+                "start": 40,
+                "end": 72
+            },
+            "description": "Target: self.url.find(\"?\")"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 40,
+                "end": 51
+            },
+            "code3": {
+                "start": 40,
+                "end": 51
+            }
+        },
+        {
+            "name": "INS-token/assignment_operator_literal",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 52,
+                "end": 53
+            },
+            "code3": {
+                "start": 52,
+                "end": 53
+            }
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 54,
+                "end": 72
+            },
+            "code3": {
+                "start": 54,
+                "end": 72
+            },
+            "description": "Target: self.url.find(\"?\")"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 54,
+                "end": 67
+            },
+            "code3": {
+                "start": 54,
+                "end": 67
+            },
+            "description": "Target: self.url.find(\"?\")"
+        },
+        {
+            "name": "MOV-expression/argument_list",
+            "code1": {
+                "start": 61,
+                "end": 66
+            },
+            "code2": {
+                "start": 67,
+                "end": 72
+            },
+            "code3": {
+                "start": 67,
+                "end": 72
+            },
+            "description": "Target: self.url.find(\"?\")"
+        },
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 158,
+                "end": 161
+            },
+            "code2": {
+                "start": 169,
+                "end": 177
+            },
+            "code3": {
+                "start": 174,
+                "end": 182
+            },
+            "description": "Target: self.url"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 39,
+                "end": 50
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/assignment_operator_literal",
+            "code1": {
+                "start": 51,
+                "end": 52
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/attribute",
+            "code1": {
+                "start": 53,
+                "end": 61
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 53,
+                "end": 66
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-expression/assignment",
+            "code1": {
+                "start": 39,
+                "end": 66
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 39,
+                "end": 66
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-statement/expression_statement",
+            "code1": {
+                "start": 75,
+                "end": 100
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 158,
+                "end": 161
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

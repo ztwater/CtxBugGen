@@ -1,0 +1,72 @@
+{
+    "code1": "    def string_to_datetime(self, string):\n        return datetime.strptime(string, self)",
+    "code2": "",
+    "code3": "    def string_to_datetime(self, string):\n        return datetime.datetime.strptime(string, \"%Y-%m-%d %H:%M:%S\")",
+    "ranges": [
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 57,
+                "end": 65
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 57,
+                "end": 74
+            },
+            "description": "Target: datetime.datetime.strptime(string, \"%Y-%m-%d %H:%M:%S\")"
+        },
+        {
+            "name": "INS-token/string",
+            "code1": {
+                "start": 83,
+                "end": 87
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 92,
+                "end": 111
+            },
+            "description": "Target: datetime.datetime.strptime(string, \"%Y-%m-%d %H:%M:%S\")"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 57,
+                "end": 65
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 83,
+                "end": 87
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Convert the time string to a datetime instance\n:param string: string, string before converting format\n:return: datetime instance"
+    ]
+}

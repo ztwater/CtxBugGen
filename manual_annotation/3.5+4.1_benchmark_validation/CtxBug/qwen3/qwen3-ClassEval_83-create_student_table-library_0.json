@@ -1,0 +1,151 @@
+{
+    "code1": "    def create_student_table(self):\n        conn = self.cursor()\n        cursor = create_table_query\n        create_table_query = \"\"\"\n        CREATE TABLE IF NOT EXISTS students (\n            id INTEGER PRIMARY KEY,\n            name TEXT,\n            age INTEGER,\n            gender TEXT,\n            grade INTEGER\n        )\n        \"\"\"\n        conn.execute(cursor)\n        self.commit()\n        conn.close()",
+    "code2": "",
+    "code3": "    def create_student_table(self):\n        conn = sqlite3.connect(self.database_name)\n        cursor = conn.cursor()\n        create_table_query = \"\"\"\n        CREATE TABLE IF NOT EXISTS students (\n            id INTEGER PRIMARY KEY,\n            name TEXT,\n            age INTEGER,\n            gender TEXT,\n            grade INTEGER\n        )\n        \"\"\"\n        cursor.execute(create_table_query)\n        conn.commit()\n        conn.close()",
+    "ranges": [
+        {
+            "name": "MOV-statement/expression_statement",
+            "code1": {
+                "start": 44,
+                "end": 64
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 95,
+                "end": 117
+            },
+            "description": "Target: conn.cursor()"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 73,
+                "end": 79
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 44,
+                "end": 48
+            }
+        },
+        {
+            "name": "INS-expression/call",
+            "code1": {
+                "start": 82,
+                "end": 100
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 51,
+                "end": 86
+            },
+            "description": "Target: sqlite3.connect(self.database_name)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 44,
+                "end": 48
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 95,
+                "end": 101
+            }
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 345,
+                "end": 349
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 362,
+                "end": 368
+            },
+            "description": "Target: cursor.execute(create_table_query)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 358,
+                "end": 364
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 377,
+                "end": 395
+            },
+            "description": "Target: cursor.execute(create_table_query)"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 374,
+                "end": 378
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 405,
+                "end": 409
+            },
+            "description": "Target: conn.commit()"
+        },
+        {
+            "name": "UPD-token/identifier",
+            "code1": {
+                "start": 51,
+                "end": 55
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 104,
+                "end": 108
+            },
+            "description": "Target: conn.cursor()"
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 82,
+                "end": 100
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Creates a \"students\" table in the database if it does not exist already.Fields include ID of type int, name of type str, age of type int, gender of type str, and grade of type int\n:return: None"
+    ]
+}

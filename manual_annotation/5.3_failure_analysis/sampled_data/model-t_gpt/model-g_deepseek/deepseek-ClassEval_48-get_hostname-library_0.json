@@ -1,0 +1,70 @@
+{
+    "code1": "    def get_hostname(ip_address):\n        try:\n            hostname = __import__('socket').gethostbyaddr(ip_address)[0]\n            return hostname\n        except Exception:\n            return None",
+    "code2": "    def get_hostname(ip_address):\n        try:\n            return socket.gethostbyaddr(ip_address)[0]\n        except Exception:\n            return None",
+    "code3": "    def get_hostname(ip_address):\n        try:\n            hostname = socket.gethostbyaddr(ip_address)[0]\n            return hostname\n        except socket.herror:\n            return None",
+    "ranges": [
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 0,
+                "end": 0
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 149,
+                "end": 162
+            },
+            "description": "Target: socket.herror"
+        },
+        {
+            "name": "INS-token/identifier",
+            "code1": {
+                "start": 70,
+                "end": 90
+            },
+            "code2": {
+                "start": 66,
+                "end": 72
+            },
+            "code3": {
+                "start": 70,
+                "end": 76
+            },
+            "description": "Target: socket.gethostbyaddr(ip_address)"
+        },
+        {
+            "name": "DEL-expression/call",
+            "code1": {
+                "start": 70,
+                "end": 90
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 163,
+                "end": 172
+            },
+            "code2": {
+                "start": 117,
+                "end": 126
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": []
+}

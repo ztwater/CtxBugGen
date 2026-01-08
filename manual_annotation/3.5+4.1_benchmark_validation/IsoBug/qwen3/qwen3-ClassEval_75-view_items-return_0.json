@@ -1,0 +1,41 @@
+{
+    "code1": "    def view_items(self) -> dict:\n        return {}",
+    "code2": "",
+    "code3": "    def view_items(self) -> dict:\n        return self.items",
+    "ranges": [
+        {
+            "name": "INS-expression/attribute",
+            "code1": {
+                "start": 49,
+                "end": 51
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 49,
+                "end": 59
+            },
+            "description": "Target: return self.items"
+        },
+        {
+            "name": "DEL-expression/dictionary",
+            "code1": {
+                "start": 49,
+                "end": 51
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Return the current shopping list items\n:return:dict, the current shopping list items"
+    ]
+}

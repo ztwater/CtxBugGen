@@ -1,0 +1,41 @@
+{
+    "code1": "    def rail_fence_cipher(self, plain_text, rails):\n        fence = [['\\n' for _ in range(len(plain_text))] for _ in range(rails)]\n        direction = 1\n        row, col = 0, 0\n        for char in plain_text:\n            if row == 0 or row == rails-1:\n                direction = -direction\n            fence[row][col] = char\n            col += 1\n            row += direction\n        encrypted_text = ''\n        for i in range(rails):\n            for j in range(len(plain_text)):\n                if fence[i][j] != '\\n':\n                    encrypted_text += fence[i][j]\n        return encrypted_text",
+    "code2": "",
+    "code3": "    def rail_fence_cipher(self, plain_text, rails):\n        fence = [['\\n' for _ in range(len(plain_text))] for _ in range(rails)]\n        direction = -1\n        row, col = 0, 0\n        for char in plain_text:\n            if row == 0 or row == rails-1:\n                direction = -direction\n            fence[row][col] = char\n            col += 1\n            row += direction\n        encrypted_text = ''\n        for i in range(rails):\n            for j in range(len(plain_text)):\n                if fence[i][j] != '\\n':\n                    encrypted_text += fence[i][j]\n        return encrypted_text",
+    "ranges": [
+        {
+            "name": "INS-expression/unary_operator",
+            "code1": {
+                "start": 151,
+                "end": 152
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 151,
+                "end": 153
+            },
+            "description": "Target: -1"
+        },
+        {
+            "name": "DEL-token/integer",
+            "code1": {
+                "start": 151,
+                "end": 152
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Encrypts the plaintext using the Rail Fence cipher.\n:param plaintext: The plaintext to encrypt, str.\n:return: The ciphertext, str."
+    ]
+}

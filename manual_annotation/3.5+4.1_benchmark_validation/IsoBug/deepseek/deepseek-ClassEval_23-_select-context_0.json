@@ -1,0 +1,73 @@
+{
+    "code1": "    def _select(self, dataIndex: int, resultList: List[str], resultIndex: int, result: List[List[str]]):\n        resultLen = len(resultList)\n        resultCount = resultIndex + 1\n        if resultCount > resultLen:\n            result.append(resultList.copy())\n            return\n        for i in range(dataIndex, len(self.datas) - resultCount - resultLen):\n            resultList[resultIndex] = self.datas[i]\n            self._select(i, resultList, resultIndex + 1, result)",
+    "code2": "",
+    "code3": "    def _select(self, dataIndex: int, resultList: List[str], resultIndex: int, result: List[List[str]]):\n        resultLen = len(resultList)\n        resultCount = resultIndex + 1\n        if resultCount > resultLen:\n            result.append(resultList.copy())\n            return\n        for i in range(dataIndex, len(self.datas) + resultCount - resultLen):\n            resultList[resultIndex] = self.datas[i]\n            self._select(i + 1, resultList, resultIndex + 1, result)",
+    "ranges": [
+        {
+            "name": "INS-token/+",
+            "code1": {
+                "start": 329,
+                "end": 330
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 329,
+                "end": 330
+            }
+        },
+        {
+            "name": "INS-expression/binary_operator",
+            "code1": {
+                "start": 434,
+                "end": 435
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 434,
+                "end": 439
+            },
+            "description": "Target: self._select(i + 1, resultList, resultIndex + 1, result)"
+        },
+        {
+            "name": "DEL-token/-",
+            "code1": {
+                "start": 329,
+                "end": 330
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        },
+        {
+            "name": "DEL-token/identifier",
+            "code1": {
+                "start": 434,
+                "end": 435
+            },
+            "code2": {
+                "start": 0,
+                "end": 0
+            },
+            "code3": {
+                "start": 0,
+                "end": 0
+            }
+        }
+    ],
+    "remains": [
+        "Generate combinations with a specified number of elements by recursion.\n:param dataIndex: The index of the data to be selected,int.\n:param resultList: The list of elements in the combination,List[str].\n:param resultIndex: The index of the element in the combination,int.\n:param result: The list of combinations,List[List[str]].\n:return: None.",
+        "attribute [317,327] (self.datas)",
+        "attribute [395,405] (self.datas)"
+    ]
+}
